@@ -1,70 +1,70 @@
-# Review batch-001: 3 referensi, catatan desainer vs 5 juri AI
+# Review batch-001: 3 references, the designer's notes vs 5 AI jurors
 
-Tanggal: 2026-10-30. Juri: art director, conversion strategist, customer researcher, story strategist, motion & accessibility engineer (masing-masing terpisah, tidak saling melihat). Data lengkap: `batch-001.json`, suara juri: `jury/batch-001/`, capture: `captures/`.
+Date: 2026-10-30 (translated to English on 2026-12-20). Jurors: art director, conversion strategist, customer researcher, story strategist, motion & accessibility engineer (each separate, none seeing the others). Full data: `batch-001.json`, juror votes: `jury/batch-001/`, captures: `captures/`.
 
-## Skor juri AI (1–10, belum ada suara manusia)
+## AI juror scores (1–10, no human votes yet)
 
-| Referensi | Kejelasan | Kekhasan | Craft | Bisnis | Konsumen | Story | Berbobot | Veto aksesibilitas |
+| Reference | Clarity | Distinctiveness | Craft | Business | Customer | Story | Weighted | Accessibility veto |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Playfolly | 6 | 9 | 5 | 4 | 4 | 7 | **5,7** | Teks penjelas 1,70:1; halaman kosong tanpa JavaScript |
-| Replay | 8 | 7 | 6 | 6 | 5 | 8 | **6,6** | Teks 2–8px, abu-abu 2,26:1, harga tersembunyi di ponsel |
-| Scotch | 9 | 5 | 6,5 | 7 | 6 | 6 | **6,6** | Tanpa reduced motion; tombol utama 3,60:1 |
+| Playfolly | 6 | 9 | 5 | 4 | 4 | 7 | **5.7** | Explanatory text 1.70:1; the page is empty without JavaScript |
+| Replay | 8 | 7 | 6 | 6 | 5 | 8 | **6.6** | Text at 2–8px, grey at 2.26:1, price hidden on phones |
+| Scotch | 9 | 5 | 6.5 | 7 | 6 | 6 | **6.6** | No reduced motion; main button 3.60:1 |
 
-| Kolom | Dinilai oleh |
+| Column | Judged by |
 | --- | --- |
-| Kejelasan, Kekhasan, Craft | Art director (Craft juga oleh juri motion & aksesibilitas) |
-| Bisnis | Conversion strategist |
-| Konsumen | Customer researcher |
+| Clarity, Distinctiveness, Craft | Art director (Craft also by the motion & accessibility juror) |
+| Business | Conversion strategist |
+| Customer | Customer researcher |
 | Story | Story strategist |
 
-## Catatan Anda vs temuan juri
+## Your notes vs the jurors' findings
 
-10 klaim diperiksa: **3 terbukti utuh, 5 terbukti dengan koreksi, 2 dibantah.**
+10 claims were checked: **3 confirmed in full, 5 confirmed with a correction, 2 refuted.**
 
-| Ref | Klaim Anda | Putusan | Intinya |
+| Ref | Your claim | Verdict | In short |
 | --- | --- | --- | --- |
-| Playfolly | Judul bold besar + teks kecil ringan → kontras dan balance | Terbukti, dengan koreksi | 234px vs 14–18px (±13:1), satu font. Tapi teks kecilnya regular, bukan light; judul besarnya hanya nama brand tanpa tawaran; kalimat penjelasnya hampir tak terbaca (1,70:1) |
-| Playfolly | Warna solid | Terbukti, dimaknai ulang | 0 gradien. Warnanya adalah pilihan warna produknya sendiri; itu sebabnya terasa kuat |
-| Playfolly | Foto berperan penting | Terbukti | Anak sungguhan di halaman sungguhan menjawab "muat nggak di halaman saya". Layar pertama justru render 3D |
-| Replay | Tidak mengandalkan gambar | Terbukti | Tidak ada foto sama sekali |
-| Replay | Objek vektor sederhana yang dianimasikan | **Dibantah** | Bukan sederhana: tumpukan dokumen realistis bertekstur, 121 elemen bergerak |
-| Replay | Mengikuti bisnis | Terbukti (sebagian besar) | Visualnya adalah data yang dijual (email, Jira, transkrip). Beberapa bagian hanya dekorasi |
-| Replay | Ukuran font dominan kecil → rapi | **Dibantah** | Headline justru besar (72px serif). Yang kecil adalah teks 2–8px dan abu-abu yang gagal kontras |
-| Replay | Tidak bertema modern (rounded) | Terbukti, cara pandang dikoreksi | Sudutnya memang tajam (2–3px). Tapi "rounded" bukan definisi "modern"; gayanya editorial |
-| Scotch | Warna sederhana, mengandalkan gelap | Terbukti, ada harganya | Hitam + satu oranye. Cocok untuk minuman keras, tapi tombol utama hanya 3,60:1 |
-| Scotch | Wireframe asli sangat membantu | Terbukti, istilah dikoreksi | Itu **UI produk sungguhan**, bukan wireframe, berisi merek whisky dan wine asli. Semua juri menyebut ini bagian terkuat |
-| Scotch | Micro-interaction saat scroll | Terbukti, ternyata lebih besar | Diamati langsung: header bersembunyi (300ms), dan adegan utama adalah cerita scroll: kertas "cara lama" berterbangan, kalimat menyala kata per kata, lalu layar produk muncul |
+| Playfolly | Large bold headline + light small text → contrast and balance | Confirmed, with a correction | 234px vs 14–18px (about 13:1), one font. But the small text is regular, not light; the large headline is only the brand name with no offer; its explanatory sentence is almost unreadable (1.70:1) |
+| Playfolly | Solid colours | Confirmed, reinterpreted | 0 gradients. The colours are the product's own colour options; that is why they feel strong |
+| Playfolly | Photographs play an important role | Confirmed | A real child in a real garden answers "will it fit in my garden?". The first screen is actually a 3D render |
+| Replay | Does not rely on pictures | Confirmed | No photographs at all |
+| Replay | Simple animated vector objects | **Refuted** | Not simple: realistic, textured stacks of documents, 121 moving elements |
+| Replay | Follows the business | Confirmed (mostly) | The visuals are the data being sold (emails, Jira, transcripts). Some parts are decoration only |
+| Replay | Mostly small font sizes → tidy | **Refuted** | The headline is in fact large (72px serif). What is small is text at 2–8px and grey that fails contrast |
+| Replay | Not in the modern (rounded) style | Confirmed, viewpoint corrected | The corners are indeed sharp (2–3px). But "rounded" is not the definition of "modern"; the style is editorial |
+| Scotch | Simple colours, relying on dark | Confirmed, at a cost | Black + one orange. Fits spirits, but the main button is only 3.60:1 |
+| Scotch | The real wireframe helps a lot | Confirmed, term corrected | It is **the real product UI**, not a wireframe, filled with real whisky and wine brands. Every juror named it the strongest part |
+| Scotch | Micro-interaction on scroll | Confirmed, and bigger than that | Observed directly: the header hides (300ms), and the main scene is a scroll story: "old way" papers fly about, a sentence lights up word by word, then the product screen appears |
 
-**Koreksi untuk riset saya sendiri:** konteks bisnis Playfolly yang saya berikan ke juri ("dijual lewat konfigurator") salah. Itu dari cuplikan pencarian. Halaman aslinya hanya waitlist tanpa harga. Bisnis Replay juga baru diketahui dari halamannya: membayar perusahaan untuk melisensikan data operasionalnya ke lab AI.
+**A correction to my own research:** the business context for Playfolly I gave the jurors ("sold through a configurator") was wrong. It came from a search snippet. The real page is only a waitlist with no price. Replay's business was also learned only from its page: it pays companies to license their operational data to AI labs.
 
-## Yang terlewat dari catatan Anda
+## What your notes missed
 
-Semua catatan menilai tampilan. Temuan terbesar juri justru di bisnis dan konsumen:
+All the notes judge the look. The jurors' biggest findings are in business and customer:
 
-- **Playfolly** tidak bisa dibeli: tanpa harga, tanpa usia anak, tombolnya hanya "Get updates". Paling khas secara visual (9), paling lemah secara bisnis (4).
-- **Replay** meminta perusahaan menyerahkan datanya, tapi tidak menyebut satu pun nama pelanggan atau pembeli, dan angka "Millions paid" tidak bersumber.
-- **Scotch** kehilangan tombol utamanya di sebagian besar scroll, dan "lowest fees guaranteed" tidak punya angka.
-- **Ketiga tampilan yang Anda puji punya biaya aksesibilitas** yang membuatnya tidak boleh ditiru mentah-mentah (lihat kolom veto).
+- **Playfolly** cannot be bought: no price, no children's ages, the button is only "Get updates". The most distinctive visually (9), the weakest for the business (4).
+- **Replay** asks companies to hand over their data, but names no customer or buyer, and "Millions paid" has no source.
+- **Scotch** loses its main button for most of the scroll, and "lowest fees guaranteed" has no number.
+- **All three looks you praised carry an accessibility cost** that means they must not be copied as they are (see the veto column).
 
-## Yang masuk kandidat perpustakaan
+## Library candidates
 
-| Dari | Pola | Fungsi |
+| From | Pattern | Function |
 | --- | --- | --- |
-| Playfolly | Palet = pilihan warna produk; swatch mengganti warna produk (300ms) dan latar halaman (700ms) | Pengunjung mulai "memiliki" konfigurasinya |
-| Playfolly | Gambar ukuran (mm) dengan siluet anak, tepat sebelum ajakan | Menjawab "muat nggak?" |
-| Playfolly | Usaha dalam satuan manusia: "dua orang dewasa, satu pagi" | Menjawab "repot nggak?" |
-| Replay | Tangga keberatan: section disusun sesuai urutan ketakutan pembeli | Storyline untuk penawaran yang asing |
-| Replay | Jangkar harga per ukuran perusahaan ("20–50 karyawan: $10K–$100K") | Tombol terasa mengonfirmasi angka, bukan mulai sales call |
-| Replay | Satu kurva animasi untuk seluruh situs, reveal 270–470ms dengan stagger 55ms | Gerak yang konsisten |
-| Scotch | UI produk diisi dunia pembeli (SKU asli) di hero | Bukti "dibuat untuk industri Anda" |
-| Scotch | Cara lama vs cara baru dengan artefak yang dikenal pembeli, dianimasikan saat scroll | Story |
-| Scotch | Testimoni video pemilik toko, difilmkan di tokonya, tepat setelah hero | Bukti dari sesama |
+| Playfolly | Palette = the product's colour options; a swatch changes the product colour (300ms) and the page ground (700ms) | The visitor starts to "own" their configuration |
+| Playfolly | A dimension drawing (mm) with a child's silhouette, right before the call to action | Answers "will it fit?" |
+| Playfolly | Effort in human units: "two adults, one morning" | Answers "is it a hassle?" |
+| Replay | A ladder of objections: sections ordered by the buyer's fears | A storyline for an unfamiliar offer |
+| Replay | A price anchor per company size ("20–50 employees: $10K–$100K") | The button feels like confirming a number, not starting a sales call |
+| Replay | One animation curve for the whole site, reveals of 270–470ms with a 55ms stagger | Consistent motion |
+| Scotch | Product UI filled with the buyer's world (real SKUs) in the hero | Proof of "made for your industry" |
+| Scotch | Old way vs new way with artefacts buyers know, animated on scroll | Story |
+| Scotch | A video testimonial from a shop owner, filmed in their shop, right after the hero | Proof from a peer |
 
-Semua pola ini masih **kandidat**. Pola-pola ini baru masuk ke skill lewat epoch berikutnya, setelah diuji.
+All these patterns are still **candidates**. They enter the skill only in a later epoch, after testing.
 
-## Pertanyaan untuk Anda (sebagai juri manusia)
+## Questions for you (as a human juror)
 
-1. Beri skor 1–10 untuk tiap referensi (satu angka keseluruhan sudah cukup), dan sebutkan bagian penilaian juri yang menurut Anda salah.
-2. Playfolly: "balance" yang Anda maksud itu soal komposisi, atau perpaduan besar-kecilnya? Apakah halaman ini tetap Anda anggap bagus untuk klien yang harus menjual langsung?
-3. Replay: "font kecil" yang Anda maksud label-label mono di sekitar visual, atau teks body? Yang Anda suka dari visualnya itu teksturnya atau gerakannya?
-4. Scotch: catatan kedua terpotong. Yang Anda maksud adegan kertas berterbangan, atau header yang bersembunyi?
+1. Score each reference 1–10 (one overall number is enough), and name the parts of the jurors' judgment you think are wrong.
+2. Playfolly: does the "balance" you mean concern the composition, or the mix of large and small? Would you still call this page good for a client who has to sell directly?
+3. Replay: does "small font" mean the mono labels around the visuals, or the body text? Is what you like about the visuals their texture or their motion?
+4. Scotch: your second note was cut off. Did you mean the flying-papers scene, or the header that hides?

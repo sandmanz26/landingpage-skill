@@ -106,7 +106,7 @@ means three things at once: it serves the business, it answers the customer, and
    subagents alone; most of it was two five-juror panels.
 3. **Gate style.** `guided` (default): three direction cards. `quick`: one recommendation with a
    one-line reason and "continue?", for people who do not want to choose, or who have said
-   "terserah" / "up to you". `autopilot`: no human in the loop (batch runs, evals); every choice is
+   "up to you" ("terserah"). `autopilot`: no human in the loop (batch runs, evals); every choice is
    logged with its reason. Check `designers/<name>.md` for a saved preference.
 4. **Guide, then let the user choose early.** Before research, help the user say what they want
    in one short message (`rules/brief-interview.md`): who and what for, the product behind it (vision,
@@ -168,12 +168,12 @@ research. Show, in this order:
   pick one or mix ("type from A, layout from B"); write the mix into the spec.
   Under the cards, the **visual dials** (`rules/visual-dials.md`), each set to your recommendation
   with one reason and what it needs from the client: colour energy, type expression, imagery,
-  motion, layout (rapi, tersusun, bebas), brand (dasar, kuat), price. Name team references as presets ("warna seperti Swehl"). Translate vague words
+  motion, layout (grid, composed, wild), brand (basic, strong), price. Name team references as presets ("colour like Swehl"). Translate vague words
   into dial values and show the translation back. The answer goes to `.design/targets.json`.
 - *Quick:* the recommended card only, plus "the other two are in `.design/directions/` if you want
-  them". Continue on "ok", "lanjut" or similar.
+  them". Continue on "ok", "go on" ("lanjut") or similar.
 
-If the user answers "terserah" or takes the recommendation three times in a row, offer to switch
+If the user answers "up to you" or takes the recommendation three times in a row, offer to switch
 them to quick gates and, if they agree, write that to `designers/<name>.md`.
 
 **Final gate** (`approve final`). The package from the mode file, written to `.design/deliver.md`:
@@ -181,7 +181,7 @@ what was built, screenshots at desktop and phone, what is sample content (`[SAMP
 marked `data-sample`, every stand-in picture: found photographs with credits, AI-generated drafts, designed placeholders and drawings, with the shot list), open issues (with the engineering
 review's verdict, measured budget and open findings), **"Alasan
 desain"**: at least three key decisions, each with its UX reason, trade-off and source, and the
-head behind it where that helps (`rules/rationale.md`, `rubric/council.md`), and **"Supaya lebih bagus"**: at most five concrete things the user can do or decide to lift the result (pictures to
+head behind it where that helps (`rules/rationale.md`, `rubric/council.md`), and **"How to make it better"**: at most five concrete things the user can do or decide to lift the result (pictures to
 supply, with the shot list; real proof to collect; a dial worth turning; a higher effort level; the
 signature motion, when the motion spec found no message to move), each with what it would
 change.
@@ -230,7 +230,7 @@ as a diff with the source (`project, date, who`). Apply only what the user appro
 | `rules/defaults.md` | Writing the spec: the AI defaults to avoid and what to use instead |
 | `rules/fundamentals.md` | The spec (Type hierarchy, the Design line) and the build: the craft under every direction, measured by the inspector (F1-F9: body and display leading, caps tracking, centred text, a heading grouped with its text, one lead in the first screen, button colours, one-word last lines, visible keyboard focus), what is judged by eye (scale, alignment, colour proportion, first screen, scanning), each with its source and whether it is evidence or convention; claims not to repeat |
 | `rules/copyright.md` | Before using any reference |
-| `rules/copy-id.md` | Writing copy in Bahasa Indonesia |
+| `rules/copy-id.md` | Writing page copy in Bahasa Indonesia, when the client's audience reads Indonesian (the skill itself works in English) |
 | `motion/functions.md`, `motion/recipes.json` (via `motion.mjs`) | Writing the motion spec and building motion: the site's message and its one signature motion (or "none found", offered to the user at delivery), the tested motion recipes kept from the team's references (what each shows and carries, when not, trigger, timing, reduced-motion version) and the spec's `Recipes:` line, the required entrance and state transitions with reduced-motion versions, pause control and budget |
 | `copy/method.md`, `copy/words.json` | The copy step: the reader framed first, the voice felt not stated, the glossary, reading experience, the skim and explain-back tests |
 | `kit/README.md`, `kit/sections.json` | The build step: which tested section answers which customer question, and the rules for using them |
@@ -240,10 +240,10 @@ as a diff with the source (`project, date, who`). Apply only what the user appro
 | `rubric/jury.md` | The look step and best-of-N at standard effort and above; judging references |
 | `rubric/council.md` | The five heads (Product, Business, Design, Creative, Engineering): what each owns, asks and may veto, where each speaks by effort; the Product question at the brief; the spec's `## Council` sign-off and the starting performance budget; the engineering review after the gate (reviewer brief and `.design/review/engineering.json`) |
 | `library/intake.md` | When the team sends references with their notes: the three reading depths (fast read, with motion, full with the jury) and how a reference's motion becomes a recipe |
-| `rules/brief-interview.md` | Every question to the user (plain words, what it changes, an example per choice, a recommendation, "percayakan ke AI"); the brief step: the one guiding message, the materials (photos, product UI, brand assets; mock or placeholder for missing UI; telling the user about dummy pictures; with no photos, the five stand-in paths and the free key steps for Unsplash, Pexels and Pixabay), liked sites into dials, sketches at the direction gate |
+| `rules/brief-interview.md` | Every question to the user (plain words, what it changes, an example per choice, a recommendation, "leave it to the AI"); the brief step: the one guiding message, the materials (photos, product UI, brand assets; mock or placeholder for missing UI; telling the user about dummy pictures; with no photos, the five stand-in paths and the free key steps for Unsplash, Pexels and Pixabay), liked sites into dials, sketches at the direction gate |
 | `rules/stack.md` | The brief step: the stack and component library; an admin panel, dashboard or back office defaults to shadcn/ui (React + Tailwind) until the user agrees another |
 | `admin/table.md` | Building any screen that lists records (3+ rows): the data-table rules (the owner's nine basics, right-aligned numbers, the bulk-action bar, and research basics such as sticky header, states, density, row actions), each with why, when not, accessibility and dated sources; what the inspector measures |
-| `rules/rationale.md` | Every gate and the deliver report: each key decision with its UX reason, its trade-off and a source, neutral; the "Alasan desain" section of `.design/deliver.md` |
+| `rules/rationale.md` | Every gate and the deliver report: each key decision with its UX reason, its trade-off and a source, neutral; the "Design rationale" section of `.design/deliver.md` |
 | `admin/method.md`, `admin/directions.json` | The direction step of an admin or app screen: the ten style levers (change 3–4, consistently), the style directions from the team's admin references, the variation question, the brand kit overriding a direction, the chosen tokens into the shadcn/ui theme |
 | `rules/visual-dials.md` | The direction gate: the dials (colour, type, imagery, motion, layout, brand, price), presets from the library, how to guide the user; brand-led sectors |
 | `rules/composition.md` | The skeleton, the spec and the build: layouts that are not rows and columns: the layout dial, the six moves (scale contrast, stagger, overlap, type over picture, empty cells, leaving the frame), the named compositions seen in the team's references and how to build each |
@@ -255,7 +255,7 @@ as a diff with the source (`project, date, who`). Apply only what the user appro
 
 | Command | Does |
 | --- | --- |
-| `progress.mjs init / check / done / approve / back / skip / log / status` | Order of steps, gates, turn back; content checks per step (brief Materials, Visitor facts and Product part, the floor measure at the gate with every miss fixed or answered, spec `## Council` with all five heads, the engineering review with a verdict and no unanswered blocking finding before a standard or thorough look, AI-generated draft pictures named in deliver.md when the brief planned them, an admin brief's Component library with the shadcn/ui default logged, an admin direction's style options with a logged choice or decline, spec Interactions and Motion spec with its `Recipes:` line, deliver.md with "Alasan desain" (3+ decisions with a trade-off), …) |
+| `progress.mjs init / check / done / approve / back / skip / log / status` | Order of steps, gates, turn back; content checks per step (brief Materials, Visitor facts and Product part, the floor measure at the gate with every miss fixed or answered, spec `## Council` with all five heads, the engineering review with a verdict and no unanswered blocking finding before a standard or thorough look, AI-generated draft pictures named in deliver.md when the brief planned them, an admin brief's Component library with the shadcn/ui default logged, an admin direction's style options with a logged choice or decline, spec Interactions and Motion spec with its `Recipes:` line, deliver.md with "Design rationale" (3+ decisions with a trade-off), …) |
 | `brandboard.mjs <brand-kit.json or directions.json> [--out .design/brand] [--no-pdf]` | The brand board: palette with roles and contrast pairs, type, shape and motion, elements, the placeholder wordmark, the brand in use (web hero, price card, social post); `board.html` and `board.pdf` |
 | `draw.mjs --sector <s> [--tone <t>] [--have a,b] [--options 3]` | Deals directions into `.design/directions/` (`--list sectors`) |
 | `inspect.mjs <url or file> [--out dir] [--allow rule]` | Real-browser check at 1440/768/390, screenshots, design inventory; the design fundamentals (`rules/fundamentals.md`) and a keyboard pass (Tab through the controls: no visible focus is a FAIL); speed on a lab phone on slow 4G against the spec's budget (`checks.speed`; `--allow speed` skips it); INFO `no-favicon`; INFO `placeholder-logo`, `sample-ui` (`data-sample`), `placeholder-image` and `generated-image` for the deliver report; data tables (`admin/table.md`): numbers not right-aligned, checkboxes out of line or under 24px, cut values with no way to read them, selection with no bulk actions (clicks a row at desktop), wide tables without sticky identifier/actions |

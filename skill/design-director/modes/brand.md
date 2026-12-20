@@ -13,8 +13,8 @@ node <skill>/scripts/progress.mjs init --mode brand [--gates guided|quick|autopi
 ## 1. brief (gate)
 
 Ask in one message, following `rules/brief-interview.md` → "How every question to the user is
-asked" (plain words, what it changes, a concrete example per choice, a recommendation, "percayakan
-ke AI"); skip what the request already answers:
+asked" (plain words, what it changes, a concrete example per choice, a recommendation, "leave it to
+the AI"); skip what the request already answers:
 
 - **the business**: what it sells, where, the price level;
 - **the customer**: who, and the moment they meet the brand;
@@ -23,11 +23,11 @@ ke AI"); skip what the request already answers:
 - **existing assets**: logo, colours, signage, packaging, photos, uniforms, or "none";
 - **brand references**: 1-3 brands or sites they like. For every reference ask what to take:
 
-  > Dari referensi ini, apa yang mau diambil?
-  > A) Rasa keseluruhannya: suasana dan struktur, dibangun ulang dengan aset Anda sendiri, tidak
-  > disalin (`rules/copyright.md`) · B) Gayanya saja: warna, bentuk, huruf · C) Satu elemen saja
-  > (misalnya lengkungnya) · Rekomendasi: B, supaya brand Anda tetap milik sendiri · Atau
-  > percayakan ke AI.
+  > What should we take from this reference?
+  > A) Its overall feel: mood and structure, rebuilt with your own assets, not copied
+  > (`rules/copyright.md`) · B) Its style only: colour, shape, type · C) One element only
+  > (its arch, for example) · Recommendation: B, so your brand stays your own · Or leave it to
+  > the AI.
 
 Write `.design/brief.md` (the create format with its `## Product` part, plus "Personality",
 "References and what to take"); the Product question is asked as in `rules/brief-interview.md`
@@ -70,9 +70,9 @@ Render the final board: `brandboard.mjs .design/brand-kit.json --out .design/bra
 ## 7. deliver (final gate)
 
 Show: the research report, the kit with its sources and rules of use, the board (`board.pdf`), the
-five test results, and **placeholders to replace**: the placeholder wordmark ("ganti dengan logo
-dari desainer"), any sample text on the applications. Add "Supaya lebih bagus" (SKILL.md) and
-"Alasan desain": the hero element, palette and type choices with their reason and trade-off
+five test results, and **placeholders to replace**: the placeholder wordmark ("replace with the
+designer's logo"), any sample text on the applications. Add "How to make it better" (SKILL.md) and
+"Design rationale": the hero element, palette and type choices with their reason and trade-off
 (`rules/rationale.md`; checked when `.design/deliver.md` is written). After
 the user approves: `approve final`, `done deliver` (needs `.design/brand/board.pdf`).
 

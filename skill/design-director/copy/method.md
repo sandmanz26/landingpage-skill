@@ -23,8 +23,8 @@ Write it from the research's customer voice, not from imagination:
   di sela kerja; cemas soal tes dan biaya." Device, time and worry change the copy more than age.
 - **What they already know, and what they do not.** The terms they use themselves (quote them from
   reviews, WhatsApp, forums) and the terms of the trade they do not know.
-- **Reading level target**, in plain words: "seperti pesan WhatsApp dari kakak kelas yang sudah
-  lolos", not "formal dan profesional". Name a reference text the reader reads happily.
+- **Reading level target**, in plain words: "like a WhatsApp message from an older
+  schoolmate who already got in", not "formal and professional". Name a reference text the reader reads happily.
 - **The three questions they would ask a friend** before deciding, in their words.
 
 ## 2. The voice: "## Voice"
@@ -103,9 +103,9 @@ is older than `copy.md`, or when `voice.md` lacks its Reader, Voice and Glossary
   At standard effort the customer researcher juror repeats this test on the built page.
 
 - **Visitor walk** (owner, 2026-11-16: the content "nampak tidak dipikirkan dengan baik dari segi
-  pengguna"). List at least five things a visitor comes to do or find out, in their words, from
-  the research and the brief's Visitor facts ("jam berapa buka?", "ada parkir?", "berapa harganya
-  kalau berdua?", "bisa datang tanpa pesan?", "siapa yang menangani saya?"). For each, write where
+  pengguna": did not look thought through from the user's side). List at least five things a visitor comes to do or find out, in their words, from
+  the research and the brief's Visitor facts ("what time do you open?", "is there parking?", "how
+  much for two?", "can I come without booking?", "who will look after me?"). For each, write where
   the page answers it and how many screens down. Anything with no answer, or answered below the
   fifth screen with no link from the navigation, is a hole: add the content or move it up.
 

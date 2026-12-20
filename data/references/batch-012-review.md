@@ -1,51 +1,51 @@
 # Review batch-012: SquadEasy, Figure Film, Coveo Music
 
-Tanggal: 2026-11-10. Enam halaman direkam (10 menit, 0 token). Dua juri AI menilai ketiga situs sekaligus (93 ribu + 101 ribu token). Data lengkap: `batch-012.json`.
+Date: 2026-11-10 (translated to English on 2026-12-20). Six pages captured (10 minutes, 0 tokens). Two AI jurors judged all three sites together (93 thousand + 101 thousand tokens). Full data: `batch-012.json`.
 
-## Skor
+## Scores
 
-| Situs | Kategori | AI | Anda (visual/kirim) | Gabungan |
+| Site | Category | AI | You (visual/ship) | Combined |
 | --- | --- | --- | --- | --- |
-| SquadEasy | Aplikasi keterlibatan karyawan, dijual ke HR (B2B) | 6,3 | 8 / 8,5 | 7,4 |
-| Figure Film | Rumah produksi film, London | 6,3 (kekhasan **9**) | 7 / 8,2 | 7,3 |
-| Coveo Music | Situs musisi independen | 6,7 (cerita **8**) | 8 / 8,5 | 7,6 |
+| SquadEasy | An employee-engagement app, sold to HR (B2B) | 6.3 | 8 / 8.5 | 7.4 |
+| Figure Film | A film production house, London | 6.3 (distinctiveness **9**) | 7 / 8.2 | 7.3 |
+| Coveo Music | An independent musician's site | 6.7 (story **8**) | 8 / 8.5 | 7.6 |
 
-## Catatan Anda, diukur
+## Your notes, measured
 
 **SquadEasy**
-- Kategorinya memang tidak terbaca, dan itu kelemahan halamannya, bukan Anda. Judul utamanya permainan kata, dan kata "team-building app" baru muncul di 18% halaman.
-- **Scrollcraft: sebagian benar.** Hero yang berubah menjadi mockup aplikasi di HP layak dipertahankan. Sisanya kebanyakan hiasan: 9 loop tanpa jeda, angka statistik tampil 0 sebelum animasinya jalan, dan layout bergeser di HP.
-- **"Warna sederhana" kurang tepat:** terukur ada 9 warna.
+- Its category really cannot be read, and that is the page's weakness, not yours. The main headline is a pun, and the words "team-building app" appear only at 18% of the page.
+- **Scrollcraft: partly true.** The hero that turns into the app mockup on the phone is worth keeping. The rest is mostly decoration: 9 loops with no pause, statistics that show 0 until their animation runs, and the layout shifting on phones.
+- **"Simple colours" is not quite right:** 9 colours were measured.
 
 **Figure Film**
-- **"Konsep unik": terbukti, dan kekhasannya terkuat di batch ini.** Polanya berulang di beranda, Works dan About: garis berlabel rasio layar film (2.76:1 sampai 1:1), wordmark berbentuk potongan frame, palet krem/kobalt/hitam, dan footer hitam "LET'S COLLABORATE".
-- **"Retro/vintage" kurang tepat.** Yang dipakai adalah bahasa pembingkaian film, bukan nostalgia.
-- Ini contoh terbaik dari aturan brand element kita: **signature diambil dari dunia profesinya sendiri.**
-- Kelemahannya teknis: layout sangat bergeser (CLS 1,09), 16 judul karya tidak pernah muncul, tidak ada judul utama, dan teks 9–12px.
+- **"A unique concept": confirmed, and the strongest distinctiveness in this batch.** The pattern repeats on the home page, Works and About: lines labelled with film aspect ratios (2.76:1 to 1:1), a wordmark shaped like a cropped frame, a cream/cobalt/black palette, and a black "LET'S COLLABORATE" footer.
+- **"Retro/vintage" is not quite right.** What is used is the language of film framing, not nostalgia.
+- The best example of our brand-element rule: **the signature comes from the profession's own world.**
+- Its weaknesses are technical: very large layout shift (CLS 1.09), 16 work titles that never appear, no main headline, and text at 9–12px.
 
 **Coveo Music**
-- **Sederhana, white space, foto miring, cocok untuk portfolio: benar.**
-- **Ceritanya terkuat dari ketiganya:** kisah asal-usul orang pertama, diskografi bernomor 001–011, dan "Behind the song" di setiap rilis.
-- **"Motion kecil" sebagian kurang tepat:** 37 elemen bergerak saat dibuka, digerakkan 4 library animasi. Rasanya tenang, tapi jumlahnya tidak kecil.
-- Kelemahannya:
-  - pop-up "Credits" menutupi konten;
-  - placeholder `{TRACK.TITLE}` bocor;
-  - teks sampai 8,4px;
-  - 38 gambar tanpa alt;
-  - tidak ada tombol ke layanan streaming.
+- **Simple, white space, tilted photographs, suits a portfolio: true.**
+- **The strongest story of the three:** a first-person origin story, a discography numbered 001–011, and "Behind the song" for every release.
+- **"Small motion" is partly not right:** 37 elements move on opening, driven by 4 animation libraries. It feels calm, but the number is not small.
+- Its weaknesses:
+  - a "Credits" pop-up covers the content;
+  - a `{TRACK.TITLE}` placeholder leaks;
+  - text down to 8.4px;
+  - 38 images without alt;
+  - no button to the streaming services.
 
-## Pola lintas batch
+## The pattern across batches
 
-Ini batch ketiga berturut-turut dengan pola yang sama: **ekspresi visual kuat, pengerjaan teknis lemah** (ukuran teks, layout bergeser, konten tersembunyi). Skor "layak kirim" Anda 1,8–2,2 di atas AI, karena AI menghitung kesalahan teknis itu sebagai risiko saat dikirim ke klien.
+This is the third batch in a row with the same pattern: **strong visual expression, weak technical execution** (text size, layout shift, hidden content). Your "ready to ship" scores are 1.8–2.2 above the AI's, because the AI counts those technical faults as a risk when shipping to a client.
 
-Ini bukan berarti penilaian Anda salah. Pelajaran untuk skill: **ambil ekspresinya, tapi jangan ikut mewarisi kesalahan teknisnya.** Inspector kita sudah menangkap jenis kesalahan ini.
+That does not mean your judgment is wrong. The lesson for the skill: **take the expression, without inheriting the technical faults.** Our inspector already catches this kind of fault.
 
-## Kandidat perpustakaan
+## Library candidates
 
-| Pola | Dari | Fungsi |
+| Pattern | From | Function |
 | --- | --- | --- |
-| Signature dari dunia profesi (garis rasio layar sebagai grid halaman) | Figure Film | Langsung terbaca "ini rumah produksi film" |
-| Wordmark berbentuk medium (potongan frame film) | Figure Film | Brand element tanpa ilustrasi |
-| Hero yang berubah menjadi produk saat di-scroll | SquadEasy | Dari janji ke produk dalam satu gerak |
-| Arsip bernomor + "Behind the song" | Coveo | Cerita lewat arsip |
-| Foto sedikit miring di grid yang tenang | Coveo | Memecah monoton tanpa ramai |
+| A signature from the profession's world (aspect-ratio lines as the page grid) | Figure Film | Reads at once as "this is a film production house" |
+| A wordmark shaped like the medium (a cropped film frame) | Figure Film | A brand element without illustration |
+| A hero that turns into the product on scroll | SquadEasy | From promise to product in one movement |
+| A numbered archive + "Behind the song" | Coveo | Story through an archive |
+| Slightly tilted photographs in a calm grid | Coveo | Breaks monotony without clutter |

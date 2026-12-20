@@ -1,54 +1,54 @@
 # Review batch-013: Mana Yerba Maté, The Other Side of Truth
 
-Tanggal: 2026-11-12. Atas permintaan Anda, jurinya satu: koordinator sendiri (model Fable 5.2), tanpa subagent. Jadi ini satu pandangan, bukan panel. Data lengkap: `batch-013.json`, `jury/batch-013/coordinator-fable.json`.
+Date: 2026-11-12 (translated to English on 2026-12-20). At your request there is one juror: the coordinator itself (the Fable 5.2 model), with no subagents. So this is one view, not a panel. Full data: `batch-013.json`, `jury/batch-013/coordinator-fable.json`.
 
-Yang belum terverifikasi: perekaman The Other Side of Truth berhenti di batas waktu (situsnya berat, WebGL). Yang terbaca hanya 14 dari sekitar 41 layar desktop; angka motion tidak ada; screenshot ponsel dan tablet kosong, dan belum tentu itu yang dilihat pengguna asli.
+Not verified: the capture of The Other Side of Truth stopped at its time limit (a heavy WebGL site). Only 14 of about 41 desktop screens were read; there are no motion figures; the phone and tablet screenshots are empty, and that may not be what real users see.
 
-## Skor
+## Scores
 
-| Situs | Kategori | Skor juri | Terkuat | Terlemah | Skor Anda |
+| Site | Category | Juror score | Strongest | Weakest | Your score |
 | --- | --- | --- | --- | --- | --- |
-| Mana Yerba Maté | food (minuman kaleng, jual online) | 6,3 | kekhasan 8 | craft 5 | belum ada |
-| The Other Side of Truth | nonprofit (advokasi dan informasi) | 7,5 | cerita 9, kekhasan 9 | craft 6 | belum ada |
+| Mana Yerba Maté | food (a canned drink, sold online) | 6.3 | distinctiveness 8 | craft 5 | not yet |
+| The Other Side of Truth | nonprofit (advocacy and information) | 7.5 | story 9, distinctiveness 9 | craft 6 | not yet |
 
 ## Mana Yerba Maté
 
-- **Yang kuat:** kaleng asli menjadi tokoh utama. Ia keluar dari hero, turun mengikuti scroll, lalu mendarat di tiap bagian. Di sekelilingnya ada dunia ilustrasi dengan warna rasa itu sendiri (buah, bunga, karakter), satu bidang warna per rasa, dan huruf yang melengkung. Tutup logonya, tetap terasa Mana.
-- **Suaranya konsisten** dari atas sampai bawah ("We don't deliver in space yet, but who knows").
-- **Yang lemah untuk bisnis:** beranda tidak menampilkan harga, rating, atau fakta produk (kafein, gula) di samping kaleng. Hanya ada "gratis ongkir di atas $35".
-- **Yang lemah secara teknis:** layout bergeser 1,97; 72 gambar tanpa alt; tombol "Subscribe" putih kontrasnya 3,33:1; 16 elemen tetap bergerak saat reduced motion; layar pertama adalah layar loading.
+- **What is strong:** the real can is the protagonist. It leaves the hero, travels down with the scroll, and lands in each section. Around it there is an illustrated world in the flavour's own colours (fruit, flowers, characters), one colour field per flavour, and curving type. Cover the logo and it still feels like Mana.
+- **The voice is consistent** from top to bottom ("We don't deliver in space yet, but who knows").
+- **What is weak for the business:** the home page shows no price, rating or product facts (caffeine, sugar) beside the can. There is only "free shipping over $35".
+- **What is weak technically:** layout shift of 1.97; 72 images without alt; the white "Subscribe" button at 3.33:1 contrast; 16 elements still moving under reduced motion; the first screen is a loading screen.
 
 ## The Other Side of Truth
 
-- **Yang kuat:** hanya dua warna, dan keduanya warna bendera. Huruf dan tanggal dibuat sebesar gambar, foto ditebar di atasnya seperti cetakan di meja, dan pesan chat pagi pertama perang berjatuhan menimpa judul.
-- **Ceritanya terbaik di library sejauh ini:** tujuh bab bernama (Beginning, Date, War in numbers, Destruction, Not the same, Our leader, Support), dari kaget menuju aksi. Halaman kuning berubah hitam tepat saat cerita berbelok. Tombol "World truth / Russian truth" membuat argumen situs menjadi sesuatu yang dioperasikan pembaca.
-- **Layar pertama jelas:** apa ini, di mana, sudah berapa hari, dan daftar babnya. Tombol Donate selalu terlihat.
-- **Yang lemah:** teks 12px dan teks kuning di atas gradasi (kontras 1,77:1), baris sampai 157 karakter, 2 gambar rusak, 79 target ketuk kecil di ponsel, sekitar 41 layar sebelum bab Support, dan tanggal "diperbarui 3 Juli".
+- **What is strong:** only two colours, and both are the colours of the flag. Type and dates are set as large as the pictures, photographs are scattered over them like prints on a table, and chat messages from the first morning of the war fall over the headline.
+- **The best story in the library so far:** seven named chapters (Beginning, Date, War in numbers, Destruction, Not the same, Our leader, Support), from shock to action. The yellow page turns black exactly where the story turns. A "World truth / Russian truth" toggle makes the site's argument something the reader operates.
+- **A clear first screen:** what this is, where, how many days it has been, and the list of chapters. The Donate button is always visible.
+- **What is weak:** 12px text and yellow text over a gradient (1.77:1 contrast), lines of up to 157 characters, 2 broken images, 79 small tap targets on phones, about 41 screens before the Support chapter, and an "updated 3 July" date.
 
-## Yang masuk ke library
+## What enters the library
 
-Kategori sektor: Mana → **food** (bersama Quite Nice). The Other Side of Truth → **nonprofit** (sektor baru di library).
+Sector categories: Mana → **food** (with Quite Nice). The Other Side of Truth → **nonprofit** (a new sector in the library).
 
-Pola yang layak diambil (sebagai pola, bukan aset):
-1. **Produk sebagai tokoh utama** yang berjalan turun mengikuti scroll (Mana).
-2. **Dunia ilustrasi dengan warna produk** di sekeliling foto produk asli (Mana; sejalan dengan Quite Nice dan Quilt).
-3. **Dua warna milik subjek sebagai seluruh sistem** (The Other Side of Truth).
-4. **Huruf sebagai gambar**: huruf atau tanggal sebesar layar, foto ditaruh di atasnya (The Other Side of Truth).
-5. **Argumen sebagai interaksi**: satu tombol yang menukar dua versi (The Other Side of Truth).
-6. **Daftar bab di layar pertama** dan pergantian warna dasar di titik balik cerita.
+Patterns worth taking (as patterns, not assets):
+1. **The product as protagonist**, travelling down with the scroll (Mana).
+2. **An illustrated world in the product's colours** around real product photography (Mana; in line with Quite Nice and Quilt).
+3. **Two colours that belong to the subject as the whole system** (The Other Side of Truth).
+4. **Type as image**: a letter or a date as large as the screen, with photographs laid over it (The Other Side of Truth).
+5. **The argument as an interaction**: one toggle that swaps two versions (The Other Side of Truth).
+6. **A list of chapters in the first screen** and a change of ground colour at the story's turning point.
 
-## Sinyal selera
+## Taste signals
 
-- Keduanya mengulang pola yang Anda sukai: identitas diambil dari subjeknya sendiri, dan motion bercerita.
-- The Other Side of Truth adalah kasus kuat ketiga (setelah Quite Nice dan Quilt) bahwa warna sebaiknya dinilai dari harmoninya, bukan jumlahnya: dua warna, kekhasan tertinggi di library.
-- Pola lama berulang untuk keempat kalinya: ekspresi kuat, pengerjaan teknis lemah.
+- Both repeat patterns you like: an identity taken from the subject itself, and motion that tells a story.
+- The Other Side of Truth is the third strong case (after Quite Nice and Quilt) that colour is better judged by its harmony than by its number: two colours, the highest distinctiveness in the library.
+- An old pattern repeats for the fourth time: strong expression, weak technical execution.
 
-## Skor Anda (ditambahkan 2026-11-12)
+## Your scores (added 2026-11-12)
 
-Mana 9,5 / 9,5 dan The Other Side of Truth 9,3 / 9,3 (saya baca dari "score sebelumnya adalah 9.5 dan 9.5, dan site ke2 9.3, 9.3"; perlu konfirmasi). Gabungan: Mana 8,1; The Other Side of Truth 8,5.
+Mana 9.5 / 9.5 and The Other Side of Truth 9.3 / 9.3 (read from "score sebelumnya adalah 9.5 dan 9.5, dan site ke2 9.3, 9.3": the earlier scores are 9.5 and 9.5, and the second site 9.3, 9.3; needs confirming). Combined: Mana 8.1; The Other Side of Truth 8.5.
 
-Selisih dengan juri pada Mana adalah 3,2, yang terbesar sejauh ini. Juri mengurangi nilai untuk harga yang tidak tampil, layout yang bergeser, dan aksesibilitas. Anda menilai ide, identitas, dan motion. Ini batch kelima dengan arah selisih yang sama: bobot rubrik (bisnis dan pelanggan 40%, kekhasan 15%) tidak cocok dengan apa yang Anda sebut 9.
+The gap with the juror on Mana is 3.2, the largest so far. The juror took points off for the missing price, the layout shift and accessibility. You judge the idea, the identity and the motion. This is the fifth batch with a gap in the same direction: the rubric's weights (business and customer 40%, distinctiveness 15%) do not match what you call a 9.
 
-## Yang saya butuhkan dari Anda
+## What I need from you
 
-Skor Anda untuk keduanya (visual dan layak kirim, 1–10) dan catatan singkat: apa yang Anda ambil dari masing-masing (seluruh rasa, gayanya saja, atau satu elemen).
+Your scores for both (visual and ready to ship, 1–10) and a short note: what you take from each (the whole feel, the style only, or one element).

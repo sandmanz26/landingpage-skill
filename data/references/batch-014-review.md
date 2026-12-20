@@ -1,42 +1,42 @@
 # Review batch-014: Frans Hals Museum, Nomadic Tribe (makemepulse)
 
-Tanggal: 2026-11-12. Dibaca dengan pembaca cepat (`read.mjs`, 21 detik per situs), dinilai satu juri (koordinator, Fable 5.2). Ini satu pandangan, bukan panel. Data: `batch-014.json`, `jury/batch-014/coordinator-fable.json`.
+Date: 2026-11-12 (translated to English on 2026-12-20). Read with the fast reader (`read.mjs`, 21 seconds a site), judged by one juror (the coordinator, Fable 5.2). One view, not a panel. Data: `batch-014.json`, `jury/batch-014/coordinator-fable.json`.
 
-Yang belum terverifikasi:
-- Inspector tidak dijalankan, jadi kontras, layout shift, dan ukuran target ketuk tidak diukur.
-- Nomadic Tribe adalah cerita WebGL di balik tombol START. Yang terbaca hanya pembukaan, layar judul, dan kalimat pertama. Ceritanya sendiri tidak terlihat; skor cerita dan craft-nya berkeyakinan rendah.
+Not verified:
+- The inspector was not run, so contrast, layout shift and tap-target size were not measured.
+- Nomadic Tribe is a WebGL story behind a START button. Only the opening, the title screen and the first sentence were read. The story itself was not seen; its story and craft scores carry low confidence.
 
-## Skor
+## Scores
 
-| Situs | Kategori | Skor juri | Terkuat | Terlemah | Skor Anda |
+| Site | Category | Juror score | Strongest | Weakest | Your score |
 | --- | --- | --- | --- | --- | --- |
-| Frans Hals Museum | culture (sektor baru) | 7,6 | bisnis 8, pelanggan 8, kejelasan 8 | cerita 7, kekhasan 7 | belum ada |
-| Nomadic Tribe | agency (sektor baru) | 6,9 (keyakinan rendah) | kekhasan 9 | bisnis 6, kejelasan 6 | belum ada |
+| Frans Hals Museum | culture (a new sector) | 7.6 | business 8, customer 8, clarity 8 | story 7, distinctiveness 7 | not yet |
+| Nomadic Tribe | agency (a new sector) | 6.9 (low confidence) | distinctiveness 9 | business 6, clarity 6 | not yet |
 
 ## Frans Hals Museum
 
-- **Yang kuat:** urutannya menjawab pengunjung baru: apa dan di mana, apa yang dilihat, bisa bawa anak atau tidak, siapa Frans Hals, lalu museumnya. Tombol "Order tickets" selalu terlihat, dan ada pemberitahuan di paling atas bahwa tiket pameran harus dipesan dulu.
-- **Identitasnya tenang:** warna dasar berganti per bab (aprikot, hijau tua kebiruan, sage) dan lukisannya yang menyumbang warna. Kartu gambar membulat, logo dipotong seperti sobekan tiket.
-- **Motion-nya sengaja kecil:** tanpa library animasi. Blok memudar masuk, akordeon bergerak, transisi 0,15–0,75 detik, satu video hero dengan tombol jeda.
-- **Yang lemah:** panel cookie menutupi hero saat dibuka, hampir seluruh layar di ponsel.
+- **What is strong:** the order answers a new visitor: what and where, what there is to see, whether children can come, who Frans Hals was, then the museum. The "Order tickets" button is always visible, and a notice at the very top says exhibition tickets must be booked in advance.
+- **A calm identity:** the ground colour changes per chapter (apricot, deep blue-green, sage) and the paintings supply the colour. Rounded picture cards, a logo cut like a torn ticket.
+- **Deliberately small motion:** no animation library. Blocks fade in, accordions move, transitions of 0.15–0.75 seconds, one hero video with a pause button.
+- **What is weak:** the cookie panel covers the hero on opening, almost the whole screen on a phone.
 
 ## Nomadic Tribe
 
-- **Yang kuat:** layar judulnya triptych tiga dunia ilustrasi dalam bingkai Art Nouveau, di atas tekstur kertas, dengan empat warna kalem. Judulnya menjadi bagian dari bingkai. Tidak mungkin tertukar dengan situs lain.
-- **Pembukaannya sebuah overture:** satu garis tipis dan satu titik tumbuh menjadi lingkaran yang memuat judul, bukan spinner.
-- **Yang lemah:** semua isi ada di dalam canvas, jadi tidak terbaca pembaca layar dan tidak terukur. Layar kosong di 2,5 detik pertama. Tidak ada jalan kembali ke pembuatnya di layar yang terbaca.
+- **What is strong:** its title screen is a triptych of three illustrated worlds in an Art Nouveau frame, on a paper texture, in four calm colours. The title becomes part of the frame. It could not be mistaken for any other site.
+- **Its opening is an overture:** one thin line and one dot grow into a circle that holds the title, not a spinner.
+- **What is weak:** all the content is inside a canvas, so screen readers cannot read it and it cannot be measured. The screen is empty for the first 2.5 seconds. On the screens that were read there is no way back to its maker.
 
-## Motion yang disimpan dari batch ini
+## Motion kept from this batch
 
-| Gerak yang terlihat | Disimpan sebagai resep |
+| Movement seen | Kept as recipe |
 | --- | --- |
-| Blok memudar masuk berurutan (Frans Hals) | `staged-entrance`, `reveal-on-entry` |
-| Akordeon dan panel yang tumbuh (Frans Hals) | `state-change` |
-| Warna dasar berganti per bab (Frans Hals) | `chapter-ground` |
-| Garis yang menggambar dirinya (Nomadic Tribe) | `draw-line` |
+| Blocks fading in one after another (Frans Hals) | `staged-entrance`, `reveal-on-entry` |
+| Accordions and growing panels (Frans Hals) | `state-change` |
+| The ground colour changing per chapter (Frans Hals) | `chapter-ground` |
+| A line that draws itself (Nomadic Tribe) | `draw-line` |
 
-Cerita WebGL Nomadic Tribe sendiri tidak disimpan sebagai resep: tidak terbaca, dan di luar cakupan halaman web biasa.
+Nomadic Tribe's WebGL story itself is not kept as a recipe: it could not be read, and it is outside the scope of an ordinary web page.
 
-## Yang saya butuhkan dari Anda
+## What I need from you
 
-Skor Anda untuk kedua situs ini (visual dan layak kirim). Skor "9.5 dan 9.5, site ke-2 9.3, 9.3" di pesan Anda saya baca sebagai skor batch-013 (Mana dan The Other Side of Truth). Kalau maksudnya untuk dua situs ini, beri tahu saya, nanti saya pindahkan.
+Your scores for these two sites (visual and ready to ship). I read the scores "9.5 and 9.5, site 2 9.3, 9.3" in your message as the scores for batch-013 (Mana and The Other Side of Truth). If you meant them for these two sites, tell me and I will move them.

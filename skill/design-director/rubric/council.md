@@ -66,7 +66,7 @@ written on the Engineering line; the engineering review reads that measure inste
 
 The Head of Product speaks first, at the brief, in the four-part form of
 `rules/brief-interview.md` (plain question, what it changes, an example, a recommendation, and
-"percayakan ke AI"). The brief records the answer:
+"leave it to the AI"). The brief records the answer:
 
 ```markdown
 ## Product
@@ -77,7 +77,7 @@ The Head of Product speaks first, at the brief, in the four-part form of
 - Patterns: <the product's existing names, flows, components to stay consistent with, or "n/a: new product">
 ```
 
-or one line, `- Product: vision: …; outcome: …; metric: …; scope: …; patterns: …`. With "percayakan ke
+or one line, `- Product: vision: …; outcome: …; metric: …; scope: …; patterns: …`. With "leave it to the
 AI", write the proposal and mark it `(AI proposal)`. `progress.mjs done brief` refuses a brief in
 `create`, `site` and `brand` (and so every app screen built in them) without the vision, outcome,
 metric and scope. The strategy's **Success measure** (`strategy/method.md` §1) is this metric,
@@ -148,7 +148,7 @@ required.
 
 ## In the deliver report
 
-Each entry of "Alasan desain" may name the head that stands behind the decision
+Each entry of "Design rationale" may name the head that stands behind the decision
 (`rules/rationale.md`), so the user knows whose argument to use: "Produk", "Bisnis", "Desain",
 "Kreatif", "Engineering". The engineering review's verdict, the measured budget and any finding
 left open go under the open issues.

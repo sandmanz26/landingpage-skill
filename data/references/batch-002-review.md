@@ -1,88 +1,88 @@
-# Review batch-002: Maxima Therapy dan Future
+# Review batch-002: Maxima Therapy and Future
 
-Tanggal: 2026-10-30. Juri: 5 juri AI terpisah (art director, conversion strategist, customer researcher, story strategist, motion & accessibility; juri motion mengamati halaman langsung di browser) + Anda. Juri AI tidak melihat skor Anda. Data lengkap: `batch-002.json`.
+Date: 2026-10-30 (translated to English on 2026-12-20). Jurors: 5 separate AI jurors (art director, conversion strategist, customer researcher, story strategist, motion & accessibility; the motion juror watched the pages live in a browser) + you. The AI jurors did not see your scores. Full data: `batch-002.json`.
 
-## Skor
+## Scores
 
-| Referensi | Kejelasan | Kekhasan | Craft | Bisnis | Konsumen | Story | AI berbobot | Anda | Gabungan | Selisih |
+| Reference | Clarity | Distinctiveness | Craft | Business | Customer | Story | AI weighted | You | Combined | Gap |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Maxima (beranda) | 5 | 9 | 7 | 3 | 3 | 4 | 5,0 | 9 | 7,0 | **4,0** |
-| Maxima (3–18) | 4 | 8 | 6 | 3 | 3 | 5 | 4,7 | 9 | 6,8 | **4,3** |
-| Future | 7 | 5 | 7 | 8 | 7 | 7 | 6,9 | 8 | 7,5 | 1,1 |
+| Maxima (home) | 5 | 9 | 7 | 3 | 3 | 4 | 5.0 | 9 | 7.0 | **4.0** |
+| Maxima (3–18) | 4 | 8 | 6 | 3 | 3 | 5 | 4.7 | 9 | 6.8 | **4.3** |
+| Future | 7 | 5 | 7 | 8 | 7 | 7 | 6.9 | 8 | 7.5 | 1.1 |
 
-Selisih di atas 2 ditandai sistem: AI dan Anda menilai hal yang berbeda. Penjelasannya di bagian "Pola selera Anda".
+The system flags gaps above 2: the AI and you are judging different things. The explanation is under "Your taste pattern".
 
-Maxima beranda dan halaman 3–18 memakai template yang sama persis, halaman demi halaman. Pelajarannya dihitung sekali, bukan dua kali.
+Maxima's home page and its 3–18 page use exactly the same template, page for page. The lesson is counted once, not twice.
 
-## Catatan Anda vs temuan juri
+## Your notes vs the jurors' findings
 
 ### Maxima
 
-| Klaim Anda | Putusan | Intinya |
+| Your claim | Verdict | In short |
 | --- | --- | --- |
-| Permainan warna | Terbukti untuk rasa, dibantah untuk fungsi | 8–10 warna datar tanpa gradien, terasa "bukan klinik". Tapi oranye terkuat dipakai untuk tombol **Donate**, dan pasangan hijau/kuning/putih gagal kontras (1,82–2,78:1) |
-| Tipografi bagus | Terbukti untuk kekhasan, dibantah untuk keterbacaan | Huruf display sampai 575px. Headline utama terpecah 5 baris di dua layar, dan stiker menutupi huruf judul di halaman 3–18 |
-| Grafis sesuai goal tanpa vektor 3D modern | **Terbukti** | Ilustrasi datar, 0 shadow, 0 gradien. Membangun kehangatan untuk keluarga, tapi belum membangun kepercayaan |
-| Scroll bagus, objek memberi kesan modern | **Dibantah** | Dibuat dengan rapi (GSAP, ScrollTrigger, SplitText, Lenis, Lottie; craft motion 8). Tapi gerakannya sebagian besar dekorasi, mengabaikan reduced motion, menyembunyikan lagi langkah "cara memulai" setelah dilewati, dan **pindah sendiri ke halaman lain setelah ±12,5 detik diam**. Objeknya terbaca seperti buku cerita anak, bukan "modern" |
+| Play of colour | Confirmed for feeling, refuted for function | 8–10 flat colours, no gradients, it feels "not like a clinic". But the strongest orange goes on the **Donate** button, and the green/yellow/white pairs fail contrast (1.82–2.78:1) |
+| Good typography | Confirmed for distinctiveness, refuted for readability | Display type up to 575px. The main headline breaks into 5 lines across two screens, and stickers cover the title letters on the 3–18 page |
+| Graphics that fit the goal, without modern 3D vectors | **Confirmed** | Flat illustration, 0 shadows, 0 gradients. Builds warmth for families, but not yet trust |
+| Good scroll, objects give a modern feel | **Refuted** | Neatly built (GSAP, ScrollTrigger, SplitText, Lenis, Lottie; motion craft 8). But the movement is mostly decoration, ignores reduced motion, hides the "how to start" steps again once passed, and **moves to another page by itself after about 12.5 seconds idle**. The objects read like a children's storybook, not "modern" |
 
-**Soal "rounded = modern" (kedua kalinya):** kedua font Maxima rounded (ABC Diatype Rounded Plus dan Robuck Rounded). Di sini rounded memberi kesan **hangat dan ramah anak**. Rounded adalah alat untuk karakter tertentu, bukan tanda modern.
+**On "rounded = modern" (the second time):** both of Maxima's fonts are rounded (ABC Diatype Rounded Plus and Robuck Rounded). Here rounded gives a **warm, child-friendly** feel. Rounded is a tool for a particular character, not a sign of modern.
 
-**Yang terlewat dari catatan Anda:**
-- tidak ada ajakan di layar pertama; tombol "Get started" baru muncul di ±85% halaman;
-- tidak ada bukti: wajah terapis, kredensial, atau testimoni;
-- pertanyaan utama orang tua soal biaya, asuransi, daftar tunggu, dan wilayah layanan tidak dijawab. Kemungkinan layanannya gratis lewat sistem negara bagian California (inferensi dari istilah Regional Center/IFSP), dan itu alasan terkuat untuk mendaftar yang justru tidak pernah disebut;
-- untuk audiens neurodivergen, beban sensorik dan gerak yang tidak bisa dimatikan adalah masalah serius, bukan detail kecil.
+**What your notes missed:**
+- no call to action in the first screen; the "Get started" button appears only at about 85% of the page;
+- no proof: no therapists' faces, credentials or testimonials;
+- the parents' main questions about cost, insurance, waiting lists and service area are not answered. The service is probably free through the California state system (inferred from the terms Regional Center/IFSP), and that strongest reason to sign up is never mentioned;
+- for a neurodivergent audience, sensory load and motion that cannot be turned off are a serious problem, not a small detail.
 
 ### Future
 
-| Klaim Anda | Putusan | Intinya |
+| Your claim | Verdict | In short |
 | --- | --- | --- |
-| Permainan foto | **Terbukti** | Member nyata lintas usia, video coach, testimoni video. Catatan: atlet di hero mungkin terlalu bugar untuk orang yang pernah gagal latihan sendiri |
-| Prototipe membuat user fokus | **Terbukti** | Satu ponsel di tengah latar hitam, satu headline, satu ajakan. Isi layarnya adalah adegan dari hidup pelanggan (minggu dinas, jadwal digeser, catatan cedera) |
-| Card gambar dengan ikon | Istilah dikoreksi | Itu kartu foto dengan potongan UI aplikasi (pemilih hari, layar jam), bukan kartu ikon |
-| Animasi di setiap section sangat bagus | **Dibantah** | Diukur langsung: animasinya terkendali (fade 600/300ms, header bersembunyi 200ms, kartu video membesar saat scroll). Tapi bagian hasil, testimoni, dan footer tidak beranimasi sama sekali, dan marquee kartunya adalah bagian terlemah (tidak bisa dihentikan) |
+| Play of photographs | **Confirmed** | Real members of all ages, coach videos, video testimonials. Note: the athlete in the hero may be too fit for people who have failed at training alone |
+| The prototype keeps the user focused | **Confirmed** | One phone in the middle of a black ground, one headline, one call to action. The screen's content is a scene from the customer's life (a work-trip week, a schedule moved, an injury note) |
+| Picture cards with icons | Term corrected | These are photo cards with cut-outs of the app's UI (a day picker, a watch screen), not icon cards |
+| Great animation in every section | **Refuted** | Measured directly: the animation is restrained (fades of 600/300ms, a header that hides in 200ms, video cards that grow on scroll). But the results, testimonials and footer do not animate at all, and the card marquee is the weakest part (it cannot be stopped) |
 
-**Yang terlewat:** kekuatan utama Future justru di bisnisnya. Harga plus jaminan refund tertulis tepat di bawah tombol pertama ("$50 bulan pertama, lalu $199/bulan, refund penuh dalam 30 hari"), ada bukti sosial sebelum ajakan, dan kuis 1 menit. Kelemahannya: ada tiga label berbeda untuk satu tindakan yang sama, dan angka "98%" tidak bersumber.
+**What was missed:** Future's main strength is its business. The price plus a refund guarantee is written right under the first button ("$50 the first month, then $199/month, full refund within 30 days"), there is social proof before the call to action, and a 1-minute quiz. Its weaknesses: three different labels for one and the same action, and an unsourced "98%".
 
-## Pola selera Anda (dari 6 referensi)
+## Your taste pattern (from 6 references)
 
-Skor Anda mengikuti **kekhasan dan art direction**, bukan bisnis atau konsumen:
+Your scores follow **distinctiveness and art direction**, not business or customer:
 
-| Referensi | AI berbobot | Anda |
+| Reference | AI weighted | You |
 | --- | --- | --- |
-| Maxima | 4,7–5,0 (terendah) | **9** (tertinggi) |
-| Future | 6,9 (tertinggi) | 8 |
-| Batch-001 (3 situs) | 5,7–6,6 | 8, 8, 8 |
+| Maxima | 4.7–5.0 (lowest) | **9** (highest) |
+| Future | 6.9 (highest) | 8 |
+| Batch-001 (3 sites) | 5.7–6.6 | 8, 8, 8 |
 
-Ini **sinyal selera yang nyata dan berharga**: Anda menyukai warna berani, tipografi ekspresif, ilustrasi datar yang khas subjeknya, dan cerita lewat scroll. Tapi skor Anda sekarang menjawab "seberapa bagus art direction-nya", bukan "apakah halaman ini akan berhasil untuk klien". Kalau dua pertanyaan itu dicampur dalam satu angka, skill bisa belajar meniru halaman yang indah tapi tidak menjual.
+This is **a real and valuable taste signal**: you like bold colour, expressive type, flat illustration particular to the subject, and stories told by scroll. But your score now answers "how good is the art direction", not "will this page work for the client". If both questions are mixed in one number, the skill may learn to imitate pages that are beautiful but do not sell.
 
-**Usulan:** mulai batch berikutnya, beri **dua skor**: *visual* (1–10) dan *akan saya kirim ke klien* (1–10). Jury akan memakai skor visual untuk kriteria estetika, dan skor kedua untuk keputusan keseluruhan.
+**Proposal:** from the next batch, give **two scores**: *visual* (1–10) and *I would send this to a client* (1–10). The jury will use the visual score for the aesthetic criteria and the second score for the overall decision.
 
-## Usulan aturan selera tim (menunggu persetujuan Anda)
+## Proposed team taste rules (awaiting your approval)
 
-Turunan dari 6 referensi. Belum masuk ke `team/taste.md` sebelum Anda setujui.
+Derived from 6 references. Not added to `team/taste.md` until you approve them.
 
-- **Prefer:** warna datar yang berani dengan peran jelas, satu warna untuk aksi utama (sumber: Maxima, Scotch, Playfolly)
-- **Prefer:** ilustrasi atau grafis datar yang diturunkan dari subjeknya sendiri, bukan vektor 3D generik (sumber: Maxima, Replay)
-- **Prefer:** UI produk sungguhan berisi data dunia pelanggan, bukan mockup kosong (sumber: Scotch, Future)
-- **Prefer:** cerita lewat scroll dengan objek dari dunia subjek ("cara lama vs baru", kartu yang berputar), selalu dengan versi statis untuk reduced motion (sumber: Scotch, Maxima)
-- **Always:** harga atau jawaban biaya dekat ajakan utama bila bisnisnya mengizinkan (sumber: Future; kekurangan di Playfolly dan Maxima)
-- **Never:** konten yang hanya muncul lewat animasi, gerak tanpa reduced motion, dan halaman yang berpindah sendiri (sumber: Replay, Maxima)
+- **Prefer:** bold flat colours with clear roles, one colour for the main action (source: Maxima, Scotch, Playfolly)
+- **Prefer:** illustration or flat graphics drawn from the subject itself, not generic 3D vectors (source: Maxima, Replay)
+- **Prefer:** real product UI filled with data from the customer's world, not an empty mockup (source: Scotch, Future)
+- **Prefer:** stories told by scroll with objects from the subject's world ("old way vs new", cards that turn), always with a still version for reduced motion (source: Scotch, Maxima)
+- **Always:** the price, or an answer about cost, near the main call to action when the business allows it (source: Future; missing in Playfolly and Maxima)
+- **Never:** content that appears only through animation, motion without reduced motion, and pages that move away by themselves (source: Replay, Maxima)
 
-## Kandidat perpustakaan
+## Library candidates
 
-| Dari | Pola | Fungsi |
+| From | Pattern | Function |
 | --- | --- | --- |
-| Maxima | Tagline menjadi sistem visual ("different angle" → tipografi, kartu, dan huruf yang dimiringkan) | Kekhasan yang lahir dari pesan |
-| Maxima | Halaman program sebagai bab perjalanan hidup, tiap bab punya warna sendiri + ajakan "Next stop" | Navigasi antar-layanan |
-| Maxima | Sebut kekhawatiran pengunjung dalam satu kalimat tepat sebelum 3 langkah proses | Menenangkan sebelum meminta |
-| Future | Harga + refund tepat di bawah tombol pertama | Menghapus keberatan harga sejak awal |
-| Future | Layar aplikasi ditulis sebagai adegan dari hidup pelanggan | Bukti "personal" |
-| Future | Satu layar produk sendirian di latar hitam di bawah satu headline | Fokus |
-| Future | Palet monokrom sehingga foto yang membawa warna; serif display tipis untuk kesan premium | Kesan premium tanpa ornamen |
+| Maxima | The tagline becomes the visual system ("different angle" → tilted type, cards and letters) | Distinctiveness born of the message |
+| Maxima | Program pages as chapters of a life journey, each chapter its own colour + a "Next stop" call | Navigation between services |
+| Maxima | Name the visitor's worry in one sentence right before the 3 process steps | Reassure before asking |
+| Future | Price + refund right under the first button | Removes the price objection from the start |
+| Future | App screens written as scenes from the customer's life | Proof of "personal" |
+| Future | One product screen alone on a black ground under one headline | Focus |
+| Future | A monochrome palette so the photographs carry the colour; a thin display serif for a premium feel | Premium without ornament |
 
-## Pertanyaan untuk Anda
+## Questions for you
 
-1. Maxima: setelah tahu tidak ada ajakan di layar pertama, langkah pendaftarannya menghilang, dan halamannya pindah sendiri, apakah tetap 9? Kalau ya, berarti skor Anda mengukur art direction saja, dan usulan dua skor di atas menjadi penting.
-2. Apakah 6 usulan aturan selera di atas Anda setujui, ubah, atau tolak?
-3. Future: "card gambar dengan ikon" yang Anda maksud itu potongan UI aplikasi di atas foto?
+1. Maxima: now that you know there is no call to action in the first screen, the sign-up steps disappear, and the page moves away by itself, is it still a 9? If yes, your score measures art direction only, and the two-score proposal above matters.
+2. Do you approve, change or reject the 6 proposed taste rules above?
+3. Future: by "picture cards with icons" do you mean the cut-outs of app UI over photographs?

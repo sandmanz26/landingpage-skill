@@ -137,7 +137,7 @@ function board(kit, i, many) {
 
 const fontLinks = [...new Set(kits.flatMap((k) => [k.fonts.display, k.fonts.body]))].filter((f) => !SYSTEM.test(f));
 const html = `<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brand board: ${esc(kits.length > 1 ? `${kits.length} directions` : kits[0].name)}</title>
 ${fontLinks.length ? `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?${fontLinks.map((f) => `family=${encodeURIComponent(f)}:wght@400;700`).join('&')}&display=swap">` : ''}
 <style>

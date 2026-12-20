@@ -2,8 +2,10 @@
 
 The owner on the skill's pages (2026-11-16): "UI yang digenerate terlalu generic, terpaku pada
 aturan row column yang ada. Menurut saya harus lebih 'wild' secara layout untuk memberikan
-experience." On the references they admire they name the same thing from the other side: Outfit
-"penataan product berbeda dari biasanya", L'Oiseau Dé "susunan layout tidak monoton".
+experience." (The generated UI is too generic, stuck on the rules of rows and columns; the layout
+should be wilder to give an experience.) On the references they admire they name the same thing
+from the other side: Outfit "penataan product berbeda dari biasanya" (products arranged unlike the
+usual), L'Oiseau Dé "susunan layout tidak monoton" (a layout that is not monotonous).
 
 A model left alone stacks full-width bands and fills each with equal cards. A designer keeps one
 grid and then **breaks it on purpose**: sizes differ, things overlap, type crosses pictures, cells
@@ -14,9 +16,9 @@ how much of a page is composed (`rules/floor.md` → composition), by the layout
 
 | Value | Say to the user | Floor (sections composed) | For |
 | --- | --- | --- | --- |
-| `grid` | **Rapi**: rata dan sejajar, aman | none | forms, documentation, admin, a client who asks for "aman" |
-| `composed` | **Tersusun** (default): satu grid, dilanggar dengan sengaja di beberapa bagian | 40% | most pages |
-| `wild` | **Bebas**: ukuran kontras, tumpang-tindih, huruf melintasi gambar, bab yang bergerak | 60% | fashion, beauty, culture, food and drink brands, portfolios, launches |
+| `grid` | **Grid**: aligned and even, safe | none | forms, documentation, admin, a client who asks for "safe" |
+| `composed` | **Composed** (default): one grid, broken on purpose in a few sections | 40% | most pages |
+| `wild` | **Wild**: scale contrast, overlaps, type across pictures, moving chapters | 60% | fashion, beauty, culture, food and drink brands, portfolios, launches |
 
 The team default is `composed`; for fashion, beauty and other brand-led sectors recommend `wild`
 and say what it costs (more pictures, more build time, a phone version planned per section).

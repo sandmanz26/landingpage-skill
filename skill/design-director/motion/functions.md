@@ -56,9 +56,10 @@ effect laid over it. Examples from the library:
 If no message worth moving is found (the promise has nothing to show in motion, or the only idea is
 an effect), **do not invent motion**. Write `Message: none found` and `Offered to the user: <one
 signature motion that could carry the message, and what it would need>`, keep feedback, entrance
-and state transitions, and put the option in the deliver report under **"Supaya lebih bagus"**
+and state transitions, and put the option in the deliver report under **"How to make it better"**
 (SKILL.md, final gate). Owner: "kalau kamu merasa belum menemukan message untuk dibuatkan motion
-kamu bisa sampaikan ke user di akhir sebagai opsi".
+kamu bisa sampaikan ke user di akhir sebagai opsi" (if you have not found a message to turn into
+motion, offer it to the user at the end as an option).
 
 ## Transitions are required (owner's requirement 1, 2026-11-06)
 
@@ -146,7 +147,7 @@ Reduced motion: content present, travel removed, cross-fades kept under 200ms
 `progress.mjs done spec` (create, site, redesign) refuses a Motion spec without a `Message:` line,
 a `Recipes:` line (known recipe ids, or `custom: …`), an `Entrance:` line and a `State transitions:` line, a found message without a `Signature motion:`
 line, and `Message: none found` without `Offered to the user`. `done deliver` then wants the offer
-in `.design/deliver.md` under "Supaya lebih bagus". A `section` run uses the page's motion spec.
+in `.design/deliver.md` under "How to make it better". A `section` run uses the page's motion spec.
 
 ## Implementation, lightest first
 

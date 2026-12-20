@@ -320,7 +320,7 @@ const check = (name, ok, detail = '') => {
   check('progress refuses the build until every variant exists', noVariants.status !== 0 && /variants\/v1\/index\.html/.test(noVariants.stderr) && built.status === 0, noVariants.stderr + built.stderr);
   const cmp = run('compare.mjs', [path.join(d, 'variants/v1/index.html'), path.join(d, 'variants/v2/index.html'), '--out', path.join(d, 'variants/compare.html'), '--labels', 'Satu,Dua']);
   const page = fs.existsSync(path.join(d, 'variants/compare.html')) ? fs.readFileSync(path.join(d, 'variants/compare.html'), 'utf8') : '';
-  check('compare builds a page to choose between variants', cmp.status === 0 && /Varian 2 · Dua/.test(page) && /v1\/index\.html/.test(page), cmp.stdout + cmp.stderr);
+  check('compare builds a page to choose between variants', cmp.status === 0 && /Variant 2 · Dua/.test(page) && /v1\/index\.html/.test(page), cmp.stdout + cmp.stderr);
 }
 
 // library groups references by sector and style on its own
@@ -538,7 +538,7 @@ const check = (name, ok, detail = '') => {
   const made = run('adminoptions.mjs', ['--brief', 'Panel admin toko sambal', '--components', 'sidebar,modal,table', '--recommend', 'B', '--why', 'operasional seharian'], proj);
   const page = path.join(d, 'options/admin-options.html');
   const noPick = p('done', 'direction');
-  p('log', 'admin-style: B dark-layered (user: Pilih B)', '--step', 'direction', '--by', 'user');
+  p('log', 'admin-style: B dark-layered (user: Pick B)', '--step', 'direction', '--by', 'user');
   const picked = p('done', 'direction');
   check('progress wants an admin run with guided gates to show the style options and log the choice (the options page stands in for the sketches)',
     none.status !== 0 && /admin\/method\.md/.test(none.stderr) && made.status === 0 && fs.existsSync(page) && noPick.status !== 0 && /no choice is logged/.test(noPick.stderr) && picked.status === 0,
@@ -557,7 +557,7 @@ const check = (name, ok, detail = '') => {
   const json = fs.existsSync(page.replace(/\.html$/, '.json')) ? JSON.parse(fs.readFileSync(page.replace(/\.html$/, '.json'), 'utf8')) : { options: [] };
   check('adminoptions renders A/B/C with a sidebar, a modal and a table, the references, the reply and shadcn/ui variables',
     ['A', 'B', 'C'].every((l) => html.includes(`data-option="${l}"`)) && (html.match(/class="sb[ "]/g) || []).length === 3 && (html.match(/role="dialog"/g) || []).length === 3 && (html.match(/<table>/g) || []).length === 3 &&
-      /sb-003/.test(html) && /md-005/.test(html) && /Pilih/.test(html) && /Percayakan ke AI/.test(html) && json.recommend === 'B' && json.options.every((o) => o.shadcn['--primary'] && o.shadcn['--radius'] && o.levers.length >= 3 && o.levers.length <= 4),
+      /sb-003/.test(html) && /md-005/.test(html) && /Pick/.test(html) && /Leave it to the AI/.test(html) && json.recommend === 'B' && json.options.every((o) => o.shadcn['--primary'] && o.shadcn['--radius'] && o.levers.length >= 3 && o.levers.length <= 4),
     html.slice(0, 300));
   const ins = run('inspect.mjs', [page, '--out', path.join(tmp, 'admin-inspect'), '--app', '--quiet'], proj);
   const ir = path.join(tmp, 'admin-inspect/report.json');
@@ -672,22 +672,22 @@ const check = (name, ok, detail = '') => {
   fs.writeFileSync(path.join(d, 'progress.json'), JSON.stringify(st2));
   p('approve', 'final');
   const noReport = p('done', 'deliver');
-  fs.writeFileSync(path.join(d, 'deliver.md'), '# Deliver\n## Supaya lebih bagus\n1. Kirim foto dapur asli.\n');
+  fs.writeFileSync(path.join(d, 'deliver.md'), '# Deliver\n## How to make it better\n1. Send real photographs of the kitchen.\n');
   const noMotionOffer = p('done', 'deliver');
-  fs.appendFileSync(path.join(d, 'deliver.md'), '2. Motion: kartu menu yang berubah jadi kotak makan siang (butuh foto kotak asli).\n');
+  fs.appendFileSync(path.join(d, 'deliver.md'), '2. Motion: the menu card turns into the lunch box (needs a real photograph of the box).\n');
   const noShots = p('done', 'deliver');
   fs.appendFileSync(path.join(d, 'deliver.md'), '## Pictures\nDrawn and dummy pictures; shot list: kitchen at 10am, the box packed.\n');
   const noSampleUi = p('done', 'deliver');
   fs.appendFileSync(path.join(d, 'deliver.md'), '## Sample UI\nThe order screen is a mock with sample data (data-sample): send a screenshot to replace it.\n');
   // The design rationale (rules/rationale.md): the section, then three decisions that each name a trade-off.
   const noRationale = p('done', 'deliver');
-  fs.appendFileSync(path.join(d, 'deliver.md'), '## Alasan desain\n| Keputusan | Alasan UX | Trade-off / kapan tidak | Sumber |\n| --- | --- | --- | --- |\n| Harga di layar pertama | Pembeli bertanya harga dulu | Kurang cocok bila harga per proyek | R2 |\n| Foto dapur asli | Bukti yang bisa dilihat | Butuh sesi foto | R1 |\n- **Satu tombol utama**: satu tindakan yang dibayar (strategy)\n');
+  fs.appendFileSync(path.join(d, 'deliver.md'), '## Design rationale\n| Decision | UX reason | Trade-off / when not | Source |\n| --- | --- | --- | --- |\n| Price in the first screen | Buyers ask the price first | Wrong when the price is per project | R2 |\n| Real kitchen photographs | Proof the visitor can see | Needs a photo session | R1 |\n- **One main button**: the one action that pays (strategy)\n');
   const twoEntries = p('done', 'deliver');
-  fs.appendFileSync(path.join(d, 'deliver.md'), '- **Angka rata kanan di tabel**: satuan sejajar, mudah dibandingkan · Trade-off: nomor pesanan tetap rata kiri · Sumber: admin/table.md T10\n');
+  fs.appendFileSync(path.join(d, 'deliver.md'), '- **Numbers right-aligned in the table**: units line up, easy to compare · Trade-off: order numbers stay left-aligned · Source: admin/table.md T10\n');
   const delivered = p('done', 'deliver');
   check('progress wants deliver.md with the motion offer, the shot list for dummy pictures and the sample UI', [noReport, noMotionOffer, noShots, noSampleUi].every((r) => r.status !== 0) && /deliver\.md/.test(noReport.stderr) && /signature motion/.test(noMotionOffer.stderr) && /shot list/.test(noShots.stderr) && /sample UI/.test(noSampleUi.stderr) && delivered.status === 0, [noReport, noMotionOffer, noShots, noSampleUi, delivered].map((r) => r.stderr).join(' | '));
-  check('progress wants "## Alasan desain" in deliver.md with at least three key decisions, each with its reason and trade-off (rules/rationale.md)',
-    noRationale.status !== 0 && /Alasan desain/.test(noRationale.stderr) && twoEntries.status !== 0 && /has 2 decision/.test(twoEntries.stderr) && delivered.status === 0,
+  check('progress wants "## Design rationale" in deliver.md with at least three key decisions, each with its reason and trade-off (rules/rationale.md)',
+    noRationale.status !== 0 && /Design rationale/.test(noRationale.stderr) && twoEntries.status !== 0 && /has 2 decision/.test(twoEntries.stderr) && delivered.status === 0,
     [noRationale, twoEntries, delivered].map((r) => r.stderr).join(' | '));
   const clean = path.join(tmp, 'clean', 'report.json');
   const rep = fs.existsSync(clean) ? JSON.parse(fs.readFileSync(clean, 'utf8')) : { findings: [] };
@@ -830,10 +830,10 @@ const check = (name, ok, detail = '') => {
 
   const { placeholderSvg, SHOTS, paletteFrom } = await import(path.join(here, 'placeholder.mjs'));
   const kit = JSON.parse(fs.readFileSync(path.join(fixtures, 'brand/kit.json'), 'utf8'));
-  const all = SHOTS.map((shot, i) => placeholderSvg({ shot, label: 'pelatih menggelar matras & handuk', ratio: '4:5', shape: ['rect', 'round', 'arch'][i % 3], seed: i + 1, colors: { kit } }));
+  const all = SHOTS.map((shot, i) => placeholderSvg({ shot, label: 'trainer rolling out the mat & towel', ratio: '4:5', shape: ['rect', 'round', 'arch'][i % 3], seed: i + 1, colors: { kit } }));
   const pal = paletteFrom({ kit });
   check('placeholder: every shot is a labelled SVG in the kit\'s colours, marked data-placeholder-image',
-    all.length === 8 && all.every((svg, i) => svg.startsWith('<svg') && svg.includes(`data-placeholder-image="${SHOTS[i]}"`) && /aria-label="Placeholder foto: pelatih menggelar matras &amp; handuk"/.test(svg) && svg.includes(pal.field) && svg.includes('viewBox="0 0 1200 1500"'))
+    all.length === 8 && all.every((svg, i) => svg.startsWith('<svg') && svg.includes(`data-placeholder-image="${SHOTS[i]}"`) && /aria-label="Photo placeholder: trainer rolling out the mat &amp; towel"/.test(svg) && svg.includes(pal.field) && svg.includes('viewBox="0 0 1200 1500"'))
     && new Set(all).size === 8 && !all.join('').includes('NaN'),
     all[0].slice(0, 300));
   const bad = run('placeholder.mjs', ['--shot', 'unicorn']);
@@ -865,7 +865,7 @@ const check = (name, ok, detail = '') => {
   const noAi = p('done', 'deliver');
   fs.appendFileSync(path.join(d, 'deliver.md'), '## Gambar AI\nDua gambar adalah draf buatan AI (data-generated); ganti sebelum tayang.\n');
   const withAi = p('done', 'deliver');
-  check('progress wants the deliver report to name AI-generated draft pictures when the brief planned them',
+  check('progress wants the deliver report to name AI-generated draft pictures when the brief planned them (Indonesian headings of earlier runs still count)',
     noAi.status !== 0 && /AI-generated draft pictures/.test(noAi.stderr) && withAi.status === 0, noAi.stderr + ' | ' + withAi.stderr);
 }
 

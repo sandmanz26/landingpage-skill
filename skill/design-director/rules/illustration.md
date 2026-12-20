@@ -2,7 +2,7 @@
 
 A page without pictures looks unfinished next to the references the team admires; every one of
 them is carried by photographs or illustration (owner, 2026-11-12: "saya merasakan perbedaan besar
-ketika ada image or not"). So the picture question is settled at the brief, by the path the user
+ketika ada image or not": I feel a big difference between having pictures or not). So the picture question is settled at the brief, by the path the user
 chose (`rules/brief-interview.md` → No photos: stand-in pictures), and never left to end as empty
 boxes. The paths, best first:
 

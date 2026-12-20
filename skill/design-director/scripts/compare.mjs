@@ -5,7 +5,7 @@
 //   node compare.mjs <variant.html> <variant.html> [...] [--out .design/variants/compare.html]
 //        [--labels "Rundown,Bab berwarna,Kata saja"] [--blind]
 //
-// --blind shows "Varian 1…N" in a shuffled order and keeps the real names in compare.key.json.
+// --blind shows "Variant 1…N" in a shuffled order and keeps the real names in compare.key.json.
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseArgs } from './lib/browser.mjs';
@@ -25,14 +25,14 @@ const names = String(args.labels || '').split(',').map((x) => x.trim()).filter(B
 let items = files.map((f, i) => ({ file: f, name: names[i] || path.basename(path.dirname(path.resolve(f))) }));
 if (args.blind) {
   items = items.map((x) => ({ x, r: Math.random() })).sort((a, b) => a.r - b.r).map((y) => y.x);
-  fs.writeFileSync(out.replace(/\.html$/, '.key.json'), JSON.stringify(Object.fromEntries(items.map((x, i) => [`Varian ${i + 1}`, x.name])), null, 2));
+  fs.writeFileSync(out.replace(/\.html$/, '.key.json'), JSON.stringify(Object.fromEntries(items.map((x, i) => [`Variant ${i + 1}`, x.name])), null, 2));
 }
-items = items.map((x, i) => ({ ...x, label: args.blind ? `Varian ${i + 1}` : `Varian ${i + 1} · ${x.name}`, src: path.relative(path.dirname(out), path.resolve(x.file)).split(path.sep).join('/') }));
+items = items.map((x, i) => ({ ...x, label: args.blind ? `Variant ${i + 1}` : `Variant ${i + 1} · ${x.name}`, src: path.relative(path.dirname(out), path.resolve(x.file)).split(path.sep).join('/') }));
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 const html = `<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pilih varian</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick a variant</title>
 <style>
   :root { --bg: #f5f5f3; --panel: #fff; --fg: #1d1f24; --muted: #5d6170; --line: #dcdcd8; --accent: #2b59c3; --sel: #e7edfb; }
   @media (prefers-color-scheme: dark) { :root { --bg: #16171a; --panel: #1f2125; --fg: #ececea; --muted: #a3a6b0; --line: #34363c; --accent: #8fb0ff; --sel: #26324f; color-scheme: dark; } }
@@ -62,21 +62,21 @@ const html = `<!doctype html>
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 </style></head>
 <body><div class="page">
-  <h1>Pilih varian yang akan diselesaikan</h1>
-  <p>Semua varian memakai riset, copy dan dial yang sama; yang berbeda arah atau komposisinya. Buka penuh untuk merasakan scroll.</p>
+  <h1>Pick the variant to finish</h1>
+  <p>Every variant uses the same research, copy and dials; they differ in direction or composition. Open one full size to feel the scroll.</p>
   <div class="bar">
-    <div class="seg" role="group" aria-label="Tampilan"><button type="button" data-view="all" aria-pressed="true">Berdampingan</button>${items.map((x, i) => `<button type="button" data-view="${i}" aria-pressed="false">${i + 1}</button>`).join('')}</div>
-    <div class="seg" role="group" aria-label="Perangkat"><button type="button" data-device="desktop" aria-pressed="true">Desktop</button><button type="button" data-device="phone" aria-pressed="false">Ponsel</button></div>
+    <div class="seg" role="group" aria-label="View"><button type="button" data-view="all" aria-pressed="true">Side by side</button>${items.map((x, i) => `<button type="button" data-view="${i}" aria-pressed="false">${i + 1}</button>`).join('')}</div>
+    <div class="seg" role="group" aria-label="Device"><button type="button" data-device="desktop" aria-pressed="true">Desktop</button><button type="button" data-device="phone" aria-pressed="false">Phone</button></div>
   </div>
   <div class="stage" id="stage" style="--n:${Math.min(items.length, 3)}">
-    ${items.map((x, i) => `<div class="frame" data-frame="${i}"><div class="frame-head"><span>${esc(x.label)}</span><a href="${esc(x.src)}" target="_blank" rel="noopener">Buka penuh ↗</a></div><div class="viewport"><iframe src="${esc(x.src)}" title="${esc(x.label)}" loading="lazy"></iframe></div></div>`).join('\n    ')}
+    ${items.map((x, i) => `<div class="frame" data-frame="${i}"><div class="frame-head"><span>${esc(x.label)}</span><a href="${esc(x.src)}" target="_blank" rel="noopener">Open full size ↗</a></div><div class="viewport"><iframe src="${esc(x.src)}" title="${esc(x.label)}" loading="lazy"></iframe></div></div>`).join('\n    ')}
   </div>
   <section class="judge">
-    <div class="scores">${items.map((x, i) => `<div class="score"><b>${esc(x.label)}</b><label for="v${i}">Visual (1–10) <select id="v${i}"></select></label><label for="s${i}">Layak kirim (1–10) <select id="s${i}"></select></label></div>`).join('')}</div>
-    <label for="pick">Diselesaikan: <select id="pick">${items.map((x, i) => `<option value="${i}">${esc(x.label)}</option>`).join('')}</select></label>
-    <label for="why" style="display:grid">Kenapa (opsional) <textarea id="why" rows="2" style="min-height:50px"></textarea></label>
-    <textarea id="reply" readonly aria-label="Teks jawaban"></textarea>
-    <button class="btn" id="copy" type="button">Salin jawaban</button><span id="msg" aria-live="polite"></span>
+    <div class="scores">${items.map((x, i) => `<div class="score"><b>${esc(x.label)}</b><label for="v${i}">Visual (1–10) <select id="v${i}"></select></label><label for="s${i}">Ready to ship (1–10) <select id="s${i}"></select></label></div>`).join('')}</div>
+    <label for="pick">Finish: <select id="pick">${items.map((x, i) => `<option value="${i}">${esc(x.label)}</option>`).join('')}</select></label>
+    <label for="why" style="display:grid">Why (optional) <textarea id="why" rows="2" style="min-height:50px"></textarea></label>
+    <textarea id="reply" readonly aria-label="Reply text"></textarea>
+    <button class="btn" id="copy" type="button">Copy the reply</button><span id="msg" aria-live="polite"></span>
   </section>
 </div>
 <script>
@@ -112,13 +112,13 @@ const html = `<!doctype html>
     var p = document.getElementById('pick').value;
     var scores = LABELS.map(function (l, i) { return l + ' ' + (document.getElementById('v' + i).value || '–') + '/' + (document.getElementById('s' + i).value || '–'); }).join(' · ');
     var why = document.getElementById('why').value.trim();
-    document.getElementById('reply').value = 'Pilih ' + LABELS[p] + '. Skor (visual/layak kirim): ' + scores + '.' + (why ? ' Alasan: ' + why : '');
+    document.getElementById('reply').value = 'Pick ' + LABELS[p] + '. Scores (visual/ready to ship): ' + scores + '.' + (why ? ' Why: ' + why : '');
   }
   document.querySelectorAll('select, textarea#why').forEach(function (e) { e.addEventListener('input', build); e.addEventListener('change', build); });
   build();
   document.getElementById('copy').addEventListener('click', function () {
     var r = document.getElementById('reply'), m = document.getElementById('msg');
-    (navigator.clipboard ? navigator.clipboard.writeText(r.value) : Promise.reject()).then(function () { m.textContent = 'Tersalin.'; }).catch(function () { r.select(); m.textContent = 'Teks sudah dipilih: salin manual.'; });
+    (navigator.clipboard ? navigator.clipboard.writeText(r.value) : Promise.reject()).then(function () { m.textContent = 'Copied.'; }).catch(function () { r.select(); m.textContent = 'The text is selected: copy it by hand.'; });
   });
 </script>
 </body></html>

@@ -1,121 +1,121 @@
-# Review batch-003: Swehl dan Resolute
+# Review batch-003: Swehl and Resolute
 
-Tanggal: 2026-10-31, skor Anda masuk 2026-11-01. Juri: 5 juri AI terpisah. Kali ini mereka hanya membaca paket bukti hasil `capture.mjs`, tanpa membuka browser, kecuali satu cek transisi untuk Resolute. Data lengkap: `batch-003.json`.
+Date: 2026-10-31, your scores arrived 2026-11-01 (translated to English on 2026-12-20). Jurors: 5 separate AI jurors. This time they read only the evidence pack made by `capture.mjs`, without opening a browser, except for one transition check on Resolute. Full data: `batch-003.json`.
 
-## Skor (AI saja, menunggu dua skor Anda)
+## Scores (AI only, awaiting your two scores)
 
-| Referensi | Kejelasan | Kekhasan | Craft | Bisnis | Konsumen | Story | AI berbobot |
+| Reference | Clarity | Distinctiveness | Craft | Business | Customer | Story | AI weighted |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Swehl | 6 | 7 | 6 | 4 | 6 | 6 | 5,8 |
-| Resolute | 5 | 5 | 4,5 | 5 | 4 | 6 | 4,9 · **2 veto** |
+| Swehl | 6 | 7 | 6 | 4 | 6 | 6 | 5.8 |
+| Resolute | 5 | 5 | 4.5 | 5 | 4 | 6 | 4.9 · **2 vetoes** |
 
-## Skor Anda dan gabungannya (2026-11-01)
+## Your scores and the combination (2026-11-01)
 
-Anda memberi 9,5 visual dan 9,5 layak kirim untuk kedua situs. Skor visual Anda masuk ke kekhasan dan craft, skor layak kirim menjadi skor keseluruhan Anda.
+You gave 9.5 visual and 9.5 ready to ship for both sites. Your visual score goes into distinctiveness and craft; the ready-to-ship score becomes your overall score.
 
-| Referensi | AI berbobot (dengan visual Anda) | Anda: layak kirim | Gabungan | Selisih |
+| Reference | AI weighted (with your visual) | You: ready to ship | Combined | Gap |
 | --- | --- | --- | --- | --- |
-| Swehl | 6,2 | 9,5 | 7,9 | **3,3** |
-| Resolute | 5,6 | 9,5 | 7,5 | **3,9** |
+| Swehl | 6.2 | 9.5 | 7.9 | **3.3** |
+| Resolute | 5.6 | 9.5 | 7.5 | **3.9** |
 
-Veto Resolute tetap berlaku; skor tidak bisa mengalahkannya.
+Resolute's veto still stands; scores cannot outvote it.
 
-**Catatan netral soal skor ini:**
-- Dua skor dibuat untuk memisahkan "indah" dari "akan saya kirim ke klien". Dengan nilai yang sama (9,5 dan 9,5), pemisahan itu belum terjadi.
-- "Layak kirim 9,5" bertentangan dengan bukti:
-  - di Swehl, semua produk habis dan pop-up menutupi tombol belanja;
-  - di Resolute, ada klaim kesehatan tanpa sumber, lencana HIPPA yang salah eja, dan pelanggaran aturan "Never" tim (gerak tanpa versi reduced motion) yang Anda setujui sendiri.
+**A neutral note on these scores:**
+- The two scores were introduced to separate "beautiful" from "I would send this to a client". With equal values (9.5 and 9.5), that separation has not happened yet.
+- "Ready to ship 9.5" conflicts with the evidence:
+  - on Swehl, every product is sold out and a pop-up covers the shop button;
+  - on Resolute, there are unsourced health claims, a misspelt HIPPA badge, and a breach of the team's "Never" rule (motion without a reduced-motion version) that you approved yourself.
 
-  Salah satu harus disesuaikan: skornya, atau aturannya.
-- Dari 11 referensi, skor Anda selalu 8–9,5. Juri yang memberi nilai tinggi untuk semuanya hampir tidak memberi informasi tentang mana yang lebih baik. Usulan: urutkan situs dalam satu batch (1 = paling ingin ditiru), dan pakai patokan: 5 = situs agensi yang rapi, 7 = bagus, 9+ = 5% terbaik yang pernah Anda lihat.
+  One of them has to give: the score, or the rule.
+- Across 11 references your scores have always been 8–9.5. A juror who rates everything high gives almost no information about which is better. Proposal: rank the sites within a batch (1 = the one you most want to emulate), and use anchors: 5 = a tidy agency site, 7 = good, 9+ = the best 5% you have ever seen.
 
-## Kehalusan scroll (diukur 2026-11-01)
+## Scroll smoothness (measured 2026-11-01)
 
-Anda menjelaskan "smooth" sebagai **tidak patah-patah**, jadi sekarang diukur: waktu antar-frame saat scroll seperti trackpad. Frame di atas 50 ms terlihat sebagai patah. Halaman kosong di mesin yang sama mencapai sekitar 59,6 fps dengan 0 frame panjang.
+You explained "smooth" as **not stuttering**, so it is now measured: the time between frames during a trackpad-like scroll. Frames over 50 ms are seen as stutter. An empty page on the same machine reaches about 59.6 fps with 0 long frames.
 
-| Referensi | fps | Frame panjang (>50 ms) | Script memblokir |
+| Reference | fps | Long frames (>50 ms) | Script blocking |
 | --- | --- | --- | --- |
-| Playfolly | 57,7 | 0 | 0% |
-| Scotch | 54,7 | 0 | 0% |
+| Playfolly | 57.7 | 0 | 0% |
+| Scotch | 54.7 | 0 | 0% |
 | Swehl | 47 | 4 | 0% |
-| Future | 44,7 | 13 | 0% |
-| Maxima 3–18 | 38,5 | 22 | 0% |
-| Maxima | 34,3 | 37 | 21% |
-| Replay | 17,5 | 55 | 9% |
-| Resolute | **1,9** | **237** | **81%** |
+| Future | 44.7 | 13 | 0% |
+| Maxima 3–18 | 38.5 | 22 | 0% |
+| Maxima | 34.3 | 37 | 21% |
+| Replay | 17.5 | 55 | 9% |
+| Resolute | **1.9** | **237** | **81%** |
 
-**Batasannya:** container ini tidak punya GPU (SwiftShader, rendering software) dan CPU-nya lebih lambat dari laptop. Jadi tabel ini **mengurutkan seberapa berat halaman**, bukan apa yang Anda lihat di laptop Anda. Rasa smooth Anda di Maxima dan Resolute masuk akal di mesin yang kuat, dan saya tidak bisa membantahnya dari sini. Yang bisa dikatakan:
-- Resolute adalah halaman terberat dengan selisih jauh, dan bebannya sebagian besar script, bukan GPU.
-- Inferensi (belum diuji): di ponsel Android kelas menengah, Resolute paling mungkin patah-patah.
+**Its limit:** this container has no GPU (SwiftShader, software rendering) and a slower CPU than a laptop. So this table **ranks how heavy the pages are**, not what you see on your laptop. Your sense of smoothness on Maxima and Resolute is plausible on a strong machine, and I cannot refute it from here. What can be said:
+- Resolute is by far the heaviest page, and most of its load is script, not GPU.
+- Inference (not tested): on a mid-range Android phone, Resolute is the most likely to stutter.
 
-Untuk memastikannya, jalankan di laptop Anda:
+To confirm it, run on your laptop:
 
 ```
 node skill/design-director/scripts/smooth.mjs https://www.theresolute.ai/
-node skill/design-director/scripts/smooth.mjs https://www.theresolute.ai/ --cpu 4    # simulasi CPU ponsel
+node skill/design-director/scripts/smooth.mjs https://www.theresolute.ai/ --cpu 4    # simulates a phone's CPU
 ```
 
-## Swehl: catatan Anda vs temuan juri
+## Swehl: your notes vs the jurors' findings
 
-Bisnisnya: toko online alat menyusui di AS (kit $22–$99,99), ditambah edukasi gratis (video, kelompok diskusi) dan newsletter.
+The business: a US online shop for breastfeeding kits ($22–$99.99), plus free education (videos, discussion groups) and a newsletter.
 
-| Klaim Anda | Putusan | Intinya |
+| Your claim | Verdict | In short |
 | --- | --- | --- |
-| Permainan warna sederhana | Terbukti, dengan koreksi | Sederhana dalam cara pakai: warna datar per section, satu warna tinta untuk semua teks, tanpa gradien dan bayangan. Jumlahnya tidak sedikit: 6 warna latar, satu per bab. Judul kuning di atas latar cokelat gagal kontras (2,0:1) |
-| Ukuran teks sangat balance | Terbukti, dengan koreksi | Kekuatannya **kontras**, bukan keseimbangan: lompatan tegas dari judul 94–100px ke teks 16px. Ada 9 ukuran huruf, terkecil 10px |
-| Konsep scrolling unik | **Terbukti, dengan koreksi** | Tidak ada library animasi, sehingga 3 juri awalnya membantah. Juri motion melihat efek "tirai". Saya ukur dan ternyata benar: ada 4 panel layar penuh yang menempel (sticky), sehingga tiap section membuka section berikutnya. Tekniknya CSS biasa; yang membuatnya khas adalah bentuk lengkung dan warna per section |
-| CTA di awal, fixed di bawah, radius melingkar | **Dua elemen tercampur** | Tombol di awal ("SHOP KITS", "GET EDUCATED") berbentuk **pill**, ada di tengah hero, dan **tidak fixed**. Lengkungan besar yang muncul dari bawah adalah **pop-up newsletter** (bottom sheet beratap lengkung). Pop-up ini meminta email dan tanggal lahir anak sekitar 1 detik setelah halaman dibuka, lalu **menutupi judul dan tombol belanja**. Itu pengumpul email, bukan aksi yang menghasilkan uang |
+| A simple play of colour | Confirmed, with a correction | Simple in how it is used: one flat colour per section, one ink colour for all text, no gradients or shadows. Not few in number: 6 ground colours, one per chapter. A yellow headline on the brown ground fails contrast (2.0:1) |
+| Very balanced text sizes | Confirmed, with a correction | Its strength is **contrast**, not balance: a firm jump from 94–100px headlines to 16px text. There are 9 type sizes, the smallest 10px |
+| A unique scrolling concept | **Confirmed, with a correction** | There is no animation library, so 3 jurors refuted it at first. The motion juror saw a "curtain" effect. I measured it and it is real: 4 full-screen panels that stick (sticky), so each section uncovers the next. The technique is plain CSS; what makes it distinctive is the arched shape and the colour per section |
+| CTA at the start, fixed at the bottom, round radius | **Two elements mixed up** | The buttons at the start ("SHOP KITS", "GET EDUCATED") are **pills**, sit in the middle of the hero, and are **not fixed**. The large arch rising from the bottom is a **newsletter pop-up** (a bottom sheet with an arched top). It asks for an email and the child's birth date about 1 second after the page opens, then **covers the headline and the shop button**. It collects emails; it is not the action that makes money |
 
-Yang terlewat dari catatan Anda:
-- Semua kit di halaman **SOLD OUT**, tanpa tanggal restock atau waitlist, jadi aksi utama buntu. Ini kondisi saat capture 31 Oktober dan bisa sementara.
-- Testimoni memuji edukasi dan komunitas, bukan produk yang dijual di hero.
-- Tidak ada garansi atau info retur.
-- Di ponsel, 25 tombol lebih kecil dari 24px.
+What your notes missed:
+- Every kit on the page is **SOLD OUT**, with no restock date or waitlist, so the main action is a dead end. This was the state at capture on 31 October and may be temporary.
+- The testimonials praise the education and the community, not the product sold in the hero.
+- No guarantee or returns information.
+- On phones, 25 controls are smaller than 24px.
 
-## Resolute: catatan Anda vs temuan juri
+## Resolute: your notes vs the jurors' findings
 
-Bisnisnya: program kesehatan preventif yang dipersonalisasi (tes darah, dokter + AI, program 100 hari), kemungkinan dari India (inferensi dari nomor +91).
+The business: a personalised preventive health programme (blood tests, a doctor + AI, a 100-day programme), probably from India (inferred from a +91 phone number).
 
-| Klaim Anda | Putusan | Intinya |
+| Your claim | Verdict | In short |
 | --- | --- | --- |
-| Tiap section dikemas dengan scrolling yang baik | Mesinnya terbukti; "baik" dibantah | Memakai GSAP, ScrollTrigger, SplitText, Lenis dan Lottie, dan tiap section di 60% halaman atas punya adegan sendiri. Tapi tidak ada versi reduced motion, layout bergeser besar (CLS 1,73; batas wajar 0,1), ada teks yang tidak pernah terlihat, header melorot dengan strip putih, dan muncul pita kosong selama animasi belum jalan |
-| Transisi antar halaman smooth | **Istilah dikoreksi** | Ini satu halaman panjang (13.022px), jadi yang Anda maksud adalah transisi **antar section**. Link "Our Approach" hanya lompatan di halaman yang sama, dan sempat muncul frame putih penuh. Rasa "smooth" kemungkinan besar datang dari **Lenis** (scroll yang diperhalus). Kehalusan gerak sendiri belum bisa diukur dari gambar diam |
-| Tiap section desainnya unik | Terbukti, dengan koreksi | Benar untuk 60% halaman atas. Mulai bagian testimoni ke bawah, blok-bloknya standar. Variasinya banyak tapi tanpa satu ide: pendaki dari foto stok, kepala 3D berkilau, gradien dan efek kaca adalah tampilan bawaan kategori "longevity" |
+| Every section packaged with good scrolling | The machinery confirmed; "good" refuted | It uses GSAP, ScrollTrigger, SplitText, Lenis and Lottie, and every section in the top 60% of the page has its own scene. But there is no reduced-motion version, the layout shifts a lot (CLS 1.73; the sound limit is 0.1), some text is never seen, the header slides down with a white strip, and empty bands appear until the animations run |
+| Smooth transitions between pages | **Term corrected** | It is one long page (13,022px), so you mean transitions **between sections**. The "Our Approach" link is only a jump within the page, and a full white frame appeared. The "smooth" feel most likely comes from **Lenis** (smoothed scrolling). The smoothness of the motion itself could not yet be measured from still pictures |
+| Every section has a unique design | Confirmed, with a correction | True for the top 60% of the page. From the testimonials down, the blocks are standard. Much variety but no single idea: a stock-photo climber, a shiny 3D head, gradients and glass effects are the default look of the "longevity" category |
 
-**Dua veto (tidak bisa dikalahkan suara):**
-1. **Aksesibilitas.** Gerak tetap berjalan saat pengunjung meminta reduced motion. Ada 4 teks yang bergerak terus, termasuk "LIVE NOW" yang berkedip, tanpa tombol jeda. Ini melanggar aturan "Never" tim yang Anda setujui.
-2. **Klaim tanpa sumber.** "Reduced Cardiovascular Risk", "Eliminate inflammation", "10,000+ Personalised Journeys", dan lencana "**HIPPA** NPP Compliant": salah eja, dan HIPAA tidak punya sertifikasi resmi.
+**Two vetoes (votes cannot override them):**
+1. **Accessibility.** Motion keeps running when the visitor asks for reduced motion. 4 texts move without end, a blinking "LIVE NOW" among them, with no pause button. This breaks the team's "Never" rule that you approved.
+2. **Unsourced claims.** "Reduced Cardiovascular Risk", "Eliminate inflammation", "10,000+ Personalised Journeys", and a "**HIPPA** NPP Compliant" badge: misspelt, and HIPAA has no official certification.
 
-Polanya boleh masuk perpustakaan; klaim dan gerak tanpa versi statisnya tidak.
+Its patterns may enter the library; its claims and its motion without a still version may not.
 
-## Pola selera Anda (9 referensi)
+## Your taste pattern (9 references)
 
-Untuk ketiga kalinya, klaim Anda tentang gerak perlu dikoreksi:
-- Maxima: "scroll modern".
-- Future: "animasi di setiap section".
-- Resolute: "transisi antar halaman".
+For the third time your claim about motion needed correcting:
+- Maxima: "modern scroll".
+- Future: "animation in every section".
+- Resolute: "transitions between pages".
 
-Ini bukan berarti Anda salah melihat. Anda menilai gerak dari **rasa**, dan juri AI tidak bisa mengukur rasa dari gambar diam. Sebaliknya, juri juga sempat salah: 3 dari 5 juri menyimpulkan "scroll Swehl biasa saja" hanya karena tidak ada library animasi, sampai pengukuran membuktikan sebaliknya. Kedua pihak butuh alat ukur kehalusan gerak; lihat langkah berikutnya di HANDOFF.
+This does not mean you saw wrongly. You judge motion by **feel**, and AI jurors cannot measure feel from still pictures. The jurors were also wrong once: 3 of 5 concluded "Swehl's scroll is ordinary" only because there was no animation library, until measurement proved otherwise. Both sides need a tool that measures the smoothness of motion; see the next steps in HANDOFF.
 
-Konsisten dengan aturan tim: Swehl cocok dengan "warna datar yang berani". Resolute cocok dengan "cerita lewat scroll", tetapi melanggar syarat versi statisnya.
+Consistent with the team's rules: Swehl fits "bold flat colours". Resolute fits "stories told by scroll", but breaks its condition of a still version.
 
-## Kandidat perpustakaan
+## Library candidates
 
-| Dari | Pola | Fungsi |
+| From | Pattern | Function |
 | --- | --- | --- |
-| Swehl | Bab berkode warna: satu latar datar per pilar, satu warna tinta | Pengunjung selalu tahu sedang di bagian mana |
-| Swehl | Bentuk lengkung yang membingkai judul melengkung di atas foto dokumenter | Bentuk brand yang membingkai foto asli, bukan hiasan |
-| Swehl | Efek tirai dengan sticky CSS, tanpa library | Kesan "membalik halaman" yang murah dan aman (CLS 0) |
-| Swehl | Harga di judul produk dan di tombolnya | Pertanyaan biaya terjawab di titik keputusan |
-| Swehl | Kolom tanggal lahir anak (opsional) di form email | Follow-up datang tepat saat dibutuhkan |
-| Resolute | Kartu program dimiringkan seperti kipas, nama program sebagai wordmark | Enam program terasa satu set yang bisa dijelajahi |
-| Resolute | Diagram dua kutub: dokter vs AI bertemu di hasil | Menjelaskan cara layanan bekerja tanpa daftar fitur |
-| Resolute | Label CTA = nama langkah prosesnya ("Get Your Blueprint" = langkah 2) | Pengunjung tahu tombol membawanya ke mana |
-| Resolute | Tim dokter bernama, lengkap dengan spesialisasi, sebelum ajakan terakhir | Bukti berupa orang, bukan klaim |
+| Swehl | Colour-coded chapters: one flat ground per pillar, one ink colour | The visitor always knows which part they are in |
+| Swehl | An arched shape framing a curved headline over a documentary photograph | A brand shape that frames real photos, not decoration |
+| Swehl | A curtain effect with sticky CSS, no library | A cheap, safe "turning the page" feel (CLS 0) |
+| Swehl | The price in the product title and in its button | The cost question answered at the point of decision |
+| Swehl | An (optional) child's birth date field in the email form | Follow-ups arrive just when they are needed |
+| Resolute | Programme cards fanned out like a hand of cards, programme names as wordmarks | Six programmes feel like one set to explore |
+| Resolute | A two-pole diagram: doctor and AI meeting at the result | Explains how the service works without a feature list |
+| Resolute | CTA label = the name of its process step ("Get Your Blueprint" = step 2) | The visitor knows where the button takes them |
+| Resolute | A named team of doctors with their specialties, before the last call to action | Proof in people, not claims |
 
-## Jawaban Anda (2026-11-01)
+## Your answers (2026-11-01)
 
-1. Skor: semuanya 9,5 (visual dan layak kirim, kedua situs).
-2. Swehl #4: yang dimaksud adalah **pop-up beratap lengkung**. Yang Anda sukai adalah bentuknya. Ini masuk perpustakaan sebagai "bottom sheet beratap lengkung untuk email", dengan syarat muncul setelah pengunjung scroll atau hendak keluar, bukan menutupi hero di detik pertama.
-3. Resolute: yang dimaksud transisi **antar section saat scroll**. Istilahnya sudah dikoreksi di catatan.
-4. Smooth berarti **tidak patah-patah**, dan sekarang diukur (lihat tabel di atas).
+1. Scores: all 9.5 (visual and ready to ship, both sites).
+2. Swehl #4: you meant the **pop-up with the arched top**. What you like is its shape. It enters the library as "a bottom sheet with an arched top for email", on condition that it appears after the visitor scrolls or is about to leave, not over the hero in the first second.
+3. Resolute: you meant transitions **between sections while scrolling**. The term has been corrected in the notes.
+4. Smooth means **not stuttering**, and it is now measured (see the table above).

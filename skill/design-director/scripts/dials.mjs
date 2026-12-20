@@ -57,10 +57,10 @@ const readsL = liked.map((x) => read(x.st));
 const readsD = disliked.map((x) => read(x.st));
 const out = { suggested: {}, confidence: {}, sources: liked.map((x) => x.url), avoid: [] };
 const words = {
-  colour: { bold: 'warna berani (4+ keluarga warna)', calm: 'warna kalem (3 keluarga warna atau kurang)' },
-  typeRatio: { 4: 'huruf tenang (judul sekitar 4× teks)', 6: 'huruf tegas (sekitar 6×)', 10: 'huruf ekspresif (10× ke atas)' },
-  imagery: { photo: 'foto', illustration: 'ilustrasi', type: 'tipografi saja' },
-  motion: { story: 'cerita lewat scroll', subtle: 'gerak halus' },
+  colour: { bold: 'bold colour (4+ colour families)', calm: 'calm colour (3 colour families or fewer)' },
+  typeRatio: { 4: 'quiet type (headline about 4× the text)', 6: 'firm type (about 6×)', 10: 'expressive type (10× and up)' },
+  imagery: { photo: 'photographs', illustration: 'illustration', type: 'type only' },
+  motion: { story: 'story told by scroll', subtle: 'subtle motion' },
 };
 const lines = [];
 for (const dial of ['colour', 'typeRatio', 'imagery', 'motion']) {
@@ -69,19 +69,19 @@ for (const dial of ['colour', 'typeRatio', 'imagery', 'motion']) {
   out.suggested[dial] = m.value;
   out.confidence[dial] = m.of ? `${m.agree} of ${m.of}` : 'n/a';
   const disagree = m.agree < m.of;
-  lines.push(`- ${words[dial][m.value]}: ${m.agree} dari ${m.of} situs yang disukai${disagree ? ' (tidak sepakat: tanyakan ke user)' : ''}`);
+  lines.push(`- ${words[dial][m.value]}: ${m.agree} of ${m.of} liked sites${disagree ? ' (they disagree: ask the user)' : ''}`);
   const d = majority(readsD.map((r) => r[dial]));
-  if (d.value !== null && d.value === m.value) lines.push(`  perhatian: situs yang TIDAK disukai juga ${words[dial][d.value]}; dial ini bukan pembedanya`);
+  if (d.value !== null && d.value === m.value) lines.push(`  note: the DISLIKED sites are also ${words[dial][d.value]}; this dial is not what separates them`);
 }
 for (const x of disliked) {
   const bad = x.st.tags.filter((tg) => ['glass', 'gradient-heavy', 'shadowed', 'ignores-reduced-motion', 'pop-up-on-load', 'endless-motion', 'many-type-sizes', 'layout-shift'].includes(tg));
   if (bad.length) out.avoid.push({ url: x.url, tags: bad });
 }
-if (out.avoid.length) lines.push(`- hindari (dari situs yang tidak disukai): ${[...new Set(out.avoid.flatMap((a) => a.tags))].join(', ')}`);
+if (out.avoid.length) lines.push(`- avoid (from the disliked sites): ${[...new Set(out.avoid.flatMap((a) => a.tags))].join(', ')}`);
 out.priceNearAction = true;
 const dest = path.resolve(args.out || '.design/targets.suggested.json');
 fs.mkdirSync(path.dirname(dest), { recursive: true });
 fs.writeFileSync(dest, JSON.stringify(out, null, 2));
-console.log(`Dial yang disarankan dari ${liked.length} situs yang disukai${disliked.length ? ` dan ${disliked.length} yang tidak` : ''}:`);
+console.log(`Suggested dials from ${liked.length} liked site(s)${disliked.length ? ` and ${disliked.length} disliked` : ''}:`);
 console.log(lines.join('\n'));
-console.log(`\n${path.relative(process.cwd(), dest)}: tunjukkan ke user di gerbang arah; setelah disetujui, salin ke .design/targets.json.`);
+console.log(`\n${path.relative(process.cwd(), dest)}: show it to the user at the direction gate; once approved, copy it to .design/targets.json.`);

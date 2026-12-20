@@ -1,50 +1,50 @@
-# Review batch-015: Outfit, Capitolium, L'Oiseau Dé, Indigo (fashion, perempuan, beauty)
+# Review batch-015: Outfit, Capitolium, L'Oiseau Dé, Indigo (fashion, women, beauty)
 
-Tanggal: 2026-11-16. Dibaca dengan pembaca cepat (22-46 detik per situs), dinilai satu juri (koordinator, Fable 5.2). Ini satu pandangan, bukan panel. Data: `batch-015.json`; catatan Anda tersimpan kata demi kata di `jury/batch-015/owner.json`.
+Date: 2026-11-16 (translated to English on 2026-12-20). Read with the fast reader (22-46 seconds a site), judged by one juror (the coordinator, Fable 5.2). One view, not a panel. Data: `batch-015.json`; your notes are kept word for word in `jury/batch-015/owner.json`.
 
-Yang belum terverifikasi:
-- Inspector tidak dijalankan: kontras, layout shift, dan target ketuk tidak diukur.
-- Capitolium (20.000px) dan Indigo (43.000px) hanya terbaca 6.000-11.000px pertama. Tampilan ponsel keduanya hanya menunjukkan layar pembuka.
-- Halaman detail produk Outfit tidak dibaca, jadi catatan Anda soal itu belum saya periksa.
+Not verified:
+- The inspector was not run: contrast, layout shift and tap targets were not measured.
+- Capitolium (20,000px) and Indigo (43,000px) were read only for their first 6,000-11,000px. The phone views of both show only the opening screen.
+- Outfit's product detail page was not read, so your note about it was not checked.
 
-## Skor juri
+## Juror scores
 
-| Situs | Kategori | Skor | Terkuat | Terlemah |
+| Site | Category | Score | Strongest | Weakest |
 | --- | --- | --- | --- | --- |
-| Outfit (hellohello) | fashion, toko | 7,1 | kekhasan 9, craft 8 | pelanggan 6, cerita 6 |
-| Capitolium | fashion, peluncuran jersey | 7,4 | cerita 9, kekhasan 9 | pelanggan 6, kejelasan 6 |
-| L'Oiseau Dé | beauty, toko (template Framer) | 6,8 | kejelasan 8, craft 8 | bisnis 6, cerita 6 |
-| Indigo | fashion, perhiasan | 7,2 | cerita 9, kekhasan 9 | bisnis 6, kejelasan 6 |
+| Outfit (hellohello) | fashion, shop | 7.1 | distinctiveness 9, craft 8 | customer 6, story 6 |
+| Capitolium | fashion, jersey launch | 7.4 | story 9, distinctiveness 9 | customer 6, clarity 6 |
+| L'Oiseau Dé | beauty, shop (Framer template) | 6.8 | clarity 8, craft 8 | business 6, story 6 |
+| Indigo | fashion, jewellery | 7.2 | story 9, distinctiveness 9 | business 6, clarity 6 |
 
-Anda belum memberi angka untuk batch ini. Dari lima batch terakhir, skor Anda biasanya 2-3 poin di atas skor juri.
+You have not given numbers for this batch. Across the last five batches, your scores are usually 2-3 points above the juror's.
 
-## Catatan Anda, diukur
+## Your notes, measured
 
 **Outfit**
-- **"Tidak template, permainan tipografi": benar.** Satu huruf grotesk rapat, satu warna merah untuk semua teks, dipakai di dua ujung: keterangan 12px dan satu kalimat setinggi sekitar 100px.
-- **"Penataan produk berbeda": benar, dan terukur.** 4 dari 5 bagian tersusun bebas: produk tampil dalam tiga ukuran (deret empat, sepasang kecil, satu tas selebar setengah layar) dengan sel kosong di antaranya.
-- Kelemahan lain: layar hitam dengan penghitung sekitar 4 detik sebelum isi muncul, dan hampir tidak ada cerita tentang brand.
+- **"Not a template, a play of typography": true.** One tight grotesk, one red for all text, used at two extremes: 12px captions and a sentence about 100px tall.
+- **"Products arranged differently": true, and measured.** 4 of 5 sections are freely composed: products appear at three sizes (a row of four, a small pair, one bag half the screen wide) with empty cells between them.
+- Other weaknesses: a black screen with a counter for about 4 seconds before the content appears, and almost no story about the brand.
 
 **Capitolium**
-- **"Scrolling experience sangat bagus, membawa masuk ke cerita": benar.** Terukur 12 panel yang menempel setinggi layar. Teks bergerak lebih lambat dari halaman (0,1-0,65 kali), huruf judul masuk satu per satu, jendela lengkung melebar sampai memenuhi layar, dan satu bab bergerak ke samping.
-- Identitasnya diambil dari satu tempat: lengkung, marmer, dan huruf pahatan gedung Capitole.
-- Kelemahan: ada tiga gerbang sebelum isi (layar loading, panel cookie, tombol "Entrer"), dan situsnya berat (8 video).
+- **"A very good scrolling experience that draws you into the story": true.** 12 screen-high pinned panels were measured. Text moves slower than the page (0.1-0.65 times), headline letters arrive one by one, arched windows widen until they fill the screen, and one chapter moves sideways.
+- Its identity is taken from one place: the arches, marble and carved lettering of the Capitole building.
+- Weaknesses: three gates before the content (a loading screen, a cookie panel, an "Entrer" button), and the site is heavy (8 videos).
 
 **L'Oiseau Dé**
-- **"Menang karena foto yang bagus": benar.** Tanpa fotonya, halaman ini hanya ubin warna dan label.
-- **"Layout tidak monoton": benar.** Ada enam susunan berbeda: judul melintasi foto, pita berjalan, papan catur foto dan warna, foto kecil menurun diagonal, deret produk, daftar brand sebagai huruf besar.
-- Catatan: ini template Framer. Isi bisnisnya contoh, dan tombol tetapnya menjual template.
+- **"It wins on good photography": true.** Without its photographs this page is only colour tiles and labels.
+- **"The layout is not monotonous": true.** There are six different arrangements: a headline across a photograph, a running band, a checkerboard of photos and colour, small photos stepping down diagonally, a product row, a list of brands as large type.
+- Note: this is a Framer template. Its business content is sample content, and its fixed button sells the template.
 
 **Indigo**
-- **"Transisi mulus, foto bagus, terasa brand-nya saat scroll": benar.** Setiap bab dibuka sampul satu layar dengan judul berhuruf potongan kertas. Foto masuk dari samping, dan cincin melayang melintasi bab.
-- Urutan tiap bab sama (sampul, judul, teks, foto, produk), jadi pengunjung cepat paham polanya.
-- Kelemahan: ada gerbang suara sebelum isi, tidak ada harga atau cara beli (hanya "Request info"), dan halamannya sangat panjang.
+- **"Smooth transitions, good photographs, the brand felt while scrolling": true.** Each chapter opens on a full-screen cover with a headline in cut-paper letters. Photographs enter from the side, and a ring floats across the chapters.
+- Every chapter has the same order (cover, headline, text, photograph, product), so visitors learn the pattern quickly.
+- Weaknesses: a sound gate before the content, no price or way to buy (only "Request info"), and a very long page.
 
-## Yang masuk ke skill dari batch ini
+## What enters the skill from this batch
 
-1. **Aturan komposisi** (`rules/composition.md`): 12 susunan bernama dari referensi Anda, misalnya `scale-scatter` (Outfit), `window-open` dan `horizontal-track` (Capitolium), `checker-fields` dan `stepped-drift` (L'Oiseau Dé), `chapter-cover` dan `offset-pair` (Indigo). Tiap susunan disertai kegunaan dan cara membangunnya.
-2. **Dial tata letak**: rapi, tersusun (default), bebas. Untuk fashion dan beauty rekomendasinya "bebas".
-3. **Dial brand**: dasar atau kuat. Untuk fashion, beauty, dan produk perempuan, ini ditanyakan sebagai pertanyaan tersendiri di brief, dengan rekomendasi "kuat".
-4. **Ukuran baru di batas bawah**: 40% bagian harus tersusun bebas (60% kalau dialnya "bebas"). Terukur: situs yang Anda sukai 57-80%, halaman uji buta 0-17%.
-5. **Tes "jalan pengunjung"** di langkah copy: minimal lima hal yang ingin dilakukan atau diketahui pengunjung, di mana halaman menjawabnya, dan berapa layar ke bawah.
-6. **Motion** batch ini ditautkan ke resep yang ada. Dua gerak belum punya resep: bab yang bergerak ke samping (Capitolium) dan judul huruf potongan (Indigo).
+1. **Composition rules** (`rules/composition.md`): 12 named compositions from your references, for example `scale-scatter` (Outfit), `window-open` and `horizontal-track` (Capitolium), `checker-fields` and `stepped-drift` (L'Oiseau Dé), `chapter-cover` and `offset-pair` (Indigo). Each with its use and how to build it.
+2. **The layout dial**: grid, composed (default), wild. For fashion and beauty the recommendation is "wild".
+3. **The brand dial**: basic or strong. For fashion, beauty and women's products it is asked as its own question in the brief, with "strong" recommended.
+4. **A new measure in the floor**: 40% of sections must be freely composed (60% when the dial is "wild"). Measured: the sites you like 57-80%, the blind-test pages 0-17%.
+5. **The "visitor walk" test** in the copy step: at least five things the visitor wants to do or find out, where the page answers each, and how many screens down.
+6. **This batch's motion** is linked to the existing recipes. Two movements have no recipe yet: a chapter that moves sideways (Capitolium) and cut-letter headlines (Indigo).

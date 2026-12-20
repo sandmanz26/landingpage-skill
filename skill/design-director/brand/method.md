@@ -123,7 +123,7 @@ default (`progress.mjs log "brand-kit default: <hero element, supporting element
 ## 9. Placeholder wordmark (when the client has no logo)
 
 The logo itself is not part of this skill (owner, 2026-11-06: "logo tidak termasuk tapi ... buatkan
-dummy logo"). When the client has none, every mode makes a **placeholder wordmark**: the name set in
+dummy logo": the logo is not included, but make a dummy logo). When the client has none, every mode makes a **placeholder wordmark**: the name set in
 the display face, at the kit's ink colour, optionally with one shape from the shape language (a
 dot, an arch, a compartment). No drawn symbol, no imitation of another brand's mark.
 

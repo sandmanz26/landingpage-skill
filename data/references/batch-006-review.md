@@ -1,49 +1,49 @@
-# Review batch-006: ERLY dan Sunny Within
+# Review batch-006: ERLY and Sunny Within
 
-Tanggal: 2026-11-02. Beranda kedua situs direkam (10 menit, 0 token). Juri: 2 juri AI gabungan menilai kedua situs sekaligus (155 ribu token). Skor Anda: 6 visual, 8 layak kirim untuk keduanya. Data lengkap: `batch-006.json`.
+Date: 2026-11-02 (translated to English on 2026-12-20). The home pages of both sites were captured (10 minutes, 0 tokens). Jurors: 2 combined AI jurors judged both sites together (155 thousand tokens). Your scores: 6 visual, 8 ready to ship for both. Full data: `batch-006.json`.
 
-## Skor
+## Scores
 
-| Situs | Kejelasan | Kekhasan | Craft | Bisnis | Konsumen | Cerita | AI berbobot | Anda (visual/kirim) | Gabungan |
+| Site | Clarity | Distinctiveness | Craft | Business | Customer | Story | AI weighted | You (visual/ship) | Combined |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ERLY | 5 | 7 | 5 | **4** | 4 | 6 | 5,1 | 6 / 8 | 6,5 (selisih **3**) |
-| Sunny Within | 7 | 6 | 4 | **7** | 6 | 6 | 6,2 | 6 / 8 | 7,1 · **veto copy** |
+| ERLY | 5 | 7 | 5 | **4** | 4 | 6 | 5.1 | 6 / 8 | 6.5 (gap **3**) |
+| Sunny Within | 7 | 6 | 4 | **7** | 6 | 6 | 6.2 | 6 / 8 | 7.1 · **copy veto** |
 
-**Ini pertama kalinya dua skor bekerja sebagaimana mestinya.** Visual 6 dan layak kirim 8 artinya Anda akan mengirim situs ini ke klien walaupun tampilannya bukan selera Anda. Sistem mencatatnya sebagai sinyal: **foto produk yang kuat dan brand yang konsisten bisa menjual walaupun layout-nya sederhana.**
+**This is the first time the two scores work as intended.** Visual 6 and ready to ship 8 mean you would send these sites to a client even though their look is not your taste. The system records it as a signal: **strong product photography and a consistent brand can sell even with a simple layout.**
 
-## Kenapa ERLY berselisih 3 poin
+## Why ERLY has a 3-point gap
 
-AI memberi bisnis 4, sedangkan Anda memberi layak kirim 8. Penyebabnya sebagian adalah **kesalahan cakupan dari pihak kami**: kami hanya merekam beranda, yang tidak menampilkan harga produk dan ulasan. Screenshot Anda dari halaman Shop menunjukkan harga ($24, $38) hanya satu klik dari beranda. Untuk e-commerce, beranda memang sering berperan sebagai halaman brand, sementara halaman katalog yang menjual. **Pelajaran untuk skill:** referensi e-commerce harus direkam bersama halaman katalog atau produknya, bukan beranda saja.
+The AI gave business a 4, while you gave ready to ship an 8. Part of the cause is **a scope error on our side**: we captured only the home page, which shows no product prices or reviews. Your screenshot of the Shop page shows prices ($24, $38) one click from the home page. In e-commerce the home page often works as the brand page, while the catalogue pages do the selling. **Lesson for the skill:** an e-commerce reference is captured with its catalogue or product page, not the home page alone.
 
-## Catatan Anda, diukur
+## Your notes, measured
 
-| Klaim | Putusan | Angka |
+| Claim | Verdict | Numbers |
 | --- | --- | --- |
-| ERLY: layout sederhana | Benar, dengan koreksi | Urutan bacanya sederhana, tapi sistemnya tidak: 8 warna latar dan 3 panel sticky |
-| ERLY: bagus karena foto | Benar untuk brand | Foto editorial produk membawa identitasnya. Wordmark yang dipakai sebagai grafis di botol juga ikut membawa |
-| ERLY: big image, small text, big space | **Terbukti dengan angka** | Gambar menutupi **63%** luas halaman, teks hanya **5%**, huruf terbesar 30 px. Juri sempat meragukan "big space"; pengukuran membuktikan Anda benar |
-| Sunny: radius besar dan konsisten | **"Besar" benar, "konsisten" tidak** | Kartu dan gambar memakai 30, 40 dan 55 px; tombol 8 dan 10 px. Total sekitar 10 nilai berbeda |
-| Sunny: tanpa gambar terlihat tua | Tidak bisa diuji | — |
-| Sunny: warna konsisten dan membentuk brand | Sebagian besar benar | Dua keluarga warna membawa identitasnya, tapi ada gradien ungu di luar palet dan tombol oranye dengan kontras 2,32:1 |
+| ERLY: a simple layout | True, with a correction | The reading order is simple, but the system is not: 8 ground colours and 3 sticky panels |
+| ERLY: good because of the photographs | True for the brand | Editorial product photography carries its identity. The wordmark used as a graphic on the bottle carries it too |
+| ERLY: big image, small text, big space | **Confirmed in numbers** | Pictures cover **63%** of the page area, text only **5%**, the largest type is 30 px. The jurors doubted "big space"; the measurement proved you right |
+| Sunny: large, consistent radius | **"Large" true, "consistent" not** | Cards and pictures use 30, 40 and 55 px; buttons 8 and 10 px. About 10 different values in all |
+| Sunny: without pictures it looks old | Cannot be tested | — |
+| Sunny: consistent colours that build the brand | Mostly true | Two colour families carry its identity, but there is a purple gradient outside the palette and an orange button at 2.32:1 contrast |
 
-**Veto Sunny Within (copy, bukan desain):** klaim kesehatan tanpa sumber ("good defense this sick season", "nutrients directly to your cells") bertentangan dengan disclaimer situsnya sendiri. Untuk klien suplemen, ini risiko hukum. Polanya boleh diambil; klaimnya tidak.
+**Sunny Within veto (copy, not design):** unsourced health claims ("good defense this sick season", "nutrients directly to your cells") contradict the site's own disclaimer. For a supplement client this is a legal risk. The patterns may be taken; the claims may not.
 
-## Usulan aturan (menunggu persetujuan Anda)
+## Proposed rules (awaiting your approval)
 
-- **Prefer:** satu atau dua radius yang dipakai di mana-mana, yaitu radius besar untuk kartu dan gambar (sekitar 30–40 px) dan radius kecil untuk kontrol. Bentuk lembut yang konsisten memberi kesan modern. (Sunny Within; dari catatan Anda, dengan koreksi pengukuran)
-- **Proses:** referensi e-commerce direkam bersama halaman katalog atau produknya, bukan beranda saja.
+- **Prefer:** one or two radii used everywhere, a large radius for cards and pictures (about 30–40 px) and a small one for controls. A consistent soft shape gives a modern feel. (Sunny Within; from your notes, with the measured correction)
+- **Process:** an e-commerce reference is captured with its catalogue or product page, not the home page alone.
 
-## Kandidat perpustakaan
+## Library candidates
 
-| Dari | Pola | Fungsi |
+| From | Pattern | Function |
 | --- | --- | --- |
-| ERLY | Foto produk sebagai hero, huruf kecil yang tenang, ruang lebar | Foto membawa brand yang bersih |
-| ERLY | Wordmark menjadi grafis di produknya sendiri | Brand terlihat di setiap foto |
-| Sunny | Radius besar (30–55 px) pada kartu dan gambar | Kesan lembut dan modern |
-| Sunny | Harga, harga langganan dan jumlah ulasan tepat di samping tombol keranjang | Keputusan beli di satu tempat |
-| Sunny | Kutipan dokter dan uji pihak ketiga dekat penawaran | Bukti di titik keputusan |
+| ERLY | Product photography as the hero, small calm type, wide space | The photographs carry a clean brand |
+| ERLY | The wordmark becomes a graphic on the product itself | The brand shows in every photograph |
+| Sunny | A large radius (30–55 px) on cards and pictures | A soft, modern feel |
+| Sunny | Price, subscription price and review count right beside the cart button | The buying decision in one place |
+| Sunny | A doctor's quote and third-party tests near the offer | Proof at the point of decision |
 
 
-## Keputusan (2026-11-02)
+## Decision (2026-11-02)
 
-Owner mendelegasikan keputusan kepada Claude ("saya percayakan ke kamu dulu"). Semua usulan aturan di review ini **diterapkan** ke `team/taste.md`, masing-masing ditandai "decided by Claude on the owner's delegation" untuk ditinjau owner. Untuk aturan ritme jarak, foto atau blok selebar penuh yang sengaja bertemu tetap dibolehkan; aturan radius dijadikan *Prefer*, bukan *Always*.
+The owner delegated the decision to Claude ("saya percayakan ke kamu dulu": I'll leave it to you for now). Every proposed rule in this review was **applied** to `team/taste.md`, each marked "decided by Claude on the owner's delegation" for the owner to review. For the spacing-rhythm rule, full-width photographs or blocks that meet on purpose are still allowed; the radius rule became a *Prefer*, not an *Always*.

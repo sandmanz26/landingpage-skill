@@ -8,18 +8,18 @@ inbox, editor) rather than read and scrolled. Different rules apply:
   `Component library:` line (`rules/stack.md`, checked by `progress.mjs done brief`). An existing
   project keeps its own (`modes/improve.md`).
 - **Style variations (direction step):** admin screens look alike, so ask whether the user wants
-  to see 2–3 style options first (four-part question with "percayakan ke AI", `admin/method.md` §4).
+  to see 2–3 style options first (four-part question with "leave it to the AI", `admin/method.md` §4).
   "Ya": `adminoptions.mjs` renders A/B/C side by side (sidebar, modal, a table when the screen
   lists records) from the team's admin references, restyled by the brand kit when it exists; the
-  user replies "Pilih B" and you log `admin-style: …`. "Percayakan ke AI": pick the direction whose
-  "fits" matches the brief, render the page anyway and say why. "Tidak": log
+  user replies "Pick B" and you log `admin-style: …`. "Leave it to the AI": pick the direction whose
+  "fits" matches the brief, render the page anyway and say why. "No": log
   `admin-variations declined: …`. Same shadcn/ui structure, 3–4 of the ten style levers changed.
   With guided gates `progress.mjs done direction` checks it.
 - **Data tables:** any screen that lists records follows `admin/table.md` (one home): import/export,
   sort, sticky identifier and actions on wide tables, checkboxes on one line with 24px targets,
   bulk-action bar with the count, filters that fit the data type, thumbnails for products,
   wrap-before-truncate, pagination, right-aligned numbers, and the states. Each rule has its reason
-  and when not; cite the rule id in "Alasan desain" (`rules/rationale.md`). The inspector measures
+  and when not; cite the rule id in "Design rationale" (`rules/rationale.md`). The inspector measures
   five of them (`table-*` findings).
 - **Allowed here:** quiet 1px borders, small labels, tables, repeated panels, tabular figures,
   monospace for real code or IDs. They help people scan and work.

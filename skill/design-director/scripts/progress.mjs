@@ -179,7 +179,7 @@ function materialsPlan(brief) {
 // The design rationale (rules/rationale.md): key decisions, each with its UX reason and its trade-off.
 // Counts table rows with decision, reason and trade-off filled, and bullets with a trade-off label;
 // null when the section is missing.
-const RATIONALE = 'Alasan desain|Design rationale';
+const RATIONALE = 'Design rationale|Alasan desain';
 function rationaleEntries(deliver) {
   const sec = section(deliver, RATIONALE);
   if (!sec) return null;
@@ -446,11 +446,12 @@ switch (cmd) {
       // The package is written down, and it carries what the earlier steps promised the user.
       const dm = readDesign('deliver.md');
       if (!dm) fail('Write the deliver package to .design/deliver.md first (modes/create.md step 13).');
-      const better = section(dm, 'Supaya lebih bagus');
-      if (!better) fail('.design/deliver.md needs a "## Supaya lebih bagus" section: at most five things the user can supply or decide, each with what it would change (SKILL.md, final gate).');
+      // English headings since 2026-12-20; the Indonesian ones of earlier runs still count.
+      const better = section(dm, 'How to make it better|Supaya lebih bagus');
+      if (!better) fail('.design/deliver.md needs a "## How to make it better" section: at most five things the user can supply or decide, each with what it would change (SKILL.md, final gate).');
       const msg = lineValue(section(readDesign('spec.md'), 'Motion spec|Spesifikasi gerak'), 'Message|Pesan');
       if (msg && NONE_FOUND.test(msg) && !/motion|animasi|gerak/i.test(better))
-        fail('The motion spec found no message to move: offer the signature motion to the user in .design/deliver.md "## Supaya lebih bagus" (motion/functions.md).');
+        fail('The motion spec found no message to move: offer the signature motion to the user in .design/deliver.md "## How to make it better" (motion/functions.md).');
       const plan = materialsPlan(readDesign('brief.md'));
       if (plan.dummyPictures && !/shot list|daftar (foto|gambar)/i.test(dm))
         fail('The brief planned drawn or dummy pictures: say so in .design/deliver.md with the shot list (rules/brief-interview.md → Materials).');
@@ -462,8 +463,8 @@ switch (cmd) {
     if (step === 'deliver' && (PAGE_MODES.includes(s.mode) || readDesign('deliver.md'))) {
       // Every key decision is explained with its reason and its cost, so the user can defend it (rules/rationale.md).
       const n = rationaleEntries(readDesign('deliver.md'));
-      if (n === null) fail('.design/deliver.md needs a "## Alasan desain" (or "## Design rationale") section: at least three key decisions, each with its UX reason, its trade-off and a source where there is one (rules/rationale.md).');
-      if (n < 3) fail(`.design/deliver.md "## Alasan desain" has ${n} decision(s) with a trade-off: list at least three key decisions, each with its UX reason and its trade-off (a table row Keputusan | Alasan UX | Trade-off | Sumber, or a bullet with "Trade-off:") (rules/rationale.md).`);
+      if (n === null) fail('.design/deliver.md needs a "## Design rationale" section: at least three key decisions, each with its UX reason, its trade-off and a source where there is one (rules/rationale.md).');
+      if (n < 3) fail(`.design/deliver.md "## Design rationale" has ${n} decision(s) with a trade-off: list at least three key decisions, each with its UX reason and its trade-off (a table row Decision | UX reason | Trade-off | Source, or a bullet with "Trade-off:") (rules/rationale.md).`);
     }
     if (step === 'brand-directions') {
       const bp = path.join(DIR, 'brand', 'board.html');
@@ -500,8 +501,8 @@ switch (cmd) {
       const declined = /admin-variations declined/i.test(logText);
       const pick = logText.match(/admin-style:\s*([A-C])\b/i);
       if (!declined) {
-        if (!fs.existsSync(adminOptions)) fail('This is an admin/app-screen run: ask the variation question (admin/method.md §4). With "ya" or "percayakan ke AI" render the options with adminoptions.mjs (.design/options/admin-options.html) and log the choice: log "admin-style: <letter> <id> (user: <their words>)"; with "tidak" log "admin-variations declined: <their words>".');
-        if (!pick) fail('.design/options/admin-options.html exists but no choice is logged: show it, then log "admin-style: <letter> <id> (user: <their words>)", or "(percayakan ke AI: <reason>)" (admin/method.md §4).');
+        if (!fs.existsSync(adminOptions)) fail('This is an admin/app-screen run: ask the variation question (admin/method.md §4). With "yes" or "leave it to the AI" render the options with adminoptions.mjs (.design/options/admin-options.html) and log the choice: log "admin-style: <letter> <id> (user: <their words>)"; with "no" log "admin-variations declined: <their words>".');
+        if (!pick) fail('.design/options/admin-options.html exists but no choice is logged: show it, then log "admin-style: <letter> <id> (user: <their words>)", or "(left to the AI: <reason>)" (admin/method.md §4).');
         if (!new RegExp(`data-option="${pick[1].toUpperCase()}"`).test(fs.readFileSync(adminOptions, 'utf8'))) fail(`The logged admin-style ${pick[1].toUpperCase()} is not an option on .design/options/admin-options.html: log the letter the user picked from that page.`);
       }
     }

@@ -1,16 +1,21 @@
 # The floor: what every delivered page has
 
 On 2026-11-12 the owner judged five pages blind (three made without the skill, two with it at quick
-effort) and rejected all five: "masih jelek semua, belum ada yang memenuhi expected saya". Every one
-had passed the checks that existed then. Their reasons, in their words (2026-11-16):
+effort) and rejected all five: "masih jelek semua, belum ada yang memenuhi expected saya" (all still poor, none meets my
+expectations). Every one
+had passed the checks that existed then. Their reasons, in their words (2026-11-16), each with an English rendering:
 
 1. "semua element terasa flat, permainan menggunakan konsep rectangle tidak terlihat menarik"
+   (every element feels flat; playing with rectangles does not look appealing)
 2. "content tidak terasa seperti sedang membuka website yang proper dan terlalu sedikit sehingga
-   nampak seperti lo fidelity"
-3. "tidak ada interaksi experience"
-4. "layout terasa flat dan monoton, saya tidak mendapatkan esensi brand yang ada"
+   nampak seperti lo fidelity" (the content does not feel like a proper website and there is too
+   little of it, so it looks lo-fi)
+3. "tidak ada interaksi experience" (there is no interactive experience)
+4. "layout terasa flat dan monoton, saya tidak mendapatkan esensi brand yang ada" (the layout
+   feels flat and monotonous; I do not get the brand's essence)
 5. "kalau saya sebagai user saya tidak bisa melihat data yang saya butuhkan seperti fasilitas, jam
-   operational dll tidak tersampaikan"
+   operational dll tidak tersampaikan" (as a user I cannot see the information I need, such as
+   facilities and opening hours)
 
 So a page can be honest, accessible and tidy and still be a wireframe. The floor is the list of
 things that were missing, each measured by `floor.mjs` on the built page (eight measures; the

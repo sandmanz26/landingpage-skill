@@ -76,7 +76,7 @@ team wants.
 
 ## Claims not to repeat
 
-Found weak or false when checked (2026-12-20); do not use them in "Alasan desain":
+Found weak or false when checked (2026-12-20); do not use them in "Design rationale":
 "visitors judge a page in 3 seconds" (no primary source; the 50 ms studies measure appeal, not
 understanding) · "users don't scroll" (26% of attention is below the second screen) · "design for the
 F-pattern" · "45-75 characters is fastest to read" (longer lines are read about as fast; 45-75 rests on

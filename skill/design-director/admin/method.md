@@ -63,28 +63,28 @@ applies this and says so on each option.
 Asked at the direction step of every admin or app-screen run with guided gates, in the four-part
 form (`rules/brief-interview.md` → How every question is asked):
 
-> Panel admin biasanya mirip satu sama lain. Mau saya tunjukkan 2–3 variasi gaya dulu supaya
-> hasilnya tidak terlihat generik? Ini menentukan tampilan sidebar, dialog dan tombol (strukturnya
-> tetap sama, yang berubah warna permukaan, sudut, item aktif, dan bayangan). Contoh: **A** lembut
-> melayang, kartu putih bersudut besar di atas latar abu muda; **B** gelap berlapis dengan
-> satu warna aksen, seperti Linear; **C** kaca gelap dengan cahaya hangat, cocok untuk fintech.
-> Rekomendasi: lihat variasinya (sekitar satu halaman, Anda cukup balas "Pilih B"), karena gaya
-> panel lebih mudah dipilih dari gambar. Atau percayakan ke AI.
+> Admin panels tend to look alike. Shall I show you 2–3 style variations first so the result does
+> not look generic? This decides how the sidebar, dialogs and buttons look (the structure stays the
+> same; the surface colours, corners, active item and shadows change). Example: **A** soft and
+> floating, white cards with large corners on a light grey ground; **B** dark and layered with one
+> accent colour, like Linear; **C** dark glass with a warm glow, suited to fintech.
+> Recommendation: see the variations (about one page; just reply "Pick B"), because a panel's style
+> is easier to choose from pictures. Or leave it to the AI.
 
-- **Ya:** `node <skill>/scripts/adminoptions.mjs [--kit .design/brand-kit.json] [--brief "<one
+- **Yes:** `node <skill>/scripts/adminoptions.mjs [--kit .design/brand-kit.json] [--brief "<one
   line>"] [--components sidebar,modal,table] [--recommend <id>]` writes
   `.design/options/admin-options.html` (A/B/C side by side for every component the request needs:
   always the sidebar and a modal; a table when the screen lists records). Show it; the user copies
-  the reply ("Pilih B", or a mix: "Pilih B, modal dari A"). Log it:
-  `progress.mjs log "admin-style: B dark-layered (user: Pilih B)" --step direction --by user`.
-- **Percayakan ke AI:** pick the direction whose "fits" matches the brief (sector, users, how long
+  the reply ("Pick B", or a mix: "Pick B, the modal from A"). Log it:
+  `progress.mjs log "admin-style: B dark-layered (user: Pick B)" --step direction --by user`.
+- **Leave it to the AI:** pick the direction whose "fits" matches the brief (sector, users, how long
   they work in it, density of data), render the page anyway so the user sees it, and say why in
-  one line. Log `admin-style: <letter> <id> (percayakan ke AI: <reason>)`.
-- **Tidak:** keep the shadcn/ui baseline restyled by the brand kit only. Log
+  one line. Log `admin-style: <letter> <id> (left to the AI: <reason>)`.
+- **No:** keep the shadcn/ui baseline restyled by the brand kit only. Log
   `admin-variations declined: <the user's words>`.
 
-Quick gates: recommend one direction with its one-line reason and offer the page ("mau lihat
-variasinya?"). Autopilot: the AI picks and logs `admin-style: … (autopilot: <reason>)`.
+Quick gates: recommend one direction with its one-line reason and offer the page ("want to see
+the variations?"). Autopilot: the AI picks and logs `admin-style: … (autopilot: <reason>)`.
 
 `progress.mjs done direction` refuses an admin run (the brief's `What:` line, as in
 `rules/stack.md`) with guided gates until `.design/options/admin-options.html` exists with a logged

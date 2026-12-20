@@ -57,7 +57,7 @@ Write `.design/brief.md`:
 
 `done brief` refuses without `## Visitor facts` (6+ rows, `rules/floor.md`), without the `## Materials` section (format and plans:
 `rules/brief-interview.md` → Materials) and without the Head of Product's part: vision, outcome,
-metric and scope (`rubric/council.md` → The product question; "percayakan ke AI" gives an
+metric and scope (`rubric/council.md` → The product question; "leave it to the AI" gives an
 `(AI proposal)`).
 
 Before writing it, guide the user in one message (`rules/brief-interview.md`): who and what for,
@@ -133,9 +133,10 @@ references with the role each one plays (see `rules/copyright.md`), and read the
    - the reference carries a tag the team rules forbid or condition (`ignores-reduced-motion`,
      `pop-up-on-load`, `endless-motion`): say what you will change.
 
-   > Referensi Swehl memakai 6 warna datar, satu per bab; brand Anda dua warna kalem.
-   > A) Pakai struktur bab berwarna dengan dua warna brand + tint-nya (rekomendasi: cerita tetap
-   > terbaca, brand tetap utuh) · B) Tambah satu warna aksen hanya untuk bab · C) Tidak pakai bab berwarna
+   > The Swehl reference uses 6 flat colours, one per chapter; your brand has two calm colours.
+   > A) Keep the coloured-chapter structure with your two brand colours and their tints
+   > (recommended: the story still reads, the brand stays whole) · B) Add one accent colour for the
+   > chapters only · C) No coloured chapters
 
    At quick effort and in autopilot, adapt to the brand without asking and log the choice.
 5. Never carry over anything in `doNotCopy`, under a veto, or from an entry marked `patternOnly`
@@ -217,7 +218,7 @@ Direction: <id> (+ mix notes)
 | Shape | radius ... | |
 | Depth | ... | |
 | Motion | functions used | see motion spec |
-| Copy voice | ... | headline max ... words, sapaan Anda/kamu |
+| Copy voice | ... | headline max ... words; formal or informal address (Anda/kamu in Indonesian) |
 | Signature move | one thing | |
 
 ## Tokens
@@ -430,9 +431,9 @@ Write the package to `.design/deliver.md` and show it:
 
 - **the research report** (`.design/research.md`): the findings that changed the design, the
   competitors and category clichés, the customer's questions in their words, the sources;
-- **"## Alasan desain"** (`rules/rationale.md`): at least three key decisions (storyline, idea,
+- **"## Design rationale"** (`rules/rationale.md`): at least three key decisions (storyline, idea,
   direction, key sections, the component library, table rules from `admin/table.md`), each with its
-  UX reason, its trade-off or "kapan tidak", and its source (a research finding, a roast point, a
+  UX reason, its trade-off or "when not", and its source (a research finding, a roast point, a
   rule id, or a dated link), in neutral words, and where it helps the head behind it (Produk,
   Bisnis, Desain, Kreatif, Engineering: `rubric/council.md`);
 - the engineering review: verdict, the budget as measured, and any finding left open;
@@ -450,12 +451,12 @@ Write the package to `.design/deliver.md` and show it:
 - **sample UI**: every `data-sample` mock (the `sample-ui` INFO from `inspect.mjs`) or labelled
   product-UI placeholder, with what to send to replace it;
 - WARNs kept, each with its one-sentence defence;
-- the fit against the dials (`fit.mjs`), and **Supaya lebih bagus**: at most five things the user
+- the fit against the dials (`fit.mjs`), and **How to make it better**: at most five things the user
   can supply or decide to lift the result, each with what it would change (SKILL.md, final gate);
   when the motion spec says `Message: none found`, the motion offered to the user is one of them.
 
-`done deliver` refuses without `.design/deliver.md` and its "Supaya lebih bagus" section, without
-"Alasan desain" holding three decisions that each name a trade-off, without
+`done deliver` refuses without `.design/deliver.md` and its "How to make it better" section, without
+"Design rationale" holding three decisions that each name a trade-off, without
 the motion option when no message was found, without the AI-generated drafts named when the brief planned them, without the shot list when the brief planned dummy, placeholder or
 drawn pictures, and without the sample UI when it planned a mock.
 

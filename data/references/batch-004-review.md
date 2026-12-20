@@ -1,76 +1,76 @@
-# Review batch-004: Summer Smash Tennis (beranda + 5 subpage)
+# Review batch-004: Summer Smash Tennis (home + 5 subpages)
 
-Tanggal: 2026-11-02. Direkam: beranda, classes, method, coaches, private-lessons dan about (16 menit, 0 token). Juri: **2 juri AI gabungan**, yaitu visual + gerak serta bisnis + pelanggan + cerita. Ini uji coba versi hemat: 181 ribu token, dibanding sekitar 325 ribu kalau memakai 5 juri. Skor Anda belum ada. Data lengkap: `batch-004.json`.
+Date: 2026-11-02 (translated to English on 2026-12-20). Captured: home, classes, method, coaches, private-lessons and about (16 minutes, 0 tokens). Jurors: **2 combined AI jurors**, visual + motion and business + customer + story. This is a trial of the economical version: 181 thousand tokens, against about 325 thousand with 5 jurors. Your scores are not in yet. Full data: `batch-004.json`.
 
-## Skor (AI saja)
+## Scores (AI only)
 
-| Kejelasan | Kekhasan | Craft | Bisnis | Konsumen | Cerita | AI berbobot |
+| Clarity | Distinctiveness | Craft | Business | Customer | Story | AI weighted |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8 | 8 | 7 | 6 | 6 | 6 | **6,8** |
+| 8 | 8 | 7 | 6 | 6 | 6 | **6.8** |
 
-Pola yang sama muncul lagi: visualnya kuat, bisnisnya lebih lemah. Harga kelas grup tidak ada di halaman mana pun, dan pembayaran les privat terpecah ke dua sistem.
+The same pattern again: the visuals are strong, the business weaker. The group-class price is on no page, and private-lesson payment is split across two systems.
 
-## Catatan Anda vs temuan juri
+## Your notes vs the jurors' findings
 
-| Klaim Anda | Putusan | Intinya |
+| Your claim | Verdict | In short |
 | --- | --- | --- |
-| Bola tenis bergoyang; gambar memotong frame dan keluar dari frame | **Terbukti, istilah dikoreksi** | Yang keluar dari bingkai adalah **raket dan bola gambar yang ditumpuk di atas foto** (*frame-break*); fotonya sendiri tetap di dalam bingkai. Sudah saya ukur langsung: bola di hero **memantul** naik-turun, dan tiga ikon bundar **berputar terus** |
-| Ikon agak klasik tapi nyaman dibaca | Terbukti, dengan koreksi | Ikon fungsionalnya sederhana dan konsisten (plus dalam lingkaran kuning, pin, panah). Kesan "klasik" datang dari **ilustrasi gaya stiker**: megafon "ATTENTION", tangan peace, lencana EST 2012 |
-| Teks beranimasi di bentuk lingkaran/gelombang itu unik | Tekniknya terbukti; "unik" dibantah | Istilahnya **text-on-path**. Ini pola yang cukup umum. Nilainya ada di isinya: mengulang slogan metode ("the pathway is the progression"), bukan sekadar hiasan |
-| Peta dengan objek custom itu lucu | Terbukti, dengan koreksi | Peta ilustrasi dengan **pin berbentuk bola tenis tersenyum**. Pinnya tanpa label dan tampaknya tidak bisa diklik |
-| Bagian lingkaran memberi micro-animation | Terbukti, **istilah dikoreksi** | Lingkaran yang berputar itu **loop dekoratif**, bukan micro-interaction. Micro-interaction yang sebenarnya, sudah saya ukur: **tombol "tertekan" saat disentuh kursor**, karena bayangan offset-nya hilang |
+| A wobbling tennis ball; pictures cut the frame and come out of it | **Confirmed, term corrected** | What leaves the frame are **a drawn racket and ball layered over the photograph** (*frame-break*); the photograph itself stays inside its frame. Measured directly: the ball in the hero **bounces** up and down, and three round icons **spin without end** |
+| Icons a bit classic but easy to read | Confirmed, with a correction | The functional icons are simple and consistent (a plus in a yellow circle, a pin, arrows). The "classic" feel comes from the **sticker-style illustrations**: an "ATTENTION" megaphone, a peace sign, an EST 2012 badge |
+| Animated text on a circle/wave shape is unique | Technique confirmed; "unique" refuted | The term is **text-on-path**. It is a fairly common pattern. Its value is in what it says: it repeats the method's slogan ("the pathway is the progression") instead of only decorating |
+| The map with custom objects is fun | Confirmed, with a correction | An illustrated map with **pins shaped like smiling tennis balls**. The pins have no labels and do not seem clickable |
+| The circles give micro-animation | Confirmed, **term corrected** | The spinning circles are a **decorative loop**, not a micro-interaction. The real micro-interaction, measured: **buttons "press down" under the cursor**, because their offset shadow disappears |
 
-**Yang terlewat dari catatan Anda:**
-- Gerak mengabaikan reduced motion, dan ada 58 loop tanpa tombol jeda.
-- Kontras gagal di label level kelas (2,07:1) dan teks "spots left" (3,42:1).
-- 12 testimoni tersembunyi di slider.
-- Keunggulan bisnisnya justru ada di subpage, bukan di beranda:
-  - kartu kelas lengkap dengan "1 spot left", filter usia, level dan lokasi;
-  - form "kabari saya kalau pendaftaran dibuka";
-  - tabel harga les privat dengan kolom "best value";
-  - tangga level dengan syarat masuk ("bisa rally 10 kali").
+**What your notes missed:**
+- The motion ignores reduced motion, and there are 58 loops with no pause button.
+- Contrast fails on the class-level labels (2.07:1) and on the "spots left" text (3.42:1).
+- 12 testimonials are hidden in a slider.
+- The business strengths are in the subpages, not on the home page:
+  - class cards complete with "1 spot left", filters for age, level and location;
+  - a "tell me when registration opens" form;
+  - a private-lesson price table with a "best value" column;
+  - a level ladder with entry conditions ("can rally 10 times").
 
-## Lima usulan standar Anda, diuji dengan data
+## Your five proposed standards, tested against data
 
-| Usulan | Putusan | Data dan koreksi |
+| Proposal | Verdict | Data and correction |
 | --- | --- | --- |
-| 1. Konsistensi font | **Setuju, dan bisa diangkakan** | Di **9 dari 9** situs di perpustakaan, polanya sama: **satu huruf teks membawa 80–95% tulisan, ditambah satu huruf display dipakai hemat (5–20%)**. Di situs tenis: Founders Grotesk 82% + Obviously Narrow 18%, konsisten di keenam halaman |
-| 2. Micro-interaction dan animasi membuat situs hidup | **Setuju, dengan syarat** | Tiga situs favorit Anda dengan animasi berat (Maxima, Resolute, Tennis) **semuanya** mengabaikan reduced motion. Usulan: setiap tombol wajib memberi umpan balik (hover, tekan, fokus); boleh ada beberapa loop kecil dari benda subjek, tapi berhenti saat reduced motion dan punya tombol jeda kalau berisi teks |
-| 3. Elemen unik (radius, awan, dll.) | **Setuju, dengan koreksi** | Elemen unik yang berhasil selalu **diambil dari dunia subjeknya**: bola dan raket tenis, lengkungan Swehl, huruf miring Maxima. Awan atau radius yang tidak punya arti untuk subjeknya menjadi hiasan, dan itu ciri "AI slop" yang ingin dihindari |
-| 4. Elemen human interaction yang memberi jeda | **Perlu Anda perjelas** | Ada dua kemungkinan arti. (a) Sentuhan manusiawi atau buatan tangan, seperti stiker, tangan peace atau bola tersenyum, yang memecah ritme sehingga pengunjung "berhenti" dan memperhatikan. (b) Elemen yang **bisa dipakai** pengunjung, seperti filter kelas atau kalkulator. Taste-skill menyebutnya "live thing", dan dalam uji mereka semua halaman pemenang punya elemen ini. Situs tenis punya keduanya |
-| 5. Pakai Unsplash atau placeholder kalau tidak ada foto | **Setuju bahwa foto adalah visual utama; ada tiga koreksi** | (i) Foto Unsplash boleh dipakai komersial, tapi **tidak boleh disajikan sebagai milik klien** ("tim kami", "kelas kami"). Situs tenis berhasil justru karena fotonya foto murid sungguhan. (ii) Foto stok generik (orang tersenyum ke kamera) adalah tampilan template; pilih foto yang spesifik ke subjek. (iii) Placeholder hanya untuk draf, ditandai jelas, dan disertai daftar foto; tidak boleh ada di hasil akhir |
+| 1. Consistent fonts | **Agreed, and it can be put in numbers** | On **9 of 9** sites in the library the pattern is the same: **one text face carries 80–95% of the writing, plus one display face used sparingly (5–20%)**. On the tennis site: Founders Grotesk 82% + Obviously Narrow 18%, consistent across all six pages |
+| 2. Micro-interaction and animation make a site alive | **Agreed, with conditions** | Your three favourite sites with heavy animation (Maxima, Resolute, Tennis) **all** ignore reduced motion. Proposal: every button must give feedback (hover, press, focus); a few small loops of the subject's objects are fine, but they stop under reduced motion and have a pause button when they carry text |
+| 3. Distinctive elements (radius, clouds, etc.) | **Agreed, with a correction** | Distinctive elements that work are always **taken from the subject's world**: tennis ball and racket, Swehl's arch, Maxima's tilted letters. Clouds or radii that mean nothing to the subject become decoration, and that is a mark of the "AI slop" we want to avoid |
+| 4. Human-interaction elements that give a pause | **Please clarify** | Two possible meanings. (a) A human or handmade touch, such as stickers, a peace sign or a smiling ball, that breaks the rhythm so the visitor "stops" and pays attention. (b) Elements the visitor **can use**, such as class filters or a calculator. Taste-skill calls this a "live thing", and in their tests every winning page had one. The tennis site has both |
+| 5. Use Unsplash or placeholders when there are no photos | **Agreed that photographs are the main visual; three corrections** | (i) Unsplash photos may be used commercially, but **must not be presented as the client's own** ("our team", "our classes"). The tennis site works precisely because its photos are of real students. (ii) Generic stock photos (people smiling at the camera) are the template look; choose photos specific to the subject. (iii) Placeholders are for drafts only, clearly marked, with a shot list; never in the final result |
 
-Catatan teknis untuk nomor 5:
-- Pencarian Unsplash butuh **API key** (gratis, didaftarkan di Unsplash).
-- Dari sesi cloud ini, Openverse diblokir dan Wikimedia membatasi permintaan. Di komputer Anda kemungkinan semuanya bisa.
-- Trik situs tenis yang patut ditiru: **benda gambar yang menumpuk di atas foto biasa** (frame-break) memberi suara brand tanpa perlu sesi foto baru.
+Technical notes for number 5:
+- Unsplash search needs an **API key** (free, registered with Unsplash).
+- From this cloud session Openverse is blocked and Wikimedia rate-limits requests. On your computer everything probably works.
+- A tennis-site trick worth copying: **drawn objects layered over ordinary photographs** (frame-break) give the brand a voice without a new photo shoot.
 
-## Usulan aturan selera (menunggu persetujuan Anda)
+## Proposed taste rules (awaiting your approval)
 
-- **Always:** dua keluarga huruf, yaitu satu huruf teks (80–95% tulisan) dan satu huruf display yang dipakai hemat, dengan satu skala ukuran. (usulan 1; data 9/9 situs)
-- **Always:** setiap kontrol memberi umpan balik saat disentuh kursor, ditekan dan difokus. (usulan 2; tombol "tertekan" di Tennis)
-- **Prefer:** satu elemen khas dari dunia subjek yang dipakai berulang di seluruh halaman, misalnya benda yang keluar dari bingkai foto, penanda peta, atau pembatas section. (usulan 3)
-- **Prefer:** foto sebagai visual utama: foto klien lebih dulu; kalau tidak ada, foto berlisensi dari dunia subjek (Unsplash dengan API key, koleksi terbuka) yang diberi kredit dan tidak pernah disajikan sebagai milik klien. Placeholder hanya di draf, dengan daftar foto. (usulan 5)
-- Usulan 4 menunggu penjelasan Anda.
+- **Always:** two type families, one text face (80–95% of the writing) and one display face used sparingly, with one size scale. (proposal 1; data from 9/9 sites)
+- **Always:** every control gives feedback on hover, press and focus. (proposal 2; Tennis's "pressing" buttons)
+- **Prefer:** one distinctive element from the subject's world, repeated across the whole page, for example an object that leaves the photo frame, a map marker, or a section divider. (proposal 3)
+- **Prefer:** photographs as the main visual: the client's own first; if there are none, licensed photographs of the subject's world (Unsplash with an API key, open collections), credited and never presented as the client's own. Placeholders only in drafts, with a shot list. (proposal 5)
+- Proposal 4 awaits your explanation.
 
-## Kandidat perpustakaan
+## Library candidates
 
-| Pola | Fungsi |
+| Pattern | Function |
 | --- | --- |
-| Palet diambil dari olahraganya: kuning bola, hijau lapangan, krem | Brand dikenali sebelum logo terbaca |
-| Raket dan bola gambar yang keluar dari bingkai foto | Suara brand di atas foto biasa |
-| Tombol pill dengan bayangan offset yang "tertekan" saat disentuh kursor | Tombol terasa bisa ditekan, konsisten di semua halaman |
-| Pita text-on-path berisi slogan metode | Pembatas section yang sekaligus mengulang pesan |
-| Pin peta berbentuk bola tenis di samping daftar lokasi | Menunjukkan cakupan dengan bahasa brand |
-| Ilustrasi gaya stiker (megafon, tangan peace, lencana) | Jeda dan karakter di antara section |
-| Kartu kelas: level, lokasi, jadwal, "N spots left", REGISTER; dilengkapi filter | Menjawab "ada kelas untuk kami, kapan, di dekat mana?" |
-| Form "kabari saya kalau pendaftaran dibuka" | Halaman tidak berakhir buntu saat kelas penuh |
-| Tabel harga privat: ukuran grup × jumlah les, kolom "best value" | Diskon volume terbaca sekilas |
-| Tangga level dengan syarat masuk | Pengunjung bisa menempatkan diri tanpa harus bertanya |
+| A palette taken from the sport: ball yellow, court green, cream | The brand is recognised before the logo is read |
+| A drawn racket and ball leaving the photo frame | A brand voice over ordinary photographs |
+| Pill buttons with an offset shadow that "press down" under the cursor | Buttons feel pressable, consistent on every page |
+| A text-on-path band carrying the method's slogan | A section divider that also repeats the message |
+| Map pins shaped like tennis balls beside the list of locations | Shows the coverage in the brand's language |
+| Sticker-style illustration (megaphone, peace sign, badge) | Pauses and character between sections |
+| Class cards: level, location, schedule, "N spots left", REGISTER; with filters | Answers "is there a class for us, when, and near where?" |
+| A "tell me when registration opens" form | The page does not dead-end when classes are full |
+| A private price table: group size × number of lessons, a "best value" column | Volume discounts read at a glance |
+| A level ladder with entry conditions | Visitors can place themselves without asking |
 
-## Pertanyaan untuk Anda
+## Questions for you
 
-1. **Dua skor** (visual, layak kirim). Ingat permintaan saya sebelumnya: gunakan rentang yang lebar.
-2. Usulan nomor 4, "human interaction", maksudnya (a) sentuhan manusiawi seperti stiker dan karakter, (b) elemen interaktif yang bisa dipakai pengunjung, atau keduanya?
-3. Empat usulan aturan selera di atas: setuju, ubah, atau tolak?
-4. Mau saya buatkan alat pencari foto (Unsplash dengan API key Anda, plus koleksi terbuka) yang mencatat lisensi dan kreditnya?
+1. **Two scores** (visual, ready to ship). Remember my earlier request: use a wide range.
+2. Proposal 4, "human interaction": do you mean (a) a human touch such as stickers and characters, (b) interactive elements the visitor can use, or both?
+3. The four proposed taste rules above: agree, change or reject?
+4. Shall I build a photo-finding tool (Unsplash with your API key, plus open collections) that records licences and credits?

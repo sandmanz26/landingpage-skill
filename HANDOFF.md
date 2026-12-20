@@ -1,20 +1,20 @@
 # Handoff
 
 Read this first if you are a new session, a different model or a different AI tool picking up
-this project. It is kept up to date at every milestone. Last updated: **2026-12-20** (speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
+this project. It is kept up to date at every milestone. Last updated: **2026-12-20** (everything in English §5i; speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
 
 ## 0. Start here (written so a smaller model can continue)
 
 The owner plans to move this project to a cheaper model. If that is you: do not try to hold the
 whole file in mind. Read this section, then only the section the task needs. When a script refuses
-a step, do what its message says. When unsure, ask the owner one plain question in Bahasa Indonesia.
+a step, do what its message says. When unsure, ask the owner one plain question in English.
 
 **What this is.** A Claude skill in `skill/design-director/` that designs and builds web pages. The
 owner judges by eye; their bar is high (they score sites like Mana Yerba Maté 9.5). The skill is
 not there yet: on 2026-11-12 the owner rejected all five test pages, two of them made by the skill.
 
 **Rules you must keep (CLAUDE.md):**
-1. Answer the owner in Bahasa Indonesia. Use "they" for the owner. Be neutral; say when they are wrong.
+1. Answer the owner in English (switched from Bahasa Indonesia on 2026-12-20, owner's request). Use "they" for the owner. Be neutral; say when they are wrong.
 2. Say plainly what you did not verify.
 3. After changing any script: `cd skill/design-director && npm test` (10-15 minutes; run it in the
    background). One check is a known flake: "the kit demo passes the inspector" sometimes fails with
@@ -64,8 +64,8 @@ not there yet: on 2026-11-12 the owner rejected all five test pages, two of them
    `data/references/jury/batch-0NN/owner.json`.
 5. Map each motion worth keeping to a recipe: add the reference to that recipe's `seen_in` in
    `motion/recipes.json`.
-6. `node skill/design-director/scripts/library.mjs build`, write `batch-0NN-review.md` in Bahasa
-   Indonesia (copy the shape of `batch-015-review.md`), commit, push.
+6. `node skill/design-director/scripts/library.mjs build`, write `batch-0NN-review.md` in English
+   (copy the shape of `batch-016-review.md`), commit, push.
    Run from the repo root: `capture.mjs --out` is relative to the current folder.
 
 *The owner asks for a page.* Follow `SKILL.md` from "Start every run". Do not skip steps; the
@@ -116,7 +116,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014, 015 and 016 have none.
 Batch-016 also carries a lab speed block per site.
 
-**Tests.** `npm test`: 169 checks, all passing on 2026-12-20 (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 169 checks, all passing on 2026-12-20, also after the switch to English (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -142,7 +142,7 @@ The owner's definition of good design (do not drift from it):
 
 ## 2. Working agreement with the owner
 
-The owner (Indonesian; writes in Bahasa Indonesia; answer in Bahasa Indonesia) asked for this
+The owner (Indonesian; asked on 2026-12-20 for English only, in answers and documents) asked for this
 explicitly:
 - Act as a precise **AI and prompt engineer**. Stay neutral, chase the goal, **no sycophancy**.
 - **Correct the owner when they are wrong** and say why; their notes and ideas are input to be
@@ -168,7 +168,7 @@ Done and tested (`cd skill/design-director && npm test`):
   1440/768/390, accessibility + AI-default checks, design inventory, scrolled viewport
   screenshots), `lint.mjs` (stock copy EN/ID, placeholders), `jury.mjs`, `selftest.mjs`.
 - Rules: objective, AI defaults, copyright, precedence, Indonesian copy; motion as UX.
-- Excel template for collecting references and test briefs: `templates/referensi-dan-brief.xlsx`.
+- Excel template for collecting references and test briefs: `templates/references-and-briefs.xlsx` (English since 2026-12-20; it was `referensi-dan-brief.xlsx`).
 - Examples: `examples/senyum-dental/` (full v0.1 run with page and design log),
   `examples/senyum-dental-v2/` (research → strategy → roast, stops at the strategy gate).
 - Specs and rationale: `docs/SPEC.md` (§1–24).
@@ -180,7 +180,7 @@ Batch-001 (done 2026-10-30, awaiting the owner):
 - Three sites the owner sent with notes (playfolly.com, replay.ai, scotchpos.com), captured with
   `inspect.mjs` (`data/references/captures/`), judged by five AI jurors
   (`data/references/jury/batch-001/`), reconciled in `data/references/batch-001.json` and the
-  readable `data/references/batch-001-review.md` (Bahasa Indonesia).
+  readable `data/references/batch-001-review.md` (in English since 2026-12-20).
 - Result: of the owner's 10 claims, 3 confirmed, 5 confirmed with corrections, 2 contested; all
   three sites carry an accessibility veto; the notes were aesthetic only and missed the business
   and customer gaps the jurors found. Waiting on: the owner's 1–10 scores (human juror) and answers
@@ -943,7 +943,7 @@ placeholders when there is none, or a pure no-image path.
   client's photographs. Other free generators exist behind an account (Cloudflare Workers AI's free
   daily allowance, per web sources; not built, not tested).
 
-**Batch-013** (`data/references/batch-013.json`, review in Indonesian): Mana Yerba Maté (ref-0021,
+**Batch-013** (`data/references/batch-013.json`, review in English): Mana Yerba Maté (ref-0021,
 food) 6.3 and The Other Side of Truth (ref-0022, nonprofit, a new sector) 7.5, judged by the
 coordinator alone at the owner's request (one view, not a panel); no owner scores yet (asked).
 ref-0022's capture stopped at the 25-minute limit (WebGL): 14 of ~41 desktop screens, blank phone
@@ -1053,7 +1053,7 @@ kamu berikan nampak tidak di pikirkan dengan baik dari segi pengguna."
 fashion shop) 7.1; Capitolium (ref-0026, a jersey launch told through Toulouse's Capitole) 7.4;
 L'Oiseau Dé (ref-0027, a Framer template for a beauty shop) 6.8; Indigo (ref-0028, jewellery, five
 chapters) 7.2. All four of the owner's claims that could be checked were confirmed with measures
-(review in Indonesian: `batch-015-review.md`). Library: 27 references.
+(review: `batch-015-review.md`). Library: 27 references.
 
 **Built from it:**
 - `rules/composition.md` (new): the layout dial (`grid`, `composed` default, `wild`), six moves
@@ -1129,7 +1129,7 @@ vs convention), and admired sites to read. Their findings are in the rules files
   fundamentals, the clean page breaks none, the kit test now includes focus and speed.
 
 **Batch-016** (16 award-winning sites, 2 per sector, 3 from Bali; read fast + speed; one juror, no
-owner scores; review in Indonesian: `data/references/batch-016-review.md`). Median first load about
+owner scores; review: `data/references/batch-016-review.md`). Median first load about
 5.3 MB; 3 of 16 show content within 2.5 s; 7 open on a loader or entrance. Best scored: Nettie's
 Bees 8.0 (549 KB). Library: 43 references. Motion sightings added to chapter-ground,
 type-as-image, build-on-scroll. Candidates not built (need the owner): a "words light up as read"
@@ -1141,6 +1141,33 @@ benchmarkIndex idea; not built). INP is not measured (no scripted interaction; b
 in). The fundamentals' team thresholds were tuned on our fixtures and the kit only (one false alarm
 fixed: a next-section heading peeking at the bottom of the first screen). Style cards for ref-0023 to
 ref-0044 are still missing.
+
+## 5i. 2026-12-20 (later): everything in English (owner: "gunakan seluruhnya menggunakan bahasa inggris saja")
+
+The owner asked for English only. Scope chosen by the owner (asked as a question): **skill + docs**.
+
+- **Working agreement:** CLAUDE.md, AGENTS.md and this file now say: answer in English, write every
+  new document in English.
+- **The skill's runtime wording:** the deliver report's headings are `## Design rationale` and
+  `## How to make it better` (`progress.mjs` still accepts `Alasan desain` / `Supaya lebih bagus`
+  and `Kompromi:` / `Kapan tidak:` from earlier runs; a selftest keeps that back-compatibility).
+  "percayakan ke AI" is "leave it to the AI"; the dial labels are English (calm/bold, grid/composed/wild,
+  basic/strong, …); the question examples in `rules/brief-interview.md`, `rules/stack.md`,
+  `admin/method.md`, `modes/brand.md`, `modes/create.md` are English. `rules/brief-interview.md`
+  says: ask in English, or in the user's language when they write in another; Indonesian replies
+  ("terserah", "lanjut", "percayakan ke AI") are still understood.
+- **Pages the scripts make:** `compare.mjs`, `adminoptions.mjs` (+ `admin/directions.json`),
+  `dials.mjs` output, the brand board's `lang`, `placeholder.mjs` labels ("Photo placeholder", "PHOTO"),
+  the motion demo (`motion/index.html`) are English.
+- **Docs:** README.md, docs/SPEC.md, batch reviews 001-016, the Excel template (now
+  `templates/references-and-briefs.xlsx`, sheets and formulas renamed; generator translated).
+- **Kept in Indonesian, on purpose:** the owner's own words (quoted verbatim, each with an English
+  rendering where it informs a rule); `rules/copy-id.md` and Indonesian stock phrases in
+  `copy/words.json` and `rules/lint-words.json` (they serve Indonesian page copy); the kit demo's
+  sample content (a fictional Bandung clinic: page copy for an Indonesian audience); test fixtures and
+  trigger tests; the past example runs in `examples/` (a record of what was tested).
+- **Rule for page copy:** a client's page is written in the language of the client's audience
+  (an Indonesian business gets Indonesian copy, `rules/copy-id.md`); only the skill's own language changed.
 
 ## 6. Next steps, in order (2026-12-20)
 
@@ -1214,13 +1241,13 @@ hundred thousand tokens. Do it before the model is downgraded if possible; the o
 ```
 HANDOFF.md            this file
 CLAUDE.md, AGENTS.md  working agreement + pointer here (auto-read by Claude Code / other agents)
-README.md             install and usage (Bahasa Indonesia)
+README.md             install and usage (English)
 docs/SPEC.md          full specification and rationale
 skill/design-director/  the skill (see its SKILL.md): modes/ copy/ motion/ (functions, recipes.json,
                       demo) rules/ (floor, composition, illustration, visual-dials, …) rubric/ team/
                       kit/ brand/ admin/ roast/ research/ strategy/ library/ scripts/ (25) evals/
 templates/            Excel template for references and briefs + make_template.py (its generator)
-data/references/      website reference batches 001-015 (json + review in Indonesian), captures
+data/references/      website reference batches 001-016 (json + review in English), captures
                       (full: report.json, digest.md, style.json; fast: read.md, read-sheet.png),
                       jury/batch-0NN/ (juror files, owner.json with the owner's words verbatim)
 data/admin-patterns/  admin/SaaS component references (sidebar, modal, table, login)

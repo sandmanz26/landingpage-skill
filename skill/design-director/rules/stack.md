@@ -14,12 +14,12 @@ build it with **shadcn/ui (React + Tailwind)** until the user approves something
   build tables, forms, dialogs and menus, and easy to restyle with tokens (CSS variables in the
   Tailwind theme), so the brand and the dials still apply.
 - **Say it to the user** in the brief message, in the four-part form
-  (`rules/brief-interview.md` → How every question is asked): "Untuk panel admin saya pakai
-  komponen shadcn/ui (React + Tailwind) kecuali Anda sudah punya design system. Ini menentukan
-  tampilan tombol, tabel, form dan dialog. Contoh: tabel pesanan dengan filter dan menu aksi per
-  baris, seperti dasbor Vercel atau Linear. Rekomendasi: shadcn/ui, karena konsisten, mudah diakses
-  keyboard, cepat dibangun dan warnanya bisa diganti lewat token. Atau percayakan ke AI."
-  "Percayakan ke AI" keeps shadcn/ui.
+  (`rules/brief-interview.md` → How every question is asked): "For the admin panel I use
+  shadcn/ui components (React + Tailwind) unless you already have a design system. This decides how
+  buttons, tables, forms and dialogs look. Example: an orders table with filters and an actions
+  menu on each row, like the Vercel or Linear dashboards. Recommendation: shadcn/ui, because it is
+  consistent, works by keyboard, is quick to build and its colours change through tokens. Or leave
+  it to the AI." "Leave it to the AI" keeps shadcn/ui.
 - **Style:** the structure comes from shadcn/ui, the style from tokens: at the direction step the
   user may pick one of 2–3 style directions drawn from the team's admin references
   (`admin/method.md`).

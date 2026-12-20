@@ -1,22 +1,26 @@
 # Guiding the user to what they want
 
-A vague request ("buatkan landing page untuk wedding organizer") leaves every decision to chance.
+A vague request ("make a landing page for a wedding organizer") leaves every decision to chance.
 Before research, help the user narrow it down in one short exchange, so the work scopes down
 instead of drifting. Guide, do not interrogate: one message, at most five questions, each with
-choices and a recommendation, and "terserah" always allowed.
+choices and a recommendation, and "up to you" always allowed.
+
+Ask in English, the team's language since 2026-12-20; when a user writes in another language
+(an Indonesian client), ask in theirs. Replies such as "terserah", "lanjut" and "percayakan ke AI"
+mean "up to you", "go on" and "leave it to the AI".
 
 ## How every question to the user is asked (all steps and gates)
 
 The user is often not a designer (owner, 2026-11-06: "berikan keterangan yang jelas, contoh yang
-jelas"). Every question, at the brief, at a gate or anywhere else, has four parts:
+jelas": give clear explanations and clear examples). Every question, at the brief, at a gate or anywhere else, has four parts:
 
-1. **The question in plain words**, no design jargon ("Mau warnanya tenang atau berani?", not "Mau
-   palet monokromatik atau komplementer?").
-2. **What it changes**, in one line ("Ini menentukan apakah halaman terasa kalem atau ramai").
+1. **The question in plain words**, no design jargon ("Should the colours feel calm or bold?", not
+   "Do you want a monochromatic or a complementary palette?").
+2. **What it changes**, in one line ("This decides whether the page feels quiet or lively").
 3. **A concrete example for each choice**: a site they may know, a picture (sketch, swatch, a
    screenshot from the library), or a one-line description of how it would look for *their*
-   business ("Berani: hijau tua penuh di bagian harga, kuning untuk tombol, seperti Quite Nice").
-4. **A recommendation with its reason, and "percayakan ke AI"** as an answer that is always
+   business ("Bold: deep green across the price section, yellow for the buttons, like Quite Nice").
+4. **A recommendation with its reason, and "leave it to the AI"** as an answer that is always
    accepted; the choice then follows the recommendation and is logged as such.
 
 A question without an example is not asked: find the example first, or decide and say so.
@@ -25,31 +29,31 @@ A question without an example is not asked: find the example first, or decide an
 
 Ask only what is missing from the request and the project. In this order:
 
-1. **Siapa dan untuk apa.** "Halaman ini untuk siapa, dan apa satu hal yang harus mereka lakukan?"
-   Offer the likely answers for this business (cek tanggal via WhatsApp / isi form / beli).
-2. **Produknya.** The Head of Product's question (`rubric/council.md`), in the four-part form:
-   "Apa tujuan produk ini, dan apa yang berubah bagi pengguna setelah memakainya? Ini menentukan
-   apa yang halaman utamakan dan angka apa yang kita pakai untuk menilai berhasil atau tidak.
-   Contoh: 'karyawan kantor tidak perlu antre makan siang; ukurannya langganan mingguan; sekarang
-   hanya landing page, aplikasi pemesanan kuartal depan'. Rekomendasi: satu angka saja yang Anda
-   cek tiap minggu. Atau percayakan ke AI." The answer fills the brief's `## Product` (vision, user
-   and outcome, metric, scope in/out, existing patterns); "percayakan ke AI" gives a proposal
+1. **Who and what for.** "Who is this page for, and what is the one thing they should do?"
+   Offer the likely answers for this business (check a date on WhatsApp / fill in a form / buy).
+2. **The product.** The Head of Product's question (`rubric/council.md`), in the four-part form:
+   "What is this product for, and what changes for its users once they use it? This decides what
+   the page puts first and which number tells us whether it works. Example: 'office workers stop
+   queueing for lunch; we measure weekly subscriptions; only the landing page now, the ordering app
+   next quarter'. Recommendation: one number you check every week. Or leave it to the AI." The answer fills the brief's `## Product` (vision, user
+   and outcome, metric, scope in/out, existing patterns); "leave it to the AI" gives a proposal
    marked `(AI proposal)`. When 1 and 2 are both missing, ask them as one question, so the
    message stays at five.
-3. **Contoh yang disukai.** "Kirim 1–3 situs yang Anda suka, dan kalau ada, 1 yang tidak Anda suka.
-   Tidak harus dari bisnis yang sama." This is the strongest scoping tool: capture them
+3. **Sites they like.** "Send 1–3 sites you like and, if you have one, 1 you dislike. They do not
+   have to be in your business." This is the strongest scoping tool: capture them
    (`capture.mjs` or inspect + evidence) and turn them into dials with
    `dials.mjs suggest <liked dirs> --dislike <dirs>`. When the user sends none, offer two or three
    from the team library (`library.mjs groups`, `library.mjs find`) by name and one line each.
-4. **Rasa dalam tiga kata.** Offer a short list instead of an open question: hangat, tenang,
-   mewah, berani, jenaka, rapi, tradisional, modern, intim, meriah. Translate the picks into dial
-   values and say the translation back ("mewah + tenang = warna kalem, huruf ×6 serif tipis, foto").
-5. **Yang sudah ada.** Photos, product UI, logo and brand colours, real prices, reviews. Ask for
+4. **The feeling in three words.** Offer a short list instead of an open question: warm, calm,
+   luxurious, bold, playful, tidy, traditional, modern, intimate, festive. Translate the picks into
+   dial values and say the translation back ("luxurious + calm = quiet colours, type ×6 in a thin
+   serif, photographs").
+5. **What exists.** Photos, product UI, logo and brand colours, real prices, reviews. Ask for
    the materials as in **Materials** below; what is missing decides the imagery dial and what may
    never be invented.
-6. **Yang tidak boleh.** Colours, styles or claims the brand or the user rules out.
+6. **What is ruled out.** Colours, styles or claims the brand or the user rules out.
 
-When the request already answers a question, do not ask it. When the user answers "terserah",
+When the request already answers a question, do not ask it. When the user answers "up to you",
 take the team's taste (`team/visual-defaults.json`) and say so in one line.
 
 ## Materials: ask for them, and say what stands in when they are missing
@@ -57,36 +61,36 @@ take the team's taste (`team/visual-defaults.json`) and say so in one line.
 Owner, 2026-11-06. Missing materials are the commonest reason a page looks unfinished, and the user
 often has them but does not know they matter. In the one message, ask for each of the three below
 in the four-part form above (plain question, what it changes, an example, a recommendation with
-"percayakan ke AI"), then record the answer in the brief.
+"leave it to the AI"), then record the answer in the brief.
 
 | Material | Ask, in plain words, with an example | When it is missing |
 | --- | --- | --- |
-| **Photos** of the real place, people, product, work | "Ada foto asli tempat, tim, atau produk Anda? Foto asli membuat halaman terasa milik Anda, bukan template. Contoh: foto dapur saat menyiapkan katering, 5-10 foto dari HP sudah cukup." | Ask which stand-in pictures they want and offer the five paths in **No photos: stand-in pictures** below (`rules/illustration.md`). **If no client photographs and no good stock photographs are found, tell the user at the start**: "Gambar di halaman ini akan berupa ilustrasi/dummy dulu, karena tidak ada foto dan tidak ada alat pembuat gambar yang terhubung", and repeat it in the deliver report with the shot list. Owner: "jika user tidak link ke mcp yang bisa generate image maka kita sampaikan bahwa kita menggunakan dummy dulu." |
-| **Product UI**: screenshots, a Figma link, a screen recording (only when the product is software or has an app) | "Ada tangkapan layar atau file Figma dari aplikasi Anda? Calon pelanggan ingin melihat produknya sebelum mendaftar. Contoh: layar dasbor, layar pemesanan, tampilan di HP." | Follow up once. If there is still no interface, ask: "Belum ada tampilan aplikasinya. Mau saya buatkan **tiruan yang realistis dengan data contoh** (terlihat seperti aplikasi sungguhan, ditandai sebagai contoh, Anda ganti nanti) atau **placeholder berlabel** saja (kotak bertulisan 'tampilan aplikasi')? Rekomendasi: tiruan, karena pelanggan menilai dari produknya. Atau percayakan ke AI." **"Percayakan ke AI" chooses the mock.** The mock is built from the product's real features, every sample element carries `data-sample` (`inspect.mjs` reports INFO `sample-ui`), its numbers are never presented as customer results (SKILL.md: proof is never sampled), and it is listed in the deliver report. A placeholder is a labelled box with the shot needed. Owner: "follow up user untuk minta; jika belum ada interface tanya apakah perlu dibuatkan dummy atau placeholder saja." |
-| **Brand assets**: logo, colours, fonts, a brand book | "Ada logo atau warna resmi? Kalau ada, halaman memakai itu; kalau belum, saya buatkan logo sementara dari nama Anda. Contoh: file logo PNG/SVG, kode warna dari desainer, atau foto papan nama toko." | A short brand kit at the direction step and a placeholder wordmark (`brand/method.md` §9), listed in the deliver report. |
+| **Photos** of the real place, people, product, work | "Do you have real photos of your place, team or product? Real photos make the page feel like yours, not a template. Example: the kitchen while the catering is prepared; 5-10 phone photos are enough." | Ask which stand-in pictures they want and offer the five paths in **No photos: stand-in pictures** below (`rules/illustration.md`). **If no client photographs and no good stock photographs are found, tell the user at the start**: "The pictures on this page will be illustrations or stand-ins for now, because there are no photos and no image tool is connected", and repeat it in the deliver report with the shot list. Owner: "jika user tidak link ke mcp yang bisa generate image maka kita sampaikan bahwa kita menggunakan dummy dulu" (if the user has no image-generating tool connected, tell them we use stand-ins for now). |
+| **Product UI**: screenshots, a Figma link, a screen recording (only when the product is software or has an app) | "Do you have screenshots or a Figma file of your app? Future customers want to see the product before they sign up. Example: the dashboard, the ordering screen, the phone view." | Follow up once. If there is still no interface, ask: "There is no app screen yet. Shall I make a **realistic mock with sample data** (looks like the real app, marked as a sample, you replace it later) or just a **labelled placeholder** (a box that says 'app screen')? Recommendation: the mock, because customers judge by the product. Or leave it to the AI." **"Leave it to the AI" chooses the mock.** The mock is built from the product's real features, every sample element carries `data-sample` (`inspect.mjs` reports INFO `sample-ui`), its numbers are never presented as customer results (SKILL.md: proof is never sampled), and it is listed in the deliver report. A placeholder is a labelled box with the shot needed. Owner: "follow up user untuk minta; jika belum ada interface tanya apakah perlu dibuatkan dummy atau placeholder saja" (follow up to ask; if there is no interface yet, ask whether a mock or just a placeholder is wanted). |
+| **Brand assets**: logo, colours, fonts, a brand book | "Do you have a logo or official colours? If so, the page uses them; if not, I make a temporary logo from your name. Example: a PNG or SVG logo file, colour codes from your designer, or a photo of the shop sign." | A short brand kit at the direction step and a placeholder wordmark (`brand/method.md` §9), listed in the deliver report. |
 
 ### No photos: stand-in pictures (owner, 2026-11-07; paths widened 2026-11-12)
 
 When the user has no photos, ask in the four-part form which stand-in pictures they want until
 theirs exist (`rules/illustration.md` has the paths, the quality bar and the tools):
 
-> "Belum ada foto asli. Gambar sangat menentukan apakah halaman terasa hidup, jadi saya perlu tahu
-> gambar pengganti mana yang Anda mau sampai foto Anda siap:
-> **(a) Foto stok pilihan Anda**: pilih sendiri di unsplash.com lalu tempel link fotonya di sini,
-> tanpa daftar apa pun (contoh: cari "dapur katering", klik foto, klik kanan → *Copy image
-> address*, tempel `https://images.unsplash.com/photo-…`);
-> **(b) Foto stok saya carikan**: langsung bisa tanpa daftar (hasilnya tidak selalu bagus), atau
-> jauh lebih bagus dengan satu *key* gratis dari Unsplash, Pexels atau Pixabay (5 menit, langkahnya
-> di bawah; contoh: saya cari "nasi kotak di meja kantor" dan kirim lembar pilihan 8 foto);
-> **(c) Gambar buatan AI gratis**: saya buatkan gambar draf (contoh: "matras tergulung di lantai
-> kayu, cahaya pagi"); kualitasnya terbatas, ada tanda air kecil, dan harus diganti sebelum tayang;
-> **(d) Placeholder yang didesain**: bingkai bergambar sederhana dengan warna halaman Anda, yang
-> menunjukkan foto apa yang nanti masuk (contoh: siluet pelatih dengan label "pelatih menggelar
-> matras, pagi"), plus ilustrasi untuk bagian yang perlu menjelaskan sesuatu;
-> **(e) Tanpa gambar**: halaman mengandalkan huruf, warna dan bentuk saja.
-> Rekomendasi: (a) kalau Anda sempat memilih 5 menit, karena Anda yang paling tahu rasanya; kalau
-> tidak, (d), karena placeholder yang rapi lebih baik daripada foto yang kurang pas. Atau
-> percayakan ke AI."
+> "There are no real photos yet. Pictures decide whether the page feels alive, so I need to know
+> which stand-ins you want until your photos are ready:
+> **(a) Stock photos you pick**: choose them yourself on unsplash.com and paste the links here, no
+> sign-up needed (example: search "catering kitchen", open a photo, right-click → *Copy image
+> address*, paste `https://images.unsplash.com/photo-…`);
+> **(b) Stock photos I find**: works at once without sign-up (results are uneven), or far better
+> with one free *key* from Unsplash, Pexels or Pixabay (5 minutes, steps below; example: I search
+> "rice boxes on an office desk" and send a sheet of 8 to choose from);
+> **(c) Free AI-generated pictures**: I make draft pictures (example: "a rolled mat on a wooden
+> floor, morning light"); quality is limited, there is a small watermark, and they must be
+> replaced before launch;
+> **(d) Designed placeholders**: simple drawn frames in your page's colours that show which photo
+> goes there later (example: a trainer's silhouette labelled "trainer rolling out the mat,
+> morning"), plus illustration where a section has to explain something;
+> **(e) No pictures**: the page relies on type, colour and shape alone.
+> Recommendation: (a) if you have 5 minutes to choose, because you know the feeling best; if not,
+> (d), because a tidy placeholder beats a photo that does not quite fit. Or leave it to the AI."
 
 - **(a) Pasted links, no key.** `photos.mjs get <link>` takes an `images.unsplash.com/…` link (the
   image loads without a key) or an `unsplash.com/photos/…` page link (needs the key, or a page
@@ -119,7 +123,7 @@ theirs exist (`rules/illustration.md` has the paths, the quality bar and the too
   `placeholder.mjs` (`rules/illustration.md` → Designed placeholders), with the shot list.
 - **(e) No pictures.** The `imagery` dial is set to `type` (`rules/visual-dials.md`).
 
-**"Percayakan ke AI"** → search (b) with whatever keys are set and keep only pictures that pass
+**"Leave it to the AI"** → search (b) with whatever keys are set and keep only pictures that pass
 the quality bar (`rules/illustration.md`); every shot left over gets (d). Never (e) without the
 user choosing it. Every stand-in is listed in the deliver report with the shot list; a found
 photograph is never presented as the client's own. If the user says no stand-ins are needed, the
@@ -127,16 +131,17 @@ plan is (d): designed placeholders with the shot list.
 
 **Brand strength** (owner, 2026-11-16). When the business is sold on identity (fashion, beauty,
 women's products, lifestyle, food and drink brands), ask it as its own question in the four-part
-form: "Mau branding yang **kuat** (elemen khas di setiap bagian: bentuk, ilustrasi, gerak; contoh:
-bingkai lengkung dan warna kemasan Anda muncul dari atas sampai footer) atau **dasar dulu** (warna,
-huruf, logo sementara; lebih cepat, bisa diperkuat nanti)? Ini menentukan apakah halaman terasa
-milik brand Anda atau seperti toko online biasa. Rekomendasi: kuat. Atau percayakan ke AI." The
-answer is the `brand` dial (`rules/visual-dials.md`); "percayakan ke AI" is `strong` in these
+form: "Do you want **strong** branding (a signature element in every section: shape, illustration,
+motion; example: the arched frame and your packaging colours from the top to the footer) or
+**basic first** (colours, type, a temporary logo; faster, can be strengthened later)? This decides
+whether the page feels like your brand or like any online shop. Recommendation: strong. Or leave it
+to the AI." The
+answer is the `brand` dial (`rules/visual-dials.md`); "leave it to the AI" is `strong` in these
 sectors. With `strong`, offer a `brand` run first (`modes/brand.md`) when there is no brand kit.
 
-**Visitor facts** (`rules/floor.md` → Facts) are asked for in the same message: "Apa saja yang
-biasanya ditanyakan orang sebelum datang atau memesan? Contoh: jam buka, alamat dan parkir,
-fasilitas, harga, cara pesan, cara bayar." The answers go to the brief's `## Visitor facts` table
+**Visitor facts** (`rules/floor.md` → Facts) are asked for in the same message: "What do people
+usually ask before they come or order? Example: opening hours, address and parking, facilities,
+prices, how to order, how to pay." The answers go to the brief's `## Visitor facts` table
 (6+ rows); what the client has not answered is a marked sample or "n/a" with the reason.
 
 Research materials (old copy, brochures, chat exports, reviews) are asked for as in
@@ -151,7 +156,7 @@ when there is no product UI):
 ## Materials
 | Material | What exists | Plan |
 | Photos | none | stand-ins: (b) photos.mjs search, keep only what passes the quality bar, credits; the rest (d) designed placeholders (placeholder.mjs) and drawn illustration, user told at the start; shot list at delivery |
-| Product UI | none after a follow-up | user: "percayakan ke AI" → realistic mock with sample data (data-sample) |
+| Product UI | none after a follow-up | user: "leave it to the AI" → realistic mock with sample data (data-sample) |
 | Brand assets | no logo; colours free | short brand kit, placeholder wordmark |
 | Image tool | none connected | - |
 | Research materials | 40 Google reviews, old menu PDF | research step |

@@ -25,7 +25,7 @@ const die = (msg) => {
   process.exit(2);
 };
 
-const LEVERS = { surface: 'Permukaan', active: 'Item aktif', primary: 'Warna utama', icons: 'Ikon', type: 'Huruf', shape: 'Sudut & bentuk', density: 'Kerapatan', depth: 'Kedalaman', details: 'Detail kecil', motion: 'Gerak' };
+const LEVERS = { surface: 'Surfaces', active: 'Active item', primary: 'Main colour', icons: 'Icons', type: 'Type', shape: 'Corners & shape', density: 'Density', depth: 'Depth', details: 'Small details', motion: 'Motion' };
 const TOKEN_KEYS = ['scheme', 'canvas', 'surface', 'inset', 'border', 'text', 'muted', 'accent', 'primary', 'active', 'icons', 'type', 'radius', 'density', 'shadow', 'motion'];
 const HEX = /^#[0-9a-f]{6}$/i;
 
@@ -92,11 +92,11 @@ function effective(d) {
     const action = by('action') || by('signature');
     t.accent = action;
     t.primary = action;
-    fromKit.push('warna aksen dan tombol utama');
+    fromKit.push('accent and main button colour');
     if (t.scheme === 'light') {
       if (by('ink')) t.text = by('ink');
       if (by('ground')) t.canvas = mix(by('ground'), '#000000', 0.06);
-      fromKit.push('warna teks dan latar');
+      fromKit.push('text and ground colours');
     }
     if (kit.radii?.large !== undefined) t.radius.surface = kit.radii.large;
     if (kit.radii?.small !== undefined) t.radius.control = t.radius.item = t.radius.button = kit.radii.small;
@@ -121,16 +121,16 @@ if (args.recommend && !rec) die(`--recommend ${args.recommend} is not one of the
 
 // --- sample content (marked data-sample on the page; the build uses the real data)
 const content = {
-  app: 'Toko Rasa', plan: 'Paket Tim', user: { name: 'Rina Putri', email: 'rina@tokorasa.id' },
-  nav: [{ label: 'Ringkasan', icon: 'home', key: '1' }, { label: 'Pesanan', icon: 'inbox', key: '2', badge: '12' }, { label: 'Produk', icon: 'box', key: '3' }, { label: 'Pelanggan', icon: 'users', key: '4' }],
-  groups: [{ label: 'Laporan', items: [{ label: 'Penjualan', icon: 'chart' }, { label: 'Stok', icon: 'layers' }] }, { label: 'Pengaturan', items: [{ label: 'Tim', icon: 'users' }, { label: 'Pembayaran', icon: 'card' }] }],
-  active: 'Pesanan',
+  app: 'Toko Rasa', plan: 'Team plan', user: { name: 'Rina Putri', email: 'rina@tokorasa.id' },
+  nav: [{ label: 'Overview', icon: 'home', key: '1' }, { label: 'Orders', icon: 'inbox', key: '2', badge: '12' }, { label: 'Products', icon: 'box', key: '3' }, { label: 'Customers', icon: 'users', key: '4' }],
+  groups: [{ label: 'Reports', items: [{ label: 'Sales', icon: 'chart' }, { label: 'Stock', icon: 'layers' }] }, { label: 'Settings', items: [{ label: 'Team', icon: 'users' }, { label: 'Payments', icon: 'card' }] }],
+  active: 'Orders',
   modal: {
-    title: 'Tambah produk', subtitle: 'Isi data produk. Semua bisa diubah nanti.',
-    fields: [{ label: 'Nama produk', value: 'Sambal bawang 250 g' }, { label: 'Harga', value: 'Rp 38.000', half: true }, { label: 'Stok awal', value: '40', half: true }, { label: 'Kategori', kind: 'segmented', options: ['Sambal', 'Bumbu', 'Kering'] }],
-    secondary: 'Batal', primary: 'Simpan produk',
+    title: 'Add a product', subtitle: 'Fill in the product details. Everything can be changed later.',
+    fields: [{ label: 'Product name', value: 'Sambal bawang 250 g' }, { label: 'Price', value: 'Rp 38.000', half: true }, { label: 'Opening stock', value: '40', half: true }, { label: 'Category', kind: 'segmented', options: ['Sambal', 'Spices', 'Snacks'] }],
+    secondary: 'Cancel', primary: 'Save product',
   },
-  table: { title: 'Pesanan terbaru', cols: ['Pesanan', 'Pelanggan', 'Total', 'Status'], numeric: [2], rows: [['#1042', 'Dewi A.', 'Rp 114.000', 'Dibayar'], ['#1041', 'Bima S.', 'Rp 76.000', 'Dikirim'], ['#1040', 'Sari W.', 'Rp 38.000', 'Menunggu'], ['#1039', 'Andi P.', 'Rp 152.000', 'Dibayar']] },
+  table: { title: 'Latest orders', cols: ['Order', 'Customer', 'Total', 'Status'], numeric: [2], rows: [['#1042', 'Dewi A.', 'Rp 114.000', 'Paid'], ['#1041', 'Bima S.', 'Rp 76.000', 'Shipped'], ['#1040', 'Sari W.', 'Rp 38.000', 'Waiting'], ['#1039', 'Andi P.', 'Rp 152.000', 'Paid']] },
   ...(args.content ? JSON.parse(fs.readFileSync(args.content, 'utf8')) : {}),
 };
 
@@ -160,9 +160,9 @@ function navItem(it, o, withKey) {
 function sidebar(o) {
   const t = o.t;
   const rail = t.rail ? `<div class="sb-rail" aria-hidden="true"><span class="sb-logo">${esc(initials(content.app))}</span>${['home', 'inbox', 'box', 'chart', 'bell'].map((n) => `<span class="rail-ic${n === 'inbox' ? ' on' : ''}">${icon(n, o)}</span>`).join('')}<span class="rail-ic rail-end">${icon('gear', o)}</span></div>` : '';
-  return `<nav class="sb${t.rail ? ' has-rail' : ''}" aria-label="Menu contoh ${o.letter}">${rail}<div class="sb-panel">
+  return `<nav class="sb${t.rail ? ' has-rail' : ''}" aria-label="Sample menu ${o.letter}">${rail}<div class="sb-panel">
   <div class="sb-ws">${t.rail ? '' : `<span class="sb-logo">${esc(initials(content.app))}</span>`}<span class="sb-who"><b>${esc(content.app)}</b><small>${esc(content.plan)}</small></span>${icon('updown', o, 'ic sb-chev')}</div>
-  <label class="sb-search">${icon('search', o)}<input type="search" placeholder="Cari menu" aria-label="Cari menu (opsi ${o.letter})"><kbd>⌘K</kbd></label>
+  <label class="sb-search">${icon('search', o)}<input type="search" placeholder="Search the menu" aria-label="Search the menu (option ${o.letter})"><kbd>⌘K</kbd></label>
   <ul class="sb-list">${content.nav.map((it) => navItem(it, o, true)).join('')}</ul>
   ${content.groups.map((g) => `<p class="sb-group">${esc(g.label)}</p><ul class="sb-list">${g.items.map((it) => navItem(it, o, false)).join('')}</ul>`).join('\n  ')}
   <div class="sb-acc"><span class="sb-avatar" aria-hidden="true">${esc(initials(content.user.name))}</span><span class="sb-who"><b>${esc(content.user.name)}</b><small>${esc(content.user.email)}</small></span>${icon('updown', o, 'ic sb-chev')}</div>
@@ -178,7 +178,7 @@ function modal(o) {
     return `<div class="fld${f.half ? ' half' : ''}"><label class="fld-l" for="${fid}">${esc(f.label)}</label><input id="${fid}" value="${esc(f.value || '')}"></div>`;
   };
   return `<div class="md" role="dialog" aria-modal="false" aria-labelledby="${id}-t">
-  <div class="md-head"><div><p class="md-title" id="${id}-t">${esc(m.title)}</p><p class="md-sub">${esc(m.subtitle)}</p></div><button type="button" class="md-x" aria-label="Tutup (contoh)">${icon('x', o)}</button></div>
+  <div class="md-head"><div><p class="md-title" id="${id}-t">${esc(m.title)}</p><p class="md-sub">${esc(m.subtitle)}</p></div><button type="button" class="md-x" aria-label="Close (sample)">${icon('x', o)}</button></div>
   <div class="md-body">${m.fields.map(field).join('')}</div>
   <div class="md-foot"><button type="button" class="btn-sec">${esc(m.secondary)}</button><button type="button" class="btn-pri">${esc(m.primary)}</button></div>
 </div>`;
@@ -221,11 +221,11 @@ const shadcn = (t) => ({
 });
 
 const kitFonts = kit ? [...new Set([kit.fonts.display, kit.fonts.body])].filter((f) => !SYSTEM_FONT.test(f)) : [];
-const ROWS = { sidebar: ['Sidebar', 'Diperluas: pencarian, menu berkelompok, item aktif, akun di bawah.', sidebar], modal: ['Dialog (modal)', 'Judul, subjudul, form pendek, tombol utama lebar dan tombol kedua kecil.', modal], table: ['Tabel', 'Daftar data dengan status; isi contoh.', table] };
+const ROWS = { sidebar: ['Sidebar', 'Expanded: search, grouped menu, active item, account at the bottom.', sidebar], modal: ['Dialog (modal)', 'Title, subtitle, a short form, a wide main button and a small second button.', modal], table: ['Table', 'A list of records with a status; sample content.', table] };
 
 const html = `<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pilih gaya panel admin</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick the admin panel style</title>
 ${kitFonts.length ? `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?${kitFonts.map((f) => `family=${encodeURIComponent(f)}:wght@400;600;700`).join('&')}&display=swap">` : ''}
 <style>
 *{box-sizing:border-box}
@@ -311,37 +311,37 @@ th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);wh
 </style></head>
 <body><main class="page">
 <header>
-  <h1>Pilih gaya panel admin</h1>
-  <p class="lead">${args.brief ? `${esc(args.brief)}. ` : ''}Strukturnya sama di semua opsi (komponen shadcn/ui); yang berubah hanya gaya, 3–4 tuas per opsi. Isi menu dan form adalah contoh. ${kit ? `Warna, sudut dan huruf memakai brand kit <b>${esc(kit.name)}</b>.` : 'Warna aksen masih sementara; nanti diganti warna brand.'}</p>
+  <h1>Pick the admin panel style</h1>
+  <p class="lead">${args.brief ? `${esc(args.brief)}. ` : ''}The structure is the same in every option (shadcn/ui components); only the style changes, 3–4 levers per option. Menu and form content are samples. ${kit ? `Colours, corners and type follow the brand kit <b>${esc(kit.name)}</b>.` : 'The accent colour is temporary; the brand colour replaces it.'}</p>
 </header>
-<section aria-labelledby="opsi"><h2 id="opsi" style="margin-bottom:12px">Opsi</h2><div class="cols">
+<section aria-labelledby="opsi"><h2 id="opsi" style="margin-bottom:12px">Options</h2><div class="cols">
 ${options.map((o) => `<article class="card" data-option="${o.letter}" data-direction="${esc(o.d.id)}">
-  <p class="tag"><b>${o.letter}</b>${esc(o.d.name)}${rec === o ? ' <span class="rec">Rekomendasi</span>' : ''}</p>
+  <p class="tag"><b>${o.letter}</b>${esc(o.d.name)}${rec === o ? ' <span class="rec">Recommended</span>' : ''}</p>
   <p>${esc(o.d.character)}</p>
-  <p class="small"><b>Cocok untuk:</b> ${esc(o.d.fits)}. <b>Hindari bila:</b> ${esc(o.d.avoid)}.</p>
-  <ul class="levers" aria-label="Tuas yang diubah">${o.d.levers.map((l) => `<li>${esc(LEVERS[l])}</li>`).join('')}</ul>
+  <p class="small"><b>Fits:</b> ${esc(o.d.fits)}. <b>Avoid when:</b> ${esc(o.d.avoid)}.</p>
+  <ul class="levers" aria-label="Levers changed">${o.d.levers.map((l) => `<li>${esc(LEVERS[l])}</li>`).join('')}</ul>
   <div class="sw" aria-hidden="true">${[o.t.canvas, o.t.surface, o.t.text, o.t.accent, o.t.primary].map((c) => `<i style="background:${c}"></i>`).join('')}</div>
-  <p class="small"><b>Dari referensi:</b> ${o.d.refs.map((r) => esc(r.id)).join(', ')}${o.fromKit.length ? `. <b>Dari brand kit:</b> ${esc(o.fromKit.join(', '))}` : ''}.</p>
-  <p class="small"><b>Gerak:</b> ${esc(o.t.motion)}</p>
+  <p class="small"><b>From references:</b> ${o.d.refs.map((r) => esc(r.id)).join(', ')}${o.fromKit.length ? `. <b>From the brand kit:</b> ${esc(o.fromKit.join(', '))}` : ''}.</p>
+  <p class="small"><b>Motion:</b> ${esc(o.t.motion)}</p>
 </article>`).join('\n')}
-</div>${rec && args.why ? `<p class="lead" style="margin-top:12px"><b>Rekomendasi ${rec.letter}:</b> ${esc(args.why)}</p>` : ''}</section>
+</div>${rec && args.why ? `<p class="lead" style="margin-top:12px"><b>Recommended, ${rec.letter}:</b> ${esc(args.why)}</p>` : ''}</section>
 ${components.map((c) => `<section aria-labelledby="row-${c}"><div class="row-head"><h2 id="row-${c}">${ROWS[c][0]}</h2><p>${ROWS[c][1]}</p></div><div class="cols" style="margin-top:12px">
 ${options.map((o) => `<div class="cell"><p class="cell-label">${o.letter} · ${esc(o.d.name)}</p><div class="${optClass(o)}" style="${esc(vars(o))}" data-sample>${ROWS[c][2](o)}</div></div>`).join('\n')}
 </div></section>`).join('\n')}
 <section class="pick" aria-labelledby="balas">
-  <h2 id="balas">Balasan Anda</h2>
-  <fieldset><legend>Gaya yang dipakai</legend>
+  <h2 id="balas">Your reply</h2>
+  <fieldset><legend>The style to use</legend>
   ${options.map((o) => `<label class="choice"><input type="radio" name="pick" value="${o.letter}"${(rec ? rec === o : o.letter === 'A') ? ' checked' : ''}> ${o.letter} · ${esc(o.d.name)}</label>`).join('')}
-  <label class="choice"><input type="radio" name="pick" value="AI"> Percayakan ke AI</label></fieldset>
-  <label for="note" style="display:grid;gap:6px">Catatan (opsional), misalnya “modal dari A”<input type="text" id="note"></label>
-  <textarea id="reply" readonly aria-label="Teks balasan untuk disalin"></textarea>
-  <button class="btn" id="copy" type="button">Salin balasan</button><span id="msg" aria-live="polite"></span>
+  <label class="choice"><input type="radio" name="pick" value="AI"> Leave it to the AI</label></fieldset>
+  <label for="note" style="display:grid;gap:6px">Note (optional), for example “the modal from A”<input type="text" id="note"></label>
+  <textarea id="reply" readonly aria-label="Reply text to copy"></textarea>
+  <button class="btn" id="copy" type="button">Copy the reply</button><span id="msg" aria-live="polite"></span>
 </section>
 </main>
 <script>
   function build() {
     var p = document.querySelector('input[name=pick]:checked').value, n = document.getElementById('note').value.trim();
-    document.getElementById('reply').value = (p === 'AI' ? 'Percayakan ke AI' : 'Pilih ' + p) + (n ? '. Catatan: ' + n : '');
+    document.getElementById('reply').value = (p === 'AI' ? 'Leave it to the AI' : 'Pick ' + p) + (n ? '. Note: ' + n : '');
   }
   document.querySelectorAll('input[name=pick], #note').forEach(function (e) { e.addEventListener('input', build); e.addEventListener('change', build); });
   document.querySelectorAll('.seg').forEach(function (g) { g.addEventListener('click', function (ev) { var b = ev.target.closest('button'); if (!b) return; g.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); }); });
@@ -349,7 +349,7 @@ ${options.map((o) => `<div class="cell"><p class="cell-label">${o.letter} · ${e
   build();
   document.getElementById('copy').addEventListener('click', function () {
     var r = document.getElementById('reply'), m = document.getElementById('msg');
-    (navigator.clipboard ? navigator.clipboard.writeText(r.value) : Promise.reject()).then(function () { m.textContent = 'Tersalin.'; }).catch(function () { r.select(); m.textContent = 'Teks sudah dipilih: salin manual.'; });
+    (navigator.clipboard ? navigator.clipboard.writeText(r.value) : Promise.reject()).then(function () { m.textContent = 'Copied.'; }).catch(function () { r.select(); m.textContent = 'The text is selected: copy it by hand.'; });
   });
 </script>
 </body></html>
@@ -362,4 +362,4 @@ const json = { made: new Date().toISOString(), brief: args.brief || null, kit: k
   options: options.map((o) => ({ letter: o.letter, id: o.d.id, name: o.d.name, levers: o.d.levers, refs: o.d.refs.map((r) => r.id), fromKit: o.fromKit, tokens: o.t, shadcn: shadcn(o.t) })) };
 fs.writeFileSync(out.replace(/\.html$/, '.json'), JSON.stringify(json, null, 2));
 console.log(`admin options: ${path.relative(process.cwd(), out)} (${options.map((o) => `${o.letter} ${o.d.id}`).join(', ')}; ${components.join(', ')}${kit ? `; brand kit ${kit.name}` : ''})`);
-console.log('Show it; the user replies "Pilih <letter>" (or "Percayakan ke AI"). Then: progress.mjs log "admin-style: <letter> <id> (user: <their words>)" --step direction --by user');
+console.log('Show it; the user replies "Pick <letter>" (or "Leave it to the AI"). Then: progress.mjs log "admin-style: <letter> <id> (user: <their words>)" --step direction --by user');

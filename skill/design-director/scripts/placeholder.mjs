@@ -172,13 +172,13 @@ export function placeholderSvg({ shot, label = '', ratio = '4:3', shape = 'rect'
   const tick = (x, y, dx, dy) => `<path d="M${x + dx * t} ${y} H${x} V${y + dy * t}" fill="none" stroke="${c.ink}" stroke-opacity=".38" stroke-width="${Math.max(2, Math.round(u * 0.004))}"/>`;
   const fs = Math.round(W * 0.028);
   const padX = Math.round(fs * 0.9);
-  const tagW = Math.round((`FOTO${shown ? ` · ${shown}` : ''}`.length * fs * 0.645) + padX * 2);
+  const tagW = Math.round((`PHOTO${shown ? ` · ${shown}` : ''}`.length * fs * 0.645) + padX * 2);
   const tagH = Math.round(fs * 2.1);
   const bottom = H - m - tagH;
   const caption =
     `<rect x="${m}" y="${bottom}" width="${Math.min(tagW, W - m * 2)}" height="${tagH}" rx="${Math.round(tagH / 2)}" fill="${c.ground}" fill-opacity=".94"/>` +
-    `<text x="${m + padX}" y="${bottom + Math.round(tagH * 0.66)}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="${fs}" letter-spacing=".04em" fill="${c.ink}"><tspan font-weight="700">FOTO</tspan>${shown ? ` · ${esc(shown)}` : ''}</text>`;
-  const aria = `Placeholder foto${text ? `: ${text}` : ''}`;
+    `<text x="${m + padX}" y="${bottom + Math.round(tagH * 0.66)}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="${fs}" letter-spacing=".04em" fill="${c.ink}"><tspan font-weight="700">PHOTO</tspan>${shown ? ` · ${esc(shown)}` : ''}</text>`;
+  const aria = `Photo placeholder${text ? `: ${text}` : ''}`;
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(aria)}" data-placeholder-image="${esc(shot)}">` +
     `<defs><clipPath id="${id}">${clip}</clipPath></defs>` +
@@ -199,7 +199,7 @@ if (isMain) {
       fs.mkdirSync(path.dirname(out), { recursive: true });
       const c = paletteFrom(colors);
       const ratios = { portrait: '4:5', team: '3:2', product: '1:1', food: '1:1', place: '3:2', hands: '4:3', detail: '4:5', screen: '16:10' };
-      const cells = SHOTS.map((s, i) => `<figure><div>${placeholderSvg({ shot: s, label: `contoh ${s}`, ratio: ratios[s], shape: i % 3 === 0 ? 'arch' : 'round', seed: i + 1, colors })}</div><figcaption>${s} · ${ratios[s]}</figcaption></figure>`).join('');
+      const cells = SHOTS.map((s, i) => `<figure><div>${placeholderSvg({ shot: s, label: `sample ${s}`, ratio: ratios[s], shape: i % 3 === 0 ? 'arch' : 'round', seed: i + 1, colors })}</div><figcaption>${s} · ${ratios[s]}</figcaption></figure>`).join('');
       fs.writeFileSync(out, `<!doctype html><meta charset="utf-8"><title>Placeholder sheet</title><style>body{margin:0;padding:32px;background:${c.ground};color:${c.ink};font:14px/1.4 system-ui,sans-serif}main{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;align-items:end}figure{margin:0}svg{display:block;width:100%;height:auto}figcaption{padding-top:8px;opacity:.7}</style><main>${cells}</main>`);
       console.log(`sheet: ${path.relative(process.cwd(), out)} (${SHOTS.length} shots in the page's colours)`);
     } else {

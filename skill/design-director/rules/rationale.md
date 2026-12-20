@@ -12,7 +12,7 @@ Every key design decision the skill makes is told to the user with:
 1. **the decision**, in plain words ("angka di tabel rata kanan", "harga di layar pertama");
 2. **the UX reason**: what it does for the person using the page, in one or two sentences, from the
    research, the strategy, the roast, a rule of this skill, or a named source;
-3. **the trade-off**: what it costs or when it would be wrong ("kapan tidak": a smaller table, a
+3. **the trade-off**: what it costs or when it would be wrong ("when not": a smaller table, a
    different audience, a slower build);
 4. **a source** where there is one: a research finding (R3), a roast point, a rule
    (`admin/table.md` T10), or an outside source with its link and the date read. "Pengalaman tim"
@@ -36,27 +36,28 @@ table. Small choices (one spacing value) do not need an entry.
 - **At the gates** (SKILL.md, Gate formats): each recommendation already carries its one-line
   reason; add the trade-off when the user is choosing between options.
 - **In the deliver report** (`.design/deliver.md`, `modes/create.md` step 13): a section
-  `## Alasan desain` (or `## Design rationale`) with at least three key decisions. Write it as a
+  `## Design rationale` (`## Alasan desain` in runs before 2026-12-20 still counts) with at least
+  three key decisions. Write it as a
   table or as bullets:
 
 ```markdown
-## Alasan desain
+## Design rationale
 
-| Keputusan | Alasan UX | Trade-off / kapan tidak | Sumber |
+| Decision | UX reason | Trade-off / when not | Source |
 | --- | --- | --- | --- |
-| Harga di layar pertama | Pembeli bertanya "berapa?" sebelum yang lain (R2, 31 ulasan) | Kurang cocok bila harga per proyek; diganti "mulai dari" | research R2 |
-| Angka rata kanan di tabel pesanan | Satuan sejajar dengan satuan, mudah dibandingkan | Nomor pesanan dan tanggal tetap rata kiri | admin/table.md T10; GOV.UK Table |
-| Kolom aksi menempel di kanan | Aksi tidak hilang saat tabel digeser | Memakan lebar di ponsel; hanya satu kolom menempel di ponsel | admin/table.md T3 |
+| Price in the first screen | Buyers ask "how much?" before anything else (R2, 31 reviews) | Wrong when the price is per project; then "from …" | research R2 |
+| Numbers right-aligned in the orders table | Units line up with units, easy to compare | Order numbers and dates stay left-aligned | admin/table.md T10; GOV.UK Table |
+| Actions column pinned to the right | Actions do not vanish when the table scrolls | Costs width on a phone; only one pinned column there | admin/table.md T3 |
 ```
 
-or `- **Harga di layar pertama**: alasan … · Trade-off: … · Sumber: …` (one line per decision,
-with a `Trade-off:` or `Kompromi:` label).
+or `- **Price in the first screen**: reason … · Trade-off: … · Source: …` (one line per decision,
+with a `Trade-off:` or `When not:` label).
 
 ## Checked
 
 `progress.mjs done deliver` refuses `.design/deliver.md` without the section, or with fewer than
 three entries that each name a trade-off (a table row with decision, reason and trade-off filled,
-or a bullet with a `Trade-off:` / `Kompromi:` / `Kapan tidak:` label). It applies in `create`,
+or a bullet with a `Trade-off:` / `When not:` label; the Indonesian `Kompromi:` / `Kapan tidak:` of earlier runs still count). It applies in `create`,
 `site` and `redesign` (where the deliver report is required) and in any other mode that writes
 `.design/deliver.md`. Not checkable by script: whether the reason is true, whether the source says
 what the entry claims, and whether the wording is neutral. The roast and the user judge that.

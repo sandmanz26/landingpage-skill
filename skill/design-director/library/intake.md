@@ -4,7 +4,7 @@ How a reference sent by the team (a link and a note, in the Excel template or in
 library entry. The human note is valuable and fallible: it is one juror's view, checked against the
 page itself and against the other jurors before it shapes the skill.
 
-## Three depths of reading (owner, 2026-11-12: "bisa dibaca lebih cepat")
+## Three depths of reading (owner, 2026-11-12: "bisa dibaca lebih cepat": it can be read faster)
 
 Ask what the contributor wants from the reference (the whole feel, the style, or one element:
 `brand/method.md` §7) and read only as deep as that needs.

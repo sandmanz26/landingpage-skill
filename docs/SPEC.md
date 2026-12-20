@@ -1,320 +1,320 @@
-# Spesifikasi skill: design-director (nama kerja)
+# Skill specification: design-director (working name)
 
-Status: rancangan v0, 29 Oktober 2026. Dokumen ini menjawab satu pertanyaan: **apa yang terjadi ketika orang memakai skill ini**, dan kenapa setiap langkahnya dirancang begitu.
+Status: draft v0, 29 October 2026 (translated to English on 2026-12-20). This document answers one question: **what happens when people use this skill**, and why each step is designed the way it is.
 
-## 1. Tujuan
+## 1. Goal
 
-Menghasilkan desain web, baik halaman baru maupun perbaikan UI yang sudah ada, yang:
+Produce web designs, new pages as well as improvements to existing UI, that are:
 
-- spesifik untuk klien, bukan rata-rata kategori;
-- sesuai selera tim desain pemakainya, bukan selera universal pembuat skill;
-- terbukti menang dalam uji blind oleh desainer manusia melawan dua pembanding: tanpa skill, dan taste-skill v2.
+- specific to the client, not the average of the category;
+- in line with the taste of the design team using it, not the universal taste of the skill's author;
+- proven to win blind tests by human designers against two baselines: no skill, and taste-skill v2.
 
-## 2. Prinsip rancangan dan alasan teknisnya
+## 2. Design principles and their technical reasons
 
-| # | Prinsip | Alasan dari cara kerja model |
+| # | Principle | Reason from how the model works |
 | --- | --- | --- |
-| 1 | Inti tipis, detail dimuat saat dibutuhkan | Context yang penuh mengencerkan instruksi. `SKILL.md` maksimal ±3k token; total context per langkah ditargetkan ≤ 20k token |
-| 2 | Keputusan ditulis sebelum kode | Model menulis satu arah dari atas ke bawah dan tidak kembali. Spec yang tertulis mencegah keputusan diambil diam-diam di tengah kode |
-| 3 | Manusia masuk di titik termurah | Selera paling berpengaruh di keputusan arah. Dua gerbang singkat (brief, arah) lebih efektif daripada revisi panjang di akhir |
-| 4 | Selera tim adalah data, bukan aturan universal | Aturan universal menjadi "gaya skill" yang lama-lama dikenali sebagai tell. Taste profile tim dan brand profile klien dimuat setiap kali |
-| 5 | Script untuk hal pasti, model untuk penilaian | Pencarian referensi, lint, inspeksi, dan cek kemiripan dikerjakan script: nol token, hasil konsisten |
-| 6 | Penilai bukan pembuatnya | Model lunak menilai karyanya sendiri. Kritik dilakukan subagent dengan context bersih yang hanya melihat screenshot, tanpa tahu siapa pembuatnya |
-| 7 | Hormati yang sudah ada | Mode perbaikan bekerja di level token dan komponen, bukan menimpa per halaman. Ini penyebab utama taste-skill sering gagal saat memperbaiki UI |
-| 8 | Belajar lewat file | Model tidak mengingat antar-sesi. Setiap selesai pekerjaan, skill mengusulkan perubahan taste profile; manusia yang menyetujui |
+| 1 | A thin core, details loaded when needed | A full context dilutes instructions. `SKILL.md` at most about 3k tokens; total context per step aimed at 20k tokens or less |
+| 2 | Decisions are written before code | The model writes in one direction, top to bottom, and does not go back. A written spec stops decisions being taken silently in the middle of the code |
+| 3 | Humans come in at the cheapest point | Taste matters most at the direction decision. Two short gates (brief, direction) work better than long revisions at the end |
+| 4 | The team's taste is data, not universal rules | Universal rules become a "skill style" that is in time recognised as a tell. The team's taste profile and the client's brand profile are loaded every time |
+| 5 | Scripts for what is certain, the model for judgment | Finding references, lint, inspection and similarity checks are done by scripts: zero tokens, consistent results |
+| 6 | The judge is not the maker | A model is lenient with its own work. Critique is done by a subagent with a clean context that sees only screenshots and does not know who made them |
+| 7 | Respect what exists | Improvement modes work at the token and component level, not by overriding pages. This is the main reason taste-skill often fails when improving UI |
+| 8 | Learn through files | The model does not remember between sessions. After each job the skill proposes changes to the taste profile; a human approves them |
 
-## 3. Mode
+## 3. Modes
 
-Skill menentukan mode di langkah pertama dari kata-kata permintaan dan isi proyek. Kalau ragu, skill menyebut tebakannya dalam satu baris dan melanjutkan.
+The skill picks the mode in the first step from the words of the request and the contents of the project. When unsure, it states its guess in one line and goes on.
 
-| Mode | Dipicu oleh | Hasil |
+| Mode | Triggered by | Result |
 | --- | --- | --- |
-| **Create** | Halaman atau situs baru | Halaman lengkap + spec + screenshot + laporan |
-| **Review** | "review", "audit", "kenapa jelek" | Laporan temuan + 3 perubahan paling berdampak. Tidak mengubah kode |
-| **Restyle** | "perbaiki tampilan", layout dipertahankan | Token dan komponen diperbarui, struktur tetap |
-| **Redesign** | "rombak", "desain ulang" | Struktur baru; konten, stack, dan perilaku tetap |
-| **Section** | Satu section atau komponen | Section yang menyatu dengan desain di sekitarnya |
-| **Site** | Lebih dari satu halaman, atau alur bertahap (onboarding, checkout) | Sistem bersama dulu (token, nav, footer, komponen), lalu halaman per halaman; lihat §13 |
+| **Create** | A new page or site | A complete page + spec + screenshots + report |
+| **Review** | "review", "audit", "why does this look bad" | A report of findings + the 3 changes with the most impact. Changes no code |
+| **Restyle** | "improve the look", layout kept | Tokens and components updated, structure kept |
+| **Redesign** | "overhaul", "redesign" | A new structure; content, stack and behaviour kept |
+| **Section** | One section or component | A section that fits the design around it |
+| **Site** | More than one page, or a stepped flow (onboarding, checkout) | The shared system first (tokens, navigation, footer, components), then page by page; see §13 |
 
-Bendera tambahan: **app screen** (dashboard, admin, settings) memakai aturan layar kerja, bukan aturan halaman marketing. **Autopilot** melewati gerbang manusia dan mencatat setiap pilihan beserta alasannya, untuk lingkungan tanpa interaksi.
+Extra flags: **app screen** (dashboard, admin, settings) uses the rules for working screens, not for marketing pages. **Autopilot** skips the human gates and records every choice with its reason, for environments without interaction.
 
-## 4. Alur mode Create
+## 4. The Create flow
 
-Contoh permintaan: *"Buatkan halaman untuk Senyum Dental, klinik gigi di Bandung."*
+Example request: *"Make a page for Senyum Dental, a dental clinic in Bandung."*
 
-| Langkah | Yang dilakukan skill | Yang dilihat pemakai | Gerbang |
+| Step | What the skill does | What the user sees | Gate |
 | --- | --- | --- | --- |
-| 0. Muat | `SKILL.md`, `team/taste.md`, `brands/<klien>.md` bila ada | — | — |
-| 1. Brief | Mengekstrak fakta dari permintaan dan file proyek. Maksimal 5 pertanyaan, hanya untuk yang menghalangi pekerjaan | **Brief card** ≤ 10 baris: produk, audiens, satu aksi utama, aset yang benar-benar ada, yang harus dihindari | **Gerbang 1**: konfirmasi atau koreksi |
-| 2. Subjek dan argumen | Inventaris 8–12 hal yang hanya dimiliki klien ini. Halaman ditulis sebagai klaim dan bukti per section; section tanpa klaim dihapus | Ringkasan argumen dan urutan section | — |
-| 3. Arah | Script `find_refs` mengambil 12 kandidat dari perpustakaan tim, menyaring keragaman, lalu skill menyusun 3 arah. Setiap arah berisi tabel keputusan, 3 thumbnail referensi beserta perannya, kalimat ide, dan hasil competitor test | **3 kartu arah** yang benar-benar berbeda | **Gerbang 2**: pilih satu, atau campur ("tipe dari A, warna dari B") |
-| 3b. Kerangka | Kerangka abu-abu (wireframe) arah terpilih dirender di 1440 dan 390px: komposisi tiap section, ritme padat/lapang, komposisi mobile tersendiri, uji isi ekstrem (nama panjang, 3 vs 7 item, tanpa gambar) | Screenshot kerangka | Ikut Gerbang 2, atau disetujui diam-diam di gaya gerbang cepat |
-| 4. Spec | Token sebagai CSS variables, rencana section, tabel peran referensi, dan kalimat ide disimpan ke `.design/spec.md` | Spec satu halaman | Opsional |
-| 5. Copy | Seluruh copy ditulis sebelum markup, dengan konten nyata dari brief. Konten contoh ditandai untuk diganti | — | — |
-| 6. Build | Token → hero → section → gambar. Hero dibuat **3 varian**, dinilai subagent kritikus secara blind, lalu yang terbaik dilanjutkan. Section diadaptasi dari perpustakaan section kode | — | — |
-| 7. Gate otomatis | `lint` + `inspect` di 1440/768/390px: aturan objektif + aturan dari taste profile + cek kemiripan dengan referensi | — | Wajib 0 FAIL |
-| 8. Lihat | Subagent kritikus (context bersih, hanya screenshot, rubrik tim) menilai. Perbaiki 3 masalah teratas, maksimal 3 putaran | — | — |
-| 9. Serahkan | File, screenshot desktop dan mobile, spec, laporan cek, daftar konten contoh yang harus diganti | **Paket hasil** | **Gerbang 3**: setuju atau minta revisi |
-| 10. Belajar | Meminta feedback satu kalimat, lalu mengusulkan perubahan `team/taste.md` dalam bentuk diff | Usulan aturan baru | Desainer menyetujui |
+| 0. Load | `SKILL.md`, `team/taste.md`, `brands/<client>.md` if there is one | — | — |
+| 1. Brief | Extracts the facts from the request and the project files. At most 5 questions, only for what blocks the work | A **brief card** of 10 lines or fewer: product, audience, the one main action, the assets that really exist, what to avoid | **Gate 1**: confirm or correct |
+| 2. Subject and argument | An inventory of 8–12 things only this client has. The page is written as a claim and its proof per section; a section without a claim is removed | A summary of the argument and the order of sections | — |
+| 3. Direction | The `find_refs` script takes 12 candidates from the team library and filters them for variety, then the skill builds 3 directions. Each direction has a table of decisions, 3 reference thumbnails with their roles, an idea sentence and the result of the competitor test | **3 direction cards** that are really different | **Gate 2**: pick one, or mix ("type from A, colour from B") |
+| 3b. Skeleton | A grey skeleton (wireframe) of the chosen direction rendered at 1440 and 390px: the composition of each section, the dense/airy rhythm, a mobile composition of its own, extreme-content tests (long names, 3 vs 7 items, no picture) | Skeleton screenshots | With Gate 2, or approved silently in the quick gate style |
+| 4. Spec | Tokens as CSS variables, the section plan, the table of reference roles and the idea sentence saved to `.design/spec.md` | A one-page spec | Optional |
+| 5. Copy | All the copy is written before the markup, with real content from the brief. Sample content is marked to be replaced | — | — |
+| 6. Build | Tokens → hero → sections → pictures. The hero is made in **3 variants**, judged blind by a critic subagent, and the best one goes on. Sections are adapted from the library of code sections | — | — |
+| 7. Automatic gate | `lint` + `inspect` at 1440/768/390px: the objective rules + the rules from the taste profile + a similarity check against the references | — | 0 FAIL required |
+| 8. Look | A critic subagent (clean context, screenshots only, the team's rubric) judges. Fix the top 3 problems, at most 3 rounds | — | — |
+| 9. Deliver | Files, desktop and mobile screenshots, the spec, the check report, the list of sample content to replace | **The delivery package** | **Gate 3**: approve or ask for revisions |
+| 10. Learn | Asks for one sentence of feedback, then proposes changes to `team/taste.md` as a diff | Proposed new rules | The designer approves |
 
-## 5. Alur mode perbaikan (Review, Restyle, Redesign)
+## 5. The improvement flow (Review, Restyle, Redesign)
 
-| Langkah | Yang dilakukan skill |
+| Step | What the skill does |
 | --- | --- |
-| 0. Kenali proyek | Deteksi stack dan design system: config Tailwind, CSS variables, library komponen, file token |
-| 1. Rekam kondisi awal | `inspect` di 3 lebar layar + **audit token**: jumlah warna unik, ukuran font, nilai spacing, radius, shadow yang benar-benar dipakai. Hasilnya laporan "utang desain" berisi angka |
-| 2. Review | Subagent kritikus menilai screenshot. Temuan diurutkan berdasarkan dampak dan risiko. **Mode Review berhenti di sini** |
-| 3. Gerbang | Desainer memilih perbaikan mana yang dikerjakan |
-| 4. Perbaiki di lapisan terendah | Token dulu, lalu komponen, baru halaman. Override per halaman dilarang kalau perubahan token atau komponen bisa menyelesaikannya. Urutan: tipe → warna → frame dan spacing → state → komponen |
-| 5. Rekam kondisi akhir | `inspect` ulang, perbandingan visual before/after, cek regresi (link, form, menu tetap berfungsi) |
-| 6. Laporan | Angka before dan after berdampingan: jumlah warna, ukuran font, FAIL, kontras |
+| 0. Know the project | Detect the stack and the design system: Tailwind config, CSS variables, component library, token files |
+| 1. Record the starting point | `inspect` at 3 screen widths + a **token audit**: how many unique colours, font sizes, spacing values, radii and shadows are really used. The result is a "design debt" report in numbers |
+| 2. Review | A critic subagent judges the screenshots. Findings are ranked by impact and risk. **Review mode stops here** |
+| 3. Gate | The designer chooses which improvements to make |
+| 4. Fix at the lowest layer | Tokens first, then components, then pages. Page overrides are forbidden when a change of token or component would do. Order: type → colour → frame and spacing → states → components |
+| 5. Record the end point | `inspect` again, a visual before/after comparison, a regression check (links, forms, menus still work) |
+| 6. Report | Before and after numbers side by side: colour count, font sizes, FAILs, contrast |
 
-## 6. Isi context per langkah
+## 6. Context per step
 
-Target: tidak ada langkah yang memuat lebih dari ±20k token instruksi dan referensi.
+Target: no step loads more than about 20k tokens of instructions and references.
 
-| Langkah | Yang dimuat | Perkiraan token |
+| Step | What is loaded | Estimated tokens |
 | --- | --- | --- |
-| 0–2 | `SKILL.md`, file mode, taste profile, brand profile | ±7k |
-| 3 | + ringkasan 12 kandidat (JSON ringkas) + 9 thumbnail kecil | ±6k |
-| 4–6 | Spec + 2–3 section kode yang relevan, menggantikan isi langkah 3 | ±8k |
-| 7–8 | Laporan inspeksi + screenshot (di subagent kritikus, bukan di context pembuat) | ±6k |
+| 0–2 | `SKILL.md`, the mode file, the taste profile, the brand profile | about 7k |
+| 3 | + a summary of 12 candidates (compact JSON) + 9 small thumbnails | about 6k |
+| 4–6 | The spec + 2–3 relevant code sections, replacing what step 3 loaded | about 8k |
+| 7–8 | The inspection report + screenshots (in the critic subagent, not in the maker's context) | about 6k |
 
-Pembanding: taste-skill v2 memuat `SKILL.md` ±10k token, ditambah file referensi hingga belasan ribu token per file.
+For comparison: taste-skill v2 loads a `SKILL.md` of about 10k tokens, plus reference files of up to some ten thousand tokens each.
 
-## 7. Struktur file
+## 7. File structure
 
 ```
 skill/design-director/
-├── SKILL.md                 router + prinsip + alur ringkas
+├── SKILL.md                 router + principles + short flow
 ├── modes/                   create.md, improve.md, app-screen.md, section.md
 ├── rules/
-│   ├── objective.md         aturan terukur universal (kontras, overflow, baris headline, skala spacing)
-│   ├── defaults.md          pola default AI yang dideteksi
-│   └── copyright.md         aturan referensi
-├── rubric/critic.md         rubrik kritikus (bobot dari tim)
-├── team/                    diisi tim: taste.md, approved/, rejected/
-├── brands/                  satu file per klien
-├── library/                 index.json + thumbs/ (exemplar dari perpustakaan tim)
-├── sections/                section kode per peran (hero, pricing, …)
+│   ├── objective.md         universal measurable rules (contrast, overflow, headline lines, spacing scale)
+│   ├── defaults.md          the AI default patterns that are detected
+│   └── copyright.md         rules for references
+├── rubric/critic.md         the critic's rubric (weights from the team)
+├── team/                    filled in by the team: taste.md, approved/, rejected/
+├── brands/                  one file per client
+├── library/                 index.json + thumbs/ (exemplars from the team library)
+├── sections/                code sections by role (hero, pricing, …)
 ├── scripts/                 find_refs, inspect, lint, similarity, tokens_audit
-└── evals/                   brief uji + hasil
+└── evals/                   test briefs + results
 ```
 
-Perpustakaan referensi penuh disimpan di luar skill; skill hanya membawa index dan exemplar.
+The full reference library is kept outside the skill; the skill carries only the index and the exemplars.
 
-## 8. Perbedaan dengan taste-skill v2
+## 8. Differences from taste-skill v2
 
-| Bidang | taste-skill v2 | design-director |
+| Area | taste-skill v2 | design-director |
 | --- | --- | --- |
-| Fondasi ide dari subjek | Ada (inventaris, competitor test) | Dipakai, dengan atribusi (MIT) |
-| Pemilihan arah | Diacak script, dipilih AI sendiri | Dipilih dari perpustakaan tim, diputuskan desainer |
-| Selera | Aturan universal pemilik repo | Taste profile tim + brand profile klien |
-| Data | 247 situs galeri global | Referensi tim sesuai model bisnis dan pasarnya |
-| Penilai | Model yang membuat | Subagent bersih, blind, rubrik tim |
-| Perbaikan UI | Jalur sampingan, sering bertabrakan dengan design system | Mode kelas satu: audit token, lapisan terendah, cek regresi |
-| Ukuran context | Sangat besar | Ramping, dimuat per langkah |
-| Belajar | Direvisi pemilik repo | Loop taste per tim, disetujui manusia |
-| Bukti | Juri model, menang 4 dari 16 brief vs tanpa skill | Juri desainer, target menang ≥ 60% vs taste-skill |
+| Ideas founded on the subject | Yes (inventory, competitor test) | Used, with attribution (MIT) |
+| Choosing a direction | Shuffled by a script, chosen by the AI itself | Drawn from the team library, decided by the designer |
+| Taste | The repo owner's universal rules | The team's taste profile + the client's brand profile |
+| Data | 247 sites from global galleries | The team's references, matched to its business models and markets |
+| Judge | The model that made it | A clean, blind subagent with the team's rubric |
+| Improving UI | A side path, often colliding with the design system | A first-class mode: token audit, lowest layer, regression check |
+| Context size | Very large | Lean, loaded per step |
+| Learning | Revised by the repo owner | A taste loop per team, approved by humans |
+| Proof | Model judges, wins 4 of 16 briefs against no skill | Designer judges, target a 60% or better win rate against taste-skill |
 
-## 9. Ukuran keberhasilan
+## 9. Measures of success
 
-- **Create:** menang ≥ 65% dalam voting blind berpasangan oleh minimal 3 desainer, pada 20 brief (60 suara per perbandingan), melawan taste-skill v2 dan tanpa skill. Dengan 60 suara, 65% berarti p ≈ 0,014; target 60% (p ≈ 0,08) belum bisa dibedakan dari kebetulan. 5 dari 20 brief disimpan sebagai **hold-out** yang tidak pernah dipakai saat merevisi skill, supaya skill tidak hanya pandai di soal latihan.
-- **Kritikus:** pilihan subagent kritikus cocok dengan pilihan mayoritas desainer pada ≥ 70% pasangan. Di bawah itu, rubrik kritikus direvisi sebelum dipakai untuk memilih varian.
-- **Perbaikan:** ≥ 80% usulan perbaikan diterima desainer; nol regresi fungsional.
-- **Keragaman:** hasil dari brief berbeda tidak saling mirip (diukur dengan kemiripan visual).
-- **Copyright:** tidak ada hasil yang melewati ambang kemiripan dengan referensi mana pun.
+- **Create:** win 65% or more of blind pairwise votes by at least 3 designers, on 20 briefs (60 votes per comparison), against taste-skill v2 and against no skill. With 60 votes, 65% means p ≈ 0.014; a 60% target (p ≈ 0.08) cannot yet be told apart from chance. 5 of the 20 briefs are kept as a **hold-out** that is never used while revising the skill, so the skill is not only good at its practice questions.
+- **Critic:** the critic subagent's choice matches the designers' majority choice on 70% or more of the pairs. Below that, the critic's rubric is revised before it is used to choose variants.
+- **Improvement:** 80% or more of proposed improvements are accepted by the designer; zero functional regressions.
+- **Variety:** results from different briefs do not look alike (measured by visual similarity).
+- **Copyright:** no result passes the similarity threshold with any reference.
 
-## 10. Urutan pembangunan
+## 10. Build order
 
-Setiap versi baru dilanjutkan hanya bila lolos uji terhadap versi sebelumnya.
+Each new version goes ahead only if it beats the previous version in testing.
 
-| Versi | Isi |
+| Version | Contents |
 | --- | --- |
-| v0.1 | `SKILL.md`, mode Create dan perbaikan, aturan objektif, inspector, subagent kritikus, file spec |
-| v0.2 | Gerbang arah (3 kartu arah) + hero best-of-3 |
-| v0.3 | Taste profile tim, brand profile, loop belajar |
-| v0.4 | Perpustakaan referensi tim (1000) + `find_refs` |
-| v0.5 | Perpustakaan section kode |
+| v0.1 | `SKILL.md`, the Create and improvement modes, the objective rules, the inspector, the critic subagent, the spec file |
+| v0.2 | The direction gate (3 direction cards) + hero best-of-3 |
+| v0.3 | The team's taste profile, brand profiles, the learning loop |
+| v0.4 | The team reference library (1,000) + `find_refs` |
+| v0.5 | The library of code sections |
 
-## 11. Keterbatasan yang sudah diketahui
+## 11. Known limits
 
-- Subagent kritikus butuh lingkungan yang mendukung subagent (Claude Code). Di lingkungan lain, kritik dilakukan di langkah terpisah yang hanya memuat screenshot; lebih lemah, tetapi tetap lebih baik daripada menilai dari kode.
-- Inspector butuh Node dan Chromium. Tanpa itu, gate otomatis tidak berjalan dan laporan wajib menyebutnya.
-- Gerbang manusia menambah 2–3 menit per proyek. Mode autopilot tersedia, dengan kualitas yang diharapkan lebih rendah.
+- The critic subagent needs an environment that supports subagents (Claude Code). Elsewhere, critique is done in a separate step that loads only the screenshots; weaker, but still better than judging from code.
+- The inspector needs Node and Chromium. Without them the automatic gate does not run, and the report has to say so.
+- The human gates add 2–3 minutes per project. Autopilot mode is available, with lower expected quality.
 
-## 12. State proyek dan "turn back"
+## 12. Project state and "turn back"
 
-Semua keputusan disimpan di folder `.design/` proyek, bukan hanya di percakapan, karena percakapan bisa panjang, dipotong, atau dimulai ulang.
+Every decision is kept in the project's `.design/` folder, not only in the conversation, because a conversation can get long, be cut or be restarted.
 
 ```
 .design/
-├── brief.md            brief card yang disetujui
-├── argument.md         inventaris subjek + klaim per section
-├── directions/         ketiga arah disimpan, termasuk yang tidak dipilih (A.md, B.md, C.md)
-├── spec.md             spec aktif, dengan nomor versi
-├── decisions.log       satu baris per keputusan: waktu, langkah, keputusan, alasan, siapa
-└── snapshots/          screenshot setiap versi yang pernah diserahkan
+├── brief.md            the approved brief card
+├── argument.md         the subject inventory + the claim per section
+├── directions/         all three directions are kept, the ones not chosen included (A.md, B.md, C.md)
+├── spec.md             the active spec, with a version number
+├── decisions.log       one line per decision: time, step, decision, reason, who
+└── snapshots/          screenshots of every version ever delivered
 ```
 
-**Peta ketergantungan.** Setiap langkah bergantung pada langkah sebelumnya:
+**Dependency map.** Every step depends on the ones before it:
 
-brief → argumen → arah → kerangka → token → copy → section → gambar → motion
+brief → argument → direction → skeleton → tokens → copy → sections → pictures → motion
 
-**Protokol turn back.** Ketika pemakai berubah pikiran ("balik ke arah B", "ternyata audiensnya anak muda"):
+**The turn-back protocol.** When the user changes their mind ("back to direction B", "the audience turned out to be young people"):
 
-1. Skill mengidentifikasi keputusan mana yang berubah dan mencatatnya di `decisions.log`.
-2. Hanya langkah **setelah** keputusan itu yang dibatalkan; yang sebelumnya tetap.
-3. Skill menyebut dampaknya dalam satu baris sebelum mengerjakan: "Ganti ke arah B: token, kerangka, dan 4 section dibuat ulang; brief, argumen, dan copy tetap."
-4. Arah lama tidak dihapus. Pemakai bisa kembali lagi tanpa kehilangan pekerjaan.
-5. Perubahan kecil (satu warna, satu ukuran) tidak memicu protokol ini; cukup ubah token dan catat.
+1. The skill identifies which decision changed and records it in `decisions.log`.
+2. Only the steps **after** that decision are undone; the ones before it stay.
+3. The skill states the impact in one line before working: "Switching to direction B: the tokens, the skeleton and 4 sections are rebuilt; the brief, the argument and the copy stay."
+4. Old directions are not deleted. The user can go back again without losing work.
+5. A small change (one colour, one size) does not trigger this protocol; change the token and record it.
 
-Dilarang menambal hasil lama dengan keputusan baru di atasnya. Itu yang menghasilkan desain campur aduk.
+Patching an old result with a new decision on top is forbidden. That is what produces muddled designs.
 
-## 13. Alur kompleks: banyak halaman dan alur bertahap
+## 13. Complex flows: many pages and stepped flows
 
-**Mode Site:**
+**Site mode:**
 
-1. **Sitemap + peran tiap halaman**, termasuk alur (misalnya landing → pricing → daftar → onboarding).
-2. **Sistem bersama dulu:** token, navigasi, footer, komponen dasar, dan satu halaman acuan. Gerbang arah dilakukan sekali untuk seluruh situs.
-3. **Halaman per halaman**, masing-masing dengan argumennya sendiri, tapi hanya memakai sistem bersama.
-4. **Cek konsistensi lintas halaman:** token yang sama, komponen yang sama, tidak ada nilai di luar sistem.
-5. **Spec logika** untuk bagian yang punya perilaku: state, edge case, dan acceptance test dengan jawaban yang diharapkan (format dari panduan tim).
+1. **A sitemap + the role of each page**, flows included (for example landing → pricing → sign-up → onboarding).
+2. **The shared system first:** tokens, navigation, footer, base components and one reference page. The direction gate is held once for the whole site.
+3. **Page by page**, each with its own argument, but using only the shared system.
+4. **A consistency check across pages:** the same tokens, the same components, no values outside the system.
+5. **A logic spec** for the parts that have behaviour: states, edge cases and acceptance tests with the expected answers (format from the team's guide).
 
-Untuk proyek besar, setiap halaman dikerjakan di sesi atau subagent terpisah yang memuat `.design/` saja, supaya context tidak menumpuk.
+For large projects, each page is worked in a separate session or subagent that loads only `.design/`, so the context does not pile up.
 
-## 14. Pemakai dengan berbagai gaya
+## 14. Users with different styles
 
-### Gaya gerbang
+### Gate styles
 
-| Gaya | Cocok untuk | Bentuk gerbang |
+| Style | Suits | Gate form |
 | --- | --- | --- |
-| **Guided** (bawaan) | Desainer yang ingin terlibat | 3 kartu arah, pilih atau campur |
-| **Quick** | Pemakai yang tidak suka memilih | Satu rekomendasi + alasan satu kalimat + "lanjut?". Dua alternatif hanya ditampilkan bila diminta |
-| **Autopilot** | Tanpa interaksi | Tidak ada gerbang; setiap pilihan dan alasannya dicatat di laporan |
+| **Guided** (default) | Designers who want to take part | 3 direction cards, pick or mix |
+| **Quick** | Users who do not like choosing | One recommendation + a one-sentence reason + "go on?". The two alternatives are shown only on request |
+| **Autopilot** | No interaction | No gates; every choice and its reason are recorded in the report |
 
-Bila pemakai menjawab "terserah" atau memilih rekomendasi tiga kali berturut-turut, skill menawarkan pindah ke gaya Quick dan mencatat preferensinya di profil pemakai. Rekomendasi selalu ditandai sebagai rekomendasi, dan opsi lain tetap berbeda nyata, bukan tiga variasi yang hampir sama.
+When the user answers "up to you" or takes the recommendation three times in a row, the skill offers to switch to the Quick style and records the preference in the user's profile. A recommendation is always marked as one, and the other options stay really different, not three near-identical variations.
 
-### Selera yang sulit diucapkan atau saling bertentangan
+### Taste that is hard to put into words, or contradicts itself
 
-- **Kalibrasi dengan perbandingan.** Orang lebih mudah memilih daripada menjelaskan. Skill menampilkan 4–6 pasang thumbnail kecil yang berbeda di satu sumbu ("lebih ke kiri atau kanan?"). Jawabannya menempatkan brand di skala positioning tanpa pemakai harus menulis kata sifat.
-- **Brief terbalik.** "Sebutkan 1–3 situs yang Anda tidak suka, dan kenapa." Larangan konkret lebih mudah didapat daripada keinginan.
-- **Tabel ketegangan.** Bila keinginan bertentangan ("premium tapi ramah"), skill menuliskan di mana masing-masing berlaku: "premium di tipografi dan ruang, ramah di copy dan foto". Pemakai mengoreksi tabelnya, bukan desainnya.
+- **Calibration by comparison.** People find it easier to choose than to explain. The skill shows 4–6 pairs of small thumbnails that differ on one axis ("more to the left or to the right?"). The answers place the brand on a positioning scale without the user having to write adjectives.
+- **The reverse brief.** "Name 1–3 sites you do not like, and why." Concrete dislikes are easier to get than wishes.
+- **The tension table.** When wishes conflict ("premium but friendly"), the skill writes down where each one applies: "premium in the type and the space, friendly in the copy and the photographs". The user corrects the table, not the design.
 
-### Feedback yang kabur setelah build
+### Vague feedback after the build
 
-"Kurang wow" atau "kurang pas" tidak ditebak. Skill:
+"Not wow enough" or "not quite right" is not guessed at. The skill:
 
-1. Menulis 2–3 hipotesis penyebab ("fokus hero lemah", "kontras ukuran kurang", "foto terlalu generik").
-2. Membuat varian kecil **hanya untuk area itu** (crop hero A/B/C), bukan merombak seluruh halaman.
-3. Pemakai memilih; pilihannya menjadi aturan di spec.
+1. Writes 2–3 hypotheses about the cause ("the hero's focus is weak", "too little contrast in size", "the photos are too generic").
+2. Makes small variants **of that area only** (hero crops A/B/C), instead of overhauling the whole page.
+3. The user picks; the choice becomes a rule in the spec.
 
-### Selera tim vs selera pribadi
+### Team taste vs personal taste
 
-Lapisan selera: `team/taste.md` (bersama) → `designers/<nama>.md` (pribadi, opsional). Bila bertentangan, berlaku urutan prioritas di §15. Setiap aturan selera mencatat asalnya (proyek, tanggal, siapa) dan ditinjau ulang setelah 3 bulan, supaya aturan usang tidak berlaku diam-diam.
+Layers of taste: `team/taste.md` (shared) → `designers/<name>.md` (personal, optional). When they conflict, the precedence order of §15 applies. Every taste rule records where it came from (project, date, who) and is reviewed after 3 months, so stale rules do not apply silently.
 
-## 15. Urutan prioritas aturan
+## 15. Rule precedence
 
-Bila dua aturan bertentangan, yang lebih atas menang:
+When two rules conflict, the higher one wins:
 
-1. Aturan objektif: aksesibilitas, kontras, tidak ada overflow, fungsi tetap berjalan
-2. Hak cipta dan aturan referensi
-3. Brand profile klien
-4. Brief proyek ini dan keputusan di `decisions.log`
-5. Selera pribadi desainer
-6. Selera tim
-7. Bawaan skill
+1. Objective rules: accessibility, contrast, no overflow, functions keep working
+2. Copyright and the rules for references
+3. The client's brand profile
+4. This project's brief and the decisions in `decisions.log`
+5. The designer's personal taste
+6. The team's taste
+7. The skill's defaults
 
-Konflik yang diselesaikan dengan aturan ini disebut di laporan.
+A conflict settled by these rules is named in the report.
 
-## 16. Struktur layout
+## 16. Layout structure
 
-Kerangka (langkah 3b) memastikan struktur sebelum gaya:
+The skeleton (step 3b) settles the structure before the style:
 
-- **Satu grid, margin luar sama di kiri dan kanan,** asimetri hanya di dalam grid.
-- **Section bertetangga tidak memakai komposisi yang sama;** satu kata per section (split, daftar, full-bleed, statement…) tidak boleh berulang berturut-turut.
-- **Ritme:** jarak antar-section jelas lebih besar dari jarak di dalam section; minimal satu section padat dan satu lapang.
-- **Mobile adalah komposisi sendiri,** bukan desktop yang diperas: urutan, crop, dan baris headline direncanakan.
-- **Uji isi ekstrem** sebelum gaya: nama atau judul panjang, jumlah item berbeda, gambar hilang, teks Bahasa Indonesia yang biasanya lebih panjang dari versi Inggris.
+- **One grid, the same outer margin left and right;** asymmetry only inside the grid.
+- **Neighbouring sections do not use the same composition;** one word per section (split, list, full-bleed, statement…) is never repeated back to back.
+- **Rhythm:** the space between sections is clearly larger than the space inside a section; at least one dense section and one airy one.
+- **Mobile is a composition of its own,** not the desktop squeezed: order, crops and headline lines are planned.
+- **Extreme-content tests** before the style: long names or titles, different numbers of items, missing pictures, Bahasa Indonesia text, which is usually longer than its English version.
 
-## 17. Simulasi internal (walkthrough di atas kertas)
+## 17. Internal simulation (a walkthrough on paper)
 
-Setiap skenario dijalankan sebagai walkthrough terhadap rancangan v0 (§1–§11) dan rancangan setelah perbaikan (§12–§16). Ini penilaian rancangan, bukan hasil menjalankan model; angka sebenarnya datang dari uji di §9.
+Each scenario was run as a walkthrough against the v0 design (§1–§11) and the design after the fixes (§12–§16). This judges the design, not the results of running a model; the real numbers come from the tests in §9.
 
-| # | Skenario | v0 | Setelah perbaikan | Penanganan |
+| # | Scenario | v0 | After the fixes | How it is handled |
 | --- | --- | --- | --- | --- |
-| 1 | Brief lengkap, desainer aktif | Tertangani | Tertangani | Alur Create |
-| 2 | Brief satu kalimat, tanpa aset | Sebagian | Tertangani | Brief card + konten contoh berlabel + strategi gambar |
-| 3 | Pemakai tidak suka memilih | Gagal: gerbang jadi beban | Tertangani | Gaya Quick + rekomendasi + belajar preferensi |
-| 4 | Balik ke arah B setelah build | Gagal: hasil ditambal | Tertangani | `.design/` + peta ketergantungan + protokol turn back |
-| 5 | Audiens berubah di tengah jalan | Gagal | Tertangani | Pembatalan dari langkah brief, copy dan arah dibuat ulang |
-| 6 | "Premium tapi ramah, seperti A tapi jangan terlalu…" | Sebagian | Tertangani | Kalibrasi perbandingan + tabel ketegangan |
-| 7 | "Kurang wow" | Gagal: ditebak | Tertangani | Hipotesis + varian kecil per area |
-| 8 | Situs 5 halaman + alur daftar | Gagal: hanya satu halaman | Tertangani | Mode Site + sistem bersama + spec logika |
-| 9 | Brand guideline ketat | Sebagian | Tertangani | Brand profile + urutan prioritas |
-| 10 | Perbaiki dashboard Tailwind + shadcn | Tertangani | Tertangani | Mode perbaikan, lapisan token, bendera app screen |
-| 11 | Dua desainer, selera berbeda | Gagal | Sebagian | Lapisan selera; konflik antarpribadi tetap butuh keputusan tim |
-| 12 | Sesi panjang, spec mulai dilupakan | Sebagian | Tertangani | `.design/` dibaca ulang sebelum tiap section; sesi baru cukup memuat folder itu |
-| 13 | Kritikus menyukai gaya yang tidak disukai tim | Gagal: tidak terdeteksi | Tertangani | Kalibrasi kritikus vs voting desainer (≥ 70%) + contoh approved/rejected sebagai jangkar |
-| 14 | Lingkungan tanpa Chromium atau subagent | Sebagian | Sebagian | Degradasi terdokumentasi; kualitas memang turun |
-| 15 | Perpustakaan 1000 referensi belum siap | Gagal: arah tidak punya sumber | Tertangani | v0.1 memakai pustaka arah awal (taste-skill, MIT, dengan atribusi) + referensi tim yang sudah ada |
+| 1 | A complete brief, an active designer | Handled | Handled | The Create flow |
+| 2 | A one-sentence brief, no assets | Partly | Handled | Brief card + labelled sample content + a picture strategy |
+| 3 | A user who does not like choosing | Fails: the gates become a burden | Handled | Quick style + recommendations + learning the preference |
+| 4 | Back to direction B after the build | Fails: the result is patched | Handled | `.design/` + dependency map + turn-back protocol |
+| 5 | The audience changes midway | Fails | Handled | Undo from the brief step; copy and direction rebuilt |
+| 6 | "Premium but friendly, like A but not too…" | Partly | Handled | Calibration by comparison + tension table |
+| 7 | "Not wow enough" | Fails: guessed at | Handled | Hypotheses + small variants per area |
+| 8 | A 5-page site + a sign-up flow | Fails: one page only | Handled | Site mode + shared system + logic spec |
+| 9 | Strict brand guidelines | Partly | Handled | Brand profile + precedence order |
+| 10 | Fix a Tailwind + shadcn dashboard | Handled | Handled | Improvement mode, token layer, app-screen flag |
+| 11 | Two designers with different taste | Fails | Partly | Taste layers; conflict between people still needs a team decision |
+| 12 | A long session, the spec starts being forgotten | Partly | Handled | `.design/` is re-read before each section; a new session only needs that folder |
+| 13 | The critic likes a style the team dislikes | Fails: not detected | Handled | Critic calibration against designer votes (70% or more) + approved/rejected examples as anchors |
+| 14 | An environment without Chromium or subagents | Partly | Partly | Documented degradation; quality does drop |
+| 15 | The 1,000-reference library is not ready | Fails: directions have no source | Handled | v0.1 uses a starter directions library (taste-skill, MIT, with attribution) + the team's existing references |
 
-Ringkasan: v0 menangani 2 dari 15 skenario sepenuhnya, 5 sebagian, 8 gagal. Setelah perbaikan: 13 tertangani, 2 sebagian. Dua yang tersisa memang di luar kendali skill: perbedaan selera antarmanusia, dan lingkungan tanpa alat.
+Summary: v0 handles 2 of 15 scenarios fully, 5 partly, 8 fail. After the fixes: 13 handled, 2 partly. The two left are outside the skill's control: differences in taste between people, and an environment without the tools.
 
-## 18. Motion sebagai bagian dari UX
+## 18. Motion as part of UX
 
-Motion dirancang di spec (langkah 4), bukan ditambahkan di akhir. Tidak ada kuota jumlah elemen bergerak; setiap gerakan harus punya fungsi.
+Motion is designed in the spec (step 4), not added at the end. There is no quota of moving elements; every movement must have a function.
 
-| Fungsi | Contoh | Aturan |
+| Function | Example | Rule |
 | --- | --- | --- |
-| Feedback | Hover, tekan, fokus, loading tombol | Wajib di semua kontrol, 120–200ms |
-| Orientasi | Pindah halaman, buka panel, ganti tab | Menunjukkan dari mana ke mana |
-| Kontinuitas | Thumbnail membesar menjadi hero halaman detail | Elemen yang sama tetap dikenali saat berpindah |
-| Bercerita | Scroll yang mengungkap urutan proses | Maksimal 1–2 per halaman, diturunkan dari ide halaman |
-| Suasana | Video loop, drift pelan pada foto | Satu, tidak mengganggu bacaan |
+| Feedback | Hover, press, focus, button loading | Required on every control, 120–200ms |
+| Orientation | Changing page, opening a panel, switching tabs | Shows where from and where to |
+| Continuity | A thumbnail grows into the detail page's hero | The same element stays recognisable as it moves |
+| Storytelling | A scroll that reveals the steps of a process | At most 1–2 per page, derived from the page's idea |
+| Atmosphere | A looping video, a slow drift on a photograph | One, never in the way of reading |
 
-**Motion spec** berisi token (durasi cepat/sedang/lambat, easing, jarak gerak, stagger), koreografi per section, transisi halaman, dan satu signature move.
+The **motion spec** holds tokens (fast/medium/slow durations, easing, travel distance, stagger), the choreography per section, page transitions, and one signature move.
 
-**Pilihan implementasi**, dari yang paling ringan: CSS → View Transitions API (transisi halaman; browser tanpa dukungan otomatis tanpa transisi) → GSAP + ScrollTrigger atau Motion (koreografi kompleks) → Lenis (smooth scroll, hanya bila arahnya membutuhkan).
+**Implementation choices**, lightest first: CSS → View Transitions API (page transitions; browsers without support simply get none) → GSAP + ScrollTrigger or Motion (complex choreography) → Lenis (smooth scroll, only when the direction needs it).
 
-**Gate motion:**
+**The motion gate:**
 
-- Hanya `transform` dan `opacity` yang dianimasikan; tidak ada layout shift; frame yang terlambat diukur.
-- `prefers-reduced-motion`: semua konten tetap ada, hanya gerakannya hilang.
-- Konten terbaca tanpa JavaScript; tidak ada loading gate yang menahan konten.
-- Strip frame saat load, scroll, dan transisi dinilai kritikus.
+- Only `transform` and `opacity` are animated; no layout shift; late frames are measured.
+- `prefers-reduced-motion`: all content stays, only the movement goes.
+- Content reads without JavaScript; no loading gate holds the content back.
+- Frame strips during load, scroll and transitions are judged by the critic.
 
-**Katalog motion.** Animasi dari referensi dicatat sebagai resep dalam kata dan angka kita sendiri: pemicu, properti, durasi, easing, stagger, fungsi UX. Kode situs sumber tidak disalin.
+**The motion catalogue.** Animations from references are recorded as recipes in our own words and numbers: trigger, property, duration, easing, stagger, UX function. The source site's code is not copied.
 
-**Capture motion (pipeline):** browser headless membuka situs, lalu merekam:
+**Motion capture (pipeline):** a headless browser opens the site and records:
 
-1. Strip frame 10–30 per detik pada momen penting: 4,5 detik pertama, setiap langkah scroll dengan input mouse sungguhan, hover, dan transisi halaman.
-2. Data animasi: `document.getAnimations()`, CSS transition dan keyframes yang dimuat, timeline GSAP dan ScrollTrigger bila terekspos, deteksi Lenis, Barba/Swup, View Transitions, WebGL.
-3. Kualitas: frame terlambat, layout shift, waktu sampai konten terbaca.
+1. Frame strips at 10–30 per second at the moments that matter: the first 4.5 seconds, every scroll step with real mouse input, hover, and page transitions.
+2. Animation data: `document.getAnimations()`, the loaded CSS transitions and keyframes, GSAP and ScrollTrigger timelines when exposed, detection of Lenis, Barba/Swup, View Transitions, WebGL.
+3. Quality: late frames, layout shift, time until the content can be read.
 
-Model video (misalnya Gemini) boleh dipakai sebagai langkah opsional untuk deskripsi kasar video panjang. Data angka tetap diambil dari kode, karena sampling 1 frame per detik melewatkan animasi di bawah satu detik.
+A video model (Gemini, for example) may be used as an optional step for a rough description of a long video. The numbers still come from the code, because sampling one frame a second misses animations under a second.
 
-## 19. Pemakaian lokal
+## 19. Local use
 
-- **Kebutuhan:** Node 22+, Chrome/Chromium, dan Playwright untuk script pipeline. Tanpa itu, skill berjalan dalam mode terbatas dan laporan menyebutnya.
-- **Pemasangan:** `.claude/skills/design-director/` di proyek (berlaku untuk proyek itu) atau `~/.claude/skills/` (berlaku untuk semua proyek pemakai). Untuk tim, dibagikan sebagai plugin.
-- **Perpustakaan referensi** berada di luar skill, ditunjuk lewat variabel `DESIGN_LIBRARY_PATH`. Skill tetap berjalan tanpa perpustakaan, memakai pustaka arah bawaan.
-- **Keamanan capture:** situs pihak ketiga dibuka di profil browser kosong tanpa login dan tanpa kredensial; file hasil unduhan disimpan di folder terpisah dan diperlakukan sebagai data, bukan kode.
+- **Needs:** Node 22+, Chrome/Chromium and Playwright for the pipeline scripts. Without them the skill runs in a limited mode and the report says so.
+- **Installing:** `.claude/skills/design-director/` in the project (for that project) or `~/.claude/skills/` (for all of the user's projects). For teams, shared as a plugin.
+- **The reference library** lives outside the skill, pointed to by the `DESIGN_LIBRARY_PATH` variable. The skill still runs without the library, using the built-in directions library.
+- **Capture safety:** third-party sites are opened in an empty browser profile with no login and no credentials; downloaded files are kept in a separate folder and treated as data, not code.
 
-## 20. Roast putaran kedua: celah tambahan dan perbaikannya
+## 20. The second roast: further gaps and their fixes
 
-| Celah | Risiko | Perbaikan |
+| Gap | Risk | Fix |
 | --- | --- | --- |
-| Langkah panjang ditulis sebagai prosa | Model melewati langkah, terutama di sesi panjang | **Gate dijaga script:** `.design/progress.md` mencatat status tiap langkah; script build menolak jalan bila spec belum ada atau belum disetujui; script report menolak bila inspeksi terakhir lebih tua dari perubahan terakhir |
-| Skill tidak terpicu, atau terpicu di tugas non-desain | Skill tidak dipakai, atau mengganggu tugas lain | Deskripsi skill diuji dengan 20 prompt "harus terpicu" dan 20 "tidak boleh terpicu" |
-| Semua tugas memakai proses penuh | Tugas kecil jadi lambat dan mahal | **Tingkat usaha:** cepat (section, tanpa best-of-3, satu gerbang), standar (halaman), menyeluruh (situs atau pitch, best-of-3 di semua section kunci) |
-| Gambar tidak ada | Halaman terasa kosong, atau memakai foto stok | **Urutan sumber gambar:** milik klien → generator gambar bila tersedia → arsip terbuka berlisensi (script dari taste-skill, MIT) → digambar dalam kode → tipografi saja. Foto pengganti selalu dicantumkan di laporan |
-| Copy Bahasa Indonesia | Terjemahan kaku, "Anda/kamu" tidak konsisten, teks lebih panjang merusak layout | Aturan copy Indonesia: pilihan sapaan per brand, hindari terjemahan harfiah, uji panjang teks di kerangka |
-| Stack berbeda-beda | Hasil hanya cocok untuk HTML statis | Token dipetakan ke tujuan: CSS variables, tema Tailwind (v3 dan v4), atau tema library komponen |
-| Hasil tidak bisa diulang | Sulit membandingkan versi skill | Seed pembagian arah dicatat; versi skill dan prompt kritikus dicatat di setiap laporan |
-| Tidak ada jejak kualitas dari waktu ke waktu | Tidak tahu skill membaik atau memburuk | Setiap run menulis satu baris ke `evals/runs.jsonl`: mode, FAIL, skor kritikus, keputusan gerbang, feedback |
+| Long steps written as prose | The model skips steps, above all in long sessions | **Gates guarded by a script:** `.design/progress.md` records the status of each step; the build script refuses to run when the spec is missing or not approved; the report script refuses when the last inspection is older than the last change |
+| The skill does not trigger, or triggers on non-design tasks | The skill is not used, or gets in the way of other work | The skill description is tested with 20 "must trigger" and 20 "must not trigger" prompts |
+| Every task gets the full process | Small tasks become slow and expensive | **Effort levels:** quick (a section, no best-of-3, one gate), standard (a page), thorough (a site or a pitch, best-of-3 on every key section) |
+| No pictures | The page feels empty, or uses stock photos | **Order of picture sources:** the client's own → an image generator if available → licensed open archives (a script from taste-skill, MIT) → drawn in code → type only. Stand-in pictures are always listed in the report |
+| Copy in Bahasa Indonesia | Stiff translation, inconsistent "Anda/kamu", longer text breaking the layout | Indonesian copy rules: one form of address per brand, no literal translations, text length tested in the skeleton |
+| Different stacks | Results only fit static HTML | Tokens are mapped to their target: CSS variables, the Tailwind theme (v3 and v4), or the component library's theme |
+| Results cannot be repeated | Hard to compare versions of the skill | The seed of the direction deal is recorded; the skill version and the critic prompt are recorded in every report |
+| No record of quality over time | No way to know whether the skill gets better or worse | Every run writes one line to `evals/runs.jsonl`: mode, FAILs, critic score, gate decisions, feedback |
 
-## 21. Struktur file (diperbarui)
+## 21. File structure (updated)
 
 ```
 skill/design-director/
@@ -323,11 +323,11 @@ skill/design-director/
 ├── rules/            objective.md, defaults.md, copyright.md, copy-id.md, precedence.md
 ├── motion/           functions.md, tokens.md, recipes.json
 ├── rubric/           critic.md, critic-calibration.md
-├── team/             taste.md, approved/, rejected/   (diisi tim)
-├── designers/        <nama>.md                         (opsional)
-├── brands/           <klien>.md
+├── team/             taste.md, approved/, rejected/   (filled in by the team)
+├── designers/        <name>.md                         (optional)
+├── brands/           <client>.md
 ├── library/          index.json, thumbs/, directions-seed.json
-├── sections/         kode per peran
+├── sections/         code by role
 ├── scripts/          find_refs, draw, inspect, lint, similarity, tokens_audit,
 │                     motion_audit, progress, assets
 └── evals/            briefs/, holdout/, runs.jsonl, trigger-tests.json
@@ -335,26 +335,26 @@ skill/design-director/
 pipeline/             capture (layout + motion), dedupe, palette, slice, tag
 ```
 
-## 22. Ringkasan alur akhir mode Create
+## 22. The final Create flow, in short
 
-1. Muat inti + selera tim + brand → 2. Brief card (gerbang 1) → 3. Inventaris subjek + argumen → 4. Tiga arah dari referensi (gerbang 2, gaya Guided/Quick/Autopilot) → 5. Kerangka abu-abu + uji isi ekstrem → 6. Spec: token, section, peran referensi, motion spec → 7. Copy → 8. Build (hero best-of-3 pada usaha standar ke atas) → 9. Gate otomatis: layout, aksesibilitas, motion, kemiripan → 10. Kritikus terkalibrasi, maksimal 3 putaran → 11. Paket hasil (gerbang 3) → 12. Belajar: usulan perubahan selera tim.
+1. Load the core + team taste + brand → 2. Brief card (gate 1) → 3. Subject inventory + argument → 4. Three directions from references (gate 2, Guided/Quick/Autopilot style) → 5. Grey skeleton + extreme-content tests → 6. Spec: tokens, sections, reference roles, motion spec → 7. Copy → 8. Build (hero best-of-3 at standard effort and above) → 9. Automatic gate: layout, accessibility, motion, similarity → 10. A calibrated critic, at most 3 rounds → 11. The delivery package (gate 3) → 12. Learn: proposed changes to the team's taste.
 
-## 23. Yang belum bisa dipastikan sebelum diuji
+## 23. What cannot be known before testing
 
-- Apakah gerbang arah benar-benar lebih disukai desainer daripada arah yang dipilih AI.
-- Apakah best-of-3 hero sepadan dengan waktunya.
-- Apakah kritikus bisa mencapai kecocokan ≥ 70% dengan desainer.
-- Apakah perpustakaan 1000 referensi menambah kemenangan di atas proses yang kuat.
+- Whether designers really prefer the direction gate to directions chosen by the AI.
+- Whether the hero best-of-3 is worth its time.
+- Whether the critic can reach 70% or more agreement with designers.
+- Whether a 1,000-reference library adds wins on top of a strong process.
 
-Masing-masing diuji di versi yang memperkenalkannya (§10), dan dibuang bila tidak menang.
+Each is tested in the version that introduces it (§10), and dropped if it does not win.
 
-## 24. Riset, strategi dan roast sebagai langkah wajib (v0.2)
+## 24. Research, strategy and roast as required steps (v0.2)
 
-Desain dinilai dari tiga hal sekaligus: melayani bisnis, menjawab konsumen, dan tampil benar. Karena itu setiap run kini menjalankan tiga langkah tanpa harus diminta:
+A design is judged on three things at once: it serves the business, it answers the customer, and it looks right. So every run now carries out three steps without being asked:
 
-- **Research** (`research/method.md`): bisnis, 3–6 pesaing dan klise kategorinya, suara konsumen dalam kata-kata mereka sendiri, tingkat kesadaran, bukti yang ada dan yang kurang. Setiap temuan diberi label Fakta/Inferensi/Asumsi beserta dampaknya ke desain. Laporan ini dikembalikan ke pemakai.
-- **Strategy** (`strategy/method.md`): kanvas bisnis, profil konsumen, message house, storyline yang dipilih dari tingkat kesadaran (satu langkah per section: pertanyaan → jawaban → bukti → alasan lanjut), lalu ide.
-- **Roast** (`roast/method.md`): subagent terpisah menyerang rencana dari empat sudut pandang (konsumen skeptis, marketer pesaing, pemilik bisnis, art director senior), ditambah pre-mortem dan pengecekan kontradiksi dengan riset. Setiap poin wajib ditanggapi; roast boleh mengubah arah desain.
-- **Gerbang strategi** baru: pemakai melihat riset, strategi, dan perubahan dari roast sebelum memilih arah visual.
-- Rubrik kritikus kini menilai bisnis, konsumen, dan story di samping kejelasan, kekhasan, dan craft, termasuk "uji 5 pertanyaan".
-- `progress.mjs` menolak riset tanpa daftar sumber dan roast yang belum ditanggapi. Riset dan roast tidak bisa dilewati di tingkat usaha mana pun.
+- **Research** (`research/method.md`): the business, 3–6 competitors and their category clichés, the customers' voice in their own words, their level of awareness, the proof that exists and what is missing. Every finding is labelled Fact/Inference/Assumption with its effect on the design. The report is returned to the user.
+- **Strategy** (`strategy/method.md`): the business canvas, the customer profile, the message house, a storyline chosen from the level of awareness (one step per section: question → answer → proof → reason to continue), then the idea.
+- **Roast** (`roast/method.md`): a separate subagent attacks the plan from four points of view (a sceptical customer, a competitor's marketer, the business owner, a senior art director), plus a pre-mortem and a check for contradictions with the research. Every point must be answered; the roast may change the design direction.
+- A new **strategy gate**: the user sees the research, the strategy and what the roast changed before choosing a visual direction.
+- The critic's rubric now judges business, customer and story alongside clarity, distinctiveness and craft, including the "5-question test".
+- `progress.mjs` refuses research without a list of sources and a roast that has not been answered. Research and roast cannot be skipped at any effort level.

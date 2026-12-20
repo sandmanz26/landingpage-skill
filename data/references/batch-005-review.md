@@ -1,51 +1,51 @@
-# Review batch-005: A-Rete Academy (contoh negatif)
+# Review batch-005: A-Rete Academy (a negative example)
 
-Tanggal: 2026-11-02. Satu halaman panjang, direkam dalam 6 menit (0 token). Juri: 2 juri AI gabungan (147 ribu token). Skor Anda: 4 visual, 4 layak kirim. Data lengkap: `batch-005.json`.
+Date: 2026-11-02 (translated to English on 2026-12-20). One long page, captured in 6 minutes (0 tokens). Jurors: 2 combined AI jurors (147 thousand tokens). Your scores: 4 visual, 4 ready to ship. Full data: `batch-005.json`.
 
-## Skor
+## Scores
 
-| Kejelasan | Kekhasan | Craft | Bisnis | Konsumen | Cerita | AI berbobot | Anda | Gabungan |
+| Clarity | Distinctiveness | Craft | Business | Customer | Story | AI weighted | You | Combined |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | 5 | 3 | 4 | 4 | 6 | 4,3 | 4 | **4,2** |
+| 4 | 5 | 3 | 4 | 4 | 6 | 4.3 | 4 | **4.2** |
 
-**Veto aksesibilitas:** isi halaman, kriteria pendaftaran dan label tombol "APPLY" hanya sekitar 2,1:1 (putih di atas hijau limau, hijau muda di atas putih).
+**Accessibility veto:** the page's content, the admission criteria and the "APPLY" button label are only about 2.1:1 (white on lime green, light green on white).
 
-Selisih AI dan Anda hanya **0,3**, kesepakatan paling dekat sejauh ini. Artinya skor tinggi Anda di situs lain mencerminkan selera visual yang jelas, bukan nilai yang terlalu murah hati.
+The gap between the AI and you is only **0.3**, the closest agreement so far. So your high scores for other sites reflect a clear visual taste, not generosity.
 
-## Catatan Anda, diukur
+## Your notes, measured
 
-| Keluhan | Putusan | Angka |
+| Complaint | Verdict | Numbers |
 | --- | --- | --- |
-| 1. Logo terlalu besar, menutupi navigasi | **Terbukti, dengan koreksi** | Logo **fixed** berukuran 280×183 px, sekitar 20% tinggi layar, sehingga ikut terbawa di setiap layar. Yang ditutupinya adalah pita header dan isi halaman saat scroll, bukan link menunya |
-| 2. Gambar menempel tapi menyisakan ruang; tidak ada spasi antar-section | **Terbukti, dengan koreksi** | Baris foto menempel 0 px ke pita gelap, sementara kiri-kanannya kosong sekitar 320 px. Section dipisahkan warna dan jarak yang tidak konsisten; tidak ada ritme jarak |
-| 3. Tipografi makin mengecil saat scroll | **Terbukti, dengan koreksi** | Ukurannya tidak terus mengecil, tapi **melompat tanpa pola**: 65 → 53 → 35 → 150 → 115 → 35 → 30 → 50 → 30 → 50 → 35 → 50 → 150 px. Paragraf panjang ditulis HURUF BESAR SEMUA, 15 px, lebih dari 100 karakter per baris |
-| 4. Inkonsistensi font | **Terbukti** | Satu keluarga (DIN) dalam 5 potongan, ditambah serif miring (Arapey) di footer. Total 16 ukuran huruf, 10 ukuran display, peran judul yang sama di 35, 50 dan 53 px, dan tidak ada h1 |
-| 5. Warna, teks dan latar bercampur sehingga sulit dibaca | **Terbukti** | 32 teks gagal kontras di desktop, diukur dari piksel layar. Juri menjatuhkan veto |
+| 1. The logo is too large and covers the navigation | **Confirmed, with a correction** | A **fixed** logo of 280×183 px, about 20% of the screen height, so it travels along on every screen. What it covers is the header band and the page content while scrolling, not the menu links |
+| 2. Pictures stick to things but leave space; no spacing between sections | **Confirmed, with a correction** | The photo row touches the dark band at 0 px while about 320 px stay empty left and right. Sections are separated by colour and by inconsistent spacing; there is no rhythm of space |
+| 3. The type gets smaller as you scroll | **Confirmed, with a correction** | The sizes do not keep shrinking, they **jump without a pattern**: 65 → 53 → 35 → 150 → 115 → 35 → 30 → 50 → 30 → 50 → 35 → 50 → 150 px. Long paragraphs are set in ALL CAPITALS, 15 px, over 100 characters a line |
+| 4. Inconsistent fonts | **Confirmed** | One family (DIN) in 5 cuts, plus an italic serif (Arapey) in the footer. 16 type sizes in all, 10 display sizes, the same heading role at 35, 50 and 53 px, and no h1 |
+| 5. Colours, text and grounds mix so it is hard to read | **Confirmed** | 32 texts fail contrast on desktop, measured from screen pixels. The jurors issued a veto |
 
-## Yang masuk ke skill sekarang
+## What enters the skill now
 
-Dua keluhan Anda belum terukur oleh inspector, dan sekarang sudah:
-- **`fixed-cover`**: elemen fixed atau sticky yang bukan pita tipis (logo atau lencana besar) menutupi bagian dari setiap layar.
-- **`display-sizes`**: lebih dari 5 ukuran display tanpa skala, dengan daftar ukurannya.
+Two of your complaints were not yet measured by the inspector, and now they are:
+- **`fixed-cover`**: a fixed or sticky element that is not a slim bar (a large logo or badge) covers part of every screen.
+- **`display-sizes`**: more than 5 display sizes with no scale, listed.
 
-Kritikus juga mendapat cek craft baru: **ritme jarak antar-section yang konsisten**. Foto harus selebar penuh, atau berada di dalam margin dengan jarak di atas dan bawahnya; tidak boleh menempel ke pita sambil menyisakan ruang di samping.
+The critic also gets a new craft check: **a consistent rhythm of space between sections**. A photograph is either full width, or inside the margins with space above and below; it never touches a band while leaving space at its sides.
 
-## Usulan aturan "Never" (menunggu persetujuan Anda)
+## Proposed "Never" rules (awaiting your approval)
 
-- **Never:** logo atau lencana fixed yang bukan pita tipis; logo besar boleh di layar pertama, tapi ikut tergulir.
-- **Never:** ukuran display tanpa skala. Gunakan 3–4 langkah display, masing-masing dengan satu peran.
-- **Never:** paragraf panjang dalam HURUF BESAR SEMUA, atau teks isi di bawah 16 px.
-- **Never:** foto atau blok yang menempel ke pita sambil menyisakan ruang lebar di samping. Jarak antar-section harus punya ritme yang konsisten.
+- **Never:** a fixed logo or badge that is not a slim bar; a large logo is fine in the first screen, but it scrolls away.
+- **Never:** display sizes with no scale. Use 3–4 display steps, each with one role.
+- **Never:** long paragraphs in ALL CAPITALS, or body text under 16 px.
+- **Never:** a photograph or block touching a band while leaving wide space at its sides. The space between sections keeps a consistent rhythm.
 
-## Yang tetap layak diambil
+## What is still worth taking
 
-| Pola | Fungsi |
+| Pattern | Function |
 | --- | --- |
-| "8 spots available: 6 untuk 14–18, 2 untuk 18+ ATP" | Kelangkaan yang jujur dan spesifik |
-| Tombol daftar tepat setelah kriteria penerimaan | Ajakan di titik keputusan |
-| Video hero berisi pemain akademi sendiri | Bukti nyata, bukan foto stok |
+| "8 spots available: 6 for 14–18, 2 for 18+ ATP" | Honest, specific scarcity |
+| The apply button right after the admission criteria | A call to action at the point of decision |
+| A hero video of the academy's own players | Real proof, not stock photos |
 
 
-## Keputusan (2026-11-02)
+## Decision (2026-11-02)
 
-Owner mendelegasikan keputusan kepada Claude ("saya percayakan ke kamu dulu"). Semua usulan aturan di review ini **diterapkan** ke `team/taste.md`, masing-masing ditandai "decided by Claude on the owner's delegation" untuk ditinjau owner. Untuk aturan ritme jarak, foto atau blok selebar penuh yang sengaja bertemu tetap dibolehkan; aturan radius dijadikan *Prefer*, bukan *Always*.
+The owner delegated the decision to Claude ("saya percayakan ke kamu dulu": I'll leave it to you for now). Every proposed rule in this review was **applied** to `team/taste.md`, each marked "decided by Claude on the owner's delegation" for the owner to review. For the spacing-rhythm rule, full-width photographs or blocks that meet on purpose are still allowed; the radius rule became a *Prefer*, not an *Always*.

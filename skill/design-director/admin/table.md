@@ -25,7 +25,7 @@ begini?"; **when / when not**, because design is contextual and every rule has a
 audit, **[Research]** basics found in the sources beyond the owner's list.
 
 Use the rules as defaults, not laws: a decision that departs from one is fine when its reason is
-written in `.design/deliver.md` → "Alasan desain" (`rules/rationale.md`), citing the rule id.
+written in `.design/deliver.md` → "Design rationale" (`rules/rationale.md`), citing the rule id.
 
 **Measured by `inspect.mjs`** (severities in `rules/style-defaults.json`, tunable per team or brand;
 a table counts when it is a `<table>`, `role="table"` or `role="grid"` with three data rows or more):
@@ -247,7 +247,7 @@ report). `title` passes the truncation check although it is mouse-only (see T8).
   toolbar is acceptable when its buttons are disabled until something is selected and the count is
   shown. Not needed without T4.
 - **Access.** Put the bar where focus can reach it next (before the table in reading order), name it
-  ("Aksi untuk produk terpilih"), announce the count in a polite live region (S28).
+  ("Actions for the selected products"), announce the count in a polite live region (S28).
 - **Measured:** `table-bulk-actions` (desktop). **Sources.** S6, S13, S24, S28.
 
 ## Beyond the owner's list [Research]
@@ -306,7 +306,7 @@ report). `title` passes the truncation check although it is mouse-only (see T8).
 ### T16. Row actions: visible, labelled per row; details in a side panel
 
 - **Rule.** One or two row actions stay visible in the last column; more go into a "⋯" menu with a
-  name per row ("Aksi untuk Kopi Arabika"). Open a record's details or edit form in a side panel or
+  name per row ("Actions for Kopi Arabika"). Open a record's details or edit form in a side panel or
   its own page, not a modal over the table.
 - **Why.** Hover-only actions are invisible until found and do not exist on touch; modals hide the
   rows people want to compare while editing.
