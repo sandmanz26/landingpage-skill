@@ -1,0 +1,906 @@
+{
+  "target": "https://bernicebakery.com/",
+  "url": "https://bernicebakery.com/",
+  "time": "2026-12-20T12:12:08.817Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30361,
+  "lcpMs": 15772,
+  "lcpElement": {
+    "time": 15772,
+    "size": 246870,
+    "url": "https://bernicebakery.com/cdn/shop/files/BERNICE_HeroCakeImage.jpg?v=1771967179&width=832",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 3336,
+  "blockingMs": 2062,
+  "firstLoad": {
+    "kb": 2273,
+    "requests": 147,
+    "byKind": {
+      "html": 39,
+      "css": 30,
+      "js": 432,
+      "image": 1127,
+      "svg": 495,
+      "other-text": 3,
+      "font": 145,
+      "other": 3,
+      "json": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 3652,
+    "requests": 293,
+    "byKind": {
+      "html": 39,
+      "css": 30,
+      "js": 1357,
+      "image": 1580,
+      "svg": 495,
+      "other-text": 3,
+      "font": 145,
+      "other": 3,
+      "json": 1
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/bernice-logo-temp-dark.png?v=1714674815&width=300",
+      "natural": [
+        390,
+        63
+      ],
+      "shown": [
+        191,
+        31
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/bernice-logo-temp.png?v=1714674815&width=300",
+      "natural": [
+        390,
+        63
+      ],
+      "shown": [
+        191,
+        31
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/2.png?v=1729541687&width=420",
+      "natural": [
+        390,
+        487
+      ],
+      "shown": [
+        359,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-11.jpg?v=1721423203&width=420",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        359,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 45
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-59.jpg?v=1721423202&width=420",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        359,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/BERNICE_HeroCakeImage.jpg?v=1771967179&width=832",
+      "natural": [
+        389,
+        282
+      ],
+      "shown": [
+        390,
+        633
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 161
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/cake.svg?v=1714513357&width=400",
+      "natural": [
+        164,
+        150
+      ],
+      "shown": [
+        90,
+        90
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 96
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/birthday-cookie-1.jpg?v=1773100723&width=480",
+      "natural": [
+        389,
+        487
+      ],
+      "shown": [
+        309,
+        309
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/birthday-cookie-2.png?v=1773148694&width=480",
+      "natural": [
+        389,
+        389
+      ],
+      "shown": [
+        309,
+        309
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 53
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/smores-cookie-1.jpg?v=1773100957&width=480",
+      "natural": [
+        389,
+        487
+      ],
+      "shown": [
+        309,
+        309
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/smores-cookie-2.png?v=1773149080&width=480",
+      "natural": [
+        389,
+        389
+      ],
+      "shown": [
+        309,
+        309
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/white-dark-chocolate-chunk-cookie-1.jpg?v=1773100234&width=480",
+      "natural": [
+        389,
+        487
+      ],
+      "shown": [
+        309,
+        309
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 29
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/white-dark-chocolate-chunk-cookie-2.png?v=1773148567&width=480",
+      "natural": [
+        389,
+        389
+      ],
+      "shown": [
+        309,
+        309
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 53
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-168.jpg?v=1721423202&width=500",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        254,
+        234
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-50.jpg?v=1721423202&width=500",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        254,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-59.jpg?v=1721423202&width=500",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        254,
+        234
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/cake_full.svg?v=1714513357&width=240",
+      "natural": [
+        164,
+        150
+      ],
+      "shown": [
+        80,
+        80
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 97
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-4.jpg?v=1721423203&width=500",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        254,
+        234
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 93
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-184.jpg?v=1721423203&width=500",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        254,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 47
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-164.jpg?v=1721423202&width=500",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        254,
+        234
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/cookie_full.svg?v=1716373865&width=240",
+      "natural": [
+        275,
+        150
+      ],
+      "shown": [
+        80,
+        80
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 102
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-40.jpg?v=1721423203&width=500",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        254,
+        234
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 60
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-160.jpg?v=1716391349&width=500",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        254,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 53
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Two_Food_Photograhers-6.jpg?v=1716391225&width=500",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        254,
+        234
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 63
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/double-dark-chocolate-cookie-1.jpg?v=1773101105&width=480",
+      "natural": [
+        389,
+        487
+      ],
+      "shown": [
+        359,
+        359
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/double-dark-chocolate-cookie-2.png?v=1773148933&width=480",
+      "natural": [
+        389,
+        389
+      ],
+      "shown": [
+        359,
+        359
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 52
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/milk-chocolate-caramel-cookie-1.jpg?v=1773101263&width=480",
+      "natural": [
+        389,
+        487
+      ],
+      "shown": [
+        359,
+        359
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 38
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/milk-chocolate-caramel-cookie-2.png?v=1773148998&width=480",
+      "natural": [
+        389,
+        389
+      ],
+      "shown": [
+        359,
+        359
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/salted-caramel-pecan-cookie-1.jpg?v=1773101494&width=480",
+      "natural": [
+        389,
+        487
+      ],
+      "shown": [
+        359,
+        359
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/salted-caramel-pecan-cookie-2.png?v=1773149056&width=480",
+      "natural": [
+        389,
+        389
+      ],
+      "shown": [
+        359,
+        359
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 59
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/4.png?v=1714669992&width=200",
+      "natural": [
+        390,
+        115
+      ],
+      "shown": [
+        118,
+        100
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/5.png?v=1714669992&width=200",
+      "natural": [
+        390,
+        111
+      ],
+      "shown": [
+        118,
+        100
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/BAKING_IS_A_LOVE_AFFAIR_1.png?v=1714669992&width=200",
+      "natural": [
+        390,
+        165
+      ],
+      "shown": [
+        118,
+        100
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Fove_12.png?v=1721333605&width=200",
+      "natural": [
+        390,
+        296
+      ],
+      "shown": [
+        118,
+        100
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Journal-de-montreal-logo.png?v=1729211396&width=200",
+      "natural": [
+        390,
+        239
+      ],
+      "shown": [
+        118,
+        100
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/Bernice-6.jpg?v=1727835563&width=500",
+      "natural": [
+        390,
+        487
+      ],
+      "shown": [
+        330,
+        439
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 45
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/cake_full.svg?v=1714513357&width=200",
+      "natural": [
+        164,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 97
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/cookie_full.svg?v=1716373865&width=200",
+      "natural": [
+        275,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 102
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/uber-eats-app-logo-kerala-600nw-2364513799.webp?v=1723130367&width=400",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        50,
+        50
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://bernicebakery.com/cdn/shop/files/57e3fcf8-30f0-40dc-9d47-f8697c987e9b.png?v=1723130380&width=400",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        50,
+        50
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    }
+  ],
+  "fonts": {
+    "files": 6,
+    "kb": 145,
+    "formats": [
+      "application/font-woff2",
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "balto",
+        "weight": "900",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "balto",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "balto",
+        "weight": "500",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Apfel Grotezk",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Apfel Grotezk",
+        "weight": "600",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Apfel Grotezk",
+        "weight": "800",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1504,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 15.8 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://bernicebakery.com/cdn/shop/files/BERNICE_HeroCakeImage.jpg?v=1771967179&width=832"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 2062 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 2273 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":39,\"css\":30,\"js\":432,\"image\":1127,\"svg\":495,\"other-text\":3,\"font\":145,\"other\":3,\"json\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "432 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://bernicebakery.com/cdn/shop/files/BERNICE_HeroCakeImage.jpg?v=1771967179&width=832"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "10 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://bernicebakery.com/cdn/shop/files/2.png?v=1729541687&width=420",
+        "icebakery.com/cdn/shop/files/Two_Food_Photograhers-11.jpg?v=1721423203&width=420",
+        "icebakery.com/cdn/shop/files/Two_Food_Photograhers-59.jpg?v=1721423202&width=420"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "1 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "161 KB /shop/files/BERNICE_HeroCakeImage.jpg?v=1771967179&width=832"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "6 font files on first load (145 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "6 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "balto",
+        "balto",
+        "balto"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1504 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

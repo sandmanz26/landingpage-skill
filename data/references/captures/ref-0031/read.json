@@ -1,0 +1,440 @@
+{
+  "url": "https://tarubali.com/",
+  "readAt": "2026-12-20T12:03:32.636Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 1,
+      "visibleText": 8
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 8
+    },
+    {
+      "atMs": 2500,
+      "running": 1,
+      "visibleText": 8
+    },
+    {
+      "atMs": 4500,
+      "running": 24,
+      "visibleText": 13
+    }
+  ],
+  "scroll": [
+    {
+      "at": 533,
+      "scrolledPx": 507,
+      "pinned": {
+        "count": 6,
+        "examples": [
+          "<div.transition-opacity>",
+          "<div.pointer-events-auto>",
+          "<div.bg-cover>",
+          "<video.w-full>"
+        ]
+      },
+      "sideways": {
+        "count": 89,
+        "examples": [
+          "<div.relative> ←91px",
+          "<div.w-fit> ←91px",
+          "<ul.flex> ←91px",
+          "<li> ←91px"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<div.bottle> 83°"
+        ]
+      }
+    },
+    {
+      "at": 1073,
+      "scrolledPx": 537,
+      "pinned": {
+        "count": 18,
+        "examples": [
+          "<section.flex-1>",
+          "<nav.relative>",
+          "<button.hover:border-current> \"EN\"",
+          "<button.group>"
+        ]
+      },
+      "sideways": {
+        "count": 89,
+        "examples": [
+          "<div.relative> ←87px",
+          "<div.w-fit> ←87px",
+          "<ul.flex> ←87px",
+          "<li> ←87px"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<div.bottle> 88°"
+        ]
+      }
+    },
+    {
+      "at": 1613,
+      "scrolledPx": 537,
+      "pinned": {
+        "count": 13,
+        "examples": [
+          "<section.flex-1>",
+          "<nav.relative>",
+          "<button.hover:border-current> \"EN\"",
+          "<button.group>"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<div.bottle> -273°"
+        ]
+      }
+    },
+    {
+      "at": 2153,
+      "scrolledPx": 538,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<section.flex-1>",
+          "<nav.relative>",
+          "<button.hover:border-current> \"EN\"",
+          "<button.group>"
+        ]
+      },
+      "slower": {
+        "count": 4,
+        "examples": [
+          "<div.transition-opacity> ×0.09",
+          "<div.bottle> ×0.13",
+          "<figure.h-68> ×0.18",
+          "<img.h-full> ×0.18"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<div.bottle> 82°"
+        ]
+      }
+    },
+    {
+      "at": 2693,
+      "scrolledPx": 538,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<section.flex-1>",
+          "<nav.relative>",
+          "<button.hover:border-current> \"EN\"",
+          "<button.group>"
+        ]
+      }
+    },
+    {
+      "at": 3233,
+      "scrolledPx": 538,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<section.flex-1>",
+          "<nav.relative>",
+          "<button.hover:border-current> \"EN\"",
+          "<button.group>"
+        ]
+      },
+      "slower": {
+        "count": 8,
+        "examples": [
+          "<header.sm:-mt-40> ×0.42",
+          "<div.prose-headings:max-w-[33ch]> ×0.42",
+          "<div.blocks-renderer> ×0.42",
+          "<h6.accent-xl> ×0.42"
+        ]
+      }
+    },
+    {
+      "at": 3773,
+      "scrolledPx": 538,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<section.flex-1>",
+          "<nav.relative>",
+          "<button.hover:border-current> \"EN\"",
+          "<button.group>"
+        ]
+      },
+      "slower": {
+        "count": 8,
+        "examples": [
+          "<header.sm:-mt-40> ×0.14",
+          "<div.prose-headings:max-w-[33ch]> ×0.14",
+          "<div.blocks-renderer> ×0.14",
+          "<h6.accent-xl> ×0.14"
+        ]
+      }
+    },
+    {
+      "at": 4313,
+      "scrolledPx": 538,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<section.flex-1>",
+          "<nav.relative>",
+          "<button.hover:border-current> \"EN\"",
+          "<button.group>"
+        ]
+      }
+    },
+    {
+      "at": 4852,
+      "scrolledPx": 537,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<section.flex-1>",
+          "<nav.relative>",
+          "<button.hover:border-current> \"EN\"",
+          "<button.group>"
+        ]
+      }
+    },
+    {
+      "at": 5393,
+      "scrolledPx": 538,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<section.flex-1>",
+          "<nav.relative>",
+          "<button.hover:border-current> \"EN\"",
+          "<button.group>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 800,
+        "delayMs": 1700,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<section.flex-1.flex>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 800,
+        "delayMs": 1700,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<section.flex-1.flex>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 800,
+        "delayMs": 1400,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div#bottle-frame.transition-opacity.duration-800>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 800,
+        "delayMs": 1700,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.blocks-renderer.space-y-3>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 800,
+        "delayMs": 1700,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<svg#arrow>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 800,
+        "delayMs": 1700,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<figure.fixed.inset-0>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 500,
+        "delayMs": 500,
+        "easing": "cubic-bezier(0.4, 0, 1, 1)",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<footer.transition-opacity.duration-500>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "slide-infinite",
+        "durationMs": 18000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.relative.w-max>"
+      }
+    ],
+    "keyframes": [
+      "slide-infinite",
+      "spin",
+      "accordion-down",
+      "accordion-up"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 2,
+    "transitions": [
+      {
+        "rule": "all · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.5s · ease-in",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.5s · ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "background-color, transform, width, top, bottom · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform, translate, scale, rotate · 0.5s · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, backdrop-filter, display, content-visibility, overlay, pointer-events · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color, padding · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "left, right · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "width · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div#bottle-frame.transition-opacity.duration-800>",
+        "height": 819
+      },
+      {
+        "el": "<header.sm:-mt-40.py-44>",
+        "height": 900
+      },
+      {
+        "el": "<div.sticky.top-0>",
+        "height": 895
+      }
+    ],
+    "videos": 5,
+    "autoplayVideos": 0,
+    "pageHeight": 16566,
+    "title": "Taru Bali • Botanical Body Care"
+  },
+  "hover": [
+    {
+      "el": "\"AR\"",
+      "changes": [
+        "color",
+        "background"
+      ],
+      "transition": "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    {
+      "el": "\"DE\"",
+      "changes": [
+        "color",
+        "background"
+      ],
+      "transition": "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    {
+      "el": "\"Partnership\"",
+      "changes": [
+        "color",
+        "background"
+      ],
+      "transition": "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    }
+  ],
+  "phone": {
+    "note": "6107 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 21
+}

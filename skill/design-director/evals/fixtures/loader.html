@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loader</title>
+<link rel="icon" href="data:,">
+<!-- Speed fixture (motion/functions.md → no loading screen): a counter loader covers the title for 4 s. -->
+<style>
+  body { margin: 0; font: 18px/1.5 Georgia, serif; }
+  main { padding: 24px; }
+  #loader { position: fixed; inset: 0; background: #111; color: #eee; display: grid; place-items: center; font: 72px/1 Georgia, serif; z-index: 10; }
+</style>
+</head>
+<body>
+<div id="loader">00</div>
+<main>
+  <h1>Roti kayu manis, keluar oven jam tujuh</h1>
+  <p>Toko roti kecil di Jalan Braga. Pesan sebelum jam sepuluh, ambil siang ini.</p>
+</main>
+<script>
+  let n = 0;
+  const el = document.getElementById('loader');
+  const tick = setInterval(() => { n = Math.min(99, n + 3); el.textContent = String(n).padStart(2, '0'); }, 120);
+  setTimeout(() => { clearInterval(tick); el.remove(); }, 4000);
+</script>
+</body>
+</html>

@@ -150,7 +150,12 @@ in `.design/deliver.md` under "Supaya lebih bagus". A `section` run uses the pag
 
 ## Implementation, lightest first
 
-1. **CSS** for feedback and simple reveals.
+Every library is paid on the visitor's phone (`rules/objective.md` → Speed): the JS budget is
+150 KB by default, and batch-016's heaviest motion sites (WebGL, GSAP + canvases) blocked the main
+thread for 1.3-2.4 s on the lab phone.
+
+1. **CSS** for feedback and simple reveals; scroll-driven animations (`animation-timeline: view()`)
+   where supported, with the still state as the fallback.
 2. **View Transitions API** for page changes and shared-element continuity; browsers without it
    simply change page.
 3. **GSAP + ScrollTrigger** or **Motion** for choreography and scroll-linked sequences.
@@ -162,6 +167,12 @@ in `.design/deliver.md` under "Supaya lebih bagus". A `section` run uses the pag
 - Content is visible without JavaScript and never stays hidden if a script fails: reveal from a
   visible state, or add the hidden state from script.
 - `prefers-reduced-motion: reduce` keeps every piece of content and removes the travel.
-- No loading screen that holds the content back.
+- No loading screen that holds the content back: no counter, percent or logo loader, no "enter"
+  screen before the page. Measured: the speed check's `speed-title-late` (the h1 first seen
+  uncovered more than 2.5 s into the lab load, or more than 1 s after the largest paint, or never).
+  Why: in batch-016, 7 of 16 award-winning sites opened on a loader or an entrance gate, four phone
+  frames showed nothing else, and two loaders made LCP look fast while the title waited (TrueKind:
+  LCP 0.9 s, title still covered after 30 s on the lab phone). Brand character goes into the first
+  screen itself (`staged-entrance`), which is the content.
 - The entrance and the state transitions in the motion spec are built, each with its reduced-motion
   version; a loop longer than 5 s has a pause control (above).

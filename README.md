@@ -47,14 +47,15 @@ Setelah terpasang, cukup minta ke Claude Code, misalnya *"Buatkan halaman untuk 
 
 | Perintah | Fungsi |
 | --- | --- |
-| `node scripts/inspect.mjs <url atau file>` | Membuka halaman di browser pada 1440/768/390px, mengukur kontras, overflow, font, tap target, konten tersembunyi, pola default AI, lalu menyimpan screenshot dan inventaris desain |
+| `node scripts/inspect.mjs <url atau file>` | Membuka halaman di browser pada 1440/768/390px, mengukur kontras, overflow, font, tap target, konten tersembunyi, pola default AI, fundamental desain (jarak baris, pengelompokan judul, titik fokus, fokus keyboard) dan kecepatan di HP simulasi 4G, lalu menyimpan screenshot dan inventaris desain |
+| `node scripts/speed.mjs <url atau file>` | Kecepatan saja, sekitar 10 detik: LCP, kapan judul terlihat (loader ketahuan), berat muatan awal per jenis dibanding budget di spec, gambar terlalu besar atau tanpa ukuran, font, script yang memblokir. Estimasi lab, bukan data pengunjung nyata |
 | `node scripts/lint.mjs <folder>` | Mencari copy klise (Inggris dan Indonesia), placeholder, dan pola styling default di source |
 | `node scripts/draw.mjs --sector health --options 3` | Membagikan 3 arah desain yang berbeda |
 | `node scripts/progress.mjs status` | Melihat posisi langkah dan gerbang di proyek |
 | `node scripts/floor.mjs <file> --sections` | Mengukur "batas bawah" halaman: isi dan jumlah bagian, fakta pengunjung (jam buka, fasilitas, alamat), interaksi, bentuk dan kedalaman, variasi tata letak, elemen brand, gambar |
 | `node scripts/read.mjs <url> --out <folder>` | Membaca referensi dengan cepat (sekitar 20 detik): cara halaman bergerak, lembar gambar saat dimuat dan digulir |
 | `node scripts/motion.mjs list` | Daftar resep motion yang sudah diuji; `get <id>` memberi kodenya |
-| `node scripts/photos.mjs search "<kata>" --sheet sheet.png` | Mencari foto stok berlisensi (tanpa key: Openverse, Wikimedia; dengan key gratis: Unsplash, Pexels, Pixabay); `generate "<gambar>"` membuat draf gambar AI gratis |
+| `node scripts/photos.mjs search "<kata>" --sheet sheet.png` | Mencari foto stok berlisensi (tanpa key: Openverse, Wikimedia; dengan key gratis: Unsplash, Pexels, Pixabay); `generate "<gambar>"` membuat draf gambar AI gratis; `fit <file>` mengecilkan foto ke WebP seukuran tampilan dan mencetak `srcset` |
 | `node scripts/placeholder.mjs sheet` | Placeholder foto yang didesain, mengikuti warna halaman |
 
 ## Mengisi selera tim

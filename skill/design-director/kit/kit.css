@@ -41,7 +41,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--ground); color: var(--ink); font: var(--step-0)/1.6 var(--font-text); }
 img { display: block; max-width: 100%; height: auto; }
-h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.08; margin: 0; letter-spacing: -0.01em; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.08; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
 h2 { font-size: var(--step-3); }
 h3 { font-size: var(--step-1); line-height: 1.25; }
 p { margin: 0; }

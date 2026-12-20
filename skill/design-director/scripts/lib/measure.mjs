@@ -582,6 +582,128 @@ export function measure({ rules, viewport }) {
   const broken = [...document.querySelectorAll('img')].filter((i) => i.complete && i.naturalWidth === 0 && i.getAttribute('src'));
   if (broken.length) add('FAIL', 'img-broken', `${broken.length} images failed to load`, broken.slice(0, 3).map((i) => i.getAttribute('src')));
 
+  // --- design fundamentals (rules/fundamentals.md): leading, caps tracking, centred text, grouping,
+  // a lead in the first screen, button styles, one-word last lines. Severities in rules/style-defaults.json.
+  {
+    const lh = (cs) => (cs.lineHeight === 'normal' ? parseFloat(cs.fontSize) * 1.2 : parseFloat(cs.lineHeight));
+    const lineCount = (el, cs) => Math.max(1, Math.round(el.getBoundingClientRect().height / lh(cs)));
+    // F1 running text leading
+    const tight = [];
+    const loose = [];
+    for (const el of textEls.filter((e) => ['P', 'LI', 'DD', 'BLOCKQUOTE'].includes(e.tagName) && ownText(e).length > 120)) {
+      const cs = getComputedStyle(el);
+      const r = lh(cs) / parseFloat(cs.fontSize);
+      // A large pull quote is display type (F2), not running text.
+      if (parseFloat(cs.fontSize) >= 24 || lineCount(el, cs) < 2) continue;
+      if (r < 1.3) tight.push(`${r.toFixed(2)} ${snippet(el)}`);
+      else if (r > 1.9) loose.push(`${r.toFixed(2)} ${snippet(el)}`);
+    }
+    if (tight.length) style('leading-body', `${tight.length} paragraph(s) with line height under 1.3 of the font size: running text reads best at about 1.4-1.6`, tight.slice(0, 3));
+    if (loose.length) style('leading-body', `${loose.length} paragraph(s) with line height over 1.9: the lines drift apart; about 1.4-1.6`, loose.slice(0, 3));
+    // F2 display leading: large headings that wrap, set as loose as body text (the common default)
+    const looseDisplay = [];
+    for (const h of vis.filter((e) => /^H[1-3]$/.test(e.tagName) || (ownText(e).length > 8 && parseFloat(getComputedStyle(e).fontSize) >= 40))) {
+      const cs = getComputedStyle(h);
+      const px = parseFloat(cs.fontSize);
+      if (px < 32 || lineCount(h, cs) < 2) continue;
+      const r = lh(cs) / px;
+      if (r > 1.35) looseDisplay.push(`${r.toFixed(2)} at ${px}px ${snippet(h)}`);
+    }
+    if (looseDisplay.length) style('leading-display', `${looseDisplay.length} large heading(s) that wrap with line height over 1.35: display type is set tight, about 1.0-1.2, so the lines read as one shape`, looseDisplay.slice(0, 3));
+    // F3 small capitals without tracking
+    const caps = [];
+    for (const el of textEls) {
+      const cs = getComputedStyle(el);
+      const t = ownText(el);
+      const px = parseFloat(cs.fontSize);
+      if (px > 20 || t.replace(/[^\p{L}]/gu, '').length < 4) continue;
+      const upper = cs.textTransform === 'uppercase' || (t === t.toUpperCase() && /\p{Lu}{4}/u.test(t));
+      if (!upper) continue;
+      const ls = cs.letterSpacing === 'normal' ? 0 : parseFloat(cs.letterSpacing) / px;
+      if (ls < 0.04) caps.push(`${(ls * 100).toFixed(0)}% ${snippet(el)}`);
+    }
+    if (caps.length >= 2) style('caps-tracking', `${caps.length} small all-capital labels set without letter-spacing: capitals need about 5-12% more space between letters to read`, caps.slice(0, 3));
+    // F4 centred running text
+    const centred = [];
+    for (const el of textEls.filter((e) => ['P', 'LI', 'DD'].includes(e.tagName))) {
+      const cs = getComputedStyle(el);
+      if (cs.textAlign !== 'center' || parseFloat(cs.fontSize) >= 28) continue;
+      if (lineCount(el, cs) > 3) centred.push(snippet(el));
+    }
+    if (centred.length) style('centred-text', `${centred.length} centred paragraph(s) of more than three lines: the eye loses each line's start; left-align running text, centre only short lines`, centred.slice(0, 3));
+    // F5 proximity: a heading sits closer to its own text than to what came before it
+    const loose2 = [];
+    for (const h of vis.filter((e) => /^H[2-4]$/.test(e.tagName))) {
+      const next = h.nextElementSibling;
+      const prev = h.previousElementSibling;
+      // A picture above a card's heading is the card's own head, not the block before it.
+      if (!next || !prev || !visible(next) || !visible(prev) || prev.matches('img, picture, figure, svg, video, canvas') || prev.querySelector(':scope > img, :scope > picture, :scope > svg, :scope > video')) continue;
+      const hr = h.getBoundingClientRect();
+      const nr = next.getBoundingClientRect();
+      const pr = prev.getBoundingClientRect();
+      // Side by side (a heading beside its text), or overlapping: not a stack.
+      if (nr.top < hr.bottom - 2 || pr.bottom > hr.top + 2 || Math.abs(nr.left - hr.left) > hr.width) continue;
+      const above = hr.top - pr.bottom;
+      const below = nr.top - hr.bottom;
+      if (below >= 8 && above < below * 1.2) loose2.push(`${Math.round(above)}px above, ${Math.round(below)}px below ${snippet(h)}`);
+    }
+    if (loose2.length >= 2) style('heading-proximity', `${loose2.length} heading(s) sit as far from their own text as from what came before: put more space above a heading than below it (about 1.5x or more) so it groups with its text`, loose2.slice(0, 3));
+    // F6 a lead in the first screen: the largest text clearly larger than the next, or a large picture
+    // Mostly inside the first screen: the next section's heading peeking at the bottom edge does not compete.
+    const firstScreen = (e) => {
+      const r = e.getBoundingClientRect();
+      const inside = Math.max(0, Math.min(r.bottom, innerHeight) - Math.max(r.top, 0));
+      return r.width > 0 && r.height > 0 && inside >= r.height * 0.6;
+    };
+    const sizesFirst = [...new Set(textEls.filter((e) => firstScreen(e) && ownText(e).length > 2 && !e.closest('nav, header [role="navigation"]')).map((e) => Math.round(parseFloat(getComputedStyle(e).fontSize))))].sort((a, b) => b - a);
+    const bigPicture = vis.some((e) => {
+      if (!e.matches('img, video, picture, canvas, svg') && !(getComputedStyle(e).backgroundImage.includes('url('))) return false;
+      const r = e.getBoundingClientRect();
+      const area = Math.max(0, Math.min(r.right, innerWidth) - Math.max(r.left, 0)) * Math.max(0, Math.min(r.bottom, innerHeight) - Math.max(r.top, 0));
+      return area >= innerWidth * innerHeight * 0.25;
+    });
+    if (sizesFirst.length >= 2 && !bigPicture && sizesFirst[0] / sizesFirst[1] < 1.25)
+      style('focal-point', `Nothing leads the first screen: the largest text (${sizesFirst[0]}px) is less than 1.25x the next (${sizesFirst[1]}px) and no picture fills a quarter of the screen; give one element clear priority`);
+    // F7 filled button styles across the page
+    const fills = new Map();
+    for (const el of vis.filter((e) => e.matches('a, button, [role="button"], input[type="submit"]'))) {
+      const cs = getComputedStyle(el);
+      const bg = rgba(cs.backgroundColor);
+      const r = el.getBoundingClientRect();
+      if (bg.a < 0.5 || r.height < 28 || r.width > innerWidth * 0.6 || el.closest('th, td, [role="grid"]')) continue;
+      const h = hsl(bg);
+      if (h.s < 0.15 && (h.l > 0.92 || h.l < 0.08)) continue; // white or black chips follow the ground
+      const key = hex(bg);
+      if (!fills.has(key)) fills.set(key, snippet(el));
+    }
+    if (fills.size > 3) style('button-styles', `${fills.size} different filled button colours: one primary action colour, one secondary at most, so the visitor knows which button matters`, [...fills.entries()].slice(0, 5).map(([k, v]) => `${k} ${v}`));
+    // F8 one word alone on the last line of a large heading
+    const widows = [];
+    for (const h of vis.filter((e) => /^H[1-3]$/.test(e.tagName))) {
+      const cs = getComputedStyle(h);
+      if (parseFloat(cs.fontSize) < 28 || /balance|pretty/.test(cs.textWrap || cs.textWrapStyle || '')) continue;
+      const words = (h.innerText || '').trim().split(/\s+/);
+      if (words.length < 4) continue;
+      const range = document.createRange();
+      range.selectNodeContents(h);
+      const rects = [...range.getClientRects()].filter((q) => q.width > 1);
+      if (!rects.length) continue;
+      const lines = [];
+      for (const q of rects) {
+        const line = lines.find((l) => Math.abs(l.top - q.top) < parseFloat(cs.fontSize) * 0.5);
+        if (line) line.width += q.width;
+        else lines.push({ top: q.top, width: q.width });
+      }
+      lines.sort((a, b) => a.top - b.top);
+      if (lines.length < 2) continue;
+      const lastWord = words[words.length - 1];
+      const lastW = lines[lines.length - 1].width;
+      const widest = Math.max(...lines.map((l) => l.width));
+      if (lastW < widest * 0.25 && lastW < parseFloat(cs.fontSize) * Math.max(4, lastWord.length * 0.75)) widows.push(snippet(h));
+    }
+    if (widows.length) style('heading-widow', `${widows.length} large heading(s) end with one short word alone on the last line: set text-wrap: balance on headings (or rewrite)`, widows.slice(0, 3));
+  }
+
   // --- inventory of the design system actually in use
   const textColours = new Set();
   const backgroundColours = new Set();

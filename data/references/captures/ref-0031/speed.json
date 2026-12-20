@@ -1,0 +1,983 @@
+{
+  "target": "https://tarubali.com/",
+  "url": "https://tarubali.com/",
+  "time": "2026-12-20T12:08:25.478Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30154,
+  "lcpMs": 23648,
+  "lcpElement": {
+    "time": 23648,
+    "size": 6125,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Natural Ingredients, Botanical Body Oil & Soap"
+  },
+  "fcpMs": 20728,
+  "blockingMs": 2389,
+  "firstLoad": {
+    "kb": 5499,
+    "requests": 109,
+    "byKind": {
+      "html": 70,
+      "css": 4,
+      "json": 41,
+      "js": 689,
+      "image": 4433,
+      "font": 262,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 11321,
+    "requests": 168,
+    "byKind": {
+      "html": 70,
+      "css": 4,
+      "json": 454,
+      "js": 706,
+      "image": 6636,
+      "font": 262,
+      "other-text": 1,
+      "video": 3190
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://ik.imagekit.io/tarubali/taru_bali_herbal_soap_21cc038f72.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        496
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 99
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/organic_cold_processed_herbal_soap2_0e801ff75b.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 150
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/bottle_design_fb33059eae.webp?tr=w-320,q-90",
+      "natural": [
+        390,
+        1146
+      ],
+      "shown": [
+        350,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/herbal_oil_7565003420.jpg?tr=w-320,q-90",
+      "natural": [
+        144,
+        194
+      ],
+      "shown": [
+        135,
+        163
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/taru_bali_oil_d0726e699d.jpg?tr=w-320,q-90",
+      "natural": [
+        144,
+        216
+      ],
+      "shown": [
+        135,
+        163
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/wellness_oil_and_herbal_soap_from_bali_0d78b8c8d6.jpg?tr=w-320,q-90",
+      "natural": [
+        144,
+        199
+      ],
+      "shown": [
+        135,
+        163
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/taru_bali_organic_natural_wellness_oil_7db4b9fc4a.jpg?tr=w-320,q-90",
+      "natural": [
+        144,
+        216
+      ],
+      "shown": [
+        135,
+        163
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/taru_bali_herbal_soap_21cc038f72.jpg?tr=w-320,q-90",
+      "natural": [
+        144,
+        183
+      ],
+      "shown": [
+        135,
+        163
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/organic_unique_wellness_oil_from_bali_866dfe215e.jpg?tr=w-320,q-90",
+      "natural": [
+        144,
+        216
+      ],
+      "shown": [
+        135,
+        163
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/TURMERIC_7ff0035488.webp?tr=w-480,q-90",
+      "natural": [
+        389,
+        532
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 71
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/RED_GINGER_2_d31351a270.webp?tr=w-480,q-90",
+      "natural": [
+        389,
+        532
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 53
+    },
+    {
+      "src": "https://tarubali.com/_nuxt/tarubali.DMFZoxPR.webp",
+      "natural": [
+        1850,
+        1119
+      ],
+      "shown": [
+        390,
+        527
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 178
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/premium_organic_wellness_oil2_108b8de0e6.jpg?tr=w-320,q-90",
+      "natural": [
+        128,
+        192
+      ],
+      "shown": [
+        120,
+        157
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://tarubali.com/_nuxt/border-proper.G88q_pCn.png",
+      "natural": [
+        3457,
+        128
+      ],
+      "shown": [
+        390,
+        45
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 105
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/tarubalioil_bbd7b6fdcd.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        425
+      ],
+      "shown": [
+        64,
+        77
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 104
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/wellness_oil_750d699deb.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        453
+      ],
+      "shown": [
+        64,
+        77
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 153
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/tarubali_12538906b2.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        64,
+        77
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 108
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/taru_bali_organic_natural_wellness_oil_7db4b9fc4a.jpg?tr=w-768,q-90",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        64,
+        77
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 114
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/icons_04_5e2bf3da03.webp?updatedAt=1774519496442&tr=w-320,q-90",
+      "natural": [
+        80,
+        79
+      ],
+      "shown": [
+        75,
+        75
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/Soap_Packaging_04_57bc460dca.webp?updatedAt=1780975984902&tr=w-320,q-90",
+      "natural": [
+        80,
+        76
+      ],
+      "shown": [
+        75,
+        75
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/taru_bali_soap_93960736ee.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        436
+      ],
+      "shown": [
+        64,
+        77
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 282
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/organic_soap_and_body_oil_2b14e56488.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        499
+      ],
+      "shown": [
+        64,
+        77
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 122
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/taru_bali_soap_2d369d12b2.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        64,
+        77
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 120
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/herbal_extracts_51a4fc7f1c.png?tr=w-309,q-90",
+      "natural": [
+        120,
+        123
+      ],
+      "shown": [
+        113,
+        116
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/multipurpose_8a724cc644.png?tr=w-309,q-90",
+      "natural": [
+        120,
+        123
+      ],
+      "shown": [
+        113,
+        116
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/balinese_hertiage_76a0670163.png?tr=w-309,q-90",
+      "natural": [
+        120,
+        123
+      ],
+      "shown": [
+        113,
+        116
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/clean_pure_5e7ddea659.png?tr=w-309,q-90",
+      "natural": [
+        120,
+        123
+      ],
+      "shown": [
+        113,
+        116
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/moisturizing_care_9370fc9168.png?tr=w-309,q-90",
+      "natural": [
+        120,
+        123
+      ],
+      "shown": [
+        113,
+        116
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://tarubali.com/_nuxt/balineseText.BDEmlPH2.png",
+      "natural": [
+        1448,
+        212
+      ],
+      "shown": [
+        390,
+        57
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/taru_bali_organic_wellness_oil_b016031873.jpg",
+      "natural": [
+        3400,
+        2088
+      ],
+      "shown": [
+        352,
+        458
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 196
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/wellness_c0c0960a67.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        259
+      ],
+      "shown": [
+        1287,
+        858
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 81
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/wellness_oil_42c7b37f14.webp?tr=w-640,q-90",
+      "natural": [
+        320,
+        446
+      ],
+      "shown": [
+        422,
+        462
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 60
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/taru_bali_partnerships_aa9b4e870c.jpg?tr=w-1024,q-90",
+      "natural": [
+        390,
+        498
+      ],
+      "shown": [
+        352,
+        450
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 91
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/manual_cooking_by_hand_taru_bali_oil_ca36041952.webp?updatedAt=1787716776921&tr=w-1024,q-90",
+      "natural": [
+        390,
+        259
+      ],
+      "shown": [
+        350,
+        219
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/3/taru_bali_bundle_herbal_oil_soap_natural_ingredients_balinese_ritual_set_ca7263cb24.webp?updatedAt=1780041490488&tr=w-1024,q-90",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        332,
+        207
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 106
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/heat_controlled_herbal_infusion_oil_taru_bali_nature_secrets_9a4f389547.webp?updatedAt=1779373502361&tr=w-1024,q-90",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        332,
+        207
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 58
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/3_f5377d6461.webp?updatedAt=1772779608739&tr=w-320,q-90",
+      "natural": [
+        80,
+        78
+      ],
+      "shown": [
+        75,
+        75
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/2_a77642e059.webp?updatedAt=1772779608506&tr=w-320,q-90",
+      "natural": [
+        80,
+        78
+      ],
+      "shown": [
+        75,
+        75
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://tarubali.com/_nuxt/Vegan.fnoVxqF1.webp",
+      "natural": [
+        394,
+        377
+      ],
+      "shown": [
+        105,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://ik.imagekit.io/tarubali/halal_d023a60e4f.webp?tr=w-320,q-90",
+      "natural": [
+        160,
+        65
+      ],
+      "shown": [
+        151,
+        61
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    }
+  ],
+  "fonts": {
+    "files": 7,
+    "kb": 262,
+    "formats": [
+      "woff",
+      "application/font-woff2"
+    ],
+    "faces": [
+      {
+        "family": "montserrat",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "montserrat",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "montserrat",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "montserrat",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "montserrat",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "alex-brush",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Perandary",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "montserrat",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "montserrat",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "montserrat",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "montserrat",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "montserrat",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "alex-brush",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1782,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 23.6 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p Natural Ingredients, Botanical Body Oil & Soap"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 2389 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 5499 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":70,\"css\":4,\"json\":41,\"js\":689,\"image\":4433,\"font\":262,\"other-text\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "689 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "282 KB https://ik.imagekit.io/tarubali/taru_bali_soap_93960736ee.jpg?tr=w-1024,q-90"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "2 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "3457px file shown at 390px, 105 KB https://tarubali.com/_nuxt/border-proper.G88q_pCn.png",
+        "3400px file shown at 352px, 196 KB it.io/tarubali/taru_bali_organic_wellness_oil_b016031873.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "4 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://tarubali.com/_nuxt/tarubali.DMFZoxPR.webp",
+        "https://tarubali.com/_nuxt/border-proper.G88q_pCn.png",
+        "https://tarubali.com/_nuxt/balineseText.BDEmlPH2.png",
+        "https://tarubali.com/_nuxt/Vegan.fnoVxqF1.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "10 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "150 KB ic_cold_processed_herbal_soap2_0e801ff75b.jpg?tr=w-1024,q-90",
+        "105 KB https://tarubali.com/_nuxt/border-proper.G88q_pCn.png",
+        "104 KB agekit.io/tarubali/tarubalioil_bbd7b6fdcd.jpg?tr=w-1024,q-90"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "7 font files on first load (262 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1782 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

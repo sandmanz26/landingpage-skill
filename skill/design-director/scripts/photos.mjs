@@ -13,6 +13,10 @@
 //        provider watermark, modest quality). Look at it before using it; it is a stand-in, marked
 //        data-generated on the page and listed in the deliver report (rules/illustration.md)
 //   node photos.mjs credits [--html]
+//   node photos.mjs fit <file or folder> [--widths 800,1600] [--quality 0.8] [--to dir]
+//        resizes each picture to the widths it is shown at and saves WebP (in the browser: no extra
+//        package), prints the <img srcset> to paste with width and height; the credit follows the
+//        files (rules/objective.md → Speed)
 //
 // Search runs without any key on Openverse and Wikimedia Commons. Free keys add better pictures:
 // UNSPLASH_ACCESS_KEY (unsplash.com/developers), PEXELS_API_KEY (pexels.com/api), PIXABAY_API_KEY
@@ -295,7 +299,62 @@ if (cmd === 'search') {
   }
   if (args.html) console.log(credits.map((c) => `<a href="${c.source}">${c.credit}</a>`).join(' · '));
   else for (const c of credits) console.log(`${c.credit} · ${c.source} · ${c.file}`);
+} else if (cmd === 'fit') {
+  if (!arg || !fs.existsSync(arg)) {
+    console.error('Usage: node photos.mjs fit <file or folder> [--widths 800,1600] [--quality 0.8] [--to dir]');
+    process.exit(2);
+  }
+  const files = fs.statSync(arg).isDirectory() ? fs.readdirSync(arg).filter((f) => /\.(jpe?g|png|webp)$/i.test(f) && !/-\d+w\.webp$/i.test(f)).map((f) => path.join(arg, f)) : [arg];
+  const widths = String(args.widths || '800,1600').split(',').map(Number).filter((n) => n > 0).sort((a, b) => a - b);
+  const quality = Math.min(1, Math.max(0.3, Number(args.quality || 0.8)));
+  const browser = await launch();
+  const page = await browser.newPage();
+  const credits = loadCredits();
+  for (const file of files) {
+    const mime = /png$/i.test(file) ? 'image/png' : /webp$/i.test(file) ? 'image/webp' : 'image/jpeg';
+    const data = `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`;
+    const out = await page.evaluate(async ({ data, widths, quality }) => {
+      const bmp = await createImageBitmap(await (await fetch(data)).blob());
+      const res = [];
+      for (const w0 of widths) {
+        const w = Math.min(w0, bmp.width);
+        const h = Math.round((bmp.height * w) / bmp.width);
+        const c = new OffscreenCanvas(w, h);
+        c.getContext('2d').drawImage(bmp, 0, 0, w, h);
+        const blob = await c.convertToBlob({ type: 'image/webp', quality });
+        const buf = new Uint8Array(await blob.arrayBuffer());
+        let bin = '';
+        for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode(...buf.subarray(i, i + 0x8000));
+        res.push({ w, h, b64: btoa(bin), type: blob.type });
+        if (w === bmp.width) break; // never enlarge
+      }
+      return { natural: [bmp.width, bmp.height], res };
+    }, { data, widths, quality });
+    const to = path.resolve(args.to || path.dirname(file));
+    fs.mkdirSync(to, { recursive: true });
+    const base = path.basename(file).replace(/\.[^.]+$/, '');
+    const made = [];
+    for (const r of out.res) {
+      if (r.type !== 'image/webp') {
+        console.error(`This browser cannot write WebP (${r.type}); keep the original and resize it elsewhere.`);
+        process.exit(1);
+      }
+      const f = path.join(to, `${base}-${r.w}w.webp`);
+      fs.writeFileSync(f, Buffer.from(r.b64, 'base64'));
+      made.push({ file: path.relative(process.cwd(), f), w: r.w, h: r.h, kb: Math.round(fs.statSync(f).size / 1024) });
+    }
+    const before = Math.round(fs.statSync(file).size / 1024);
+    const rel = path.relative(process.cwd(), path.resolve(file));
+    const c = credits.find((x) => x.file === rel);
+    if (c) c.fitted = made.map((m) => m.file);
+    const big = made[made.length - 1];
+    console.log(`${rel} (${out.natural[0]}px, ${before} KB) → ${made.map((m) => `${m.w}w ${m.kb} KB`).join(', ')}`);
+    console.log(`  <img src="${big.file}" srcset="${made.map((m) => `${m.file} ${m.w}w`).join(', ')}" sizes="(min-width: 960px) 50vw, 100vw" width="${big.w}" height="${big.h}" alt="…" loading="lazy" decoding="async">`);
+  }
+  if (credits.length) fs.writeFileSync(CREDITS, JSON.stringify(credits, null, 2));
+  await browser.close();
+  console.log('Set sizes= to how wide the picture is shown; the first screen\'s picture: drop loading="lazy", add fetchpriority="high".');
 } else {
-  console.error('Usage: node photos.mjs search "<query>" | get <provider:id or Unsplash link> | generate "<what the picture shows>" | credits [--html]');
+  console.error('Usage: node photos.mjs search "<query>" | get <provider:id or Unsplash link> | generate "<what the picture shows>" | credits [--html] | fit <file or folder> [--widths 800,1600]');
   process.exit(2);
 }

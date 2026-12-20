@@ -58,6 +58,52 @@ const check = (name, ok, detail = '') => {
   if (fs.existsSync(cr)) check('a closed drawer is not a fixed cover', !JSON.parse(fs.readFileSync(cr, 'utf8')).findings.some((f) => f.rule === 'fixed-cover'));
 }
 
+// speed (rules/objective.md → Speed): bytes, LCP on an emulated phone, pictures, blocking scripts; budget from the spec
+{
+  const cr = path.join(tmp, 'clean', 'report.json');
+  const clean = fs.existsSync(cr) ? JSON.parse(fs.readFileSync(cr, 'utf8')) : null;
+  check('inspect measures speed (LCP and first-load bytes)', !!(clean && clean.checks.speed && clean.checks.speed.firstLoad && clean.checks.speed.lcpMs != null), clean ? JSON.stringify(clean.checks.speed || {}).slice(0, 300) : 'no report');
+  const spec = path.join(tmp, 'speed-spec.md');
+  fs.writeFileSync(spec, '## Council\n- Engineering: static HTML; budget ≤ 20 KB first load, images ≤ 10 KB, JS ≤ 1 KB; tokens only\n');
+  const out = path.join(tmp, 'speed.json');
+  const r = run('speed.mjs', [path.join(fixtures, 'slow.html'), '--spec', spec, '--out', out, '--quiet']);
+  const rep = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, 'utf8')) : null;
+  const rules = new Set(rep ? rep.findings.map((f) => f.rule) : []);
+  check('speed reads the budget from the spec', rep && rep.budget.page === 20 && rep.budget.image === 10, rep ? JSON.stringify(rep.budget) : r.stderr);
+  for (const rule of ['speed-lcp-lazy', 'speed-weight', 'speed-image-oversize', 'speed-image-unsized', 'speed-blocking-script'])
+    check(`speed detects ${rule}`, rules.has(rule), [...rules].join(', ') + r.stderr);
+  check('speed exits 1 on a FAIL', r.status === 1);
+  const lo = path.join(tmp, 'loader-speed.json');
+  run('speed.mjs', [path.join(fixtures, 'loader.html'), '--out', lo, '--quiet']);
+  const lr = fs.existsSync(lo) ? JSON.parse(fs.readFileSync(lo, 'utf8')) : null;
+  check('speed sees a loader that covers the title (speed-title-late)', !!lr && lr.findings.some((f) => f.rule === 'speed-title-late') && lr.titleMs > 3500, lr ? `title ${lr.titleMs} lcp ${lr.lcpMs}` : 'no report');
+}
+
+// design fundamentals (rules/fundamentals.md F1-F9): each broken once in the fixture, none on the clean page
+{
+  const out = path.join(tmp, 'fundamentals');
+  const r = run('inspect.mjs', [path.join(fixtures, 'fundamentals.html'), '--out', out, '--quiet', '--allow', 'speed']);
+  const rep = fs.existsSync(path.join(out, 'report.json')) ? JSON.parse(fs.readFileSync(path.join(out, 'report.json'), 'utf8')) : null;
+  const rules = new Set(rep ? rep.findings.map((f) => f.rule) : []);
+  const F = ['leading-body', 'leading-display', 'caps-tracking', 'centred-text', 'heading-proximity', 'focal-point', 'button-styles', 'heading-widow', 'focus-visible'];
+  for (const rule of F) check(`inspect detects ${rule} (fundamentals)`, rules.has(rule), [...rules].join(', ') + r.stderr);
+  check('a control with no visible focus is a FAIL (WCAG 2.4.7)', r.status === 1 && rep && rep.findings.some((f) => f.rule === 'focus-visible' && f.severity === 'FAIL'));
+  const cr = path.join(tmp, 'clean', 'report.json');
+  const clean = fs.existsSync(cr) ? new Set(JSON.parse(fs.readFileSync(cr, 'utf8')).findings.map((f) => f.rule)) : new Set(['no report']);
+  check('the clean page breaks none of the fundamentals', F.every((x) => !clean.has(x)), [...clean].join(', '));
+}
+
+// photos.mjs fit: pictures resized to the widths they are shown at, as WebP, with the srcset to paste
+{
+  const d = path.join(tmp, 'fit');
+  fs.mkdirSync(d, { recursive: true });
+  fs.copyFileSync(path.join(fixtures, 'img/photo.jpg'), path.join(d, 'photo.jpg'));
+  const r = run('photos.mjs', ['fit', path.join(d, 'photo.jpg'), '--widths', '120,240,480']);
+  const made = fs.readdirSync(d).filter((f) => f.endsWith('.webp')).sort();
+  check('photos fit writes WebP at each width, never enlarging', made.join(',') === 'photo-120w.webp,photo-240w.webp', made.join(',') + r.stdout + r.stderr);
+  check('photos fit prints the srcset with width and height', /srcset="[^"]*120w[^"]*240w" [^>]*width="240" height="240"/.test(r.stdout), r.stdout);
+}
+
 // progress
 {
   const p = (...a) => run('progress.mjs', a);
@@ -352,8 +398,8 @@ const check = (name, ok, detail = '') => {
   const out = path.join(tmp, 'kit');
   const r = run('inspect.mjs', [path.join(skill, 'kit', 'index.html'), '--out', out, '--quiet', '--allow', 'kit-sample,system-font-only']);
   const rep = fs.existsSync(path.join(out, 'report.json')) ? JSON.parse(fs.readFileSync(path.join(out, 'report.json'), 'utf8')) : null;
-  const all = rep ? [...Object.values(rep.viewports).flatMap((v) => v.findings), ...rep.checks.reducedMotion.findings].filter((f) => f.severity !== 'INFO') : [{ rule: 'no report' }];
-  check('the kit demo passes the inspector with no findings at three widths and under reduced motion', r.status === 0 && all.length === 0, all.map((f) => f.rule).join(', '));
+  const all = rep ? [...Object.values(rep.viewports).flatMap((v) => v.findings), ...Object.values(rep.checks).flatMap((c) => c.findings || [])].filter((f) => f.severity !== 'INFO') : [{ rule: 'no report' }];
+  check('the kit demo passes the inspector with no findings at three widths, under reduced motion, by keyboard and on speed', r.status === 0 && all.length === 0 && rep.checks.focus && rep.checks.focus.checked >= 5 && rep.checks.speed && rep.checks.speed.lcpMs != null, all.map((f) => f.rule).join(', '));
   const strict = run('inspect.mjs', [path.join(skill, 'kit', 'index.html'), '--out', path.join(tmp, 'kit-strict'), '--quiet']);
   check('the inspector fails a page that still carries kit sample content', strict.status === 1 && /kit-sample/.test(fs.readFileSync(path.join(tmp, 'kit-strict', 'report.json'), 'utf8')));
   const names = JSON.parse(fs.readFileSync(path.join(skill, 'kit', 'sections.json'), 'utf8')).sections.map((x) => x.name);

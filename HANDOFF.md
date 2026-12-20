@@ -1,7 +1,7 @@
 # Handoff
 
 Read this first if you are a new session, a different model or a different AI tool picking up
-this project. It is kept up to date at every milestone. Last updated: **2026-11-16** (start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
+this project. It is kept up to date at every milestone. Last updated: **2026-12-20** (speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
 
 ## 0. Start here (written so a smaller model can continue)
 
@@ -20,7 +20,8 @@ not there yet: on 2026-11-12 the owner rejected all five test pages, two of them
    background). One check is a known flake: "the kit demo passes the inspector" sometimes fails with
    `layout-shift`; run `node scripts/inspect.mjs kit/index.html --allow kit-sample,system-font-only`
    alone, and if that is clean, say so and go on. Any other failure is real.
-4. Commit and push to branch `claude/affectionate-cray-t2nlj1`. Never open a pull request unless asked.
+4. Commit and push to the branch your session names (2026-12-20: `claude/wonderful-thompson-mj7xgh`;
+   before that `claude/affectionate-cray-t2nlj1`, same history up to commit 5d8de9c). Never open a pull request unless asked.
 5. Update this file at every milestone (add a dated block under §5, update §6).
 6. Every change to the skill goes in the module that owns the topic, is listed in SKILL.md's tables,
    is enforced by `progress.mjs` or a check when it is a rule, and has a selftest. No loose files.
@@ -35,6 +36,8 @@ not there yet: on 2026-11-12 the owner rejected all five test pages, two of them
 | --- | --- |
 | How a run goes, all tables | `SKILL.md`, then `modes/create.md` |
 | What every page must have (the owner's five reasons) | `rules/floor.md`, `scripts/floor.mjs` |
+| Speed on a phone (LCP, weight, pictures, fonts, loaders) | `rules/objective.md` → Speed, `scripts/speed.mjs` (also inside `inspect.mjs`), `photos.mjs fit` |
+| Design fundamentals (leading, grouping, focal point, focus, …) | `rules/fundamentals.md`, measured in `scripts/lib/measure.mjs` and `inspect.mjs` |
 | Layouts that are not rows and columns; the layout and brand dials | `rules/composition.md`, `rules/visual-dials.md` |
 | Pictures: stock, free AI drafts, designed placeholders, no pictures | `rules/illustration.md`, `scripts/photos.mjs`, `scripts/placeholder.mjs` |
 | Motion that can be reused | `motion/functions.md`, `motion/recipes.json`, `scripts/motion.mjs` |
@@ -48,14 +51,16 @@ not there yet: on 2026-11-12 the owner rejected all five test pages, two of them
 **Common jobs, step by step:**
 
 *The owner sends reference links (with or without scores).*
-1. Next free ids: look at the last `data/references/batch-0NN.json` (now batch-015, ref-0028; the next is batch-016, ref-0029).
+1. Next free ids: look at the last `data/references/batch-0NN.json` (now batch-016, ref-0044; the next is batch-017, ref-0045).
 2. Write `data/references/batch-0NN.txt` with `<id> <url>` lines.
 3. `node skill/design-director/scripts/read.mjs <url> --out data/references/captures/<id>` for each
    (20-45 s; it presses consent panels and "enter" buttons by itself). Read `read.md` and look at
    `read-sheet.png`. If the sheet shows only a loader, say so; do not guess what is behind it.
+   Then `node skill/design-director/scripts/speed.mjs <url> --out data/references/captures/<id>/speed.json --quiet`
+   (about 30 s) and copy its numbers into the entry's `speed` block (shape in `batch-016.json`).
 4. Write `data/references/batch-0NN.json` (copy the shape of `batch-015.json`): business, sector,
    scores 1-10 for business, customer, story, clarity, distinctiveness, craft, `library_candidates`,
-   `avoid`, `motion_notes`. Record the owner's scores and their words verbatim in
+   `avoid`, `motion_notes`, `speed`. Record the owner's scores and their words verbatim in
    `data/references/jury/batch-0NN/owner.json`.
 5. Map each motion worth keeping to a recipe: add the reference to that recipe's `seen_in` in
    `motion/recipes.json`.
@@ -79,12 +84,12 @@ page yet: that is the first job.
 new motion recipe; deciding a reference picture passes the quality bar; any change to
 `progress.mjs`.
 
-## 0b. The state on 2026-11-16, on one page
+## 0b. The state on 2026-12-20, on one page
 
 **Verdict so far.** The skill enforces a careful process and honest content, but its pages do not
 meet the owner's bar. Evidence: the blind test (all five pages rejected, the two skill pages among
 them); the owner scores their favourite references 9+ while the jurors give 6-7.5. Since the blind
-test five things were built to close the gap, **none of them proven on a real page yet**:
+test seven things were built to close the gap, **none of them proven on a real page yet**:
 
 | Built | Where | Enforced by | Proven? |
 | --- | --- | --- | --- |
@@ -94,28 +99,33 @@ test five things were built to close the gap, **none of them proven on a real pa
 | Motion recipes (12) with tested demo | `motion/`, `motion.mjs` | `done spec` (Recipes line) | Demo passes the inspector; no page built |
 | Pictures: stock (5 providers), free AI drafts, designed placeholders, no-picture path, quality bar | `rules/illustration.md`, `photos.mjs`, `placeholder.mjs` | inspector INFO, `done deliver` | Tools tested; picture quality without a key is weak |
 | Visitor walk in the copy step | `copy/method.md` §6 | `done copy` (5 rows) | No run |
-| Fast reference reader with motion facts | `read.mjs`, `library/intake.md` | - | Used on batch-014 and 015 (20-46 s a site) |
+| Fast reference reader with motion facts | `read.mjs`, `library/intake.md` | - | Used on batch-014, 015, 016 (20-46 s a site) |
+| Speed on a lab phone (Slow 4G, CPU 4x): LCP, title seen, weight by type against the spec's budget, pictures, fonts, blocking scripts; `photos.mjs fit` (WebP + srcset) | `rules/objective.md` → Speed, `lib/speed.mjs`, `speed.mjs` | inspector FAIL/WARN → `done gate` | Calibrated on 16 references (batch-016) and the kit (314 → 162 KB); no page built |
+| Design fundamentals F1-F9 (leading, caps tracking, centred text, heading proximity, focal point, button colours, heading widows, keyboard focus) | `rules/fundamentals.md`, `lib/measure.mjs`, `inspect.mjs` | inspector WARN; focus-visible FAIL → `done gate` | Fixture catches all nine; kit, motion demo and clean page pass; no page built |
 
 **What is enforced on every page run** (`progress.mjs`; a smaller model cannot skip these): brief
 with Materials, Visitor facts (6+), Product part → research → strategy → roast with answered points →
 direction with a brand kit → spec with Interactions, a Motion spec (Message, Recipes, Entrance, State
 transitions) and the Council sign-off → copy with voice, copycheck and three reader tests (visitor
 walk of 5 rows) → build → reason roast (every element has a job) → gate (inspector 0 FAIL, the floor
-measured and every miss answered) → look (jury at standard and above, engineering review, fit to the
+measured and every miss answered; speed and keyboard focus included in the inspector) → look (jury at standard and above, engineering review, fit to the
 dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures, sample UI).
 
-**Data.** 27 judged references in 14 sectors (`library/index.json`; batches 001-015), admin patterns
-(sidebar, modal, table, login), mobile choice patterns, 12 motion recipes linked to 17 reference
-sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014 and 015 have none.
+**Data.** 43 judged references (`library/index.json`; batches 001-016), admin patterns
+(sidebar, modal, table, login), mobile choice patterns, 12 motion recipes linked to 20 reference
+sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014, 015 and 016 have none.
+Batch-016 also carries a lab speed block per site.
 
-**Tests.** `npm test`: 147 checks, all passing on 2026-11-16. One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 169 checks, all passing on 2026-12-20 (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
 free AI drafts · standard and thorough run costs with the council (estimates) · the engineering
 review on a real run · jurors' scores against the owner's (they run 2-3 points low) · phone views of
 several references (loaders only) · examples in `examples/` against today's checks (they predate
-them and would not pass `done gate`).
+them and would not pass `done gate`) · the speed check's numbers against real phones (lab only; the
+4x CPU factor assumes a fast host and was not calibrated on this container) · the fundamentals'
+thresholds marked "team" or heuristic (focal point 1.25x, proximity 1.2x) on many real pages.
 
 ## 1. Goal
 
@@ -818,7 +828,7 @@ was not changed.
 
 ## 5. Blockers and environment
 
-- GitHub: push to `sandmanz26/landingpage-skill`, branch `claude/affectionate-cray-t2nlj1`. No pull
+- GitHub: push to `sandmanz26/landingpage-skill`, on the branch the session names (latest `claude/wonderful-thompson-mj7xgh`). No pull
   request yet. **The repo is PUBLIC** (checked) and holds third-party screenshots under `data/`; the
   owner plans to split it into a public skill repo and a private data repo. Until then advise private.
 - Cloud session network: many hosts blocked for WebFetch (agents used curl; in the 2026-11-11 slop test
@@ -1082,9 +1092,60 @@ find` shows their patterns and motion but no palette or type numbers.
 
 **Test run after this work (2026-11-16):** `npm test` → 147 checks, all passed (the kit-demo flake did not appear). A first run had 2 failures, both in new tests, not in the skill: the floor gate test sat in a `section`-mode project (the floor does not apply there) and an older Materials test used a brief with no Visitor facts; both tests were corrected.
 
-## 6. Next steps, in order (2026-11-16)
+## 5h. 2026-12-20: speed, design fundamentals, batch-016 (owner: "lakukan penyempurnaan … optimal secara speed dan kualitasnya bagus. do deep research, check more website, add more fundamental")
 
-**1. Prove the new rules on one page (the most important open job).** Rebuild one blind-test brief
+**Read of the request.** "Speed" was taken as the speed of the pages the skill builds (load on a
+phone), not the speed of a run; said to the owner. Three research agents ran (the owner asked for
+deep research): web performance (sources dated 2024-2026), measurable design fundamentals (evidence
+vs convention), and admired sites to read. Their findings are in the rules files with sources.
+
+**Built:**
+- `scripts/lib/speed.mjs` + `scripts/speed.mjs` (new), inside `inspect.mjs` as `checks.speed`: one
+  load on an emulated phone (390×844, DPR 2) on DevTools Slow 4G (562.5 ms, 1.44 Mbps) with CPU 4x;
+  bytes by type on first load and after scroll (gzip estimate for local text); LCP and its element;
+  when the h1 is first seen uncovered (`speed-title-late`: loaders fool LCP); main-thread blocking;
+  pictures (weight, far larger than shown, unsized, lazy LCP picture, eager below the fold, old
+  formats); fonts (files, KB, WOFF2, font-display); blocking head scripts; video posters; DOM size.
+  Budget from the spec's Council Engineering line (`parseBudget`), else 1,500/200/150 KB. FAIL: LCP
+  over 4 s, LCP picture lazy, weight over twice the budget. `--allow speed` skips it.
+- `rules/objective.md` → Speed: each rule with its source and date, honest evidence on business
+  impact, the batch-016 calibration, how to build fast by default. `rubric/council.md`: the budget
+  is now measured by the inspector (was "not measured yet").
+- `rules/fundamentals.md` (new): F1-F9 measured (severities in `rules/style-defaults.json`), F9
+  keyboard focus is a FAIL (WCAG 2.4.7 AA: `inspect.mjs` tabs through 10 controls and compares
+  pixels); what is judged by eye; claims not to repeat (3-second rule, F-pattern, 60-30-10 as law,
+  APCA as WCAG 3, 44px as AA, …).
+- `photos.mjs fit` (new command): WebP at the widths shown, in the browser (no new package), prints
+  the srcset with width and height.
+- Kit: first picture `fetchpriority="high"`, the rest lazy + async (first load 314 → 162 KB, lab LCP
+  1.9 → 1.7 s); headings `text-wrap: balance` (kit and motion demo).
+- `inspect.mjs`: a missing favicon is INFO `no-favicon`, not a console error (the newer Chromium
+  logs the 404; this made every page WARN `console-errors` and would have failed the kit test).
+- `motion/functions.md`: the old "no loading screen" rule is now measured (`speed-title-late`), plus
+  the cost of motion libraries. `modes/create.md` (spec, build, gate), `modes/improve.md` (design
+  debt now includes speed and fundamentals), `library/intake.md` (fast read adds speed), SKILL.md
+  (principle 13, Files and Scripts tables).
+- Selftests: speed (budget from spec, five speed rules, FAIL exit, loader), photos fit, the nine
+  fundamentals, the clean page breaks none, the kit test now includes focus and speed.
+
+**Batch-016** (16 award-winning sites, 2 per sector, 3 from Bali; read fast + speed; one juror, no
+owner scores; review in Indonesian: `data/references/batch-016-review.md`). Median first load about
+5.3 MB; 3 of 16 show content within 2.5 s; 7 open on a loader or entrance. Best scored: Nettie's
+Bees 8.0 (549 KB). Library: 43 references. Motion sightings added to chapter-ground,
+type-as-image, build-on-scroll. Candidates not built (need the owner): a "words light up as read"
+recipe; "the founder as a named character" for `copy/method.md`; a colour-scale product picker and
+a typographic price table as compositions; hand annotations on photographs for `rules/illustration.md`.
+
+**Limits:** lab numbers on one container; the CPU factor is not calibrated (Lighthouse's
+benchmarkIndex idea; not built). INP is not measured (no scripted interaction; blocking time stands
+in). The fundamentals' team thresholds were tuned on our fixtures and the kit only (one false alarm
+fixed: a next-section heading peeking at the bottom of the first screen). Style cards for ref-0023 to
+ref-0044 are still missing.
+
+## 6. Next steps, in order (2026-12-20)
+
+**1. Prove the new rules on one page (the most important open job, still open on 2026-12-20).**
+Speed and the fundamentals now come with it. Rebuild one blind-test brief
 (suggested: yoga "Napas Pagi", prompt in `examples/slop-test/prompts.md`) with the current skill at
 standard effort: layout `composed` or `wild`, brand `strong`, pictures by the best path available,
 two or three motion recipes, the floor cleared with no excuses. Put it beside the old page
@@ -1095,8 +1156,10 @@ hundred thousand tokens. Do it before the model is downgraded if possible; the o
 **2. Waiting on the owner (ask again, briefly, when it fits):**
 - Go-ahead for job 1, and whether to use the connected image tool (Higgsfield, spends their
   credits) for its pictures.
-- Scores (visual and ship, 1-10) for batch-014 (Frans Hals, Nomadic Tribe) and batch-015 (Outfit,
-  Capitolium, L'Oiseau Dé, Indigo).
+- Scores (visual and ship, 1-10) for batch-014 (Frans Hals, Nomadic Tribe), batch-015 (Outfit,
+  Capitolium, L'Oiseau Dé, Indigo) and any of batch-016 (16 sites, review sent 2026-12-20).
+- Batch-016 candidates: may "words light up as read" become a recipe, and "the founder as a named
+  character" a copy rule?
 - Confirm that "9.5 dan 9.5, site ke2 9.3, 9.3" were the scores for batch-013 (Mana, The Other
   Side of Truth); it was recorded that way.
 - A look at the placeholder sheet and the motion demo (both sent on 2026-11-12): right direction?
@@ -1110,6 +1173,9 @@ hundred thousand tokens. Do it before the model is downgraded if possible; the o
   meaning of SquadEasy's "85"; opt-in data collection (deferred by the owner).
 
 **3. Next builds, in the order suggested:**
+0. Calibrate the speed check's CPU factor on the host (a short benchmark before the throttled load)
+   and measure a scripted first tap (INP stand-in); run `inspect.mjs` on 5-6 batch-016 sites to see
+   how often the fundamentals' team thresholds fire on admired pages.
 1. A tested demo page for the compositions (like `motion/index.html`): each named composition in
    our own code, passing the inspector and the floor, with `composition.mjs`-style list and get, so
    a smaller model copies working code instead of reading build notes.
@@ -1130,7 +1196,7 @@ hundred thousand tokens. Do it before the model is downgraded if possible; the o
     the floor's section detection on pages not built by the skill; the kit-demo flake.
 
 **Moving to the owner's machine** (their plan, to read a local portfolio of ~15,000 mobile screens):
-1. `git clone` the repo, `git checkout claude/affectionate-cray-t2nlj1`; Node 22;
+1. `git clone` the repo, `git checkout claude/wonderful-thompson-mj7xgh` (the newest work); Node 22;
    `cd skill/design-director && npm install && npx playwright install chromium && npm test`.
 2. Start Claude Code at the repo root (CLAUDE.md → this file). Optional free keys as environment
    variables in the shell profile, never in chat, never committed: `UNSPLASH_ACCESS_KEY`,

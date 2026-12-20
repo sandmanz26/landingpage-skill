@@ -1,0 +1,837 @@
+{
+  "target": "https://truekindskincare.com/",
+  "url": "https://truekindskincare.com/",
+  "time": "2026-12-20T12:09:02.391Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30035,
+  "lcpMs": 1056,
+  "lcpElement": {
+    "time": 1056,
+    "size": 33229,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "True to Oneself\nkind to Nature"
+  },
+  "fcpMs": 984,
+  "blockingMs": 503,
+  "firstLoad": {
+    "kb": 6293,
+    "requests": 105,
+    "byKind": {
+      "html": 33,
+      "css": 20,
+      "json": 78,
+      "js": 433,
+      "image": 5535,
+      "svg": 19,
+      "font": 176
+    }
+  },
+  "afterScroll": {
+    "kb": 6612,
+    "requests": 140,
+    "byKind": {
+      "html": 33,
+      "css": 30,
+      "json": 348,
+      "js": 470,
+      "image": 5536,
+      "svg": 19,
+      "font": 176,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/leaf.png",
+      "natural": [
+        320,
+        312
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/empress.png",
+      "natural": [
+        98,
+        99
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/ingredients-clip.jpg",
+      "natural": [
+        320,
+        400
+      ],
+      "shown": [
+        390,
+        464
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 59
+    },
+    {
+      "src": "https://truekindskincare.com/icon-clean-beyond-reproach.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://truekindskincare.com/icon-radical-transparency.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://truekindskincare.com/icon-potent-multi-tasking.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://truekindskincare.com/icon-conscious-responsible.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/explore-1.jpg",
+      "natural": [
+        320,
+        427
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 145
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurDj7VsGrYSvh0W_1.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurDkbVsGrYSvh0X_2.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurMbbVsGrYSviXa_1.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurMb7VsGrYSviXc_2.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurL27VsGrYSviVl_1.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurL3bVsGrYSviVo_2.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/explore-2.jpg",
+      "natural": [
+        320,
+        427
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 136
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurQ9LVsGrYSvimZ_1.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurQ9rVsGrYSvimb_2.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurQjbVsGrYSvik0_1.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurQj7VsGrYSvik3_2.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurNf7VsGrYSviaK_1.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurNgbVsGrYSviaN_2.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurP_7VsGrYSvijF_1.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://images.prismic.io/truekind/ZurQAbVsGrYSvijG_2.jpg?auto=format,compress",
+      "natural": [
+        500,
+        638
+      ],
+      "shown": [
+        344,
+        437
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/texture.png",
+      "natural": [
+        247,
+        364
+      ],
+      "shown": [
+        291,
+        429
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 59
+    },
+    {
+      "src": "https://truekindskincare.com/icon-highest-standards.svg",
+      "natural": [
+        146,
+        150
+      ],
+      "shown": [
+        45,
+        45
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://truekindskincare.com/icon-real-results.svg",
+      "natural": [
+        146,
+        150
+      ],
+      "shown": [
+        45,
+        45
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/175A3642-3-741.jpg",
+      "natural": [
+        178,
+        232
+      ],
+      "shown": [
+        206,
+        268
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/offer.jpg",
+      "natural": [
+        320,
+        439
+      ],
+      "shown": [
+        390,
+        928
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 56
+    },
+    {
+      "src": "https://images.prismic.io/truekind/Z-Ac73dAxsiBvxdO_elegant-glass-dropper-bottles.jpg?auto=format,compress",
+      "natural": [
+        802,
+        559
+      ],
+      "shown": [
+        378,
+        480
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://images.prismic.io/truekind/Z-6shXdAxsiBwSng_journal-2.jpg?auto=format,compress",
+      "natural": [
+        800,
+        500
+      ],
+      "shown": [
+        378,
+        240
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://images.prismic.io/truekind/Z-6uzHdAxsiBwSpf_journal-3.jpg?auto=format,compress",
+      "natural": [
+        800,
+        500
+      ],
+      "shown": [
+        378,
+        240
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 123
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/connect-1.jpg",
+      "natural": [
+        193,
+        129
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/connect.jpg",
+      "natural": [
+        320,
+        219
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/connect-m.jpg",
+      "natural": [
+        187,
+        234
+      ],
+      "shown": [
+        343,
+        430
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/IMG_7461.jpg",
+      "natural": [
+        185,
+        245
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 52
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/footer.jpg",
+      "natural": [
+        320,
+        137
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 47
+    },
+    {
+      "src": "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/footer-m.jpg",
+      "natural": [
+        320,
+        403
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 108
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 176,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Editorial New",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Editorial New",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Editorial New",
+        "weight": "300",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "PP Mori",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "PP Mori",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 832,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The throttled load did not finish: page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 6293 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":33,\"css\":20,\"json\":78,\"js\":433,\"image\":5535,\"svg\":19,\"font\":176}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "433 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "29 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/ingredients-clip.jpg",
+        "https://truekindskincare.com/icon-clean-beyond-reproach.svg",
+        "https://truekindskincare.com/icon-radical-transparency.svg",
+        "https://truekindskincare.com/icon-potent-multi-tasking.svg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "11 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/leaf.png",
+        "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/ingredients-clip.jpg",
+        "https://truekindskincare.com/_ipx/w_640&f_webp&q_95/explore-1.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "4 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "145 KB ://truekindskincare.com/_ipx/w_640&f_webp&q_95/explore-1.jpg",
+        "136 KB ://truekindskincare.com/_ipx/w_640&f_webp&q_95/explore-2.jpg",
+        "123 KB truekind/Z-6uzHdAxsiBwSpf_journal-3.jpg?auto=format,compress"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (176 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    }
+  ]
+}

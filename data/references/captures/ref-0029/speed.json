@@ -1,0 +1,759 @@
+{
+  "target": "https://goldustspa.com/",
+  "url": "https://goldustspa.com/",
+  "time": "2026-12-20T12:07:08.417Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 23009,
+  "lcpMs": 14172,
+  "lcpElement": {
+    "time": 14172,
+    "size": 304200,
+    "url": "https://images.prismic.io/goldust/Z3b2XJbqstJ99AEQ_GOLDDUST-08--1---2-.jpg?auto=format,compress",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 2484,
+  "blockingMs": 794,
+  "firstLoad": {
+    "kb": 16195,
+    "requests": 106,
+    "byKind": {
+      "html": 43,
+      "js": 271,
+      "css": 2,
+      "json": 116,
+      "image": 1548,
+      "font": 275,
+      "video": 13939
+    }
+  },
+  "afterScroll": {
+    "kb": 16195,
+    "requests": 106,
+    "byKind": {
+      "html": 43,
+      "js": 271,
+      "css": 2,
+      "json": 116,
+      "image": 1548,
+      "font": 275,
+      "video": 13939
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://images.prismic.io/goldust/ZyROPa8jQArT0GtW_bali_spa.jpg?auto=format,compress",
+      "natural": [
+        1800,
+        2567
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 61
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzgGhK8jQArT0715_GOLDDUST-62--1-.jpg?auto=format,compress",
+      "natural": [
+        3000,
+        2252
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 78
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Zzgfwa8jQArT073k_GOLDDUST-081.jpg?auto=format,compress",
+      "natural": [
+        1670,
+        2225
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Zzgcgq8jQArT073d_GOLDDUST-20--2-.jpg?auto=format,compress",
+      "natural": [
+        1650,
+        2198
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 50
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Z3b2XJbqstJ99AEQ_GOLDDUST-08--1---2-.jpg?auto=format,compress",
+      "natural": [
+        3000,
+        1911
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": "",
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 143
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Z6TRa5bqstJ9-Tsu_spa.jpg?auto=format,compress",
+      "natural": [
+        1000,
+        1326
+      ],
+      "shown": [
+        151,
+        211
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 44
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzgFka8jQArT0712_GOLDDUST-098.jpg?auto=format,compress",
+      "natural": [
+        1350,
+        1798
+      ],
+      "shown": [
+        349,
+        323
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 78
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzgUL68jQArT072y_GOLDDUST-05--1-.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        196,
+        215
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Zzgd268jQArT073j_GOLDDUST-27.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        196,
+        215
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzgVj68jQArT0723_GOLDDUST-13.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        196,
+        215
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZznCOq8jQArT08Z8_G.jpg?auto=format,compress",
+      "natural": [
+        3500,
+        2672
+      ],
+      "shown": [
+        320,
+        267
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 214
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Zzlyja8jQArT08Ur_GOLDDUST-104.jpg?auto=format,compress",
+      "natural": [
+        2140,
+        1481
+      ],
+      "shown": [
+        320,
+        267
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 57
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzmzxK8jQArT08Y8_GOLDDUST-39--1-.jpg?auto=format,compress",
+      "natural": [
+        1550,
+        2065
+      ],
+      "shown": [
+        320,
+        267
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 95
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Zzl0uq8jQArT08VF_GOLDDUST-097.jpg?auto=format,compress",
+      "natural": [
+        1700,
+        1268
+      ],
+      "shown": [
+        320,
+        267
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 95
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzgSxK8jQArT072w_GOLDDUST-62.jpg?auto=format,compress",
+      "natural": [
+        3600,
+        2366
+      ],
+      "shown": [
+        320,
+        267
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 96
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZznCPq8jQArT08aA_goldust-spa.jpg?auto=format,compress",
+      "natural": [
+        1700,
+        1276
+      ],
+      "shown": [
+        320,
+        267
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 54
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzlzpK8jQArT08U5_GOLDDUST-099--1-.jpg?auto=format,compress",
+      "natural": [
+        1800,
+        1351
+      ],
+      "shown": [
+        320,
+        267
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 209
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Zzl3ia8jQArT08VU_GOLDDUST-11.jpg?auto=format,compress",
+      "natural": [
+        1500,
+        2265
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": "",
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 74
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Zzm1cK8jQArT08ZF_GOLDDUST-34--1-.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzgcgK8jQArT073b_GOLDDUST-16.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Z3KqOJbqstJ984_u_Luxury-bali-spa.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzmzyK8jQArT08Y__GOLDDUST-46.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Z3P11JbqstJ986AN_A7306136.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Zzlsn68jQArT08Th_GOLDDUST-095.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzmxTa8jQArT08Yq_GOLDDUST-121--1-.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Z3P22pbqstJ986Al_A7306324.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Zzmzx68jQArT08Y-_GOLDDUST-45--1-.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Z3KsBpbqstJ985Af_A7305909.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/Z3P12ZbqstJ986AT_A7306292.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        306,
+        429
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/goldust/ZzgVDK8jQArT0721_GOLDDUST-01--1-.jpg?auto=format,compress",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        349,
+        320
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 275,
+    "formats": [
+      "woff",
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Open Sans",
+        "weight": "300 800",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Open Sans",
+        "weight": "300 800",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Open Sans",
+        "weight": "300 800",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Pangaia",
+        "weight": "normal",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Pangaia",
+        "weight": "normal",
+        "style": "italic",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1385,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 14.2 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://images.prismic.io/goldust/Z3b2XJbqstJ99AEQ_GOLDDUST-08--1---2-.jpg?auto=format,compress"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 794 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 16195 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":43,\"js\":271,\"css\":2,\"json\":116,\"image\":1548,\"font\":275,\"video\":13939}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "271 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "2 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "214 KB https://images.prismic.io/goldust/ZznCOq8jQArT08Z8_G.jpg?auto=format,compress",
+        "209 KB es.prismic.io/goldust/ZzlzpK8jQArT08U5_GOLDDUST-099--1-.jpg?auto=format,compress"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "9 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1000px file shown at 151px, 44 KB mic.io/goldust/Z6TRa5bqstJ9-Tsu_spa.jpg?auto=format,compress",
+        "1350px file shown at 349px, 78 KB ldust/ZzgFka8jQArT0712_GOLDDUST-098.jpg?auto=format,compress",
+        "3500px file shown at 320px, 214 KB ismic.io/goldust/ZznCOq8jQArT08Z8_G.jpg?auto=format,compress",
+        "2140px file shown at 320px, 57 KB ldust/Zzlyja8jQArT08Ur_GOLDDUST-104.jpg?auto=format,compress"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "21 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://images.prismic.io/goldust/Z6TRa5bqstJ9-Tsu_spa.jpg?auto=format,compress",
+        "images.prismic.io/goldust/ZzgFka8jQArT0712_GOLDDUST-098.jpg?auto=format,compress",
+        "https://images.prismic.io/goldust/ZznCOq8jQArT08Z8_G.jpg?auto=format,compress",
+        "images.prismic.io/goldust/Zzlyja8jQArT08Ur_GOLDDUST-104.jpg?auto=format,compress"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "9 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "prismic.io/goldust/Z3b2XJbqstJ99AEQ_GOLDDUST-08--1---2-.jpg?auto=format,compress",
+        "images.prismic.io/goldust/ZzgFka8jQArT0712_GOLDDUST-098.jpg?auto=format,compress",
+        "https://images.prismic.io/goldust/ZznCOq8jQArT08Z8_G.jpg?auto=format,compress"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "3 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "143 KB 3b2XJbqstJ99AEQ_GOLDDUST-08--1---2-.jpg?auto=format,compress",
+        "214 KB ismic.io/goldust/ZznCOq8jQArT08Z8_G.jpg?auto=format,compress",
+        "209 KB t/ZzlzpK8jQArT08U5_GOLDDUST-099--1-.jpg?auto=format,compress"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (275 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "2 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Pangaia",
+        "Pangaia"
+      ]
+    }
+  ]
+}

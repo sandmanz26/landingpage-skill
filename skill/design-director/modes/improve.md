@@ -39,7 +39,11 @@ node <skill>/scripts/lint.mjs <source folder>
 
 From the inspector's inventory, write the **design debt** in numbers into `context.md`: distinct
 colours, font sizes, spacing values and how many are off the 4px grid, radii, shadows. Twelve font
-sizes and nineteen greys is a finding in itself.
+sizes and nineteen greys is a finding in itself. Add the **speed** (`checks.speed` in the report:
+lab LCP, first-load KB by type, the heaviest pictures; `rules/objective.md` → Speed) and the
+**fundamentals** broken (`rules/fundamentals.md`: leading, grouping, focus, the first screen's lead):
+on an existing site these are often the cheapest, surest improvements, and a restyle or redesign is
+measured against them in the after report.
 
 ## review
 

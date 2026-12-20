@@ -56,8 +56,11 @@ Engineering line.
 **Starting budget** when the brief sets none (a team starting point, not a measured standard; say
 so when you use it): a marketing page ≤ 1,500 KB on first load, each image ≤ 200 KB at its displayed
 size (modern format, `width`/`height` set, lazy below the first screen), JS ≤ 150 KB compressed;
-an admin app built with React states its own JS budget. The inspector does not measure page
-weight yet: the engineering review measures it from the files.
+an admin app built with React states its own JS budget. Lighthouse targets under 1,600 KiB; the
+median mobile home page is 2,559 KB (Web Almanac 2025), so this budget beats the median. The
+inspector measures it on every run (its `speed` check, `rules/objective.md` → Speed: bytes by type
+on first load, LCP on a lab phone on slow 4G, pictures, fonts, blocking scripts) against the budget
+written on the Engineering line; the engineering review reads that measure instead of adding up files.
 
 ## The product question at the brief
 
@@ -102,7 +105,8 @@ tokens, one for `target="_blank"` without rel and for key-, token- or secret-lik
 package manifest. At most 9 tool calls in total.
 Judge: semantic HTML and landmarks; component structure and the stack's conventions (shadcn/ui:
 components from components/ui, theme variables, no restyled copies); tokens instead of hard-coded
-values; the budget in spec.md (page weight from the file sizes, images, JS); accessibility in code
+values; the budget in spec.md against the inspector's speed measure (inspect/report.json → checks.speed:
+first load by type, LCP, pictures, fonts; what would make it lighter); accessibility in code
 (labels, names, roles, focus order and visible focus, reduced motion in CSS); responsiveness in
 code (no fixed widths that break reflow); maintainability (dead code, duplicates, overrides);
 security basics (no secrets, safe links, no inline credentials).
@@ -152,4 +156,5 @@ left open go under the open issues.
 ## Not checkable by script
 
 Whether a head's line is true, whether the quick-effort roles were really played apart, whether the
-reviewer read every file it names, and page weight beyond what the reviewer measured from the files.
+reviewer read every file it names, and speed on real visitors' phones (the inspector's speed measure is a
+lab estimate on one machine).

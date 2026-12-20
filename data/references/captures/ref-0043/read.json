@@ -1,0 +1,286 @@
+{
+  "url": "https://www.crispmtl.com/",
+  "readAt": "2026-12-20T12:05:55.945Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 9,
+      "visibleText": 4
+    },
+    {
+      "atMs": 2500,
+      "running": 9,
+      "visibleText": 4
+    },
+    {
+      "atMs": 4500,
+      "running": 9,
+      "visibleText": 4
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "heroFadeIn",
+        "durationMs": 1200,
+        "delayMs": 150,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.hero_bg_img_wrap>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "revealUp",
+        "durationMs": 700,
+        "delayMs": 250,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<span.word>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "revealUp",
+        "durationMs": 700,
+        "delayMs": 320,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<span.word>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "revealUp",
+        "durationMs": 700,
+        "delayMs": 390,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<span.word>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "revealUp",
+        "durationMs": 700,
+        "delayMs": 460,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<span.word>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "revealUp",
+        "durationMs": 700,
+        "delayMs": 530,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<span.word>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "heroBtnReveal",
+        "durationMs": 600,
+        "delayMs": 750,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.hero_btn_wrap>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 10000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.marquee-content.scroll>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 10000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.marquee-content.scroll>"
+      }
+    ],
+    "keyframes": [
+      "spin",
+      "revealUp",
+      "heroFadeIn",
+      "heroBtnReveal",
+      "scroll"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 7
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "color · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "inherit · inherit · inherit",
+        "uses": 1
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.1s, 0.1s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "top · 400ms · ease-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "CRISP Barbershop | Premium Haircuts & Grooming in Montreal"
+  },
+  "hover": [
+    {
+      "el": "\"\"",
+      "changes": [
+        "opacity"
+      ],
+      "transition": "opacity 0.3s ease"
+    },
+    {
+      "el": "\"BOOK NOW\"",
+      "changes": [
+        "color",
+        "opacity"
+      ],
+      "transition": "opacity 0.3s ease"
+    },
+    {
+      "el": "\"BOOK NOW\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "opacity 0.3s ease"
+    }
+  ],
+  "phone": {
+    "note": "1606 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 20
+}

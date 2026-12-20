@@ -1,0 +1,927 @@
+{
+  "target": "https://lavadental.lv/en",
+  "url": "https://lavadental.lv/en",
+  "time": "2026-12-20T12:14:37.046Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 13160,
+  "lcpMs": 8448,
+  "lcpElement": {
+    "time": 8448,
+    "size": 10296,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Safe, modern, painless and with a smile!"
+  },
+  "fcpMs": 2272,
+  "blockingMs": 473,
+  "firstLoad": {
+    "kb": 1401,
+    "requests": 25,
+    "byKind": {
+      "html": 75,
+      "css": 18,
+      "json": 4,
+      "js": 160,
+      "image": 848,
+      "font": 117,
+      "video": 178,
+      "svg": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 5569,
+    "requests": 89,
+    "byKind": {
+      "html": 75,
+      "css": 23,
+      "json": 4,
+      "js": 175,
+      "image": 4119,
+      "font": 117,
+      "video": 1057,
+      "svg": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1920x1236/images/hero-bg.avif",
+      "natural": [
+        779,
+        502
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 552
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1920x1236/images/about-process-carousel/01.avif",
+      "natural": [
+        779,
+        502
+      ],
+      "shown": [
+        283,
+        612
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 184
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1920x1236/images/about-process-carousel/02.avif",
+      "natural": [
+        779,
+        502
+      ],
+      "shown": [
+        283,
+        612
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 111
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1920x1236/images/about-process-carousel/03.avif",
+      "natural": [
+        779,
+        502
+      ],
+      "shown": [
+        283,
+        612
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 50
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1920x1236/images/about-process-carousel/04.avif",
+      "natural": [
+        779,
+        502
+      ],
+      "shown": [
+        429,
+        928
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 129
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_820x1256/images/about-process/01.avif",
+      "natural": [
+        410,
+        628
+      ],
+      "shown": [
+        146,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 117
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_600x600/images/about-process/02.avif",
+      "natural": [
+        300,
+        300
+      ],
+      "shown": [
+        113,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1040x724/images/about-process/03.avif",
+      "natural": [
+        520,
+        362
+      ],
+      "shown": [
+        179,
+        125
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_600x700/images/about-process/04.avif",
+      "natural": [
+        300,
+        350
+      ],
+      "shown": [
+        113,
+        132
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1040x832/images/about-process/05.avif",
+      "natural": [
+        437,
+        350
+      ],
+      "shown": [
+        146,
+        117
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 52
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_600x832/images/about-process/06.avif",
+      "natural": [
+        300,
+        416
+      ],
+      "shown": [
+        113,
+        157
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_820x1256/images/about-process/07.avif",
+      "natural": [
+        410,
+        628
+      ],
+      "shown": [
+        146,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 63
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_600x948/images/about-process/08.avif",
+      "natural": [
+        300,
+        474
+      ],
+      "shown": [
+        113,
+        179
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_600x600/images/about-process/09.avif",
+      "natural": [
+        300,
+        300
+      ],
+      "shown": [
+        113,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1280x871/images/foil-bg.avif",
+      "natural": [
+        390,
+        265
+      ],
+      "shown": [
+        390,
+        1227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 140
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_412x512/images/about-manifest/01.avif",
+      "natural": [
+        412,
+        512
+      ],
+      "shown": [
+        342,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 11
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/2p%C4%93c-7-960x635.avif",
+      "natural": [
+        480,
+        317
+      ],
+      "shown": [
+        171,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 47
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/3p%C4%93c-1-960x635.avif",
+      "natural": [
+        480,
+        317
+      ],
+      "shown": [
+        171,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 86
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/1p%C4%93c-2-960x635.avif",
+      "natural": [
+        480,
+        317
+      ],
+      "shown": [
+        171,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 261
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/1p%C4%93c-3-960x635.avif",
+      "natural": [
+        480,
+        317
+      ],
+      "shown": [
+        171,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 130
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/2p%C4%93c-1-960x635.avif",
+      "natural": [
+        480,
+        317
+      ],
+      "shown": [
+        171,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 206
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/3p%C4%93c-2-960x635.avif",
+      "natural": [
+        480,
+        317
+      ],
+      "shown": [
+        171,
+        228
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 74
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/3p%C4%93c-3-960x635.avif",
+      "natural": [
+        480,
+        317
+      ],
+      "shown": [
+        171,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 122
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/4p%C4%93c-960x635.avif",
+      "natural": [
+        480,
+        317
+      ],
+      "shown": [
+        171,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 225
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/1p%C4%93c-8-960x635.avif",
+      "natural": [
+        480,
+        317
+      ],
+      "shown": [
+        171,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 121
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/Complex%20diagnostics-1290x300.avif",
+      "natural": [
+        645,
+        150
+      ],
+      "shown": [
+        342,
+        203
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 45
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/Hygien-600x820.avif",
+      "natural": [
+        300,
+        410
+      ],
+      "shown": [
+        165,
+        225
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 60
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/Veneers-600x820.avif",
+      "natural": [
+        300,
+        410
+      ],
+      "shown": [
+        165,
+        225
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/Implants-600x820.avif",
+      "natural": [
+        300,
+        410
+      ],
+      "shown": [
+        165,
+        225
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 90
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/Aligners-600x820.avif",
+      "natural": [
+        300,
+        410
+      ],
+      "shown": [
+        165,
+        225
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 38
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_820x1176/images/team.avif",
+      "natural": [
+        410,
+        588
+      ],
+      "shown": [
+        342,
+        490
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/LavaDental_Dr_Aleksejevs_72dpi-680x850.avif",
+      "natural": [
+        340,
+        425
+      ],
+      "shown": [
+        179,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 71
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/LavaDental_Dr_Skidans_72dpi-680x850.avif",
+      "natural": [
+        340,
+        425
+      ],
+      "shown": [
+        179,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 83
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/LavaDental_Dr_Bunkovskis_72dpi-680x850.avif",
+      "natural": [
+        340,
+        425
+      ],
+      "shown": [
+        179,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 89
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/LavaDental_Diana_72dpi-680x850.avif",
+      "natural": [
+        340,
+        425
+      ],
+      "shown": [
+        179,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 105
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/LavaDental_Dr_Limonova_72dpi-680x850.avif",
+      "natural": [
+        340,
+        425
+      ],
+      "shown": [
+        179,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 99
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/LavaDental_Dr_Ostapova_72dpi-680x850.avif",
+      "natural": [
+        340,
+        425
+      ],
+      "shown": [
+        179,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 79
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/LavaDental_Dr_Aleksejeva_72dpi-680x850.avif",
+      "natural": [
+        340,
+        425
+      ],
+      "shown": [
+        179,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 77
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/LavaDental_IevaGranta_72dpi-2-680x850.avif",
+      "natural": [
+        340,
+        425
+      ],
+      "shown": [
+        179,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 93
+    },
+    {
+      "src": "https://lavadental.lv/cms/api/media/file/LavaDental_Jekaterina_72dpi-680x851.avif",
+      "natural": [
+        340,
+        425
+      ],
+      "shown": [
+        179,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 105
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1480x1254/images/map.svg",
+      "natural": [
+        370,
+        313
+      ],
+      "shown": [
+        342,
+        289
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1280x585/images/location.avif",
+      "natural": [
+        390,
+        178
+      ],
+      "shown": [
+        342,
+        156
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 92
+    },
+    {
+      "src": "https://lavadental.lv/_ipx/f_avif&q_75&s_1280x273/images/footer-logo.avif",
+      "natural": [
+        390,
+        83
+      ],
+      "shown": [
+        342,
+        73
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 117,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "PP Neue Montreal",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Josefin Sans",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 998,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 8.4 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p Safe, modern, painless and with a smile!"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "160 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "4 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "552 KB https://lavadental.lv/_ipx/f_avif&q_75&s_1920x1236/images/hero-bg.avif",
+        "261 KB https://lavadental.lv/cms/api/media/file/1p%C4%93c-2-960x635.avif",
+        "206 KB https://lavadental.lv/cms/api/media/file/2p%C4%93c-1-960x635.avif",
+        "225 KB https://lavadental.lv/cms/api/media/file/4p%C4%93c-960x635.avif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

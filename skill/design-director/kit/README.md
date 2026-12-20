@@ -22,6 +22,11 @@ Rules:
    `kit:tokens`, not in each rule. The kit's look is neutral on purpose; the direction gives it one.
 4. **Change the structure when the spec needs it**, and inspect again. The kit is a floor, not a
    template: a page made only of kit sections in kit order is the "competitor could use it" failure.
+5. **Keep it fast** (`rules/objective.md` → Speed). The demo's first picture carries
+   `fetchpriority="high"` and its size; every other picture `loading="lazy" decoding="async"` with
+   `width` and `height`. Keep those attributes when you replace a picture; only the picture in the
+   first screen of the built page gets the priority, and it is never lazy. Measured on the demo: first
+   load 314 → 162 KB, lab LCP 1.9 → 1.7 s (2026-12-20).
 
 Add a section when a pattern proves itself in a delivered page: write it here with tokens only,
 add it to `sections.json`, and keep `kit/index.html` at 0 findings (`npm test` checks it).

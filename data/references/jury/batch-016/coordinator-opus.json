@@ -1,0 +1,549 @@
+{
+ "juror": "coordinator-opus",
+ "kind": "ai",
+ "method": "Fast read (read.mjs) and lab speed (speed.mjs) per site, judged from read.md, read-sheet.png and speed.json in the main session. No inspector run: contrast, layout shift and tap targets not measured. Phones of ref-0031, ref-0032, ref-0039 and ref-0041 showed only a loader; ref-0039 was seen mostly behind a pop-up.",
+ "refs": {
+  "ref-0029": {
+   "scores": {
+    "business": 6,
+    "customer": 5,
+    "story": 7,
+    "clarity": 5,
+    "distinctiveness": 7,
+    "craft": 7,
+    "weighted": 6.1
+   },
+   "speed_lab": {
+    "lcp_s": 14.2,
+    "lcp_element": "video",
+    "first_load_kb": 16195,
+    "requests": 106,
+    "by_kind_kb": {
+     "html": 43,
+     "js": 271,
+     "css": 2,
+     "json": 116,
+     "image": 1548,
+     "font": 275,
+     "video": 13939
+    },
+    "after_scroll_kb": 16195,
+    "blocking_ms": 794,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": true
+   },
+   "notes": "scale-scatter: round-cornered pictures of the spa at three sizes floating over a pale ground, drifting at different speeds"
+  },
+  "ref-0030": {
+   "scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 5,
+    "clarity": 7,
+    "distinctiveness": 9,
+    "craft": 8,
+    "weighted": 7.0
+   },
+   "speed_lab": {
+    "lcp_s": 2.5,
+    "lcp_element": "a",
+    "first_load_kb": 5274,
+    "requests": 42,
+    "by_kind_kb": {
+     "html": 56,
+     "css": 51,
+     "js": 558,
+     "svg": 4,
+     "image": 4080,
+     "font": 462,
+     "other-text": 64
+    },
+    "after_scroll_kb": 5279,
+    "blocking_ms": 640,
+    "fails": [
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "notes": "index-in-type: the menu is the hero, CLASSES / RATES / TRAINING / EVENTS set huge in a condensed display face, an engraved wave illustration woven through the letters"
+  },
+  "ref-0031": {
+   "scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 7,
+    "clarity": 6,
+    "distinctiveness": 7,
+    "craft": 7,
+    "weighted": 6.7
+   },
+   "speed_lab": {
+    "lcp_s": 23.6,
+    "lcp_element": "p",
+    "first_load_kb": 5499,
+    "requests": 109,
+    "by_kind_kb": {
+     "html": 70,
+     "css": 4,
+     "json": 41,
+     "js": 689,
+     "image": 4433,
+     "font": 262,
+     "other-text": 1
+    },
+    "after_scroll_kb": 11321,
+    "blocking_ms": 2389,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": true
+   },
+   "notes": "Chapters that switch ground from cream to deep forest green, with a Balinese ornament as the brand mark"
+  },
+  "ref-0032": {
+   "scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 7,
+    "clarity": 6,
+    "distinctiveness": 8,
+    "craft": 8,
+    "weighted": 7.0
+   },
+   "speed_lab": {
+    "lcp_s": 1.1,
+    "lcp_element": "h1",
+    "first_load_kb": 6293,
+    "requests": 105,
+    "by_kind_kb": {
+     "html": 33,
+     "css": 20,
+     "json": 78,
+     "js": 433,
+     "image": 5535,
+     "svg": 19,
+     "font": 176
+    },
+    "after_scroll_kb": 6612,
+    "blocking_ms": 503,
+    "fails": [
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "notes": "statement-band: \"RADICAL TRANSPARENCY. HIDE NOTHING.\" in a grotesk with an italic serif word dropped into it"
+  },
+  "ref-0033": {
+   "scores": {
+    "business": 8,
+    "customer": 7,
+    "story": 5,
+    "clarity": 8,
+    "distinctiveness": 6,
+    "craft": 7,
+    "weighted": 6.9
+   },
+   "speed_lab": {
+    "lcp_s": 18.8,
+    "lcp_element": "img",
+    "first_load_kb": 4716,
+    "requests": 214,
+    "by_kind_kb": {
+     "html": 58,
+     "css": 76,
+     "js": 2330,
+     "font": 77,
+     "image": 2144,
+     "other-text": 4,
+     "svg": 2,
+     "json": 16,
+     "other": 9
+    },
+    "after_scroll_kb": 6407,
+    "blocking_ms": 2416,
+    "fails": [
+     "speed-lcp",
+     "speed-lcp-lazy",
+     "speed-weight"
+    ],
+    "load_finished_30s": true
+   },
+   "notes": "Products photographed on a material ground (woven straw, sand) instead of white"
+  },
+  "ref-0034": {
+   "scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 5,
+    "clarity": 7,
+    "distinctiveness": 6,
+    "craft": 7,
+    "weighted": 6.3
+   },
+   "speed_lab": {
+    "lcp_s": 9.4,
+    "lcp_element": "img",
+    "first_load_kb": 9479,
+    "requests": 242,
+    "by_kind_kb": {
+     "html": 126,
+     "css": 71,
+     "font": 125,
+     "js": 1895,
+     "image": 464,
+     "json": 14,
+     "other-text": 5,
+     "other": 4,
+     "video": 6773,
+     "svg": 3
+    },
+    "after_scroll_kb": 9534,
+    "blocking_ms": 1174,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": true
+   },
+   "notes": "One full-height portrait per screen, black and white, then the garments in a plain row"
+  },
+  "ref-0035": {
+   "scores": {
+    "business": 8,
+    "customer": 8,
+    "story": 9,
+    "clarity": 8,
+    "distinctiveness": 7,
+    "craft": 8,
+    "weighted": 8.0
+   },
+   "speed_lab": {
+    "lcp_s": 2.5,
+    "lcp_element": "p",
+    "first_load_kb": 549,
+    "requests": 20,
+    "by_kind_kb": {
+     "html": 39,
+     "font": 108,
+     "css": 21,
+     "image": 163,
+     "js": 217,
+     "other-text": 1
+    },
+    "after_scroll_kb": 1556,
+    "blocking_ms": 387,
+    "fails": [],
+    "load_finished_30s": true
+   },
+   "notes": "Numbered chapters from hive to table (01 From hive to home · 02 The hive · 03 The harvest · 04 Your table), each with its own picture"
+  },
+  "ref-0036": {
+   "scores": {
+    "business": 6,
+    "customer": 5,
+    "story": 6,
+    "clarity": 5,
+    "distinctiveness": 9,
+    "craft": 8,
+    "weighted": 6.4
+   },
+   "speed_lab": {
+    "lcp_s": 9.3,
+    "lcp_element": "img",
+    "first_load_kb": 1888,
+    "requests": 65,
+    "by_kind_kb": {
+     "html": 33,
+     "css": 4,
+     "json": 62,
+     "js": 535,
+     "svg": 6,
+     "image": 1174,
+     "font": 73,
+     "other-text": 1
+    },
+    "after_scroll_kb": 1888,
+    "blocking_ms": 1374,
+    "fails": [
+     "speed-lcp"
+    ],
+    "load_finished_30s": true
+   },
+   "notes": "Fruit and vegetable silhouettes in flat saturated colours as the brand's own illustration"
+  },
+  "ref-0037": {
+   "scores": {
+    "business": 6,
+    "customer": 6,
+    "story": 6,
+    "clarity": 6,
+    "distinctiveness": 8,
+    "craft": 8,
+    "weighted": 6.6
+   },
+   "speed_lab": {
+    "lcp_s": null,
+    "lcp_element": null,
+    "first_load_kb": 1713,
+    "requests": 31,
+    "by_kind_kb": {
+     "html": 25,
+     "font": 99,
+     "css": 18,
+     "js": 566,
+     "image": 959,
+     "other-text": 1,
+     "video": 45
+    },
+    "after_scroll_kb": 1713,
+    "blocking_ms": 690,
+    "fails": [],
+    "load_finished_30s": true
+   },
+   "notes": "The product's shape as the brand element: the cinnamon-roll spiral is the loader, then the wordmark sits over a brown wave above a huge cinnamon-bun photograph"
+  },
+  "ref-0038": {
+   "scores": {
+    "business": 8,
+    "customer": 7,
+    "story": 6,
+    "clarity": 7,
+    "distinctiveness": 7,
+    "craft": 7,
+    "weighted": 7.0
+   },
+   "speed_lab": {
+    "lcp_s": 15.8,
+    "lcp_element": "img",
+    "first_load_kb": 2273,
+    "requests": 147,
+    "by_kind_kb": {
+     "html": 39,
+     "css": 30,
+     "js": 432,
+     "image": 1127,
+     "svg": 495,
+     "other-text": 3,
+     "font": 145,
+     "other": 3,
+     "json": 1
+    },
+    "after_scroll_kb": 3652,
+    "blocking_ms": 2062,
+    "fails": [
+     "speed-lcp"
+    ],
+    "load_finished_30s": true
+   },
+   "notes": "A tilted marquee band (\"BESTSELLERS\") crossing over the product row"
+  },
+  "ref-0039": {
+   "scores": {
+    "business": 6,
+    "customer": 5,
+    "story": 6,
+    "clarity": 5,
+    "distinctiveness": 7,
+    "craft": 6,
+    "weighted": 5.8
+   },
+   "speed_lab": {
+    "lcp_s": 7.0,
+    "lcp_element": "p",
+    "first_load_kb": 11733,
+    "requests": 140,
+    "by_kind_kb": {
+     "html": 398,
+     "css": 20,
+     "js": 749,
+     "font": 206,
+     "json": 10,
+     "image": 10288,
+     "svg": 60,
+     "other-text": 1
+    },
+    "after_scroll_kb": 26360,
+    "blocking_ms": 501,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "notes": "A sideways (horizontal) story of the hotel's history (from the award notes; the read saw mostly the pop-up)"
+  },
+  "ref-0040": {
+   "scores": {
+    "business": 7,
+    "customer": 7,
+    "story": 8,
+    "clarity": 7,
+    "distinctiveness": 7,
+    "craft": 8,
+    "weighted": 7.3
+   },
+   "speed_lab": {
+    "lcp_s": 1.5,
+    "lcp_element": "span",
+    "first_load_kb": 7966,
+    "requests": 47,
+    "by_kind_kb": {
+     "html": 57,
+     "font": 106,
+     "js": 378,
+     "svg": 2,
+     "image": 4000,
+     "video": 3423,
+     "json": 0
+    },
+    "after_scroll_kb": 8429,
+    "blocking_ms": 483,
+    "fails": [
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "notes": "The host introduces himself by name with a portrait (\"Hi, I'm Moritz\")"
+  },
+  "ref-0041": {
+   "scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 7,
+    "clarity": 6,
+    "distinctiveness": 8,
+    "craft": 8,
+    "weighted": 7.0
+   },
+   "speed_lab": {
+    "lcp_s": 2.1,
+    "lcp_element": "h1",
+    "first_load_kb": 5814,
+    "requests": 49,
+    "by_kind_kb": {
+     "html": 65,
+     "css": 20,
+     "js": 293,
+     "json": 3,
+     "image": 4117,
+     "svg": 6,
+     "font": 1311
+    },
+    "after_scroll_kb": 7766,
+    "blocking_ms": 401,
+    "fails": [
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "notes": "Black-and-white portraits of the dentist with italic serif section titles set over them (\"Restorative Dentistry\", \"Preventive Care\", \"Beyond the Smile\")"
+  },
+  "ref-0042": {
+   "scores": {
+    "business": 7,
+    "customer": 7,
+    "story": 6,
+    "clarity": 6,
+    "distinctiveness": 7,
+    "craft": 7,
+    "weighted": 6.7
+   },
+   "speed_lab": {
+    "lcp_s": 8.4,
+    "lcp_element": "p",
+    "first_load_kb": 1401,
+    "requests": 25,
+    "by_kind_kb": {
+     "html": 75,
+     "css": 18,
+     "json": 4,
+     "js": 160,
+     "image": 848,
+     "font": 117,
+     "video": 178,
+     "svg": 0
+    },
+    "after_scroll_kb": 5569,
+    "blocking_ms": 473,
+    "fails": [
+     "speed-lcp"
+    ],
+    "load_finished_30s": true
+   },
+   "notes": "A calm deep-green clinical palette with curtain-like tall photo strips"
+  },
+  "ref-0043": {
+   "scores": {
+    "business": 8,
+    "customer": 7,
+    "story": 6,
+    "clarity": 7,
+    "distinctiveness": 7,
+    "craft": 8,
+    "weighted": 7.2
+   },
+   "speed_lab": {
+    "lcp_s": 7.0,
+    "lcp_element": "h1",
+    "first_load_kb": 7767,
+    "requests": 53,
+    "by_kind_kb": {
+     "html": 13,
+     "css": 21,
+     "js": 1291,
+     "image": 6241,
+     "json": 12,
+     "other-text": 2,
+     "font": 186,
+     "other": 0
+    },
+    "after_scroll_kb": 7769,
+    "blocking_ms": 1341,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "notes": "The price list as a typographic table with a column per tier (stylist, junior stylist, junior barber)"
+  },
+  "ref-0044": {
+   "scores": {
+    "business": 8,
+    "customer": 8,
+    "story": 7,
+    "clarity": 7,
+    "distinctiveness": 8,
+    "craft": 7,
+    "weighted": 7.5
+   },
+   "speed_lab": {
+    "lcp_s": 5.8,
+    "lcp_element": "img",
+    "first_load_kb": 1426,
+    "requests": 143,
+    "by_kind_kb": {
+     "html": 184,
+     "js": 257,
+     "css": 27,
+     "svg": 245,
+     "image": 396,
+     "font": 315,
+     "other-text": 0,
+     "json": 1
+    },
+    "after_scroll_kb": 10188,
+    "blocking_ms": 1755,
+    "fails": [
+     "speed-lcp"
+    ],
+    "load_finished_30s": true
+   },
+   "notes": "Hand-drawn line illustrations of the coach and students, with handwritten notes and arrows on top of photographs"
+  }
+ }
+}

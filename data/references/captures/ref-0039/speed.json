@@ -1,0 +1,467 @@
+{
+  "target": "https://www.tandjungsarihotel.com/",
+  "url": "https://www.tandjungsarihotel.com/",
+  "time": "2026-12-20T12:12:49.738Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30029,
+  "lcpMs": 6952,
+  "lcpElement": {
+    "time": 6952,
+    "size": 29760,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Tandjung Sari's logo evolved from a coral shot in front of T"
+  },
+  "fcpMs": 3440,
+  "blockingMs": 501,
+  "firstLoad": {
+    "kb": 11733,
+    "requests": 140,
+    "byKind": {
+      "html": 398,
+      "css": 20,
+      "js": 749,
+      "font": 206,
+      "json": 10,
+      "image": 10288,
+      "svg": 60,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 26360,
+    "requests": 166,
+    "byKind": {
+      "html": 398,
+      "css": 23,
+      "js": 754,
+      "font": 206,
+      "json": 28,
+      "image": 24601,
+      "svg": 242,
+      "other-text": 1,
+      "video": 107
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/our-story/0172d8b4-b73d-4b7a-bac1-7a848c8e04a6/raw/lobby-editwebp.webp",
+      "natural": [
+        2480,
+        985
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 1027
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/social/0df0a534-fb78-4844-a580-4dc045d9b055/raw/tandjung-mail-iconpng.png",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/social/17567cf2-c442-437b-8fde-2eb260c941ef/raw/instagram-svgrepo-com-1-1png.png",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/social/4fc718bb-14e6-4bc1-833c-31ba7a6b3322/raw/facebook-svgrepo-compng.png",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/social/61d0af00-9357-4ed9-85ff-85a14821ba5b/raw/youtube-svgrepo-compng.png",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/social/9c0e734c-ab0c-4259-8e80-0516af9bc7c8/raw/trip-advisor-svgrepo-com-1png.png",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/bungalows/24f91507-4e33-4ce6-89bb-30470e181b26/raw/hero-image-bungalow-resizedjpg.jpeg",
+      "natural": [
+        150,
+        85
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 2409
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/bungalows/e8a1357d-de09-4bb4-884f-1a0b14c24a83/raw/vb-11-11-1jpg.jpeg",
+      "natural": [
+        112,
+        123
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 114
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/bungalows/da602b78-9280-47a5-9705-e5b517153efc/raw/wr-gate-by-mt-for-ig-1-2jpg.jpeg",
+      "natural": [
+        242,
+        257
+      ],
+      "shown": [
+        342,
+        385
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 564
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/bungalows-list/ebc43401-9ee6-4138-93a8-318a4c2ee942/raw/village-bungalowsjpg.jpeg",
+      "natural": [
+        1000,
+        551
+      ],
+      "shown": [
+        311,
+        171
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 208
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/bungalows/two-storey-bungalow/8f3f2d47-a9cc-4f83-8060-79117354b884/raw/hero-image-tsbpng.png",
+      "natural": [
+        720,
+        409
+      ],
+      "shown": [
+        311,
+        171
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2836
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/bungalows/beachfront-bungalow/cad4da79-2a2f-4a24-bc15-0697f59ac737/raw/hero-image-beachfront-bungalowpng.png",
+      "natural": [
+        720,
+        409
+      ],
+      "shown": [
+        311,
+        171
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2697
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/bungalows/south-garden-bungalow/85ba8dd2-349f-4162-9154-ce334b0592b1/raw/desktop-hero-image-south-garden-bungalowpng.png",
+      "natural": [
+        720,
+        409
+      ],
+      "shown": [
+        311,
+        171
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2830
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/bungalows/garden-seaview-bungalow/00871d3c-8b4a-4e4d-9328-d398f079781a/raw/hero-image-garden-seaview-bungalowpng.png",
+      "natural": [
+        720,
+        409
+      ],
+      "shown": [
+        311,
+        171
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2056
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/bungalows/family-bungalow/59cb5dea-59cf-4f0d-be11-0c0f29da638f/raw/bungalow-list-coverpng.png",
+      "natural": [
+        267,
+        147
+      ],
+      "shown": [
+        311,
+        171
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://vold-independent.s3.ap-southeast-1.amazonaws.com/dining/7f8c5022-4306-42f6-a9e5-259549df949f/raw/01-ida-bagus-nyoman-rai-painting-1jpg.jpeg",
+      "natural": [
+        720,
+        409
+      ],
+      "shown": [
+        220,
+        297
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2977
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 206,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Adobe Caslon Pro",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Helvetica",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Optima",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1084,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The throttled load did not finish: page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 7.0 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p Tandjung Sari's logo evolved from a coral shot in front of T"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 11733 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":398,\"css\":20,\"js\":749,\"font\":206,\"json\":10,\"image\":10288,\"svg\":60,\"other-text\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "749 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "9 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "1027 KB onaws.com/our-story/0172d8b4-b73d-4b7a-bac1-7a848c8e04a6/raw/lobby-editwebp.webp",
+        "2409 KB ows/24f91507-4e33-4ce6-89bb-30470e181b26/raw/hero-image-bungalow-resizedjpg.jpeg",
+        "564 KB galows/da602b78-9280-47a5-9705-e5b517153efc/raw/wr-gate-by-mt-for-ig-1-2jpg.jpeg",
+        "208 KB ungalows-list/ebc43401-9ee6-4138-93a8-318a4c2ee942/raw/village-bungalowsjpg.jpeg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "9 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "ows/24f91507-4e33-4ce6-89bb-30470e181b26/raw/hero-image-bungalow-resizedjpg.jpeg",
+        "galows/da602b78-9280-47a5-9705-e5b517153efc/raw/wr-gate-by-mt-for-ig-1-2jpg.jpeg",
+        "ungalows-list/ebc43401-9ee6-4138-93a8-318a4c2ee942/raw/village-bungalowsjpg.jpeg",
+        "o-storey-bungalow/8f3f2d47-a9cc-4f83-8060-79117354b884/raw/hero-image-tsbpng.png"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "9 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "onaws.com/our-story/0172d8b4-b73d-4b7a-bac1-7a848c8e04a6/raw/lobby-editwebp.webp",
+        "zonaws.com/bungalows/e8a1357d-de09-4bb4-884f-1a0b14c24a83/raw/vb-11-11-1jpg.jpeg",
+        "galows/da602b78-9280-47a5-9705-e5b517153efc/raw/wr-gate-by-mt-for-ig-1-2jpg.jpeg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "9 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "2409 KB e6-89bb-30470e181b26/raw/hero-image-bungalow-resizedjpg.jpeg",
+        "114 KB /e8a1357d-de09-4bb4-884f-1a0b14c24a83/raw/vb-11-11-1jpg.jpeg",
+        "564 KB -47a5-9705-e5b517153efc/raw/wr-gate-by-mt-for-ig-1-2jpg.jpeg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "206 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

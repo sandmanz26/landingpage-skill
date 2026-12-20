@@ -1,0 +1,315 @@
+{
+  "url": "https://goldustspa.com/",
+  "readAt": "2026-12-20T12:03:10.955Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 5
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 10
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 10
+    }
+  ],
+  "scroll": [
+    {
+      "at": 355,
+      "scrolledPx": 334,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.inset-0>",
+          "<div.h-[500vh]>"
+        ]
+      },
+      "sideways": {
+        "count": 3,
+        "examples": [
+          "<div.font-thin> →77px",
+          "<div.block> →77px",
+          "<p> →77px"
+        ]
+      }
+    },
+    {
+      "at": 715,
+      "scrolledPx": 358,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.inset-0>",
+          "<nav.flex-1>",
+          "<a.btn>",
+          "<div.flex-1>"
+        ]
+      },
+      "sideways": {
+        "count": 7,
+        "examples": [
+          "<div.font-thin> →260px",
+          "<div.block> →260px",
+          "<p> →260px",
+          "<div.font-thin> ←260px"
+        ]
+      }
+    },
+    {
+      "at": 1075,
+      "scrolledPx": 358,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.inset-0>",
+          "<nav.flex-1>",
+          "<a.btn>",
+          "<div.flex-1>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.hidden> ×0.83",
+          "<img.w-full> ×0.83"
+        ]
+      },
+      "sideways": {
+        "count": 7,
+        "examples": [
+          "<div.font-thin> →147px",
+          "<div.block> →147px",
+          "<p> →147px",
+          "<div.font-thin> ←147px"
+        ]
+      }
+    },
+    {
+      "at": 1435,
+      "scrolledPx": 358,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.inset-0>",
+          "<nav.flex-1>",
+          "<a.btn>",
+          "<div.flex-1>"
+        ]
+      },
+      "faster": {
+        "count": 2,
+        "examples": [
+          "<div.absolute> ×1.16",
+          "<img.w-full> ×1.16"
+        ]
+      }
+    },
+    {
+      "at": 1795,
+      "scrolledPx": 359,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.inset-0>",
+          "<nav.flex-1>",
+          "<a.btn>",
+          "<div.flex-1>"
+        ]
+      },
+      "fadedIn": {
+        "count": 9,
+        "examples": [
+          "<div> \"to\"",
+          "<div> \"self-care\"",
+          "<div> \"and\"",
+          "<div> \"gratitude,\""
+        ]
+      }
+    },
+    {
+      "at": 2155,
+      "scrolledPx": 359,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.inset-0>",
+          "<nav.flex-1>",
+          "<a.btn>",
+          "<div.flex-1>"
+        ]
+      },
+      "fadedIn": {
+        "count": 14,
+        "examples": [
+          "<div> \"At\"",
+          "<div> \"Goldust\"",
+          "<div> \"we\"",
+          "<div> \"seek\""
+        ]
+      }
+    },
+    {
+      "at": 2515,
+      "scrolledPx": 359,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.inset-0>",
+          "<nav.flex-1>",
+          "<a.btn>",
+          "<div.flex-1>"
+        ]
+      }
+    },
+    {
+      "at": 2875,
+      "scrolledPx": 359,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.inset-0>",
+          "<nav.flex-1>",
+          "<a.btn>",
+          "<div.flex-1>"
+        ]
+      }
+    },
+    {
+      "at": 3235,
+      "scrolledPx": 359,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.inset-0>",
+          "<nav.flex-1>",
+          "<a.btn>",
+          "<div.flex-1>"
+        ]
+      }
+    },
+    {
+      "at": 3595,
+      "scrolledPx": 358,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.inset-0>",
+          "<nav.flex-1>",
+          "<a.btn>",
+          "<div.flex-1>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "fade",
+      "pulse",
+      "slide-infinite",
+      "spin",
+      "enter",
+      "exit",
+      "accordion-up",
+      "accordion-down"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "transform · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "width, opacity, transform · 0.5s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.3s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "left, right · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "min-width · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "padding, color, background-color · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<header.pt-44.sticky>",
+        "height": 775
+      },
+      {
+        "el": "<div.sticky.top-0>",
+        "height": 1029
+      }
+    ],
+    "videos": 3,
+    "autoplayVideos": 0,
+    "pageHeight": 19413,
+    "title": "Luxury Spa in Canggu, Bali • Goldust Spa"
+  },
+  "hover": [
+    {
+      "el": "\"Enter with music\"",
+      "changes": [
+        "background"
+      ],
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    }
+  ],
+  "phone": {
+    "note": "7478 characters of text on the first load"
+  },
+  "entered": [
+    "Enter with music"
+  ],
+  "seconds": 29
+}

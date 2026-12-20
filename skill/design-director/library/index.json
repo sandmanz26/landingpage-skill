@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-11-16T04:46:44.596Z",
+  "builtAt": "2026-12-20T12:17:07.121Z",
   "source": "data/references (batch-*.json, captures/*/style.json)",
-  "count": 27,
+  "count": 43,
   "sectors": {
     "commerce": [
       "ref-0001"
@@ -19,15 +19,25 @@
       "ref-0008",
       "ref-0009",
       "ref-0010",
-      "ref-0012"
+      "ref-0012",
+      "ref-0029",
+      "ref-0030",
+      "ref-0041",
+      "ref-0042"
     ],
     "beauty": [
       "ref-0011",
-      "ref-0027"
+      "ref-0027",
+      "ref-0031",
+      "ref-0032"
     ],
     "food": [
       "ref-0013",
-      "ref-0021"
+      "ref-0021",
+      "ref-0035",
+      "ref-0036",
+      "ref-0037",
+      "ref-0038"
     ],
     "home": [
       "ref-0014"
@@ -54,7 +64,19 @@
     "fashion": [
       "ref-0025",
       "ref-0026",
-      "ref-0028"
+      "ref-0028",
+      "ref-0033",
+      "ref-0034"
+    ],
+    "property": [
+      "ref-0039",
+      "ref-0040"
+    ],
+    "other": [
+      "ref-0043"
+    ],
+    "education": [
+      "ref-0044"
     ]
   },
   "groups": [
@@ -2890,6 +2912,573 @@
           "lenis; each tale opens on a pinned full-screen cover, content scrolls over it",
           "pictures enter sideways (←496 to ←728px a step); text slightly faster than the page (×1.16-1.34); a ring floats across",
           "a progress bar per chapter; an endless spinner and scroll indicator"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0029",
+      "site": "goldust spa",
+      "url": "https://goldustspa.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A day spa in Canggu, Bali",
+      "actionThatPays": "Book a treatment",
+      "scores": {
+        "ai": 6.1,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 6.1
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "scale-scatter: round-cornered pictures of the spa at three sizes floating over a pale ground, drifting at different speeds",
+        "A welcome line in a light serif italic, words fading in one by one"
+      ],
+      "avoid": [
+        "An entrance gate (\"Enter with music\" / \"Enter with silence\") before any content; the phone shows only the gate",
+        "A 13.9 MB hero video loaded at once: 16 MB first load, lab LCP 14.2 s"
+      ],
+      "sector": "health",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "lenis smooth scroll; pictures move slower and faster than the page (parallax ×0.83 / ×1.16)",
+          "Text pinned while words fade in one by one (\"to self-care and gratitude\")"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0030",
+      "site": "yogamaya",
+      "url": "https://yogamaya.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A yoga studio in Chelsea, New York",
+      "actionThatPays": "Try two weeks for an intro price",
+      "scores": {
+        "ai": 7,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 7
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "index-in-type: the menu is the hero, CLASSES / RATES / TRAINING / EVENTS set huge in a condensed display face, an engraved wave illustration woven through the letters",
+        "The same type-menu works on a phone stacked one word per line"
+      ],
+      "avoid": [
+        "A promo pop-up covering the first screen on arrival",
+        "A one-screen site: schedule and prices are a click away, not on the page"
+      ],
+      "sector": "health",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "No scroll: hover on a menu word is the motion; illustration static"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0031",
+      "site": "taru bali",
+      "url": "https://tarubali.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "Botanical body care made in Bali",
+      "actionThatPays": "Shop the products",
+      "scores": {
+        "ai": 6.7,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 6.7
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "Chapters that switch ground from cream to deep forest green, with a Balinese ornament as the brand mark",
+        "Product bottles cut out against photographs of the plants they are made from"
+      ],
+      "avoid": [
+        "A blank cream screen while loading: lab LCP 23.6 s; the phone frame showed only the loader",
+        "5.5 MB first load, 11.3 MB after scroll"
+      ],
+      "sector": "beauty",
+      "motion": {
+        "recipes": [
+          "chapter-ground"
+        ],
+        "notes": [
+          "lenis smooth scroll; product and botanical pictures slide in as each chapter pins"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0032",
+      "site": "truekind",
+      "url": "https://truekindskincare.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "Clean skincare with full ingredient transparency",
+      "actionThatPays": "Shop the range",
+      "scores": {
+        "ai": 7,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 7
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "statement-band: \"RADICAL TRANSPARENCY. HIDE NOTHING.\" in a grotesk with an italic serif word dropped into it",
+        "offset-pair: close-up skin portraits staggered against product shots, an italic serif word set over each"
+      ],
+      "avoid": [
+        "A counter loader (00 → 99) for about 4 s; the lab LCP of 1.1 s is the counter itself, not the content: a preloader makes the number lie",
+        "6.3 MB first load (5.5 MB pictures)"
+      ],
+      "sector": "beauty",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "lenis + swiper; counter preloader; product sliders"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0033",
+      "site": "deadly ponies",
+      "url": "https://deadlyponies.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "Leather bags and accessories from New Zealand",
+      "actionThatPays": "Add to bag",
+      "scores": {
+        "ai": 6.9,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 6.9
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "Products photographed on a material ground (woven straw, sand) instead of white",
+        "Small product cut-outs in a row with generous white space, prices under each"
+      ],
+      "avoid": [
+        "A country pop-up over the first screen",
+        "The first screen picture is lazy-loaded (speed-lcp-lazy FAIL): lab LCP 18.8 s; 2.3 MB JavaScript"
+      ],
+      "sector": "fashion",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "gsap + ScrollTrigger + swiper; little scroll motion: the photography carries it"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0034",
+      "site": "almada label",
+      "url": "https://almadalabel.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A seasonless women's wardrobe label",
+      "actionThatPays": "Shop the collection",
+      "scores": {
+        "ai": 6.3,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 6.3
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "One full-height portrait per screen, black and white, then the garments in a plain row",
+        "The wordmark spaced across the full width as the page's last line"
+      ],
+      "avoid": [
+        "6.8 MB of video and 1.9 MB of JavaScript on first load: lab LCP 9.4 s",
+        "Cookie panel over the phone's first screen"
+      ],
+      "sector": "fashion",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "swiper; no scroll choreography"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0035",
+      "site": "nettie's bees",
+      "url": "https://www.nettiesbees.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A family beekeeper selling raw local honey in Massachusetts",
+      "actionThatPays": "Shop all products",
+      "scores": {
+        "ai": 8,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 8
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "Numbered chapters from hive to table (01 From hive to home · 02 The hive · 03 The harvest · 04 Your table), each with its own picture",
+        "A colour scale of the varieties, light to dark honey, as the product picker",
+        "The honey year as a calendar chart (when each variety is harvested)",
+        "The founder as a named character: \"Nettie, the Queen Bee\""
+      ],
+      "avoid": [
+        "A canvas covering the first screen for an effect the page could do without"
+      ],
+      "sector": "food",
+      "motion": {
+        "recipes": [
+          "build-on-scroll"
+        ],
+        "notes": [
+          "Numbered chapters pin and swap pictures as the visitor scrolls; honey poured in a still photograph, not a video"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0036",
+      "site": "agrumea farm",
+      "url": "https://www.agrumeafarm.it/en",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A Sicilian farm's jams, pestos and preserves",
+      "actionThatPays": "Shop the jars",
+      "scores": {
+        "ai": 6.4,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 6.4
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "Fruit and vegetable silhouettes in flat saturated colours as the brand's own illustration",
+        "Jars tumbling over a red arch with circular text (\"We grow · We serve\")"
+      ],
+      "avoid": [
+        "A percent loader, then a scroll-jacked WebGL scene: lab LCP 9.3 s, 1.4 s of main-thread blocking; the page does not scroll normally",
+        "On the phone the shapes fill the screen and the product is not seen"
+      ],
+      "sector": "food",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "lenis + 10 canvases (Three.js); objects fall and rotate on scroll"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0037",
+      "site": "krem & kanel",
+      "url": "https://kremkanel.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A Québec bakery-café known for cinnamon buns",
+      "actionThatPays": "Visit or order",
+      "scores": {
+        "ai": 6.6,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 6.6
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "The product's shape as the brand element: the cinnamon-roll spiral is the loader, then the wordmark sits over a brown wave above a huge cinnamon-bun photograph",
+        "A chunky rounded display wordmark in the colours of the product (cream, caramel, brown)"
+      ],
+      "avoid": [
+        "An opening animation before the content",
+        "LCP not reported by the browser (video frames)"
+      ],
+      "sector": "food",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "Stop-motion clips of the buns; the page scrolls the bun photograph under a fixed wave"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0038",
+      "site": "bernice bakery",
+      "url": "https://bernicebakery.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A Montréal bakery of homemade cakes and cookies",
+      "actionThatPays": "Order cakes and cookies",
+      "scores": {
+        "ai": 7,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 7
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "A tilted marquee band (\"BESTSELLERS\") crossing over the product row",
+        "A round pink sticker (\"Indulge\") on the hero photograph",
+        "Press quotes on teal cards"
+      ],
+      "avoid": [
+        "Lab LCP 15.8 s and 2.1 s of main-thread blocking (gsap, canvases)"
+      ],
+      "sector": "food",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "gsap + ScrollTrigger + lenis; marquee band; cards lift on hover"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0039",
+      "site": "tandjung sari",
+      "url": "https://www.tandjungsarihotel.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A heritage beach hotel in Sanur, Bali",
+      "actionThatPays": "Book a stay",
+      "scores": {
+        "ai": 5.8,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 5.8
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "A sideways (horizontal) story of the hotel's history (from the award notes; the read saw mostly the pop-up)"
+      ],
+      "avoid": [
+        "A newsletter pop-up over the first screen on every step of the read",
+        "11.7 MB first load, 26.4 MB after scroll (a 24 MB trailer); the phone showed only a loader dot"
+      ],
+      "sector": "property",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "A sideways track; autoplaying trailer video without a poster"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0040",
+      "site": "casa momo",
+      "url": "https://www.casamomo.at/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "Designer boutique apartments in Graz, Austria",
+      "actionThatPays": "Book an apartment",
+      "scores": {
+        "ai": 7.3,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 7.3
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "The host introduces himself by name with a portrait (\"Hi, I'm Moritz\")",
+        "A sentence whose words light up as you read it (\"Between quiet minimalism and warm coziness …\")",
+        "Interior photographs in pairs of different sizes on a dark olive ground"
+      ],
+      "avoid": [
+        "A wordmark loader (CASA MOMO splitting apart): the lab LCP of 1.5 s is the loader text",
+        "8 MB first load (4 MB pictures, 3.4 MB video)"
+      ],
+      "sector": "property",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "lenis + framer-motion; words fade from dim to full as they scroll in; the wordmark splits at the start"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0041",
+      "site": "aventura dental arts",
+      "url": "https://aventuradentalarts.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A cosmetic and restorative dental practice in Miami",
+      "actionThatPays": "Book a consultation",
+      "scores": {
+        "ai": 7,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 7
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "Black-and-white portraits of the dentist with italic serif section titles set over them (\"Restorative Dentistry\", \"Preventive Care\", \"Beyond the Smile\")",
+        "A long headline that slides sideways as you scroll (\"Your smile, effortlessly enhanced\")"
+      ],
+      "avoid": [
+        "A spinner loader; the phone frame showed only the spinner",
+        "5.8 MB first load (4.1 MB pictures)"
+      ],
+      "sector": "health",
+      "motion": {
+        "recipes": [
+          "type-as-image"
+        ],
+        "notes": [
+          "lenis + swiper; headline moves sideways on scroll; sections pin"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0042",
+      "site": "lava dental",
+      "url": "https://lavadental.lv/en",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A dental studio in Riga, Latvia",
+      "actionThatPays": "Make an appointment",
+      "scores": {
+        "ai": 6.7,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 6.7
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "A calm deep-green clinical palette with curtain-like tall photo strips",
+        "A short patient video in the first screen, with the appointment button under the promise"
+      ],
+      "avoid": [
+        "A 32,800 px page: far longer than the story needs",
+        "Lab LCP 8.4 s"
+      ],
+      "sector": "health",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "lenis; photo strips slide; a sentence fades in word by word (\"So that you feel good every step\")"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0043",
+      "site": "crisp",
+      "url": "https://www.crispmtl.com/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A premium barbershop with two locations in Montréal",
+      "actionThatPays": "Book now",
+      "scores": {
+        "ai": 7.2,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 7.2
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "The price list as a typographic table with a column per tier (stylist, junior stylist, junior barber)",
+        "A huge uppercase grotesk statement (\"MORE THAN A BARBER SHOP\") over a full-bleed photograph with one BOOK NOW button"
+      ],
+      "avoid": [
+        "7.8 MB first load (6.2 MB pictures), 1.3 MB JavaScript: lab LCP 7.0 s"
+      ],
+      "sector": "other",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "gsap; the page is a pinned track: sections slide over each other"
+        ]
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0044",
+      "site": "surfing academy",
+      "url": "https://surfing.academy/",
+      "batch": "batch-016",
+      "review": "data/references/batch-016-review.md",
+      "business": "A surf coach's trips, camps and online coaching",
+      "actionThatPays": "Join the next surf trip",
+      "scores": {
+        "ai": 7.5,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": 7.5
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [
+        "Hand-drawn line illustrations of the coach and students, with handwritten notes and arrows on top of photographs",
+        "The trips as a list with place, dates and a red button on each row",
+        "Video reviews and vlogs as proof in the coach's own voice"
+      ],
+      "avoid": [
+        "A long Tilda page (2.1 MB of HTML)"
+      ],
+      "sector": "education",
+      "motion": {
+        "recipes": [],
+        "notes": [
+          "lenis; small sticker-like drawings wobble; little scroll choreography"
         ]
       },
       "style": null,

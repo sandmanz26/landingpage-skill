@@ -1,5 +1,5 @@
 {
-  "_comment": "Severity of style checks in inspect.mjs: fail | warn | info | off. Team overrides go in team/taste-rules.json, brand overrides in the project's .design/rules.json. Objective checks (contrast, overflow, fonts, tap targets, hidden content) are always on. The table-* checks are the data-table rules of admin/table.md.",
+  "_comment": "Severity of style checks in inspect.mjs: fail | warn | info | off. Team overrides go in team/taste-rules.json, brand overrides in the project's .design/rules.json. Objective checks (contrast, overflow, fonts, tap targets, hidden content) are always on. The table-* checks are the data-table rules of admin/table.md; leading-*, caps-tracking, centred-text, heading-proximity, focal-point, button-styles and heading-widow are the design fundamentals of rules/fundamentals.md.",
   "purple-gradient": "warn",
   "gradient": "info",
   "glass": "info",
@@ -16,5 +16,13 @@
   "table-checkbox-target": "warn",
   "table-truncation": "warn",
   "table-bulk-actions": "warn",
-  "table-sticky-columns": "info"
+  "table-sticky-columns": "info",
+  "leading-body": "warn",
+  "leading-display": "warn",
+  "caps-tracking": "warn",
+  "centred-text": "warn",
+  "heading-proximity": "warn",
+  "focal-point": "warn",
+  "button-styles": "warn",
+  "heading-widow": "warn"
 }

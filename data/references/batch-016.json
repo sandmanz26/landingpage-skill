@@ -1,0 +1,1039 @@
+{
+ "batch": "batch-016",
+ "received": "2026-12-20",
+ "from": "coordinator, at the owner's request (\"do deep research, check more website\"): 16 sites, two per sector, chosen by a research agent from Awwwards Site of the Day and Honorable Mentions 2025-2026 (each award checked on its Awwwards page), five from Bali",
+ "status": "read fast with read.mjs (all 16 read) and measured with speed.mjs (lab phone on Slow 4G, CPU 4x) on 2026-12-20; judged by the coordinator as the single juror from read.md and read-sheet.png; no inspector run, no style cards, no owner scores.",
+ "jury": {
+  "folder": "data/references/jury/batch-016",
+  "jurors": [
+   "coordinator-opus"
+  ],
+  "human_votes": 0,
+  "note": "fast read, one juror; the research agents chose and checked the sites but did not score them"
+ },
+ "entries": [
+  {
+   "id": "ref-0029",
+   "url": "https://goldustspa.com/",
+   "site": "goldust spa",
+   "sector": "health",
+   "read": "fast + speed",
+   "business": {
+    "what": "A day spa in Canggu, Bali",
+    "action_that_pays": "Book a treatment",
+    "confidence": "medium"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 6,
+    "customer": 5,
+    "story": 7,
+    "clarity": 5,
+    "distinctiveness": 7,
+    "craft": 7,
+    "weighted": 6.1
+   },
+   "combined": {
+    "final": 6.1,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 14.2,
+    "lcp_element": "video",
+    "first_load_kb": 16195,
+    "requests": 106,
+    "by_kind_kb": {
+     "html": 43,
+     "js": 271,
+     "css": 2,
+     "json": 116,
+     "image": 1548,
+     "font": 275,
+     "video": 13939
+    },
+    "after_scroll_kb": 16195,
+    "blocking_ms": 794,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "scale-scatter: round-cornered pictures of the spa at three sizes floating over a pale ground, drifting at different speeds",
+    "A welcome line in a light serif italic, words fading in one by one"
+   ],
+   "avoid": [
+    "An entrance gate (\"Enter with music\" / \"Enter with silence\") before any content; the phone shows only the gate",
+    "A 13.9 MB hero video loaded at once: 16 MB first load, lab LCP 14.2 s"
+   ],
+   "motion_notes": [
+    "lenis smooth scroll; pictures move slower and faster than the page (parallax ×0.83 / ×1.16)",
+    "Text pinned while words fade in one by one (\"to self-care and gratitude\")"
+   ]
+  },
+  {
+   "id": "ref-0030",
+   "url": "https://yogamaya.com/",
+   "site": "yogamaya",
+   "sector": "health",
+   "read": "fast + speed",
+   "business": {
+    "what": "A yoga studio in Chelsea, New York",
+    "action_that_pays": "Try two weeks for an intro price",
+    "confidence": "high"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 5,
+    "clarity": 7,
+    "distinctiveness": 9,
+    "craft": 8,
+    "weighted": 7.0
+   },
+   "combined": {
+    "final": 7.0,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 2.5,
+    "lcp_element": "a",
+    "first_load_kb": 5274,
+    "requests": 42,
+    "by_kind_kb": {
+     "html": 56,
+     "css": 51,
+     "js": 558,
+     "svg": 4,
+     "image": 4080,
+     "font": 462,
+     "other-text": 64
+    },
+    "after_scroll_kb": 5279,
+    "blocking_ms": 640,
+    "fails": [
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "library_candidates": [
+    "index-in-type: the menu is the hero, CLASSES / RATES / TRAINING / EVENTS set huge in a condensed display face, an engraved wave illustration woven through the letters",
+    "The same type-menu works on a phone stacked one word per line"
+   ],
+   "avoid": [
+    "A promo pop-up covering the first screen on arrival",
+    "A one-screen site: schedule and prices are a click away, not on the page"
+   ],
+   "motion_notes": [
+    "No scroll: hover on a menu word is the motion; illustration static"
+   ]
+  },
+  {
+   "id": "ref-0031",
+   "url": "https://tarubali.com/",
+   "site": "taru bali",
+   "sector": "beauty",
+   "read": "fast + speed",
+   "business": {
+    "what": "Botanical body care made in Bali",
+    "action_that_pays": "Shop the products",
+    "confidence": "medium"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 7,
+    "clarity": 6,
+    "distinctiveness": 7,
+    "craft": 7,
+    "weighted": 6.7
+   },
+   "combined": {
+    "final": 6.7,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 23.6,
+    "lcp_element": "p",
+    "first_load_kb": 5499,
+    "requests": 109,
+    "by_kind_kb": {
+     "html": 70,
+     "css": 4,
+     "json": 41,
+     "js": 689,
+     "image": 4433,
+     "font": 262,
+     "other-text": 1
+    },
+    "after_scroll_kb": 11321,
+    "blocking_ms": 2389,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "Chapters that switch ground from cream to deep forest green, with a Balinese ornament as the brand mark",
+    "Product bottles cut out against photographs of the plants they are made from"
+   ],
+   "avoid": [
+    "A blank cream screen while loading: lab LCP 23.6 s; the phone frame showed only the loader",
+    "5.5 MB first load, 11.3 MB after scroll"
+   ],
+   "motion_notes": [
+    "lenis smooth scroll; product and botanical pictures slide in as each chapter pins"
+   ]
+  },
+  {
+   "id": "ref-0032",
+   "url": "https://truekindskincare.com/",
+   "site": "truekind",
+   "sector": "beauty",
+   "read": "fast + speed",
+   "business": {
+    "what": "Clean skincare with full ingredient transparency",
+    "action_that_pays": "Shop the range",
+    "confidence": "medium"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 7,
+    "clarity": 6,
+    "distinctiveness": 8,
+    "craft": 8,
+    "weighted": 7.0
+   },
+   "combined": {
+    "final": 7.0,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 1.1,
+    "lcp_element": "h1",
+    "first_load_kb": 6293,
+    "requests": 105,
+    "by_kind_kb": {
+     "html": 33,
+     "css": 20,
+     "json": 78,
+     "js": 433,
+     "image": 5535,
+     "svg": 19,
+     "font": 176
+    },
+    "after_scroll_kb": 6612,
+    "blocking_ms": 503,
+    "fails": [
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "library_candidates": [
+    "statement-band: \"RADICAL TRANSPARENCY. HIDE NOTHING.\" in a grotesk with an italic serif word dropped into it",
+    "offset-pair: close-up skin portraits staggered against product shots, an italic serif word set over each"
+   ],
+   "avoid": [
+    "A counter loader (00 → 99) for about 4 s; the lab LCP of 1.1 s is the counter itself, not the content: a preloader makes the number lie",
+    "6.3 MB first load (5.5 MB pictures)"
+   ],
+   "motion_notes": [
+    "lenis + swiper; counter preloader; product sliders"
+   ]
+  },
+  {
+   "id": "ref-0033",
+   "url": "https://deadlyponies.com/",
+   "site": "deadly ponies",
+   "sector": "fashion",
+   "read": "fast + speed",
+   "business": {
+    "what": "Leather bags and accessories from New Zealand",
+    "action_that_pays": "Add to bag",
+    "confidence": "high"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 8,
+    "customer": 7,
+    "story": 5,
+    "clarity": 8,
+    "distinctiveness": 6,
+    "craft": 7,
+    "weighted": 6.9
+   },
+   "combined": {
+    "final": 6.9,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 18.8,
+    "lcp_element": "img",
+    "first_load_kb": 4716,
+    "requests": 214,
+    "by_kind_kb": {
+     "html": 58,
+     "css": 76,
+     "js": 2330,
+     "font": 77,
+     "image": 2144,
+     "other-text": 4,
+     "svg": 2,
+     "json": 16,
+     "other": 9
+    },
+    "after_scroll_kb": 6407,
+    "blocking_ms": 2416,
+    "fails": [
+     "speed-lcp",
+     "speed-lcp-lazy",
+     "speed-weight"
+    ],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "Products photographed on a material ground (woven straw, sand) instead of white",
+    "Small product cut-outs in a row with generous white space, prices under each"
+   ],
+   "avoid": [
+    "A country pop-up over the first screen",
+    "The first screen picture is lazy-loaded (speed-lcp-lazy FAIL): lab LCP 18.8 s; 2.3 MB JavaScript"
+   ],
+   "motion_notes": [
+    "gsap + ScrollTrigger + swiper; little scroll motion: the photography carries it"
+   ]
+  },
+  {
+   "id": "ref-0034",
+   "url": "https://almadalabel.com/",
+   "site": "almada label",
+   "sector": "fashion",
+   "read": "fast + speed",
+   "business": {
+    "what": "A seasonless women's wardrobe label",
+    "action_that_pays": "Shop the collection",
+    "confidence": "medium"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 5,
+    "clarity": 7,
+    "distinctiveness": 6,
+    "craft": 7,
+    "weighted": 6.3
+   },
+   "combined": {
+    "final": 6.3,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 9.4,
+    "lcp_element": "img",
+    "first_load_kb": 9479,
+    "requests": 242,
+    "by_kind_kb": {
+     "html": 126,
+     "css": 71,
+     "font": 125,
+     "js": 1895,
+     "image": 464,
+     "json": 14,
+     "other-text": 5,
+     "other": 4,
+     "video": 6773,
+     "svg": 3
+    },
+    "after_scroll_kb": 9534,
+    "blocking_ms": 1174,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "One full-height portrait per screen, black and white, then the garments in a plain row",
+    "The wordmark spaced across the full width as the page's last line"
+   ],
+   "avoid": [
+    "6.8 MB of video and 1.9 MB of JavaScript on first load: lab LCP 9.4 s",
+    "Cookie panel over the phone's first screen"
+   ],
+   "motion_notes": [
+    "swiper; no scroll choreography"
+   ]
+  },
+  {
+   "id": "ref-0035",
+   "url": "https://www.nettiesbees.com/",
+   "site": "nettie's bees",
+   "sector": "food",
+   "read": "fast + speed",
+   "business": {
+    "what": "A family beekeeper selling raw local honey in Massachusetts",
+    "action_that_pays": "Shop all products",
+    "confidence": "high"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 8,
+    "customer": 8,
+    "story": 9,
+    "clarity": 8,
+    "distinctiveness": 7,
+    "craft": 8,
+    "weighted": 8.0
+   },
+   "combined": {
+    "final": 8.0,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 2.5,
+    "lcp_element": "p",
+    "first_load_kb": 549,
+    "requests": 20,
+    "by_kind_kb": {
+     "html": 39,
+     "font": 108,
+     "css": 21,
+     "image": 163,
+     "js": 217,
+     "other-text": 1
+    },
+    "after_scroll_kb": 1556,
+    "blocking_ms": 387,
+    "fails": [],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "Numbered chapters from hive to table (01 From hive to home · 02 The hive · 03 The harvest · 04 Your table), each with its own picture",
+    "A colour scale of the varieties, light to dark honey, as the product picker",
+    "The honey year as a calendar chart (when each variety is harvested)",
+    "The founder as a named character: \"Nettie, the Queen Bee\""
+   ],
+   "avoid": [
+    "A canvas covering the first screen for an effect the page could do without"
+   ],
+   "motion_notes": [
+    "Numbered chapters pin and swap pictures as the visitor scrolls; honey poured in a still photograph, not a video"
+   ]
+  },
+  {
+   "id": "ref-0036",
+   "url": "https://www.agrumeafarm.it/en",
+   "site": "agrumea farm",
+   "sector": "food",
+   "read": "fast + speed",
+   "business": {
+    "what": "A Sicilian farm's jams, pestos and preserves",
+    "action_that_pays": "Shop the jars",
+    "confidence": "medium"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 6,
+    "customer": 5,
+    "story": 6,
+    "clarity": 5,
+    "distinctiveness": 9,
+    "craft": 8,
+    "weighted": 6.4
+   },
+   "combined": {
+    "final": 6.4,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 9.3,
+    "lcp_element": "img",
+    "first_load_kb": 1888,
+    "requests": 65,
+    "by_kind_kb": {
+     "html": 33,
+     "css": 4,
+     "json": 62,
+     "js": 535,
+     "svg": 6,
+     "image": 1174,
+     "font": 73,
+     "other-text": 1
+    },
+    "after_scroll_kb": 1888,
+    "blocking_ms": 1374,
+    "fails": [
+     "speed-lcp"
+    ],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "Fruit and vegetable silhouettes in flat saturated colours as the brand's own illustration",
+    "Jars tumbling over a red arch with circular text (\"We grow · We serve\")"
+   ],
+   "avoid": [
+    "A percent loader, then a scroll-jacked WebGL scene: lab LCP 9.3 s, 1.4 s of main-thread blocking; the page does not scroll normally",
+    "On the phone the shapes fill the screen and the product is not seen"
+   ],
+   "motion_notes": [
+    "lenis + 10 canvases (Three.js); objects fall and rotate on scroll"
+   ]
+  },
+  {
+   "id": "ref-0037",
+   "url": "https://kremkanel.com/",
+   "site": "krem & kanel",
+   "sector": "food",
+   "read": "fast + speed",
+   "business": {
+    "what": "A Québec bakery-café known for cinnamon buns",
+    "action_that_pays": "Visit or order",
+    "confidence": "medium"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 6,
+    "customer": 6,
+    "story": 6,
+    "clarity": 6,
+    "distinctiveness": 8,
+    "craft": 8,
+    "weighted": 6.6
+   },
+   "combined": {
+    "final": 6.6,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": null,
+    "lcp_element": null,
+    "first_load_kb": 1713,
+    "requests": 31,
+    "by_kind_kb": {
+     "html": 25,
+     "font": 99,
+     "css": 18,
+     "js": 566,
+     "image": 959,
+     "other-text": 1,
+     "video": 45
+    },
+    "after_scroll_kb": 1713,
+    "blocking_ms": 690,
+    "fails": [],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "The product's shape as the brand element: the cinnamon-roll spiral is the loader, then the wordmark sits over a brown wave above a huge cinnamon-bun photograph",
+    "A chunky rounded display wordmark in the colours of the product (cream, caramel, brown)"
+   ],
+   "avoid": [
+    "An opening animation before the content",
+    "LCP not reported by the browser (video frames)"
+   ],
+   "motion_notes": [
+    "Stop-motion clips of the buns; the page scrolls the bun photograph under a fixed wave"
+   ]
+  },
+  {
+   "id": "ref-0038",
+   "url": "https://bernicebakery.com/",
+   "site": "bernice bakery",
+   "sector": "food",
+   "read": "fast + speed",
+   "business": {
+    "what": "A Montréal bakery of homemade cakes and cookies",
+    "action_that_pays": "Order cakes and cookies",
+    "confidence": "medium"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 8,
+    "customer": 7,
+    "story": 6,
+    "clarity": 7,
+    "distinctiveness": 7,
+    "craft": 7,
+    "weighted": 7.0
+   },
+   "combined": {
+    "final": 7.0,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 15.8,
+    "lcp_element": "img",
+    "first_load_kb": 2273,
+    "requests": 147,
+    "by_kind_kb": {
+     "html": 39,
+     "css": 30,
+     "js": 432,
+     "image": 1127,
+     "svg": 495,
+     "other-text": 3,
+     "font": 145,
+     "other": 3,
+     "json": 1
+    },
+    "after_scroll_kb": 3652,
+    "blocking_ms": 2062,
+    "fails": [
+     "speed-lcp"
+    ],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "A tilted marquee band (\"BESTSELLERS\") crossing over the product row",
+    "A round pink sticker (\"Indulge\") on the hero photograph",
+    "Press quotes on teal cards"
+   ],
+   "avoid": [
+    "Lab LCP 15.8 s and 2.1 s of main-thread blocking (gsap, canvases)"
+   ],
+   "motion_notes": [
+    "gsap + ScrollTrigger + lenis; marquee band; cards lift on hover"
+   ]
+  },
+  {
+   "id": "ref-0039",
+   "url": "https://www.tandjungsarihotel.com/",
+   "site": "tandjung sari",
+   "sector": "property",
+   "read": "fast + speed",
+   "business": {
+    "what": "A heritage beach hotel in Sanur, Bali",
+    "action_that_pays": "Book a stay",
+    "confidence": "low"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 6,
+    "customer": 5,
+    "story": 6,
+    "clarity": 5,
+    "distinctiveness": 7,
+    "craft": 6,
+    "weighted": 5.8
+   },
+   "combined": {
+    "final": 5.8,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 7.0,
+    "lcp_element": "p",
+    "first_load_kb": 11733,
+    "requests": 140,
+    "by_kind_kb": {
+     "html": 398,
+     "css": 20,
+     "js": 749,
+     "font": 206,
+     "json": 10,
+     "image": 10288,
+     "svg": 60,
+     "other-text": 1
+    },
+    "after_scroll_kb": 26360,
+    "blocking_ms": 501,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "library_candidates": [
+    "A sideways (horizontal) story of the hotel's history (from the award notes; the read saw mostly the pop-up)"
+   ],
+   "avoid": [
+    "A newsletter pop-up over the first screen on every step of the read",
+    "11.7 MB first load, 26.4 MB after scroll (a 24 MB trailer); the phone showed only a loader dot"
+   ],
+   "motion_notes": [
+    "A sideways track; autoplaying trailer video without a poster"
+   ]
+  },
+  {
+   "id": "ref-0040",
+   "url": "https://www.casamomo.at/",
+   "site": "casa momo",
+   "sector": "property",
+   "read": "fast + speed",
+   "business": {
+    "what": "Designer boutique apartments in Graz, Austria",
+    "action_that_pays": "Book an apartment",
+    "confidence": "high"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 7,
+    "customer": 7,
+    "story": 8,
+    "clarity": 7,
+    "distinctiveness": 7,
+    "craft": 8,
+    "weighted": 7.3
+   },
+   "combined": {
+    "final": 7.3,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 1.5,
+    "lcp_element": "span",
+    "first_load_kb": 7966,
+    "requests": 47,
+    "by_kind_kb": {
+     "html": 57,
+     "font": 106,
+     "js": 378,
+     "svg": 2,
+     "image": 4000,
+     "video": 3423,
+     "json": 0
+    },
+    "after_scroll_kb": 8429,
+    "blocking_ms": 483,
+    "fails": [
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "library_candidates": [
+    "The host introduces himself by name with a portrait (\"Hi, I'm Moritz\")",
+    "A sentence whose words light up as you read it (\"Between quiet minimalism and warm coziness …\")",
+    "Interior photographs in pairs of different sizes on a dark olive ground"
+   ],
+   "avoid": [
+    "A wordmark loader (CASA MOMO splitting apart): the lab LCP of 1.5 s is the loader text",
+    "8 MB first load (4 MB pictures, 3.4 MB video)"
+   ],
+   "motion_notes": [
+    "lenis + framer-motion; words fade from dim to full as they scroll in; the wordmark splits at the start"
+   ]
+  },
+  {
+   "id": "ref-0041",
+   "url": "https://aventuradentalarts.com/",
+   "site": "aventura dental arts",
+   "sector": "health",
+   "read": "fast + speed",
+   "business": {
+    "what": "A cosmetic and restorative dental practice in Miami",
+    "action_that_pays": "Book a consultation",
+    "confidence": "medium"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 7,
+    "customer": 6,
+    "story": 7,
+    "clarity": 6,
+    "distinctiveness": 8,
+    "craft": 8,
+    "weighted": 7.0
+   },
+   "combined": {
+    "final": 7.0,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 2.1,
+    "lcp_element": "h1",
+    "first_load_kb": 5814,
+    "requests": 49,
+    "by_kind_kb": {
+     "html": 65,
+     "css": 20,
+     "js": 293,
+     "json": 3,
+     "image": 4117,
+     "svg": 6,
+     "font": 1311
+    },
+    "after_scroll_kb": 7766,
+    "blocking_ms": 401,
+    "fails": [
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "library_candidates": [
+    "Black-and-white portraits of the dentist with italic serif section titles set over them (\"Restorative Dentistry\", \"Preventive Care\", \"Beyond the Smile\")",
+    "A long headline that slides sideways as you scroll (\"Your smile, effortlessly enhanced\")"
+   ],
+   "avoid": [
+    "A spinner loader; the phone frame showed only the spinner",
+    "5.8 MB first load (4.1 MB pictures)"
+   ],
+   "motion_notes": [
+    "lenis + swiper; headline moves sideways on scroll; sections pin"
+   ]
+  },
+  {
+   "id": "ref-0042",
+   "url": "https://lavadental.lv/en",
+   "site": "lava dental",
+   "sector": "health",
+   "read": "fast + speed",
+   "business": {
+    "what": "A dental studio in Riga, Latvia",
+    "action_that_pays": "Make an appointment",
+    "confidence": "medium"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 7,
+    "customer": 7,
+    "story": 6,
+    "clarity": 6,
+    "distinctiveness": 7,
+    "craft": 7,
+    "weighted": 6.7
+   },
+   "combined": {
+    "final": 6.7,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 8.4,
+    "lcp_element": "p",
+    "first_load_kb": 1401,
+    "requests": 25,
+    "by_kind_kb": {
+     "html": 75,
+     "css": 18,
+     "json": 4,
+     "js": 160,
+     "image": 848,
+     "font": 117,
+     "video": 178,
+     "svg": 0
+    },
+    "after_scroll_kb": 5569,
+    "blocking_ms": 473,
+    "fails": [
+     "speed-lcp"
+    ],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "A calm deep-green clinical palette with curtain-like tall photo strips",
+    "A short patient video in the first screen, with the appointment button under the promise"
+   ],
+   "avoid": [
+    "A 32,800 px page: far longer than the story needs",
+    "Lab LCP 8.4 s"
+   ],
+   "motion_notes": [
+    "lenis; photo strips slide; a sentence fades in word by word (\"So that you feel good every step\")"
+   ]
+  },
+  {
+   "id": "ref-0043",
+   "url": "https://www.crispmtl.com/",
+   "site": "crisp",
+   "sector": "other",
+   "read": "fast + speed",
+   "business": {
+    "what": "A premium barbershop with two locations in Montréal",
+    "action_that_pays": "Book now",
+    "confidence": "high"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 8,
+    "customer": 7,
+    "story": 6,
+    "clarity": 7,
+    "distinctiveness": 7,
+    "craft": 8,
+    "weighted": 7.2
+   },
+   "combined": {
+    "final": 7.2,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 7.0,
+    "lcp_element": "h1",
+    "first_load_kb": 7767,
+    "requests": 53,
+    "by_kind_kb": {
+     "html": 13,
+     "css": 21,
+     "js": 1291,
+     "image": 6241,
+     "json": 12,
+     "other-text": 2,
+     "font": 186,
+     "other": 0
+    },
+    "after_scroll_kb": 7769,
+    "blocking_ms": 1341,
+    "fails": [
+     "speed-lcp",
+     "speed-weight"
+    ],
+    "load_finished_30s": false
+   },
+   "library_candidates": [
+    "The price list as a typographic table with a column per tier (stylist, junior stylist, junior barber)",
+    "A huge uppercase grotesk statement (\"MORE THAN A BARBER SHOP\") over a full-bleed photograph with one BOOK NOW button"
+   ],
+   "avoid": [
+    "7.8 MB first load (6.2 MB pictures), 1.3 MB JavaScript: lab LCP 7.0 s"
+   ],
+   "motion_notes": [
+    "gsap; the page is a pinned track: sections slide over each other"
+   ]
+  },
+  {
+   "id": "ref-0044",
+   "url": "https://surfing.academy/",
+   "site": "surfing academy",
+   "sector": "education",
+   "read": "fast + speed",
+   "business": {
+    "what": "A surf coach's trips, camps and online coaching",
+    "action_that_pays": "Join the next surf trip",
+    "confidence": "high"
+   },
+   "owner": {
+    "visual": null,
+    "ship": null,
+    "note": "not yet sent to the owner"
+   },
+   "jury_scores": {
+    "business": 8,
+    "customer": 8,
+    "story": 7,
+    "clarity": 7,
+    "distinctiveness": 8,
+    "craft": 7,
+    "weighted": 7.5
+   },
+   "combined": {
+    "final": 7.5,
+    "gap": null
+   },
+   "veto": null,
+   "speed": {
+    "lcp_s": 5.8,
+    "lcp_element": "img",
+    "first_load_kb": 1426,
+    "requests": 143,
+    "by_kind_kb": {
+     "html": 184,
+     "js": 257,
+     "css": 27,
+     "svg": 245,
+     "image": 396,
+     "font": 315,
+     "other-text": 0,
+     "json": 1
+    },
+    "after_scroll_kb": 10188,
+    "blocking_ms": 1755,
+    "fails": [
+     "speed-lcp"
+    ],
+    "load_finished_30s": true
+   },
+   "library_candidates": [
+    "Hand-drawn line illustrations of the coach and students, with handwritten notes and arrows on top of photographs",
+    "The trips as a list with place, dates and a red button on each row",
+    "Video reviews and vlogs as proof in the coach's own voice"
+   ],
+   "avoid": [
+    "A long Tilda page (2.1 MB of HTML)"
+   ],
+   "motion_notes": [
+    "lenis; small sticker-like drawings wobble; little scroll choreography"
+   ]
+  }
+ ]
+}

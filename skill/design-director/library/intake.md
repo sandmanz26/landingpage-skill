@@ -11,7 +11,7 @@ Ask what the contributor wants from the reference (the whole feel, the style, or
 
 | Depth | What runs | Time and cost (measured 2026-11-12) | For |
 | --- | --- | --- | --- |
-| **Fast** | `read.mjs <url> --out data/references/captures/<id>`; the coordinator reads `read.md` and `read-sheet.png` and writes the entry | about 20 s a site, no subagent | the style, one element, a motion to keep; a first look at any reference |
+| **Fast** | `read.mjs <url> --out data/references/captures/<id>`, then `speed.mjs <url> --out data/references/captures/<id>/speed.json --quiet` (what the look costs on a phone: `rules/objective.md` → Speed); the coordinator reads `read.md` and `read-sheet.png` and writes the entry with its `speed` block (`batch-016.json`) | about 20 s + 30 s a site, no subagent | the style, one element, a motion to keep; a first look at any reference |
 | **With the page measured** | fast + `inspect.mjs` + `style.mjs` (the style card and the findings) | 1-7 minutes a page | references that enter the library with a style card |
 | **Full** | `capture.mjs` (inspect, evidence, digest, style) and the jury (`rubric/jury.md`) | 4-12 minutes a page and about 190k tokens a batch; heavy WebGL sites may not finish | references that get scores and shape taste rules |
 

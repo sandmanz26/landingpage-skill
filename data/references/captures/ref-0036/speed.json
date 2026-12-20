@@ -1,0 +1,343 @@
+{
+  "target": "https://www.agrumeafarm.it/en",
+  "url": "https://www.agrumeafarm.it/en",
+  "time": "2026-12-20T12:10:51.671Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 18457,
+  "lcpMs": 9300,
+  "lcpElement": {
+    "time": 9300,
+    "size": 66289,
+    "url": "https://www.agrumeafarm.it/images/home/back-slider-home.svg",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 2744,
+  "blockingMs": 1374,
+  "firstLoad": {
+    "kb": 1888,
+    "requests": 65,
+    "byKind": {
+      "html": 33,
+      "css": 4,
+      "json": 62,
+      "js": 535,
+      "svg": 6,
+      "image": 1174,
+      "font": 73,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 1888,
+    "requests": 65,
+    "byKind": {
+      "html": 33,
+      "css": 4,
+      "json": 62,
+      "js": 535,
+      "svg": 6,
+      "image": 1174,
+      "font": 73,
+      "other-text": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.agrumeafarm.it/images/home/back-slider-home.svg",
+      "natural": [
+        1407,
+        601
+      ],
+      "shown": [
+        449,
+        192
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.agrumeafarm.it/images/home/circle-text-en.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        337,
+        337
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvhgweQX7-eWdJF_Pesto-salato_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        111,
+        155
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvgwQeQX7-eWdIy_arancia_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        233,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvhTgeQX7-eWdI0_caponata_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        88,
+        130
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvhfQeQX7-eWdI__pesto-rosso_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        68,
+        95
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvheAeQX7-eWdI6_fragole_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        86,
+        102
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvhfweQX7-eWdJB_pesto_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        62,
+        92
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvhegeQX7-eWdI8_gelsi_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        68,
+        95
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvhdQeQX7-eWdI3_cipolla_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        86,
+        102
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvhfAeQX7-eWdI-_mandorla_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        62,
+        92
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://images.prismic.io/agrumea-site/ahvhgQeQX7-eWdJD_pera_result.webp?auto=format%2Ccompress&w=400",
+      "natural": [
+        150,
+        241
+      ],
+      "shown": [
+        68,
+        95
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 73,
+    "formats": [
+      "application/font-woff2"
+    ],
+    "faces": [
+      {
+        "family": "ivystyle-sans",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "ivystyle-sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "ivymode",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 289,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 9.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://www.agrumeafarm.it/images/home/back-slider-home.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1374 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 1888 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":33,\"css\":4,\"json\":62,\"js\":535,\"svg\":6,\"image\":1174,\"font\":73,\"other-text\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "535 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://www.agrumeafarm.it/images/home/back-slider-home.svg"
+      ]
+    }
+  ]
+}

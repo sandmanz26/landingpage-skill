@@ -1,0 +1,370 @@
+{
+  "target": "https://kremkanel.com/",
+  "url": "https://kremkanel.com/",
+  "time": "2026-12-20T12:11:31.284Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 24539,
+  "lcpMs": null,
+  "lcpElement": null,
+  "fcpMs": 1972,
+  "blockingMs": 690,
+  "firstLoad": {
+    "kb": 1713,
+    "requests": 31,
+    "byKind": {
+      "html": 25,
+      "font": 99,
+      "css": 18,
+      "js": 566,
+      "image": 959,
+      "other-text": 1,
+      "video": 45
+    }
+  },
+  "afterScroll": {
+    "kb": 1713,
+    "requests": 31,
+    "byKind": {
+      "html": 25,
+      "font": 99,
+      "css": 18,
+      "js": 566,
+      "image": 959,
+      "other-text": 1,
+      "video": 45
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_Brioches2-1024x1053.jpg",
+      "natural": [
+        390,
+        401
+      ],
+      "shown": [
+        370,
+        360
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 605
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_Brioches-glacage2-450x512.jpg",
+      "natural": [
+        195,
+        221
+      ],
+      "shown": [
+        267,
+        305
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 89
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_Brioche-biscuit-449x512.jpg",
+      "natural": [
+        195,
+        222
+      ],
+      "shown": [
+        267,
+        305
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 59
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_Latte-452x512.jpg",
+      "natural": [
+        195,
+        220
+      ],
+      "shown": [
+        267,
+        305
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_closeup-sorbet-450x512.jpg",
+      "natural": [
+        195,
+        221
+      ],
+      "shown": [
+        267,
+        305
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 73
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_sorbet-449x512.jpg",
+      "natural": [
+        195,
+        222
+      ],
+      "shown": [
+        267,
+        305
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_Slush2-453x512.jpg",
+      "natural": [
+        195,
+        220
+      ],
+      "shown": [
+        267,
+        305
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_Creme-molle.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        63,
+        63
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_Coulis.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        63,
+        63
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_ABOUT2-576x785.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        350,
+        467
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_cornet-trempe-576x576.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        169,
+        169
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://kremkanel.com/wp-content/uploads/2025/05/KK_Brioches-mix-576x576.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        169,
+        169
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 99,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Kaio",
+        "weight": "900",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Lapidar",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Lapidar",
+        "weight": "700",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 555,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-unmeasured",
+      "message": "The browser reported no largest contentful paint"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 690 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 1713 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":25,\"font\":99,\"css\":18,\"js\":566,\"image\":959,\"other-text\":1,\"video\":45}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "566 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "605 KB https://kremkanel.com/wp-content/uploads/2025/05/KK_Brioches2-1024x1053.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "6 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "ttps://kremkanel.com/wp-content/uploads/2025/05/KK_Brioches-glacage2-450x512.jpg",
+        "https://kremkanel.com/wp-content/uploads/2025/05/KK_Brioche-biscuit-449x512.jpg",
+        "https://kremkanel.com/wp-content/uploads/2025/05/KK_Latte-452x512.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "1 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "605 KB el.com/wp-content/uploads/2025/05/KK_Brioches2-1024x1053.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "3 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Kaio",
+        "Lapidar",
+        "Lapidar"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

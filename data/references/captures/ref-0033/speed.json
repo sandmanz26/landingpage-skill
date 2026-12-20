@@ -1,0 +1,660 @@
+{
+  "target": "https://deadlyponies.com/",
+  "url": "https://deadlyponies.com/",
+  "time": "2026-12-20T12:09:45.143Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30376,
+  "lcpMs": 18776,
+  "lcpElement": {
+    "time": 18776,
+    "size": 234000,
+    "url": "https://deadlyponies.com/cdn/shop/files/MOBILE-1_74140023-9595-440b-b520-d5cd88a6dd35.jpg?v=1796938126&width=832",
+    "tag": "img",
+    "lazy": true,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 3156,
+  "blockingMs": 2416,
+  "firstLoad": {
+    "kb": 4716,
+    "requests": 214,
+    "byKind": {
+      "html": 58,
+      "css": 76,
+      "js": 2330,
+      "font": 77,
+      "image": 2144,
+      "other-text": 4,
+      "svg": 2,
+      "json": 16,
+      "other": 9
+    }
+  },
+  "afterScroll": {
+    "kb": 6407,
+    "requests": 445,
+    "byKind": {
+      "html": 58,
+      "css": 151,
+      "js": 3902,
+      "font": 101,
+      "image": 2162,
+      "other-text": 4,
+      "svg": 2,
+      "json": 18,
+      "other": 9
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-nav-bags-deadly-icons_b11a0ede-77ad-487d-b471-64014c9c86fb.jpg?v=1792439655&width=600",
+      "natural": [
+        600,
+        728
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 66
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-nav-bags-spring-26_68a4bca5-59bd-42bd-bef5-50a8f6e61245.jpg?v=1792439655&width=600",
+      "natural": [
+        600,
+        728
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-nav-shoes-heels_8e913dd1-f667-49fe-8850-24fcef637349.jpg?v=1792454388&width=600",
+      "natural": [
+        600,
+        728
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 84
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-nav-shoes-sandals.jpg?v=1792439656&width=600",
+      "natural": [
+        600,
+        728
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 123
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-nav-accessories-wallets_c3d7c956-362e-434d-a044-1cbb0a748d44.jpg?v=1792439655&width=600",
+      "natural": [
+        600,
+        728
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 38
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-nav-accessories-pouchers_94c4f26a-9d02-45ae-aadd-731a26e977b6.jpg?v=1792439655&width=600",
+      "natural": [
+        600,
+        728
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 72
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-nav-gifting-under-400.jpg?v=1795659023&width=600",
+      "natural": [
+        600,
+        728
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 106
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-nav-gifting-for-her.jpg?v=1795659023&width=600",
+      "natural": [
+        600,
+        728
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 77
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-search-S26-new-arrivals_34b4bde1-502a-44a9-a285-0c36f5c04a56.jpg?v=1792439605",
+      "natural": [
+        1011,
+        1287
+      ],
+      "shown": [
+        170,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 269
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-search-S26-wallets_1a04b789-6d00-459f-991f-b462c755dc75.jpg?v=1792439605",
+      "natural": [
+        1011,
+        1287
+      ],
+      "shown": [
+        170,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 134
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/deadly-ponies-search-S26-footwear_b12201b2-2217-48fd-894e-aad216a62123.jpg?v=1792439605",
+      "natural": [
+        1011,
+        1287
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 197
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/t/252/assets/footer-logo.png?v=178181712761878705951797011172",
+      "natural": [
+        108,
+        107
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/MOBILE-1_74140023-9595-440b-b520-d5cd88a6dd35.jpg?v=1796938126&width=832",
+      "natural": [
+        389,
+        599
+      ],
+      "shown": [
+        390,
+        600
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 106
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/MOBILE-3_912efece-4239-43ea-beb1-8f9743dc8eea.jpg?v=1796936900&width=832",
+      "natural": [
+        389,
+        599
+      ],
+      "shown": [
+        390,
+        600
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 93
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/MOBILE-3_a1942bf7-4671-4555-93fd-37ea283f6a40.jpg?v=1792452966&width=832",
+      "natural": [
+        389,
+        599
+      ],
+      "shown": [
+        390,
+        600
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 184
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/P3A-TOTE-BAGS-HAZEL-FOLDABIT.jpg?v=1797620907&width=800",
+      "natural": [
+        800,
+        1200
+      ],
+      "shown": [
+        195,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 12
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/P3B-ICONS.jpg?v=1795740680&width=800",
+      "natural": [
+        800,
+        1200
+      ],
+      "shown": [
+        195,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/P3C-GIFT-SHOP.jpg?v=1795740679&width=800",
+      "natural": [
+        800,
+        1200
+      ],
+      "shown": [
+        195,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/P3D-FOOTWEAR.jpg?v=1795740678&width=800",
+      "natural": [
+        800,
+        1200
+      ],
+      "shown": [
+        195,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/P4A.jpg?v=1785261810&width=800",
+      "natural": [
+        800,
+        1200
+      ],
+      "shown": [
+        240,
+        360
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 104
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/P4B.jpg?v=1785261809&width=800",
+      "natural": [
+        800,
+        1200
+      ],
+      "shown": [
+        240,
+        360
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 137
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/P4C.jpg?v=1785261810&width=800",
+      "natural": [
+        800,
+        1200
+      ],
+      "shown": [
+        240,
+        360
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 73
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/journal.jpg?v=1792453858&width=800",
+      "natural": [
+        800,
+        1200
+      ],
+      "shown": [
+        240,
+        360
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 61
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/files/shipping-returns.jpg?v=1792453843&width=800",
+      "natural": [
+        800,
+        1200
+      ],
+      "shown": [
+        240,
+        360
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 134
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0712/1882/3442/files/B-Corp-Logo.png?v=1718584993",
+      "natural": [
+        47,
+        79
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://deadlyponies.com/cdn/shop/t/252/assets/dp-logo-footer.svg?v=129555505122670734141797011165",
+      "natural": [
+        924,
+        86
+      ],
+      "shown": [
+        350,
+        33
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 77,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "DLYP",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "//www.klaviyo.com/media/js/public/klaviyo_subscribe.js",
+    "//deadlyponies.com/cdn/shop/t/252/assets/js.cookie.min.js?v=173104051838037689971797011184"
+  ],
+  "domNodes": 980,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 18.8 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://deadlyponies.com/cdn/shop/files/MOBILE-1_74140023-9595-440b-b520-d5cd88a6dd35.jpg?v=1796938126&width=832"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 2416 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4716 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":58,\"css\":76,\"js\":2330,\"font\":77,\"image\":2144,\"other-text\":4,\"svg\":2,\"json\":16,\"other\":9}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "2330 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp-lazy",
+      "message": "The largest picture of the first screen has loading=\"lazy\": the browser waits to fetch the one picture that matters most; remove it and add fetchpriority=\"high\"",
+      "sample": [
+        "https://deadlyponies.com/cdn/shop/files/MOBILE-1_74140023-9595-440b-b520-d5cd88a6dd35.jpg?v=1796938126&width=832"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "269 KB es-search-S26-new-arrivals_34b4bde1-502a-44a9-a285-0c36f5c04a56.jpg?v=1792439605"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "5 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "800px file shown at 240px, 104 KB adlyponies.com/cdn/shop/files/P4A.jpg?v=1785261810&width=800",
+        "800px file shown at 240px, 137 KB adlyponies.com/cdn/shop/files/P4B.jpg?v=1785261809&width=800",
+        "800px file shown at 240px, 73 KB adlyponies.com/cdn/shop/files/P4C.jpg?v=1785261810&width=800",
+        "800px file shown at 240px, 61 KB ponies.com/cdn/shop/files/journal.jpg?v=1792453858&width=800"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "3 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "p/files/MOBILE-1_74140023-9595-440b-b520-d5cd88a6dd35.jpg?v=1796938126&width=832",
+        "p/files/MOBILE-3_912efece-4239-43ea-beb1-8f9743dc8eea.jpg?v=1796936900&width=832",
+        "p/files/MOBILE-3_a1942bf7-4671-4555-93fd-37ea283f6a40.jpg?v=1792452966&width=832"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "8 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "ags-deadly-icons_b11a0ede-77ad-487d-b471-64014c9c86fb.jpg?v=1792439655&width=600",
+        "-nav-shoes-heels_8e913dd1-f667-49fe-8850-24fcef637349.jpg?v=1792454388&width=600",
+        "es.com/cdn/shop/files/deadly-ponies-nav-shoes-sandals.jpg?v=1792439656&width=600"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "10 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "123 KB s/deadly-ponies-nav-shoes-sandals.jpg?v=1792439656&width=600",
+        "106 KB adly-ponies-nav-gifting-under-400.jpg?v=1795659023&width=600",
+        "269 KB rivals_34b4bde1-502a-44a9-a285-0c36f5c04a56.jpg?v=1792439605"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "DLYP"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "//www.klaviyo.com/media/js/public/klaviyo_subscribe.js",
+        "//deadlyponies.com/cdn/shop/t/252/assets/js.cookie.min.js?v=173104051838037689971797011184"
+      ]
+    }
+  ]
+}

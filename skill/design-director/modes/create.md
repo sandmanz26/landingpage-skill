@@ -208,7 +208,7 @@ Direction: <id> (+ mix notes)
 ## Decisions
 | Decision | Choice | Value |
 | Type personality | ... | headings <font>, body <font> |
-| Type hierarchy | ratio ... | H1 clamp(...), body ...px |
+| Type hierarchy | ratio ... | H1 clamp(...), body ...px; leading body ~1.5, display 1.0-1.2; caps labels +5-12% (`rules/fundamentals.md`) |
 | Colour | strategy | ground #..., ink #..., accent #... on max ...% |
 | Layout | ... | grid, margins |
 | Density | ... | section gap ...px desktop / ...px phone |
@@ -253,7 +253,8 @@ user"; Recipes (ids from `motion.mjs list`, or "custom: …"); Entrance; State t
 ```
 
 `done spec` refuses without `## Council` naming all five heads, a metric on the Product line and a
-budget in KB or MB on the Engineering line.
+budget in KB or MB on the Engineering line. The inspector measures the page against that budget
+(`rules/objective.md` → Speed), so write the numbers you mean; with none it uses the starting budget.
 
 Check `rules/defaults.md`: if a choice in the table is one of the AI defaults, either change it or
 write the reason it is right here. Colours: avoid the cream-and-terracotta "assistant palette" and
@@ -292,6 +293,14 @@ The whole page is text before markup:
 ## 9. build
 
 Order: tokens → hero → sections → pictures → states (hover, focus, error, empty) → motion.
+
+- **Fundamentals and speed from the first line** (`rules/fundamentals.md`, `rules/objective.md` →
+  Speed): the build defaults of the fundamentals in the tokens (leading, balanced headings, caps
+  tracking, more space above a heading than below, `:focus-visible`); the first screen's picture
+  with `width`, `height` and `fetchpriority="high"`, every other picture `loading="lazy"
+  decoding="async"` with its size; found or generated photographs resized with `photos.mjs fit`
+  (WebP at the widths shown, the `srcset` to paste); fonts in WOFF2, two families at most; scripts
+  `defer`. `speed.mjs <page>` gives the speed alone in about ten seconds while you build.
 
 - Tokens become CSS custom properties (or the Tailwind theme / component-library theme of the
   stack). Everything downstream uses tokens only.
@@ -374,7 +383,10 @@ that changes, the brand element in the section, a picture), or write its reason 
 `.design/floor.md`. `done gate` refuses while a miss has neither.
 
 Fix every FAIL. Treat each WARN as wrong unless you can defend it to a designer in one sentence;
-write that sentence in the report. Re-run until there is no FAIL, then `done gate` (it refuses if
+write that sentence in the report. The inspector's report includes the speed on a lab phone
+(`checks.speed`: LCP, first-load KB by type against the spec's budget) and the keyboard focus probe
+(`checks.focus`); a missed budget or LCP over 2.5 s is a WARN to fix like any other, LCP over 4 s, a
+lazy first picture or a control with no visible focus is a FAIL. Re-run until there is no FAIL, then `done gate` (it refuses if
 the source changed after the last inspection).
 
 **Engineering review** (standard and thorough). Right after the gate, start the Head of

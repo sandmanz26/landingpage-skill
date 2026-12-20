@@ -1,0 +1,348 @@
+{
+  "target": "https://www.crispmtl.com/",
+  "url": "https://www.crispmtl.com/",
+  "time": "2026-12-20T12:15:08.810Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30028,
+  "lcpMs": 7012,
+  "lcpElement": {
+    "time": 7012,
+    "size": 8778,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "MORE THAN A BARBER SHOP"
+  },
+  "fcpMs": 7012,
+  "blockingMs": 1341,
+  "firstLoad": {
+    "kb": 7767,
+    "requests": 53,
+    "byKind": {
+      "html": 13,
+      "css": 21,
+      "js": 1291,
+      "image": 6241,
+      "json": 12,
+      "other-text": 2,
+      "font": 186,
+      "other": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 7769,
+    "requests": 54,
+    "byKind": {
+      "html": 13,
+      "css": 21,
+      "js": 1291,
+      "image": 6243,
+      "json": 12,
+      "other-text": 2,
+      "font": 186,
+      "other": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/684319dd5bd6c9ad3cf2d2ac_crisp-white.png",
+      "natural": [
+        131,
+        25
+      ],
+      "shown": [
+        96,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/68530fd940667cbcf629f010_DSC07656%20(1)%20(1)-p-800.jpeg",
+      "natural": [
+        390,
+        259
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62ee55f795d53130094_11.png",
+      "natural": [
+        389,
+        370
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 77
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62ece16e6b7985106a6_4%202-p-800.png",
+      "natural": [
+        390,
+        91
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62e68018b35dd7ad2d8_9%202-p-800.png",
+      "natural": [
+        390,
+        91
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62e6814c5bf8abdd7a8_10-p-800.png",
+      "natural": [
+        390,
+        398
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 75
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62ecca8b2629f0c188d_8%202-p-800.png",
+      "natural": [
+        390,
+        203
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 53
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62df8590996d36f8965_3%202-p-800.png",
+      "natural": [
+        390,
+        242
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 60
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62d504c62ee68f8dab0_6%202-p-800.png",
+      "natural": [
+        390,
+        384
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62d681ed5726f8c4964_1%203-p-800.png",
+      "natural": [
+        390,
+        82
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 186,
+    "formats": [
+      "otf",
+      "ttf"
+    ],
+    "faces": [
+      {
+        "family": "Helvetica Neue",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Perfectly Nineties",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Helveticaneueltstd Bdex",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cdn.weglot.com/weglot.min.js",
+    "https://js.stripe.com/v3/"
+  ],
+  "domNodes": 463,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 7.0 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "h1 MORE THAN A BARBER SHOP"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1341 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 7767 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":13,\"css\":21,\"js\":1291,\"image\":6241,\"json\":12,\"other-text\":2,\"font\":186,\"other\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1291 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "8 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "83f577d06dd8cb2e37a185d/68530fd940667cbcf629f010_DSC07656%20(1)%20(1)-p-800.jpeg",
+        ".prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62ee55f795d53130094_11.png",
+        "site-files.com/683f577d06dd8cb2e37a185d/685ea62e68018b35dd7ad2d8_9%202-p-800.png",
+        "website-files.com/683f577d06dd8cb2e37a185d/685ea62e6814c5bf8abdd7a8_10-p-800.png"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "5 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        ".prod.website-files.com/683f577d06dd8cb2e37a185d/685ea62ee55f795d53130094_11.png",
+        "website-files.com/683f577d06dd8cb2e37a185d/685ea62e6814c5bf8abdd7a8_10-p-800.png",
+        "site-files.com/683f577d06dd8cb2e37a185d/685ea62ecca8b2629f0c188d_8%202-p-800.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "186 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as otf, ttf: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cdn.weglot.com/weglot.min.js",
+        "https://js.stripe.com/v3/"
+      ]
+    }
+  ]
+}

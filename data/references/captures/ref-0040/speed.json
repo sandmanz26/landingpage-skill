@@ -1,0 +1,658 @@
+{
+  "target": "https://www.casamomo.at/",
+  "url": "https://www.casamomo.at/",
+  "time": "2026-12-20T12:13:29.681Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30026,
+  "lcpMs": 1484,
+  "lcpElement": {
+    "time": 1484,
+    "size": 3456,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "M"
+  },
+  "fcpMs": 1484,
+  "blockingMs": 483,
+  "firstLoad": {
+    "kb": 7966,
+    "requests": 47,
+    "byKind": {
+      "html": 57,
+      "font": 106,
+      "js": 378,
+      "svg": 2,
+      "image": 4000,
+      "video": 3423,
+      "json": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 8429,
+    "requests": 60,
+    "byKind": {
+      "html": 57,
+      "font": 106,
+      "js": 378,
+      "svg": 4,
+      "image": 4460,
+      "video": 3423,
+      "json": 1
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/sOGC2IUkuolV0DKVBiFEJveSs0.svg?width=216&height=27",
+      "natural": [
+        216,
+        27
+      ],
+      "shown": [
+        160,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://framerusercontent.com/images/x4IicPhsnObKO1ALlehYrlNJTXA.jpg?width=1080&height=1920&scale-down-to=1920",
+      "natural": [
+        1080,
+        1920
+      ],
+      "shown": [
+        406,
+        873
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 52
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-1-Cover.webp",
+      "natural": [
+        1500,
+        1500
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 472
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-2-Cover.webp",
+      "natural": [
+        1500,
+        1050
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 245
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-3-Cover.webp",
+      "natural": [
+        1500,
+        1050
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 219
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-4-Cover.webp",
+      "natural": [
+        1500,
+        1500
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 468
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Loft-1-Cover.webp",
+      "natural": [
+        1500,
+        1500
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 219
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Loft-2-Cover.webp",
+      "natural": [
+        1500,
+        1050
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 243
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Loft-3-Cover.webp",
+      "natural": [
+        1500,
+        1050
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 258
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Garden-1-Cover.webp",
+      "natural": [
+        1500,
+        1500
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 333
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Urban-1-Cover.webp",
+      "natural": [
+        1500,
+        1500
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 199
+    },
+    {
+      "src": "https://framerusercontent.com/images/Urg4dkPDgTjDQTcsFiBUcAUnQY.webp?width=1050&height=1500",
+      "natural": [
+        487,
+        696
+      ],
+      "shown": [
+        366,
+        555
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 267
+    },
+    {
+      "src": "https://framerusercontent.com/images/AUKTjMtGsoMYUJPsPCzFeywV2Os.webp?scale-down-to=1024&width=1546&height=1440",
+      "natural": [
+        358,
+        334
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 141
+    },
+    {
+      "src": "https://framerusercontent.com/images/p8sUmpCvD1O2HEvz13edd68caRE.webp?scale-down-to=1024&width=1008&height=1217",
+      "natural": [
+        296,
+        357
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 63
+    },
+    {
+      "src": "https://framerusercontent.com/images/0ADdudN3zNVShrViEZa8KG7Ozck.webp?width=400&height=400",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 56
+    },
+    {
+      "src": "https://framerusercontent.com/images/xsCPwS9tKHr5B9bCX8QnCX5dKTI.webp?width=400&height=400",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://framerusercontent.com/images/7owxT1HUpLd4iIFnCf1kxusnp3o.webp?width=400&height=400",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        176,
+        176
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://framerusercontent.com/images/pHlRSTnThPv3ovmPXwsTAmmYpE.webp?width=400&height=400",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        91,
+        91
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://framerusercontent.com/images/ouYRvnhzyfWR6GRZQPUIRrjOyCA.webp?width=400&height=600",
+      "natural": [
+        226,
+        339
+      ],
+      "shown": [
+        37,
+        53
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://framerusercontent.com/images/2p6aB80YuOnFNMGPf2cvwhErEEc.webp?width=303&height=400",
+      "natural": [
+        303,
+        400
+      ],
+      "shown": [
+        34,
+        42
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 48
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Casa-Momo-Cover-Image-2.webp",
+      "natural": [
+        2000,
+        1500
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 430
+    },
+    {
+      "src": "https://framerusercontent.com/images/AXYlw7CIyykoBcVsZ7oZjhKyLo.webp?width=225&height=225",
+      "natural": [
+        225,
+        225
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://framerusercontent.com/images/fXHMJMUtj5ZLIisCkeThADmEu4.webp?width=225&height=225",
+      "natural": [
+        225,
+        225
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 8
+    },
+    {
+      "src": "https://framerusercontent.com/images/dGzaqmqe0buiA6KJq1NmnbiY4.webp?width=225&height=225",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://framerusercontent.com/images/S6yAIpkbGOEgEHW0k7BxB4as9Q.webp?width=225&height=225",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://framerusercontent.com/images/YtDDSnNTrnTsjZhdcUHaWTN84is.webp?width=225&height=225",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://framerusercontent.com/images/yARciMvkc19ipMBRHX0dYXb08.webp?width=1500&height=1500&scale-down-to=1200",
+      "natural": [
+        487,
+        487
+      ],
+      "shown": [
+        366,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 175
+    },
+    {
+      "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Casa-Momo-Cover-Image-1.webp",
+      "natural": [
+        2000,
+        1500
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 261
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 106,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Lay Grotesk Regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "EL PACRE Regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 2880,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The throttled load did not finish: page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 7966 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":57,\"font\":106,\"js\":378,\"svg\":2,\"image\":4000,\"video\":3423,\"json\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "378 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "11 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "472 KB s://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-1-Cover.webp",
+        "245 KB s://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-2-Cover.webp",
+        "219 KB s://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-3-Cover.webp",
+        "468 KB s://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-4-Cover.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "11 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1500px file shown at 366px, 472 KB .public.blob.vercel-storage.com/Images/Boutique-1-Cover.webp",
+        "1500px file shown at 366px, 245 KB .public.blob.vercel-storage.com/Images/Boutique-2-Cover.webp",
+        "1500px file shown at 366px, 219 KB .public.blob.vercel-storage.com/Images/Boutique-3-Cover.webp",
+        "1500px file shown at 366px, 468 KB .public.blob.vercel-storage.com/Images/Boutique-4-Cover.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "14 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "images/x4IicPhsnObKO1ALlehYrlNJTXA.jpg?width=1080&height=1920&scale-down-to=1920",
+        "s://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-1-Cover.webp",
+        "s://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-2-Cover.webp",
+        "s://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-3-Cover.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2880 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

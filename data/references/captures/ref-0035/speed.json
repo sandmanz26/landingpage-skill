@@ -1,0 +1,494 @@
+{
+  "target": "https://www.nettiesbees.com/",
+  "url": "https://www.nettiesbees.com/",
+  "time": "2026-12-20T12:10:31.577Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 8421,
+  "lcpMs": 2532,
+  "lcpElement": {
+    "time": 2532,
+    "size": 73776,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "From hive to home, every jar of our raw honey captures the u"
+  },
+  "fcpMs": 2532,
+  "blockingMs": 387,
+  "firstLoad": {
+    "kb": 549,
+    "requests": 20,
+    "byKind": {
+      "html": 39,
+      "font": 108,
+      "css": 21,
+      "image": 163,
+      "js": 217,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 1556,
+    "requests": 36,
+    "byKind": {
+      "html": 39,
+      "font": 138,
+      "css": 21,
+      "image": 1139,
+      "js": 217,
+      "other-text": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.nettiesbees.com/_astro/home-hero.C84CjraP_O2Hqw.avif",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        390,
+        488
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 59
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/69da6462603d5b8c1cbd4341_pexels-peter-kovesi-421914941-15171909.DXzZQp7V_Z17L4J9.webp",
+      "natural": [
+        195,
+        130
+      ],
+      "shown": [
+        165,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682bff1bffc2555d261fc10c_pexels-pixabay-53444.BTSqYYXe_Zhfv9l.webp",
+      "natural": [
+        195,
+        130
+      ],
+      "shown": [
+        165,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682bff80bcb8f49fa96fa901_cristina-marin-PRS2m3KI9D0-unsplash.D51feeKB_1e1igz.webp",
+      "natural": [
+        195,
+        126
+      ],
+      "shown": [
+        165,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 36
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/69d551d3640bee7f27989726_pexels-alejandra-cardona-482000335-18878003_compressed_converted.BM1Ou4-x_1k1V2c.webp",
+      "natural": [
+        195,
+        364
+      ],
+      "shown": [
+        165,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/69d551d3640bee7f27989726_pexels-alejandra-cardona-482000335-18878003_compressed_converted.BM1Ou4-x_1d8R86.webp",
+      "natural": [
+        390,
+        728
+      ],
+      "shown": [
+        390,
+        606
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 69
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682baaf0b8bbd365fb1bc32b_Raw-honey-copy.CC3MC5OB_Z1VdhCs.webp",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        165,
+        206
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682baa9f2d0031e8ae9c8a24_Honey-spread.Dky_R0j4_kpKlb.webp",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        165,
+        206
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682baa7d24e538859232e624_Hot-honey.DiYkAlA2_ZN0fwY.webp",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        165,
+        206
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682baa898e1da39355c66238_Infused-honey.S9iWPl6A_P1SBr.webp",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        165,
+        206
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682baa723a82ce48faad5cb4_Propolis.JtVQPmZ8_ZYVlno.webp",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        165,
+        206
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682baa60493249f3a2629562_Bee-pollen.CXx4A0x9_Z100fhK.webp",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        165,
+        206
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682baa583a82ce48faad4e8d_Cough-bee-gone.BJ8ZYN-0_WUH6I.webp",
+      "natural": [
+        195,
+        260
+      ],
+      "shown": [
+        165,
+        206
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682baa327ea63ca17ce5eb2a_Elderberry-Syrup.7Dq8bHFk_10MJWd.webp",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        165,
+        206
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682bfea07a4ff9819637a0be_amanda-payne-C4Hiap_-fo0-unsplash.C41Ph7M6_Z1xu6G2.webp",
+      "natural": [
+        390,
+        293
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/nettie.CkUXLGMO_Z1U4vw8.webp",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        350,
+        438
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 176
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/honey-house.P0Ud8ma1_1bGjf1.webp",
+      "natural": [
+        390,
+        433
+      ],
+      "shown": [
+        350,
+        438
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 71
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1623596526609-25c9e17abe31?w=1600&q=80&auto=format&fit=crop",
+      "natural": [
+        1600,
+        1066
+      ],
+      "shown": [
+        350,
+        233
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 168
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1739436666708-822d3beaf208?w=1600&q=80&auto=format&fit=crop",
+      "natural": [
+        1600,
+        1765
+      ],
+      "shown": [
+        350,
+        233
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 210
+    },
+    {
+      "src": "https://www.nettiesbees.com/_astro/682bfff37a4ff98196385b76_heather-barnes-CNDiESvWfrk-unsplash.DGemaXqV_srGLx.webp",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        350,
+        233
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 108,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "General Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "General Sans",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Boska",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Boska",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1253,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.5 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "p From hive to home, every jar of our raw honey captures the u"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "217 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "210 KB s.unsplash.com/photo-1739436666708-822d3beaf208?w=1600&q=80&auto=format&fit=crop"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "2 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1600px file shown at 350px, 168 KB -1623596526609-25c9e17abe31?w=1600&q=80&auto=format&fit=crop",
+        "1600px file shown at 350px, 210 KB -1739436666708-822d3beaf208?w=1600&q=80&auto=format&fit=crop"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "2 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "s.unsplash.com/photo-1623596526609-25c9e17abe31?w=1600&q=80&auto=format&fit=crop",
+        "s.unsplash.com/photo-1739436666708-822d3beaf208?w=1600&q=80&auto=format&fit=crop"
+      ]
+    }
+  ]
+}

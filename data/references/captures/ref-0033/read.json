@@ -1,0 +1,269 @@
+{
+  "url": "https://deadlyponies.com/",
+  "readAt": "2026-12-20T12:03:54.484Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 2,
+      "visibleText": 15
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 18
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 17
+    }
+  ],
+  "scroll": [
+    {
+      "at": 300,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 113,
+        "examples": [
+          "<div.shopify-section>",
+          "<header.header>",
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<li>"
+        ]
+      }
+    },
+    {
+      "at": 600,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 110,
+        "examples": [
+          "<div.shopify-section>",
+          "<header.header>",
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>"
+        ]
+      }
+    },
+    {
+      "at": 900,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 113,
+        "examples": [
+          "<div.shopify-section>",
+          "<header.header>",
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>"
+        ]
+      }
+    },
+    {
+      "at": 1200,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 113,
+        "examples": [
+          "<div.shopify-section>",
+          "<header.header>",
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>"
+        ]
+      }
+    },
+    {
+      "at": 1500,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 113,
+        "examples": [
+          "<div.shopify-section>",
+          "<header.header>",
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>"
+        ]
+      }
+    },
+    {
+      "at": 1800,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 113,
+        "examples": [
+          "<div.shopify-section>",
+          "<header.header>",
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<li>"
+        ]
+      }
+    },
+    {
+      "at": 2100,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 110,
+        "examples": [
+          "<div.shopify-section>",
+          "<header.header>",
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>"
+        ]
+      }
+    },
+    {
+      "at": 2400,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 113,
+        "examples": [
+          "<div.shopify-section>",
+          "<header.header>",
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>"
+        ]
+      }
+    },
+    {
+      "at": 2446,
+      "scrolledPx": 46,
+      "pinned": {
+        "count": 113,
+        "examples": [
+          "<div.shopify-section>",
+          "<header.header>",
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>"
+        ]
+      }
+    },
+    {
+      "at": 2446,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "scrollTrigger",
+      "swiper"
+    ],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "swiper-preloader-spin",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "klaviyo-fadein",
+      "klaviyo-fadeout",
+      "klaviyo-slideinleft",
+      "klaviyo-slideinright",
+      "klaviyo-slideinup",
+      "klaviyo-slideindown",
+      "klaviyo-fadeinup",
+      "klaviyo-slideintopleft",
+      "klaviyo-slideintopright",
+      "klaviyo-slideinbottomright",
+      "klaviyo-slideinbottomleft",
+      "klaviyo-spinner",
+      "klaviyo-flash",
+      "klaviyo-heartbeat",
+      "klaviyo-pulse",
+      "klaviyo-flipTop",
+      "klaviyo-flipBottom",
+      "kl_reviews__list_loading__spinner",
+      "fadein",
+      "go966318201",
+      "go2757218945",
+      "go754900079",
+      "go814515624",
+      "go3954843876",
+      "go3772274831",
+      "go674278489",
+      "go721801061"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 2,
+    "transitions": [
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 40
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 14
+      },
+      {
+        "rule": "transform · 0.5s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, top · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, left · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, right · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "background · 0.2s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "color · 0.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "fill · 0.5s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 2902,
+    "title": "Deadly Ponies - Luxury Leather Bags & Accessories"
+  },
+  "hover": [],
+  "phone": {
+    "note": "991 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 23
+}

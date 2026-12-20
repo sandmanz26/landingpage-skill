@@ -1,0 +1,212 @@
+{
+  "url": "https://almadalabel.com/",
+  "readAt": "2026-12-20T12:04:00.948Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 13
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 16
+    },
+    {
+      "atMs": 2500,
+      "running": 1,
+      "visibleText": 16
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 16
+    }
+  ],
+  "scroll": [
+    {
+      "at": 322,
+      "scrolledPx": 322,
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.videoHolder--Placeholder>"
+        ]
+      }
+    },
+    {
+      "at": 644,
+      "scrolledPx": 322
+    },
+    {
+      "at": 966,
+      "scrolledPx": 322
+    },
+    {
+      "at": 1288,
+      "scrolledPx": 322
+    },
+    {
+      "at": 1610,
+      "scrolledPx": 322
+    },
+    {
+      "at": 1932,
+      "scrolledPx": 322
+    },
+    {
+      "at": 2254,
+      "scrolledPx": 322,
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.collection-showcase>"
+        ]
+      }
+    },
+    {
+      "at": 2576,
+      "scrolledPx": 322
+    },
+    {
+      "at": 2898,
+      "scrolledPx": 322,
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<footer.footer>",
+          "<footer-newsletter.main-footer__newsletter>"
+        ]
+      }
+    },
+    {
+      "at": 3220,
+      "scrolledPx": 322
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "swiper"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "revolution-fade-in",
+        "durationMs": 100,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.collection-showcase.collection-showcase--template--32311702847871__section_collection_showcase_AEBWXe>"
+      }
+    ],
+    "keyframes": [
+      "favorites-recent-skeleton-pulse",
+      "favorites-recent-slide-in",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "ScaleIn",
+      "ScaleOut",
+      "revolution-scale-out",
+      "revolution-scale-in",
+      "revolution-from-top",
+      "revolution-from-bottom",
+      "revolution-from-right",
+      "revolution-from-left",
+      "revolution-from-right-big",
+      "revolution-from-left-big",
+      "revolution-fade-in",
+      "spin",
+      "navigation-fade-in",
+      "slideIn",
+      "slideOut",
+      "depict-recs-loading",
+      "swiper-preloader-spin",
+      "vjs-spinner-show",
+      "vjs-spinner-spin",
+      "vjs-spinner-fade"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 2,
+    "transitions": [
+      {
+        "rule": "all · 0.3s · ease-in-out",
+        "uses": 6
+      },
+      {
+        "rule": "all · 0.2s · ease-in-out",
+        "uses": 6
+      },
+      {
+        "rule": "all · 0.4s · ease",
+        "uses": 6
+      },
+      {
+        "rule": "visibility, opacity · 1s, 1s · ease, ease",
+        "uses": 6
+      },
+      {
+        "rule": "transform · 0.35s · ease",
+        "uses": 5
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "visibility, opacity, height, width, left, top · 1s, 1s, 1s, 1s, 1s, 1s · ease, ease, ease, ease, ease, ease",
+        "uses": 4
+      },
+      {
+        "rule": "opacity · 0.35s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.3s · ease-in-out",
+        "uses": 3
+      },
+      {
+        "rule": "transform · 0.3s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 3
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div#shopify-section-sections--32311709467007__main-header.shopify-section.shopify-section-group-header-group>",
+        "height": 66
+      },
+      {
+        "el": "<div.mobile-menu__link-header>",
+        "height": 0
+      },
+      {
+        "el": "<div.mobile-menu__nav-header>",
+        "height": 0
+      }
+    ],
+    "videos": 2,
+    "autoplayVideos": 0,
+    "pageHeight": 4122,
+    "title": "ALMADA LABEL - A modern take on a seasonless wardrobe"
+  },
+  "hover": [],
+  "phone": {
+    "note": "331 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 19
+}

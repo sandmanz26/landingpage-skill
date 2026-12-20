@@ -1,0 +1,473 @@
+{
+  "target": "https://almadalabel.com/",
+  "url": "https://almadalabel.com/",
+  "time": "2026-12-20T12:10:17.874Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30375,
+  "lcpMs": 9380,
+  "lcpElement": {
+    "time": 9380,
+    "size": 228150,
+    "url": "https://almadalabel.com/cdn/shop/files/FRANNY_PONY_COAT_ECOM_ELEVATED_5.jpg?v=1797326064&width=750",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "high",
+    "text": ""
+  },
+  "fcpMs": 1972,
+  "blockingMs": 1174,
+  "firstLoad": {
+    "kb": 9479,
+    "requests": 242,
+    "byKind": {
+      "html": 126,
+      "css": 71,
+      "font": 125,
+      "js": 1895,
+      "image": 464,
+      "json": 14,
+      "other-text": 5,
+      "other": 4,
+      "video": 6773,
+      "svg": 3
+    }
+  },
+  "afterScroll": {
+    "kb": 9534,
+    "requests": 251,
+    "byKind": {
+      "html": 126,
+      "css": 71,
+      "font": 125,
+      "js": 1949,
+      "image": 464,
+      "json": 14,
+      "other-text": 6,
+      "other": 5,
+      "video": 6773,
+      "svg": 3
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/Almada_Logo_V1_White.png?v=1763671656&width=320",
+      "natural": [
+        129,
+        17
+      ],
+      "shown": [
+        130,
+        18
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/FRANNY_PONY_COAT_ECOM_ELEVATED_5.jpg?v=1797326064&width=750",
+      "natural": [
+        311,
+        415
+      ],
+      "shown": [
+        390,
+        585
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 101
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/FRANNY_PONY_COAT_ECOM_ELEVATED_3.jpg?v=1797326064&width=750",
+      "natural": [
+        311,
+        234
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/AMIE_SWEATER_ALMADA_thumbnail.jpg?v=1797263494&width=1000",
+      "natural": [
+        390,
+        519
+      ],
+      "shown": [
+        265,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/RIKKE_LONDON.png?v=1794424999&width=750",
+      "natural": [
+        311,
+        426
+      ],
+      "shown": [
+        262,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 76
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/ALMADA_OCCASION_MARGOT_WINONA.png?v=1794516097&width=750",
+      "natural": [
+        311,
+        415
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/ALMADA_FESTIVE_MARGOT_DUNI.jpg?v=1794495986&width=750",
+      "natural": [
+        311,
+        206
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/Almada_Label_Holiday7039_-_original_1607134_-_original_1715884.jpg?v=1797262497&width=750",
+      "natural": [
+        311,
+        467
+      ],
+      "shown": [
+        390,
+        585
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/FRANNY_long_jacket_pony_hair_leo_front.jpg?v=1790786943&width=750",
+      "natural": [
+        311,
+        430
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 78
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/FERRA_PONY_COAT_LEO_ALMADA_1.png?v=1796295061&width=750",
+      "natural": [
+        311,
+        415
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 61
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/SASHA_SHEARLING_JACKET_VANILLA_ALMADA_10_4270c316-c9c2-48e5-bd12-05e8244a70d5.png?v=1796206765&width=750",
+      "natural": [
+        311,
+        430
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/CLEO_long_satin_blazer_black_front.jpg?v=1790784832&width=320",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/CLAUDIE_SHEARLING_COAT_ALMADA_FLATSHOT.png?v=1793283852&width=320",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/BETTE_BALACLAVA_VANILLA_WOOL_CASHMERE_10.png?v=1796205273&width=320",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/GEMMA_FUR_COAT_CREAM_ALMADA_LABEL.jpg?v=1785609679&width=320",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/ROE_CASHMERE_BEANIE_NOUGAT_ALMADA_2.png?v=1796291101&width=320",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/AMIE_SWEATER_WOOL_CASHMERE_CREAM_ALMADA_LABEL_10.jpg?v=1785609420&width=320",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://almadalabel.com/cdn/shop/files/MARA_VANILLA_COAT_ALMADA.jpg?v=1797408964&width=320",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        172,
+        229
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 125,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Heading Font Italic",
+        "weight": "normal",
+        "style": "normal",
+        "display": "fallback"
+      },
+      {
+        "family": "Paragraph Primary Font",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Button Font",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 2235,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 9.4 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://almadalabel.com/cdn/shop/files/FRANNY_PONY_COAT_ECOM_ELEVATED_5.jpg?v=1797326064&width=750"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1174 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 9479 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":126,\"css\":71,\"font\":125,\"js\":1895,\"image\":464,\"json\":14,\"other-text\":5,\"other\":4,\"video\":6773,\"svg\":3}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1895 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "1 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "101 KB /FRANNY_PONY_COAT_ECOM_ELEVATED_5.jpg?v=1797326064&width=750"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2235 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

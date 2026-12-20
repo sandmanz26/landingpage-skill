@@ -5,6 +5,8 @@
 //   node inspect.mjs <url | index.html | folder> [--out .design/inspect]
 //        [--rules extra-rules.json] [--allow rule1,rule2] [--app] [--quiet]
 //
+// It also measures speed on an emulated phone on slow 4G (lib/speed.mjs; `--allow speed` skips it).
+//
 // Objective checks (contrast, overflow, fonts that never loaded, tap targets,
 // hidden content...) are always on. Style checks (AI defaults such as purple
 // gradients or icon-card rows) take their severity from rules/style-defaults.json,
@@ -15,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 import { launch, resolveTarget, parseArgs, gotoStable, dismissOverlays } from './lib/browser.mjs';
 import { measure, hiddenText, markSeen, tableSelectionProbe } from './lib/measure.mjs';
 import { decodePng } from './lib/png.mjs';
+import { measureSpeed, speedFindings, speedLine, parseBudget, DEFAULT_BUDGET } from './lib/speed.mjs';
 
 const args = parseArgs(process.argv.slice(2));
 const target = args._[0];
@@ -67,12 +70,18 @@ const browser = await launch();
 // Every check loads the page again; any load that ends on a server error page is recorded, so a
 // check never silently describes an error page.
 const loadFailures = [];
+let noFavicon = false;
 async function open(ctxOpts) {
   const context = await browser.newContext({ deviceScaleFactor: 1, ...ctxOpts });
   const page = await context.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(String(e.message || e)));
-  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  page.on('console', (m) => {
+    if (m.type() !== 'error') return;
+    // The browser asks for /favicon.ico by itself; its absence is polish, not a page error.
+    if (/\/favicon\.ico(\?|$)/.test((m.location() || {}).url || '')) noFavicon = true;
+    else errors.push(m.text());
+  });
   await page.addInitScript(() => {
     window.__cls = 0;
     try {
@@ -246,6 +255,55 @@ for (const vp of VIEWPORTS) {
   await context.close();
 }
 
+// Keyboard focus (rules/fundamentals.md F9, WCAG 2.4.7 AA): tab through the first controls and
+// compare the pixels of each with and without focus. No visible change = a keyboard user is lost.
+if (rules['focus-visible'] !== 'off') {
+  const { context, page } = await open({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
+  await dismissOverlays(page);
+  await page.mouse.move(1439, 899);
+  const missing = [];
+  let checked = 0;
+  const seenStops = new Set();
+  for (let i = 0; i < 16 && checked < 10; i++) {
+    await page.keyboard.press('Tab');
+    await page.waitForTimeout(250);
+    const info = await page.evaluate((n) => {
+      const el = document.activeElement;
+      if (!el || el === document.body || el.tagName === 'IFRAME') return null;
+      const r = el.getBoundingClientRect();
+      if (r.width < 2 || r.height < 2 || r.bottom < 0 || r.top > innerHeight) return { skip: true };
+      el.setAttribute('data-dd-focus', String(n));
+      const label = ((el.getAttribute('aria-label') || el.innerText || el.value || el.getAttribute('href') || '') + '').trim().replace(/\s+/g, ' ').slice(0, 40);
+      return { box: { x: r.x, y: r.y, w: r.width, h: r.height }, label: `<${el.tagName.toLowerCase()}> "${label}"` };
+    }, i).catch(() => null);
+    if (!info) break;
+    if (info.skip || seenStops.has(info.label)) continue;
+    seenStops.add(info.label);
+    const pad = 8;
+    const clip = { x: Math.max(0, info.box.x - pad), y: Math.max(0, info.box.y - pad) };
+    clip.width = Math.min(1440 - clip.x, info.box.w + pad * 2, 1200);
+    clip.height = Math.min(900 - clip.y, info.box.h + pad * 2, 400);
+    if (clip.width < 2 || clip.height < 2) continue;
+    const focused = decodePng(await page.screenshot({ clip }));
+    await page.evaluate((n) => document.querySelector(`[data-dd-focus="${n}"]`)?.blur(), i);
+    await page.waitForTimeout(250);
+    const blurred = decodePng(await page.screenshot({ clip }));
+    let changed = 0;
+    for (let j = 0; j < focused.data.length; j += focused.channels) {
+      const d = Math.abs(focused.data[j] - blurred.data[j]) + Math.abs(focused.data[j + 1] - blurred.data[j + 1]) + Math.abs(focused.data[j + 2] - blurred.data[j + 2]);
+      if (d > 40) changed++;
+    }
+    checked++;
+    if (changed < 6) missing.push(info.label);
+    // Back on the control, so the next Tab moves on from here.
+    await page.evaluate((n) => document.querySelector(`[data-dd-focus="${n}"]`)?.focus(), i);
+  }
+  const findings = [];
+  if (missing.length) add(findings, 'FAIL', 'focus-visible', `${missing.length} of ${checked} controls reached by Tab show no visible focus: a keyboard user cannot see where they are (WCAG 2.4.7); give :focus-visible an outline in the action colour, 2px, offset 2-3px`, missing.slice(0, 5));
+  report.checks.focus = { findings, checked };
+  await context.close();
+}
+
 // Reduced motion: every piece of content must still be there.
 {
   const { context, page } = await open({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
@@ -288,6 +346,20 @@ for (const vp of VIEWPORTS) {
   report.checks.noJavaScript = { findings, withJs, withoutJs };
 }
 
+// Speed (rules/objective.md → Speed): one load on an emulated phone on slow 4G, against the
+// spec's budget (rubric/council.md). `--allow speed` skips it; `--allow speed-<rule>` drops one rule.
+if (rules.speed !== 'off') {
+  const specPath = path.resolve('.design/spec.md');
+  const budget = (fs.existsSync(specPath) && parseBudget(fs.readFileSync(specPath, 'utf8'))) || DEFAULT_BUDGET;
+  try {
+    const s = await measureSpeed(browser, url, { budget });
+    const findings = speedFindings(s).filter((f) => rules[f.rule] !== 'off');
+    report.checks.speed = { findings, line: speedLine(s), ...s };
+  } catch (e) {
+    report.checks.speed = { findings: [{ severity: 'WARN', rule: 'speed-unmeasured', message: `Speed not measured: ${String(e.message || e).split('\n')[0]}` }] };
+  }
+}
+
 await browser.close();
 await close();
 
@@ -296,6 +368,7 @@ if (loadFailures.length) {
   add(findings, 'FAIL', 'page-did-not-load', `The server answered with an error page after 3 tries for: ${[...new Set(loadFailures)].join(', ')}. Results of those checks describe the error page; capture again`);
   report.checks.load = { findings };
 }
+if (noFavicon) report.checks.favicon = { findings: [{ severity: 'INFO', rule: 'no-favicon', message: 'No favicon: the browser tab shows a blank page icon; add <link rel="icon" href="…svg"> (the brand mark)' }] };
 const all = [
   ...Object.entries(report.viewports).flatMap(([k, v]) => v.findings.map((f) => ({ ...f, where: k }))),
   ...Object.entries(report.checks).flatMap(([k, v]) => v.findings.map((f) => ({ ...f, where: k }))),
@@ -327,6 +400,7 @@ if (!args.quiet) {
   console.log(`  spacing values: ${d.spacing.distinct} distinct, ${d.spacing.offScale} off the 4px grid`);
   console.log(`  radii: ${d.radii.join(', ') || 'none'} · shadows: ${d.shadows} · gradients: ${d.gradients} · blur panels: ${d.backdropBlur}`);
   console.log(`  moving elements: ${d.animatedElements} · transitions declared: ${d.transitions} · layout shift: ${d.cls}`);
+  if (report.checks.speed && report.checks.speed.line) console.log(`  speed (lab, phone on slow 4G): ${report.checks.speed.line}`);
   console.log(`\n${report.summary.fail} FAIL, ${report.summary.warn} WARN. Screenshots and report.json in ${path.relative(process.cwd(), outDir) || '.'}`);
 }
 process.exit(report.summary.fail > 0 ? 1 : 0);

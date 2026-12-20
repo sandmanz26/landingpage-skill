@@ -1,0 +1,423 @@
+{
+  "target": "https://yogamaya.com/",
+  "url": "https://yogamaya.com/",
+  "time": "2026-12-20T12:07:40.164Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30027,
+  "lcpMs": 2472,
+  "lcpElement": {
+    "time": 2472,
+    "size": 21600,
+    "url": "",
+    "tag": "a",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "TRAINING"
+  },
+  "fcpMs": 2472,
+  "blockingMs": 640,
+  "firstLoad": {
+    "kb": 5274,
+    "requests": 42,
+    "byKind": {
+      "html": 56,
+      "css": 51,
+      "js": 558,
+      "svg": 4,
+      "image": 4080,
+      "font": 462,
+      "other-text": 64
+    }
+  },
+  "afterScroll": {
+    "kb": 5279,
+    "requests": 43,
+    "byKind": {
+      "html": 56,
+      "css": 51,
+      "js": 558,
+      "svg": 4,
+      "image": 4085,
+      "font": 462,
+      "other-text": 64
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/ymwm.svg",
+      "natural": [
+        300,
+        82
+      ],
+      "shown": [
+        130,
+        35
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/logo-apple.svg",
+      "natural": [
+        814,
+        1000
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/logo-android.svg",
+      "natural": [
+        553,
+        553
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/dancers.png",
+      "natural": [
+        960,
+        590
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 150
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/tiger.png",
+      "natural": [
+        912,
+        871
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 136
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/lotus.png",
+      "natural": [
+        877,
+        953
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 179
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/ymtv.gif",
+      "natural": [
+        1200,
+        870
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1257
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/featherblast.gif",
+      "natural": [
+        2013,
+        1598
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1939
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/door.gif",
+      "natural": [
+        2200,
+        1481
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 237
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/blog-ani.gif",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 182
+    },
+    {
+      "src": "https://yogamaya.com/wp-content/themes/ym/library/i/env.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 8,
+    "kb": 462,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Montserrat",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Montserrat",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Montserrat",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Montserrat",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Dahlia",
+        "weight": "normal",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Dahlia-med",
+        "weight": "normal",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Font Awesome 6 Brands",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Font Awesome 6 Free",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Font Awesome 6 Free",
+        "weight": "900",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://kit.fontawesome.com/f72d2ebc93.js",
+    "https://yogamaya.com/wp-content/themes/ym/library/js/swup-pl.min.js",
+    "https://yogamaya.com/wp-content/themes/ym/library/js/swup.min.js",
+    "https://yogamaya.com/wp-includes/js/jquery/jquery.min.js",
+    "https://yogamaya.com/wp-includes/js/jquery/jquery-migrate.min.js"
+  ],
+  "domNodes": 177,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The throttled load did not finish: page.goto: Timeout 30000ms exceeded."
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 640 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 5274 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":56,\"css\":51,\"js\":558,\"svg\":4,\"image\":4080,\"font\":462,\"other-text\":64}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "558 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "3 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "1257 KB https://yogamaya.com/wp-content/themes/ym/library/i/ymtv.gif",
+        "1939 KB https://yogamaya.com/wp-content/themes/ym/library/i/featherblast.gif",
+        "237 KB https://yogamaya.com/wp-content/themes/ym/library/i/door.gif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://yogamaya.com/wp-content/themes/ym/library/i/ymwm.svg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "7 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://yogamaya.com/wp-content/themes/ym/library/i/dancers.png",
+        "https://yogamaya.com/wp-content/themes/ym/library/i/tiger.png",
+        "https://yogamaya.com/wp-content/themes/ym/library/i/lotus.png"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "3 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "150 KB ps://yogamaya.com/wp-content/themes/ym/library/i/dancers.png",
+        "136 KB ttps://yogamaya.com/wp-content/themes/ym/library/i/tiger.png",
+        "179 KB ttps://yogamaya.com/wp-content/themes/ym/library/i/lotus.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "8 font files on first load (462 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "5 font face(s) with font-display auto/block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Dahlia",
+        "Dahlia-med",
+        "Font Awesome 6 Brands"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "5 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://kit.fontawesome.com/f72d2ebc93.js",
+        "https://yogamaya.com/wp-content/themes/ym/library/js/swup-pl.min.js",
+        "https://yogamaya.com/wp-content/themes/ym/library/js/swup.min.js"
+      ]
+    }
+  ]
+}
