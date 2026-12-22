@@ -1,7 +1,7 @@
 # Handoff
 
 Read this first if you are a new session, a different model or a different AI tool picking up
-this project. It is kept up to date at every milestone. Last updated: **2026-12-20** (everything in English §5i; speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
+this project. It is kept up to date at every milestone. Last updated: **2026-12-22** (the shadow juror §5j; everything in English §5i; speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
 
 ## 0. Start here (written so a smaller model can continue)
 
@@ -116,7 +116,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014, 015 and 016 have none.
 Batch-016 also carries a lab speed block per site.
 
-**Tests.** `npm test`: 169 checks, all passing on 2026-12-20, also after the switch to English (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 175 checks, all passing on 2026-12-22 (169 on 2026-12-20; +6 for the shadow juror) (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -1169,9 +1169,49 @@ The owner asked for English only. Scope chosen by the owner (asked as a question
 - **Rule for page copy:** a client's page is written in the language of the client's audience
   (an Indonesian business gets Indonesian copy, `rules/copy-id.md`); only the skill's own language changed.
 
-## 6. Next steps, in order (2026-12-20)
+## 5j. 2026-12-22: the shadow juror (owner: "juri bayangan … yang mampu memvalidasi sebuah taste")
 
-**1. Prove the new rules on one page (the most important open job, still open on 2026-12-20).**
+**The answer given.** A juror with a human-equivalent mind that validates taste is not possible:
+taste is a person's preference, so a juror can only be checked against that person. Possible and
+built: a **shadow juror** that predicts the owner and is measured against the owner's own choices.
+Measured first: today's AI jurors pick the owner's preferred side in 60% of 90 pairs (15 scored
+references; a coin flip is 50%).
+
+**Built** (`rubric/shadow.md`, `scripts/shadow.mjs`, `rubric/shadow-page.html`, `scripts/lib/webp.mjs`):
+- `shadow.mjs pairs`: 78 pairs over the 43 references (72 + 6 swapped repeats for the owner's own
+  consistency), 36 within a sector or style, 23 held out (35% by an order-free hash) →
+  `data/references/shadow/pairs.json`.
+- `shadow.mjs page`: the voting page (first screen, two scroll frames, phone per site; five-step
+  choice; reason; per-site visual/ship scores; Export as a fallback). Created as the owner's private
+  artifact **"Taste pairs"**: https://claude.ai/artifact/Gm6R4heZx7Eqz8Hs9jrmxb (slug
+  7fa12490-4486-46f2-b872-aecba197fb90; db collections `votes`, `scores`; write needs admin). The
+  page passed the skill's own inspector with 0 FAIL, 0 WARN (after fixing tap targets, a focus hidden
+  under the sticky bar, arrows counted as emoji, layout shift).
+- `shadow.mjs votes / brief [--swap] / merge / score`: import the owner's votes, the juror's input in
+  both orders, merged verdicts (disagreeing orders abstain), agreement with a Wilson 90% range →
+  `report.json` with a status: `may-decide` ≥75% held out (at least 15 pairs), `advise-only` ≥65%.
+- `jury.mjs`: a `"kind": "shadow"` juror counts in the human column only while the report says
+  `may-decide`; otherwise advice, left out of scores. `rubric/jury.md`, `modes/create.md` (look step)
+  and SKILL.md (Files, Scripts) name it. `photos.mjs fit` now uses the shared `lib/webp.mjs`.
+- Older references (ref-0001 to ref-0022, not ref-0013 which has closed) were read again with
+  `read.mjs` on 2026-12-22 so every site has scroll frames; the sites may have changed since the owner
+  scored them.
+
+**Waiting on the owner:** their votes on the Taste pairs page (they said "i will check and give you
+score"). Then: read the db (`db_list` collections `votes`, `scores`), save to a file, `shadow.mjs
+votes <file>`, then brief → run the juror in both orders (subagents; cost not measured, estimate a
+few hundred thousand tokens for 21 pairs × 2 orders) → merge → score, and report the result with
+the owner's own consistency beside it.
+
+**Not verified:** whether the votes save from the owner's device (the database was empty and
+reachable from here; the page was tested locally without a database); how the juror performs (no
+votes yet).
+
+## 6. Next steps, in order (2026-12-22)
+
+**0. The owner's votes on the Taste pairs page → calibrate the shadow juror (§5j).** In progress.
+
+**1. Prove the new rules on one page (the most important open job, still open on 2026-12-22).**
 Speed and the fundamentals now come with it. Rebuild one blind-test brief
 (suggested: yoga "Napas Pagi", prompt in `examples/slop-test/prompts.md`) with the current skill at
 standard effort: layout `composed` or `wild`, brand `strong`, pictures by the best path available,

@@ -1,0 +1,337 @@
+{
+  "url": "https://www.quilt.com/",
+  "readAt": "2026-12-22T15:02:11.286Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 4
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 14
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 19
+    }
+  ],
+  "scroll": [
+    {
+      "at": 802,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 3,
+        "examples": [
+          "<div.inner>",
+          "<div.grecaptcha-logo>",
+          "<iframe>"
+        ]
+      }
+    },
+    {
+      "at": 1604,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 10,
+        "examples": [
+          "<div.inner>",
+          "<div.inner--content>",
+          "<div.inner__content>",
+          "<a.h-[60px]>"
+        ]
+      }
+    },
+    {
+      "at": 2406,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 10,
+        "examples": [
+          "<div.inner>",
+          "<div.inner--content>",
+          "<div.inner__content>",
+          "<a.h-[60px]>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.w-full>"
+        ]
+      }
+    },
+    {
+      "at": 3208,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 10,
+        "examples": [
+          "<div.inner>",
+          "<div.inner--content>",
+          "<div.inner__content>",
+          "<a.h-[60px]>"
+        ]
+      },
+      "fadedOut": {
+        "count": 6,
+        "examples": [
+          "<div.w-full>",
+          "<div.w-full>",
+          "<div.w-full>",
+          "<div.w-full>"
+        ]
+      }
+    },
+    {
+      "at": 4010,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 10,
+        "examples": [
+          "<div.inner>",
+          "<div.inner--content>",
+          "<div.inner__content>",
+          "<a.h-[60px]>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<img.w-full>"
+        ]
+      },
+      "fadedOut": {
+        "count": 3,
+        "examples": [
+          "<div.relative>",
+          "<div.z-20>",
+          "<div.z-20>"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<picture.absolute> ×1.10"
+        ]
+      }
+    },
+    {
+      "at": 4812,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 10,
+        "examples": [
+          "<div.inner>",
+          "<div.inner--content>",
+          "<div.inner__content>",
+          "<a.h-[60px]>"
+        ]
+      }
+    },
+    {
+      "at": 5614,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 10,
+        "examples": [
+          "<div.inner>",
+          "<div.inner--content>",
+          "<div.inner__content>",
+          "<a.h-[60px]>"
+        ]
+      }
+    },
+    {
+      "at": 6416,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 10,
+        "examples": [
+          "<div.inner>",
+          "<div.inner--content>",
+          "<div.inner__content>",
+          "<a.h-[60px]>"
+        ]
+      }
+    },
+    {
+      "at": 7218,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 10,
+        "examples": [
+          "<div.inner>",
+          "<div.inner--content>",
+          "<div.inner__content>",
+          "<a.h-[60px]>"
+        ]
+      }
+    },
+    {
+      "at": 8020,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 10,
+        "examples": [
+          "<div.inner>",
+          "<div.inner--content>",
+          "<div.inner__content>",
+          "<a.h-[60px]>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "slide-rail-in-next",
+        "durationMs": 520,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.relative.overflow-hidden>"
+      }
+    ],
+    "keyframes": [
+      "onetrust-fade-in",
+      "ot-go-spin",
+      "otFloatingBtnIntro",
+      "otFloatingBtnImageIntro",
+      "splide-loading",
+      "slide-rail-in-next",
+      "slide-rail-in-prev",
+      "fi-step-in",
+      "fi-toast-in",
+      "fi-toast-out",
+      "fi-spin",
+      "fi-slideIn",
+      "fi-check-draw",
+      "fi-check-pop",
+      "fi-check-fade",
+      "dialog-fadeIn",
+      "dialog-fadeOut",
+      "dialog-slideIn",
+      "dialog-slideOut"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "box-shadow · 0.6s · cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 7
+      },
+      {
+        "rule": "color · 0.15s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "all · 300ms · ease-in",
+        "uses": 3
+      },
+      {
+        "rule": "all · 300ms · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.3s · ease-in-out",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.1s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.25s · ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.1s · ease-in",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.6s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "color · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "background-color · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "background-color · 0.15s · ease",
+        "uses": 2
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div#ot-sel-blk>",
+        "height": 0
+      }
+    ],
+    "videos": 5,
+    "autoplayVideos": 0,
+    "pageHeight": 8920,
+    "title": "Quilt – The smartest way to heat and cool your home"
+  },
+  "hover": [
+    {
+      "el": "\"\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    {
+      "el": "\"How It Works\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    {
+      "el": "\"Tech Specs\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    {
+      "el": "\"HVAC Professionals\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    {
+      "el": "\"Contact Us\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    }
+  ],
+  "phone": {
+    "note": "3975 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 24
+}

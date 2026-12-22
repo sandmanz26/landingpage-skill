@@ -1,0 +1,478 @@
+{
+  "url": "https://axisgroup.xyz/",
+  "readAt": "2026-12-22T15:02:27.245Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 14,
+      "visibleText": 11
+    },
+    {
+      "atMs": 2500,
+      "running": 16,
+      "visibleText": 15
+    },
+    {
+      "atMs": 4500,
+      "running": 16,
+      "visibleText": 15
+    }
+  ],
+  "scroll": [
+    {
+      "at": 723,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 1446,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      },
+      "sideways": {
+        "count": 87,
+        "examples": [
+          "<div.rfm-marquee> ←25px",
+          "<div.rfm-initial-child-container> ←25px",
+          "<div.rfm-child> ←25px",
+          "<div.flex-shrink-0> ←25px"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.figure-cell>",
+          "<div.figure-cell>",
+          "<div.figure-cell>"
+        ]
+      }
+    },
+    {
+      "at": 2169,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      },
+      "sideways": {
+        "count": 2,
+        "examples": [
+          "<span.text-accent> \"+\" →46px",
+          "<span.text-accent> \"B\" ←32px"
+        ]
+      }
+    },
+    {
+      "at": 2892,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 3615,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 4338,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 5061,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 5784,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 6507,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 7230,
+      "scrolledPx": 723,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<header.sticky>",
+          "<div.header-card>",
+          "<a.inline-flex>",
+          "<svg>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": false
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "cinema-drift",
+        "durationMs": 28000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.cinema-drift.absolute>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<p.flex.items-center>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 80,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<h1.panel-enter.mt-5>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 160,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<p.panel-enter.mt-6>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 240,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.panel-enter.mt-9>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 320,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<a.panel-enter.mt-5>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll-hint",
+        "durationMs": 2200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 78558,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 78558,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "cinema-drift",
+        "durationMs": 28000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.cinema-drift.absolute>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<p.panel-enter.text-[11px]>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 60,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<h3.panel-enter.mt-5>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 120,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<p.panel-enter.mt-5>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 180,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<a.panel-enter.group>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "panel-enter",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.panel-enter.h-[280px]>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "cinema-drift",
+        "durationMs": 28000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.cinema-drift.absolute>"
+      }
+    ],
+    "keyframes": [
+      "cinema-drift",
+      "scroll-hint",
+      "panel-enter",
+      "menu-enter",
+      "tab-progress",
+      "scroll"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "color, background-color, border-color, outline-color, -webkit-text-decoration-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform, max-height · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "padding, color · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "transform, background-color, color · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, -webkit-text-decoration-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "transform, translate, scale, rotate · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<header.sticky.top-0>",
+        "height": 0
+      },
+      {
+        "el": "<header.sticky.top-0>",
+        "height": 94
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 8128,
+    "title": "Legal, Regulatory & Digital Asset Advisory | Axis Group"
+  },
+  "hover": [],
+  "phone": {
+    "note": "5346 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 24
+}

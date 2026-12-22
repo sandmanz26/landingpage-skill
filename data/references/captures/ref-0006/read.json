@@ -1,0 +1,330 @@
+{
+  "url": "https://future.co/",
+  "readAt": "2026-12-22T15:00:39.559Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 5
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 6
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 6
+    }
+  ],
+  "scroll": [
+    {
+      "at": 625,
+      "scrolledPx": 625,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 1250,
+      "scrolledPx": 625,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.mx-auto>"
+        ]
+      }
+    },
+    {
+      "at": 1875,
+      "scrolledPx": 625,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.mx-auto>"
+        ]
+      }
+    },
+    {
+      "at": 2500,
+      "scrolledPx": 625,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.mx-auto>"
+        ]
+      }
+    },
+    {
+      "at": 3125,
+      "scrolledPx": 625,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.mx-auto>"
+        ]
+      }
+    },
+    {
+      "at": 3750,
+      "scrolledPx": 625,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 4375,
+      "scrolledPx": 625,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.mx-auto>"
+        ]
+      }
+    },
+    {
+      "at": 5000,
+      "scrolledPx": 625,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 5625,
+      "scrolledPx": 625,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.mx-auto>"
+        ]
+      }
+    },
+    {
+      "at": 6247,
+      "scrolledPx": 622,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.osano-cm-info__info-dialog-header>",
+          "<p.osano-cm-info-dialog-header__header> \"Storage Preferences\"",
+          "<div.osano-cm-info__info-views>",
+          "<button.absolute>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "v2-marquee",
+        "durationMs": 114000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.flex.w-max>"
+      }
+    ],
+    "keyframes": [
+      "delay-overflow",
+      "osano-cm-cross-device-notice-countdown",
+      "osano-load-scale",
+      "fadeIn",
+      "fadeout",
+      "fadeInUp",
+      "coachCardEnter",
+      "expand",
+      "collapse",
+      "dash",
+      "subtleHover",
+      "drawCircle",
+      "drawCheck",
+      "fadeText",
+      "v2-marquee",
+      "spin",
+      "ping",
+      "pulse",
+      "bounce",
+      "swiper-preloader-spin"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "background-color · 0.2s · ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, visibility · 0.7s, 0s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.4s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform, color, background-color, stroke, stroke-width · 0.2s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "color · 0.2s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, filter, border-color · 0.2s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "transform, left, border-color · 0.3s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity, visibility · 0.1s, 0.2s, 0s · linear, linear, linear",
+        "uses": 1
+      },
+      {
+        "rule": "flex-grow · 1s · linear",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, visibility · 0.2s, 0s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, visibility · 0.2s, 0.2s · linear, linear",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.osano-cm-info__info-dialog-header.osano-cm-info-dialog-header>",
+        "height": 52
+      },
+      {
+        "el": "<p#52251b74-90ac-404f-939c-d90151906a12__label.osano-cm-info-dialog-header__header.osano-cm-header>",
+        "height": 48
+      }
+    ],
+    "videos": 2,
+    "autoplayVideos": 2,
+    "pageHeight": 7147,
+    "title": "Online Health Coach with Blood Work & DEXA | Future"
+  },
+  "hover": [
+    {
+      "el": "\"Get Started\"",
+      "changes": [
+        "background"
+      ],
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    {
+      "el": "\"Get Started\"",
+      "changes": [
+        "background"
+      ],
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    {
+      "el": "\"See what’s changed\"",
+      "changes": [
+        "background"
+      ],
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+    }
+  ],
+  "phone": {
+    "note": "6461 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 28
+}

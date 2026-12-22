@@ -1,0 +1,433 @@
+{
+  "url": "https://summersmashtennis.ca/",
+  "readAt": "2026-12-22T15:01:09.072Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 6,
+      "visibleText": 16
+    },
+    {
+      "atMs": 2500,
+      "running": 6,
+      "visibleText": 19
+    },
+    {
+      "atMs": 4500,
+      "running": 6,
+      "visibleText": 19
+    }
+  ],
+  "scroll": [
+    {
+      "at": 567,
+      "scrolledPx": 567,
+      "pinned": {
+        "count": 4,
+        "examples": [
+          "<button.btn-circle>",
+          "<svg>",
+          "<div.grecaptcha-logo>",
+          "<iframe>"
+        ]
+      },
+      "slower": {
+        "count": 15,
+        "examples": [
+          "<header.site-header> ×0.08",
+          "<nav.site-header_nav> ×0.08",
+          "<a.logo> ×0.08",
+          "<svg> ×0.08"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<div.circle-bg> ×0.19"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<svg> 94°"
+        ]
+      }
+    },
+    {
+      "at": 1134,
+      "scrolledPx": 567,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<header.site-header>",
+          "<nav.site-header_nav>",
+          "<a.logo>",
+          "<svg>"
+        ]
+      },
+      "faster": {
+        "count": 1,
+        "examples": [
+          "<svg> ×1.16"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<svg> 94°"
+        ]
+      }
+    },
+    {
+      "at": 1701,
+      "scrolledPx": 567,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<header.site-header>",
+          "<nav.site-header_nav>",
+          "<a.logo>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 2268,
+      "scrolledPx": 567,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<header.site-header>",
+          "<nav.site-header_nav>",
+          "<a.logo>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 2835,
+      "scrolledPx": 567,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<header.site-header>",
+          "<nav.site-header_nav>",
+          "<a.logo>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 3402,
+      "scrolledPx": 567,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<header.site-header>",
+          "<nav.site-header_nav>",
+          "<a.logo>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 3969,
+      "scrolledPx": 567,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<header.site-header>",
+          "<nav.site-header_nav>",
+          "<a.logo>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 4536,
+      "scrolledPx": 567,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<header.site-header>",
+          "<nav.site-header_nav>",
+          "<a.logo>",
+          "<svg>"
+        ]
+      },
+      "sideways": {
+        "count": 31,
+        "examples": [
+          "<ul.instagram-callout_images> ←34px",
+          "<li> ←34px",
+          "<div.media-component> ←34px",
+          "<img> ←34px"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<h2> \"Since 2012, our goal has been to provide\"",
+          "<div.text-component_buttons>"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<div.circle-bg> ×0.08"
+        ]
+      }
+    },
+    {
+      "at": 5103,
+      "scrolledPx": 567,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<header.site-header>",
+          "<nav.site-header_nav>",
+          "<a.logo>",
+          "<svg>"
+        ]
+      },
+      "sideways": {
+        "count": 31,
+        "examples": [
+          "<ul.instagram-callout_images> ←33px",
+          "<li> ←33px",
+          "<div.media-component> ←33px",
+          "<img> ←33px"
+        ]
+      }
+    },
+    {
+      "at": 5667,
+      "scrolledPx": 564,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<header.site-header>",
+          "<nav.site-header_nav>",
+          "<a.logo>",
+          "<svg>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "swiper",
+      "lottie"
+    ],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": false
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "bounce",
+        "durationMs": 800,
+        "delayMs": 400,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.tennis-ball.bounce>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "spin",
+        "durationMs": 3000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "spin",
+        "durationMs": 3000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "spin",
+        "durationMs": 3000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroller",
+        "durationMs": 128000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<ul.partner-component_list>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "image-scroller",
+        "durationMs": 40000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<ul.instagram-callout_images>"
+      }
+    ],
+    "keyframes": [
+      "spin",
+      "blink",
+      "components-animate__appear-animation",
+      "components-animate__slide-in-animation",
+      "components-animate__loading",
+      "components-button__busy-animation",
+      "slide-in-left",
+      "slide-in-right",
+      "slide-out-left",
+      "slide-out-right",
+      "fade-in",
+      "fade-out",
+      "__wp-base-styles-fade-in",
+      "__wp-base-styles-fade-out",
+      "components-modal__appear-animation",
+      "components-modal__disappear-animation",
+      "components-resizable-box__top-bottom-animation",
+      "components-resizable-box__left-right-animation",
+      "components-button__appear-animation",
+      "components-validated-control__indicator-jump",
+      "scroller",
+      "bounce",
+      "image-scroller",
+      "swiper-preloader-spin"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "box-shadow · 0.1s · linear",
+        "uses": 7
+      },
+      {
+        "rule": "background · 0.1s · ease-in-out",
+        "uses": 2
+      },
+      {
+        "rule": "border-color · 0.1s · linear",
+        "uses": 1
+      },
+      {
+        "rule": "border, background, color · 0.05s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "border-color · 0.1s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.1s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "box-shadow · 0.1s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.2s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.1s, 0.1s · ease-in-out, ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "outline · 0.1s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, border-color · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<header.site-header>",
+        "height": 120
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 6567,
+    "title": "Tennis Lessons in Vancouver | Summer Smash Tennis"
+  },
+  "hover": [
+    {
+      "el": "\"ABOUT\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "color 0.25s ease-out"
+    },
+    {
+      "el": "\"METHOD\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "color 0.25s ease-out"
+    },
+    {
+      "el": "\"COACHES\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "color 0.25s ease-out"
+    },
+    {
+      "el": "\"SCHOOL PROGRAMS\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "color 0.25s ease-out"
+    }
+  ],
+  "phone": {
+    "note": "4296 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 25
+}

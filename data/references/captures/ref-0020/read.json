@@ -1,0 +1,504 @@
+{
+  "url": "https://coveomusic.com/",
+  "readAt": "2026-12-22T15:03:17.154Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 12,
+      "visibleText": 11
+    },
+    {
+      "atMs": 2500,
+      "running": 43,
+      "visibleText": 12
+    },
+    {
+      "atMs": 4500,
+      "running": 12,
+      "visibleText": 13
+    }
+  ],
+  "scroll": [
+    {
+      "at": 324,
+      "scrolledPx": 323,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      },
+      "sideways": {
+        "count": 4,
+        "examples": [
+          "<button.release> ←28px",
+          "<img.is-inview> ←28px",
+          "<button.release> ←26px",
+          "<img.is-inview> ←26px"
+        ]
+      }
+    },
+    {
+      "at": 648,
+      "scrolledPx": 324,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      },
+      "faster": {
+        "count": 1,
+        "examples": [
+          "<canvas.image-sequence> ×1.15"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<canvas.image-sequence>"
+        ]
+      }
+    },
+    {
+      "at": 972,
+      "scrolledPx": 324,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      },
+      "faster": {
+        "count": 1,
+        "examples": [
+          "<canvas.image-sequence> ×1.17"
+        ]
+      }
+    },
+    {
+      "at": 1296,
+      "scrolledPx": 324,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      },
+      "faster": {
+        "count": 2,
+        "examples": [
+          "<canvas.image-sequence> ×1.15",
+          "<canvas.image-sequence> ×1.17"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<h3.animate__fadeIn>"
+        ]
+      }
+    },
+    {
+      "at": 1620,
+      "scrolledPx": 324,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.release__container>"
+        ]
+      }
+    },
+    {
+      "at": 1944,
+      "scrolledPx": 324,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.release__container>",
+          "<div.release__container>",
+          "<div.release__container>"
+        ]
+      }
+    },
+    {
+      "at": 2268,
+      "scrolledPx": 324,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      },
+      "fadedIn": {
+        "count": 4,
+        "examples": [
+          "<div.release__container>",
+          "<div.release__container>",
+          "<div.release__container>",
+          "<div.release__container>"
+        ]
+      }
+    },
+    {
+      "at": 2592,
+      "scrolledPx": 324,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.release__container>",
+          "<div.release__container>",
+          "<div.release__container>"
+        ]
+      }
+    },
+    {
+      "at": 2916,
+      "scrolledPx": 324,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.image>"
+        ]
+      }
+    },
+    {
+      "at": 3240,
+      "scrolledPx": 324,
+      "pinned": {
+        "count": 2,
+        "examples": [
+          "<div.modal__title>",
+          "<div.contents>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis",
+      "locomotive",
+      "swiper"
+    ],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "recordSpin",
+        "durationMs": 3000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div#record.record>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 1400,
+        "delayMs": 200,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 800,
+        "delayMs": 1200,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 1000,
+        "delayMs": 1300,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 1200,
+        "delayMs": 1600,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 1000,
+        "delayMs": 2400,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 800,
+        "delayMs": 3200,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 1200,
+        "delayMs": 3500,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 5000,
+        "delayMs": 3900,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 1400,
+        "delayMs": 4000,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "script-write",
+        "durationMs": 1400,
+        "delayMs": 4400,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "spin",
+        "durationMs": 120000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.carousel>"
+      }
+    ],
+    "keyframes": [
+      "swiper-preloader-spin",
+      "grained",
+      "pulse",
+      "bars",
+      "recordSpin",
+      "loadingIndicator",
+      "popup",
+      "ringPulse",
+      "spin",
+      "spinMobile",
+      "script-write"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "transform · 1s · cubic-bezier(0.22, 1, 0.36, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "color · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform, opacity · 0.4s, 0.4s · ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 1s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.4s · cubic-bezier(0.34, 1.56, 0.64, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, top · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, left · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, right · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.4s, 0.4s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity · 0.4s, 0.4s · cubic-bezier(0.34, 1.56, 0.64, 1), ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.4s, 0.6s · ease, cubic-bezier(0.34, 1.56, 0.64, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 4139,
+    "title": "COVEO — An Audio/Visual Project"
+  },
+  "hover": [
+    {
+      "el": "\"\"",
+      "changes": [
+        "transform"
+      ],
+      "transition": "transform, opacity, filter 0.35s, 1s, 0.75s cubic-bezier(0.3, -0.46, 0.6, 2.1), ease, ease"
+    },
+    {
+      "el": "\"\"",
+      "changes": [
+        "transform",
+        "opacity"
+      ],
+      "transition": "transform, opacity, filter 0.35s, 1s, 0.75s cubic-bezier(0.3, -0.46, 0.6, 2.1), ease, ease"
+    },
+    {
+      "el": "\"\"",
+      "changes": [
+        "transform",
+        "opacity"
+      ],
+      "transition": "transform, opacity, filter 0.35s, 1s, 0.75s cubic-bezier(0.3, -0.46, 0.6, 2.1), ease, ease"
+    },
+    {
+      "el": "\"\"",
+      "changes": [
+        "transform",
+        "opacity"
+      ],
+      "transition": "transform, opacity, filter 0.35s, 1s, 0.75s cubic-bezier(0.3, -0.46, 0.6, 2.1), ease, ease"
+    },
+    {
+      "el": "\"\"",
+      "changes": [
+        "transform",
+        "opacity"
+      ],
+      "transition": "transform, opacity, filter 0.35s, 1s, 0.75s cubic-bezier(0.3, -0.46, 0.6, 2.1), ease, ease"
+    },
+    {
+      "el": "\"\"",
+      "changes": [
+        "transform",
+        "opacity"
+      ],
+      "transition": "transform, opacity, filter 0.35s, 1s, 0.75s cubic-bezier(0.3, -0.46, 0.6, 2.1), ease, ease"
+    }
+  ],
+  "phone": {
+    "note": "2494 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 27
+}

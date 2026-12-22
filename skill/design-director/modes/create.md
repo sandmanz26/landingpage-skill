@@ -407,7 +407,9 @@ a separate subagent that gets the evidence pack (run `evidence.mjs <file> --dir 
 after the gate's inspection: folds, contact sheets, `evidence.json`, `report.json`), the brief card, the customer
 profile and the five most important customer questions from the strategy, and the team anchors,
 and nothing else (not the code, not your intentions). Designers may add their votes in the same
-folder. Combine with `jury.mjs score .design/jury/<round>` and write the combined critique to
+folder. When the team has a shadow juror (`rubric/shadow.md`), add its verdict in the same folder
+with `"kind": "shadow"`: `jury.mjs` counts it as the owner's proxy only while its calibration says
+`may-decide`, and as advice otherwise. Combine with `jury.mjs score .design/jury/<round>` and write the combined critique to
 `.design/critique.md`: the scores, the flagged disagreements, any veto, and the top three problems
 across all jurors. At quick effort one critic (`rubric/critic.md`) is enough. `done look` refuses at
 standard and thorough effort without at least two AI juror files in `.design/jury/<round>/`, without

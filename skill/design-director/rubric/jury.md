@@ -109,6 +109,12 @@ ranking with one sentence why. The two-score vote is the default for references:
 reported: it separates taste from what sells, which one number cannot. Human votes are collected blind (variants unlabeled, in random
 order). A client or a few real customers may join as jurors for **customer** and **business** only.
 
+**The shadow juror** (`rubric/shadow.md`): an AI juror briefed with the owner's own pairwise
+choices, in the same folder with `"kind": "shadow"`. It counts in the human column, as the owner's
+proxy, only while its last calibration (`shadow.mjs score` → `report.json`) says `may-decide` (75% or
+more agreement with the owner on held-out pairs); otherwise `jury.mjs` shows it as advice and leaves
+it out of every score. It never approves a gate or outvotes a veto.
+
 ## Combining
 
 ```bash

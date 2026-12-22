@@ -1,0 +1,879 @@
+{
+  "url": "https://theothersideoftruth.com/",
+  "readAt": "2026-12-22T15:03:44.845Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 21
+    },
+    {
+      "atMs": 2500,
+      "running": 14,
+      "visibleText": 0
+    },
+    {
+      "atMs": 4500,
+      "running": 13,
+      "visibleText": 0
+    }
+  ],
+  "scroll": [
+    {
+      "at": 900,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.main-screen__word>",
+          "<div.main-screen__word-wrapper>",
+          "<svg>",
+          "<nav.main-screen__navigation>"
+        ]
+      },
+      "slower": {
+        "count": 15,
+        "examples": [
+          "<div.main-screen__bg> ×0.61",
+          "<g> ×0.57",
+          "<path> ×0.57",
+          "<g> ×0.55"
+        ]
+      },
+      "sideways": {
+        "count": 12,
+        "examples": [
+          "<g> ←246px",
+          "<path> ←246px",
+          "<g> →49px",
+          "<path> →49px"
+        ]
+      }
+    },
+    {
+      "at": 1800,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.main-screen__word>",
+          "<div.main-screen__word-wrapper>",
+          "<svg>",
+          "<nav.main-screen__navigation>"
+        ]
+      },
+      "slower": {
+        "count": 10,
+        "examples": [
+          "<g> ×0.11",
+          "<path> ×0.11",
+          "<g> ×0.34",
+          "<path> ×0.34"
+        ]
+      },
+      "sideways": {
+        "count": 6,
+        "examples": [
+          "<g> →28px",
+          "<path> →28px",
+          "<g> →93px",
+          "<path> →93px"
+        ]
+      }
+    },
+    {
+      "at": 2700,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 3,
+        "examples": [
+          "<a>",
+          "<svg>",
+          "<path>"
+        ]
+      }
+    },
+    {
+      "at": 3600,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 3,
+        "examples": [
+          "<a>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "fadedIn": {
+        "count": 5,
+        "examples": [
+          "<span.messages-title__line> \"don't need any extra\"",
+          "<div>",
+          "<span>",
+          "<p.before-war__right-text-1> \"On February 24, 2022, Russia invaded Ukr\""
+        ]
+      }
+    },
+    {
+      "at": 4500,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 3,
+        "examples": [
+          "<a>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 27,
+        "examples": [
+          "<section.start-war> ×0.77",
+          "<div.start-war__bg> ×0.77",
+          "<div.start-war__text> ×0.77",
+          "<svg> ×0.78"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.start-war__start>",
+          "<div.start-war__description>"
+        ]
+      }
+    },
+    {
+      "at": 5400,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.start-war__bg>",
+          "<div.start-war__text>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 4,
+        "examples": [
+          "<div.start-war__image-wrapper> ×0.19",
+          "<img.start-war__image> ×0.19",
+          "<div.start-war__image-wrapper> ×0.17",
+          "<img.start-war__image> ×0.17"
+        ]
+      }
+    },
+    {
+      "at": 6300,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<div.start-war__bg>",
+          "<div.start-war__text>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 15,
+        "examples": [
+          "<path> ×0.09",
+          "<path> ×0.12",
+          "<path> ×0.14",
+          "<path> ×0.16"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.start-war__image-wrapper>",
+          "<div.start-war__image-wrapper>",
+          "<div.start-war__image-wrapper>"
+        ]
+      }
+    },
+    {
+      "at": 7200,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<div.start-war__bg>",
+          "<div.start-war__text>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 13,
+        "examples": [
+          "<path> ×0.09",
+          "<path> ×0.10",
+          "<path> ×0.11",
+          "<div.start-war__image-wrapper> ×0.64"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.start-war__image-wrapper>",
+          "<div.start-war__image-wrapper>"
+        ]
+      }
+    },
+    {
+      "at": 8100,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 25,
+        "examples": [
+          "<div.start-war__bg>",
+          "<div.start-war__text>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 4,
+        "examples": [
+          "<div.start-war__image-wrapper> ×0.27",
+          "<img.start-war__image> ×0.27",
+          "<div.start-war__image-wrapper> ×0.46",
+          "<img.start-war__image> ×0.46"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.start-war__image-wrapper>"
+        ]
+      }
+    },
+    {
+      "at": 9000,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 3,
+        "examples": [
+          "<a>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 36,
+        "examples": [
+          "<div.start-war__bg> ×0.23",
+          "<div.start-war__text> ×0.23",
+          "<svg> ×0.23",
+          "<path> ×0.23"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.start-war__bg>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.canvas-wrapper__bg>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "swiper"
+    ],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.table-field__data-item.a1>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "transform",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "transform",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "transform",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "opacity",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "transform",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "visibility",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "ease-in-out",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<a.hover-opacity>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "blink-data-v-0e6f083c",
+        "durationMs": 800,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<p.meetings-block__place.a1>"
+      }
+    ],
+    "keyframes": [
+      "marquee",
+      "blink-data-v-0e6f083c"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "all · 0.5s · ease-out",
+        "uses": 9
+      },
+      {
+        "rule": "all · 0.5s · ease-in-out",
+        "uses": 6
+      },
+      {
+        "rule": "all · 0.3s · ease-out",
+        "uses": 5
+      },
+      {
+        "rule": "all · 0.3s · ease-in-out",
+        "uses": 2
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "width, opacity · 0.1s, 0.4s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 1.2s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.4s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.8s · ease-in-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 4,
+    "autoplayVideos": 4,
+    "pageHeight": 900,
+    "title": "#standwithukraine"
+  },
+  "hover": [
+    {
+      "el": "\"\"",
+      "changes": [
+        "opacity"
+      ],
+      "transition": "all 0.3s ease-in-out"
+    },
+    {
+      "el": "\"/ DATE\"",
+      "changes": [
+        "opacity"
+      ],
+      "transition": "all 0.3s ease-in-out"
+    },
+    {
+      "el": "\"/ DESTRUCTION\"",
+      "changes": [
+        "opacity"
+      ],
+      "transition": "all 0.3s ease-in-out"
+    },
+    {
+      "el": "\"/ NOT THE SAME\"",
+      "changes": [
+        "opacity"
+      ],
+      "transition": "all 0.3s ease-in-out"
+    },
+    {
+      "el": "\"/ OUR LEADER\"",
+      "changes": [
+        "opacity"
+      ],
+      "transition": "all 0.3s ease-in-out"
+    }
+  ],
+  "phone": {
+    "note": "7248 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 65
+}

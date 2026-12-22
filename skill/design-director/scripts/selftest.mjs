@@ -93,6 +93,55 @@ const check = (name, ok, detail = '') => {
   check('the clean page breaks none of the fundamentals', F.every((x) => !clean.has(x)), [...clean].join(', '));
 }
 
+// shadow juror (rubric/shadow.md): pairs, scoring against the owner, merged orders, and jury.mjs counting it only when calibrated
+{
+  const { makePairs, scoreJuror, heldOut } = await import(path.join(here, 'shadow.mjs'));
+  const items = Array.from({ length: 12 }, (_, i) => ({ id: `ref-${String(i + 1).padStart(4, '0')}`, sector: i % 3 ? 'food' : 'health', styleGroup: null }));
+  const ps = makePairs(items, { n: 20, repeats: 3, seed: 7 });
+  const base = ps.filter((p) => !p.repeatOf);
+  const keys = new Set(base.map((p) => [p.a, p.b].sort().join('|')));
+  check('shadow pairs: 20 distinct pairs + 3 swapped repeats, nothing paired with itself, rebuilt the same from its seed',
+    base.length === 20 && keys.size === 20 && ps.length === 23 && ps.every((p) => p.a !== p.b) && ps.filter((p) => p.repeatOf).every((r) => r.repeatOf === `${r.b}|${r.a}`) && JSON.stringify(makePairs(items, { n: 20, repeats: 3, seed: 7 })) === JSON.stringify(ps),
+    JSON.stringify(ps.slice(0, 3)));
+  check('shadow held-out split does not depend on the order of the two sites', heldOut('ref-0001', 'ref-0002') === heldOut('ref-0002', 'ref-0001'));
+  // 20 held-out owner choices; the juror gets 16 right → 80% → may decide. Then 13 of 20 → advise only.
+  const pairs = Array.from({ length: 20 }, (_, i) => ({ id: `p${i}`, a: 'ref-0001', b: 'ref-0002', heldOut: true }));
+  const owner = pairs.map((p, i) => ({ pair: p.id, a: p.a, b: p.b, choice: i % 2 ? 1 : -2 }));
+  const juror = (right) => owner.map((o, i) => ({ pair: o.pair, choice: i < right ? Math.sign(o.choice) : -Math.sign(o.choice) }));
+  const good = scoreJuror(owner, juror(16), pairs, items);
+  const mid = scoreJuror(owner, juror(13), pairs, items);
+  const few = scoreJuror(owner.slice(0, 5), juror(5), pairs, items);
+  check('shadow score: 80% held-out agreement may decide, 65% advises only, 5 pairs is not calibrated, with a 90% range',
+    good.status === 'may-decide' && Math.abs(good.heldOut.agreement - 0.8) < 1e-9 && good.heldOut.interval90[0] < 0.8 && mid.status === 'advise-only' && few.status === 'not-calibrated',
+    JSON.stringify([good.status, mid.status, few.status, good.heldOut]));
+  const reps = [{ id: 'q1', a: 'x', b: 'y', heldOut: false }, { id: 'q2', a: 'y', b: 'x', heldOut: false, repeatOf: 'x|y' }];
+  const cons = scoreJuror([{ pair: 'q1', a: 'x', b: 'y', choice: 2 }, { pair: 'q2', a: 'y', b: 'x', choice: -1 }], [], reps, []);
+  check('shadow score measures the owner\'s own consistency on swapped repeats', cons.ownerConsistency.n === 1 && cons.ownerConsistency.agreement === 1, JSON.stringify(cons.ownerConsistency));
+  // merge: a verdict stands only when both orders pick the same site.
+  const sd = path.join(tmp, 'shadow');
+  fs.mkdirSync(sd, { recursive: true });
+  fs.writeFileSync(path.join(sd, 'verdicts.json'), JSON.stringify([{ pair: 'p1', choice: 2, confidence: 0.9 }, { pair: 'p2', choice: 1, confidence: 0.6 }]));
+  fs.writeFileSync(path.join(sd, 'verdicts-swapped.json'), JSON.stringify([{ pair: 'p1', choice: -1, confidence: 0.7 }, { pair: 'p2', choice: 1, confidence: 0.6 }]));
+  const m = run('shadow.mjs', ['merge', path.join(sd, 'verdicts.json'), '--swapped', path.join(sd, 'verdicts-swapped.json'), '--dir', sd]);
+  const merged = fs.existsSync(path.join(sd, 'verdicts-merged.json')) ? JSON.parse(fs.readFileSync(path.join(sd, 'verdicts-merged.json'), 'utf8')) : [];
+  check('shadow merge keeps a verdict both orders agree on, abstains where the order changed the answer',
+    merged.length === 2 && merged[0].choice === 1 && !merged[0].abstain && merged[1].abstain === true, m.stdout + m.stderr + JSON.stringify(merged));
+  // jury.mjs: the shadow juror counts in the human column only while its calibration allows it.
+  const jd = path.join(tmp, 'shadow-jury');
+  fs.mkdirSync(jd, { recursive: true });
+  fs.writeFileSync(path.join(jd, 'ai.json'), JSON.stringify({ juror: 'art', kind: 'ai', scores: { distinctiveness: 6, craft: 6 } }));
+  fs.writeFileSync(path.join(jd, 'shadow.json'), JSON.stringify({ juror: 'shadow', kind: 'shadow', scores: { distinctiveness: 9, craft: 9 }, overall: 9 }));
+  const rep = path.join(tmp, 'shadow-report.json');
+  fs.writeFileSync(rep, JSON.stringify({ status: 'advise-only', why: 'held-out agreement 70%' }));
+  const adv = run('jury.mjs', ['score', jd, '--shadow-report', rep, '--json']);
+  fs.writeFileSync(rep, JSON.stringify({ status: 'may-decide', why: 'held-out agreement 80%' }));
+  const may = run('jury.mjs', ['score', jd, '--shadow-report', rep, '--json']);
+  const sa = (() => { try { return JSON.parse(adv.stdout); } catch { return {}; } })();
+  const sm = (() => { try { return JSON.parse(may.stdout); } catch { return {}; } })();
+  check('jury.mjs leaves an uncalibrated shadow juror out of the scores and counts a calibrated one as the owner\'s proxy',
+    sa.humans === 0 && (sa.shadowAdvice || []).includes('shadow') && sa.weighted === 6 && sm.humans === 1 && sm.final > 6, adv.stdout.slice(0, 300) + may.stdout.slice(0, 300) + adv.stderr + may.stderr);
+}
+
 // photos.mjs fit: pictures resized to the widths they are shown at, as WebP, with the srcset to paste
 {
   const d = path.join(tmp, 'fit');

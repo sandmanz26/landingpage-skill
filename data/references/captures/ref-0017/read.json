@@ -1,0 +1,601 @@
+{
+  "url": "https://bipsync.com/",
+  "readAt": "2026-12-22T15:02:36.172Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 9
+    },
+    {
+      "atMs": 1200,
+      "running": 19,
+      "visibleText": 12
+    },
+    {
+      "atMs": 2500,
+      "running": 18,
+      "visibleText": 15
+    },
+    {
+      "atMs": 4500,
+      "running": 18,
+      "visibleText": 15
+    }
+  ],
+  "scroll": [
+    {
+      "at": 628,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      }
+    },
+    {
+      "at": 1256,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      }
+    },
+    {
+      "at": 1884,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      },
+      "fadedIn": {
+        "count": 6,
+        "examples": [
+          "<div.logo>",
+          "<div.logo>",
+          "<div.logo>",
+          "<div.logo>"
+        ]
+      },
+      "scaled": {
+        "count": 6,
+        "examples": [
+          "<div.logo> ×0.45",
+          "<div.logo> ×0.42",
+          "<div.logo> ×0.48",
+          "<div.logo> ×0.54"
+        ]
+      }
+    },
+    {
+      "at": 2512,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      }
+    },
+    {
+      "at": 3140,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.dd>",
+          "<h2.reveal>",
+          "<p.intro> \"Asset managers, asset owners and consult\""
+        ]
+      }
+    },
+    {
+      "at": 3768,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      },
+      "fadedIn": {
+        "count": 5,
+        "examples": [
+          "<h2.reveal>",
+          "<div.stat>",
+          "<div.stat>",
+          "<div.stat>"
+        ]
+      }
+    },
+    {
+      "at": 4396,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      }
+    },
+    {
+      "at": 5024,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      },
+      "fadedIn": {
+        "count": 9,
+        "examples": [
+          "<h2.reveal>",
+          "<a.cta>",
+          "<div.pt>",
+          "<div.pt>"
+        ]
+      }
+    },
+    {
+      "at": 5652,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<h2.reveal>",
+          "<p.reveal> \"See what Bipsync would look like for you\"",
+          "<a.btn>"
+        ]
+      }
+    },
+    {
+      "at": 6280,
+      "scrolledPx": 628,
+      "pinned": {
+        "count": 95,
+        "examples": [
+          "<div.bs-block>",
+          "<div.hd>",
+          "<div.bar>",
+          "<a.logo>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 92,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSTransition",
+        "name": "width",
+        "durationMs": 10000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "width"
+        ],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s01-up",
+        "durationMs": 900,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<h1.reveal>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s01-up",
+        "durationMs": 900,
+        "delayMs": 150,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<p.reveal>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s01-up",
+        "durationMs": 900,
+        "delayMs": 300,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.btns.reveal>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s03-dash",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path#s03-f5>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s03-blink",
+        "durationMs": 1600,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.live>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s03-ring",
+        "durationMs": 2400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div#s03-hub.hub>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s03-ring",
+        "durationMs": 2400,
+        "delayMs": 1200,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div#s03-hub.hub>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s03-blink",
+        "durationMs": 1600,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.live>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s03-glow",
+        "durationMs": 2800,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "boxShadow"
+        ],
+        "on": "<div.win.core>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s03-blink",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.caret>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s05-bob",
+        "durationMs": 6000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div#s05-fRes.fcard>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s05-bob",
+        "durationMs": 6000,
+        "delayMs": -2000,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div#s05-fMeet.fcard>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s05-bob",
+        "durationMs": 6000,
+        "delayMs": -4000,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div#s05-fDec.fcard>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s08-sun",
+        "durationMs": 14000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<circle>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s08-drift",
+        "durationMs": 34000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<g>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s08-drift",
+        "durationMs": 26000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<g>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "s08-qprog",
+        "durationMs": 6000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<button.qd.on>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "mc_slideOut",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "bottom"
+        ],
+        "on": "<button.cmplz-btn.cmplz-manage-consent>"
+      }
+    ],
+    "keyframes": [
+      "cmplz-fadein",
+      "swp-voice-circle-pulse",
+      "mc_slideIn",
+      "mc_slideOut",
+      "fadeIn",
+      "s01-up",
+      "s02-jit",
+      "s02-nudge",
+      "s03-blink",
+      "s03-bob",
+      "s03-ring",
+      "s03-rowin",
+      "s03-dash",
+      "s03-hit",
+      "s03-draw",
+      "s03-fadein",
+      "s03-settle",
+      "s03-pop",
+      "s03-glow",
+      "s03-nudge",
+      "s05-bob",
+      "s05-blink",
+      "s05-ripple",
+      "s05-qpulse",
+      "s07-fill",
+      "s07-pin",
+      "s08-sun",
+      "s08-drift",
+      "s08-ring",
+      "s08-qprog",
+      "s09-tick",
+      "s09-shk",
+      "s09-np",
+      "s11-halo"
+    ],
+    "cssScrollDriven": 6,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "transform · 0.3s · ease",
+        "uses": 7
+      },
+      {
+        "rule": "color · 0.2s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "transform · 0.25s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "opacity · 0.5s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "opacity, transform · 0.7s, 0.7s · ease, ease",
+        "uses": 4
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "background · 0.2s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "background, border-color · 0.3s, 0.3s · ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "border-color · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, transform · 0.8s, 0.8s · ease, ease",
+        "uses": 2
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div#bs-nav.bs-block>",
+        "height": 76
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 7184,
+    "title": "Bipsync | Investment research & knowledge management"
+  },
+  "hover": [
+    {
+      "el": "\"Platform\"",
+      "changes": [
+        "color",
+        "background"
+      ],
+      "transition": "color, background 0.2s, 0.2s ease, ease"
+    },
+    {
+      "el": "\"Bipsync\nThe research managemen\"",
+      "changes": [
+        "background",
+        "transform",
+        "shadow"
+      ],
+      "transition": "background, border-color, transform 0.2s, 0.2s, 0.2s ease, ease, ease"
+    },
+    {
+      "el": "\"Deployment & Support\nMigration\"",
+      "changes": [
+        "background",
+        "transform",
+        "shadow"
+      ],
+      "transition": "background, border-color, transform 0.2s, 0.2s, 0.2s ease, ease, ease"
+    },
+    {
+      "el": "\"Partnerships & Integrations\nCo\"",
+      "changes": [
+        "background",
+        "transform",
+        "shadow"
+      ],
+      "transition": "background, border-color, transform 0.2s, 0.2s, 0.2s ease, ease, ease"
+    }
+  ],
+  "phone": {
+    "note": "8988 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 27
+}

@@ -1,0 +1,259 @@
+{
+  "url": "https://academy.a-rete.com/",
+  "readAt": "2026-12-22T15:01:34.625Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 14
+    },
+    {
+      "atMs": 2500,
+      "running": 1,
+      "visibleText": 14
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 14
+    }
+  ],
+  "scroll": [
+    {
+      "at": 900,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      }
+    },
+    {
+      "at": 1800,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      },
+      "faster": {
+        "count": 1,
+        "examples": [
+          "<div.parallax-label__text> \"ACADEMY\" ×1.20"
+        ]
+      }
+    },
+    {
+      "at": 2700,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      }
+    },
+    {
+      "at": 3600,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      }
+    },
+    {
+      "at": 4500,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      }
+    },
+    {
+      "at": 5400,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      }
+    },
+    {
+      "at": 6300,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      }
+    },
+    {
+      "at": 7200,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      }
+    },
+    {
+      "at": 8100,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      }
+    },
+    {
+      "at": 9000,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 17,
+        "examples": [
+          "<nav>",
+          "<ul>",
+          "<li>",
+          "<a> \"IL CLUB\""
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "spin",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.wpcf7-spinner>"
+      }
+    ],
+    "keyframes": [
+      "spin",
+      "blink",
+      "progress-bar-stripes",
+      "load7",
+      "wpb_ttb",
+      "wpb_btt",
+      "wpb_ltr",
+      "wpb_rtl",
+      "wpb_appear",
+      "vc_woo-add-cart-load"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 3,
+    "transitions": [
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 18
+      },
+      {
+        "rule": "all · 1s · ease",
+        "uses": 11
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 5
+      },
+      {
+        "rule": "color · 0.25s · ease",
+        "uses": 5
+      },
+      {
+        "rule": "all · 0.2s · ease-in-out",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.2s · linear",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 200ms · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.3s · ease-in",
+        "uses": 3
+      },
+      {
+        "rule": "text-decoration · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "background-color · 0.1s · linear",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.3s · ease-in-out",
+        "uses": 2
+      }
+    ],
+    "sticky": [],
+    "videos": 2,
+    "autoplayVideos": 2,
+    "pageHeight": 14922,
+    "title": ""
+  },
+  "hover": [],
+  "phone": {
+    "note": "8701 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 24
+}

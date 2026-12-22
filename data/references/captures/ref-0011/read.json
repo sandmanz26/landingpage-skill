@@ -1,0 +1,255 @@
+{
+  "url": "https://itserly.com/",
+  "readAt": "2026-12-22T15:01:46.992Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 51
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 51
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 51
+    }
+  ],
+  "scroll": [
+    {
+      "at": 569,
+      "scrolledPx": 459,
+      "pinned": {
+        "count": 57,
+        "examples": [
+          "<header.sticky>",
+          "<div.flex>",
+          "<a.nav-link>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 1028,
+      "scrolledPx": 459,
+      "pinned": {
+        "count": 57,
+        "examples": [
+          "<header.sticky>",
+          "<div.flex>",
+          "<a.nav-link>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 1487,
+      "scrolledPx": 459,
+      "pinned": {
+        "count": 57,
+        "examples": [
+          "<header.sticky>",
+          "<div.flex>",
+          "<a.nav-link>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 1946,
+      "scrolledPx": 459,
+      "pinned": {
+        "count": 57,
+        "examples": [
+          "<header.sticky>",
+          "<div.flex>",
+          "<a.nav-link>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 2405,
+      "scrolledPx": 459,
+      "pinned": {
+        "count": 57,
+        "examples": [
+          "<header.sticky>",
+          "<div.flex>",
+          "<a.nav-link>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 2864,
+      "scrolledPx": 459,
+      "pinned": {
+        "count": 57,
+        "examples": [
+          "<header.sticky>",
+          "<div.flex>",
+          "<a.nav-link>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 3323,
+      "scrolledPx": 459,
+      "pinned": {
+        "count": 57,
+        "examples": [
+          "<header.sticky>",
+          "<div.flex>",
+          "<a.nav-link>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 3782,
+      "scrolledPx": 459,
+      "pinned": {
+        "count": 57,
+        "examples": [
+          "<header.sticky>",
+          "<div.flex>",
+          "<a.nav-link>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 4241,
+      "scrolledPx": 459,
+      "pinned": {
+        "count": 57,
+        "examples": [
+          "<header.sticky>",
+          "<div.flex>",
+          "<a.nav-link>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 4241,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "junipNodeInserted"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.3s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.4s · var(--translate-ease)",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 5000s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "all · 1s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<header.sticky.top-0>",
+        "height": 60
+      },
+      {
+        "el": "<header.sticky.top-0>",
+        "height": 60
+      },
+      {
+        "el": "<menu#main-menu.opacity-0.sticky>",
+        "height": 900
+      },
+      {
+        "el": "<button.sticky.top-[--header-height]>",
+        "height": 840
+      },
+      {
+        "el": "<div#cart.translate-x-1/2.opacity-0>",
+        "height": 900
+      },
+      {
+        "el": "<div.sticky.shrink-0>",
+        "height": 283
+      },
+      {
+        "el": "<div.flex.flex-col>",
+        "height": 179
+      }
+    ],
+    "videos": 2,
+    "autoplayVideos": 2,
+    "pageHeight": 5485,
+    "title": "ERLY Skincare | Dermatologist-Founded Everyday Skincare"
+  },
+  "hover": [],
+  "phone": {
+    "note": "2086 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 23
+}

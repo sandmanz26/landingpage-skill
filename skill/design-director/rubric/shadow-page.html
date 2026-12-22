@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste pairs</title>
+<meta name="claude:search" content="A voting tool for judging pairs of websites side by side. For each pair the viewer looks at screenshots of two sites and picks which is better, from much better to can't choose, with an optional reason, and can score each site on its own. Like a blind taste test or a pairwise comparison survey for design references.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#111713,#eef5f0);--soft:light-dark(#5b665f,#9fb3a7);--line:light-dark(#dfe5e1,#1d3b2d);--panel:light-dark(#f4f7f5,#0a2418);--acc:light-dark(#00845a,#2fd49b);--on:light-dark(#ffffff,#04140d);--pink:light-dark(#ffd6e0,#5a2433)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{max-width:1440px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+h1{font-size:clamp(26px,3.4vw,36px);line-height:1.05;margin:0;font-weight:800}
+.prog{flex:1 1 220px;display:grid;gap:4px}
+.prog span{font-size:15px;color:var(--soft)}
+.track{height:8px;background:var(--panel);border-radius:4px;overflow:hidden}.track i{display:block;height:100%;background:var(--acc);width:0}
+nav{display:flex;gap:6px}
+button,select,input{font:inherit}
+.tab,.btn{min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:600}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.main{background:var(--acc);color:var(--on);border-color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:1440px;margin:0 auto;padding:16px}
+.note button{margin-left:8px;min-height:40px}
+.note{position:fixed;left:16px;right:16px;top:12px;z-index:9;max-width:720px;margin:0 auto;background:var(--pink);color:light-dark(#4a1323,#ffe3ea);padding:12px 16px;border-radius:8px;box-shadow:0 6px 24px rgb(0 0 0/.25)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;min-height:70vh}
+@media(max-width:760px){.pair{grid-template-columns:minmax(0,1fr)}}
+.side{display:grid;gap:8px;align-content:start}
+.side h2{margin:0;font-size:18px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.side h2 b{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:6px;background:var(--ink);color:var(--bg);font-size:18px}
+.side h2 small{font-weight:400;color:var(--soft);font-size:15px}
+.side h2 a{margin-left:auto;font-size:16px}
+.side a{color:var(--acc);font-weight:600}
+.shot{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel);cursor:zoom-in}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.thumbs{display:grid;grid-template-columns:2fr 2fr 1fr;gap:8px}
+.thumbs .shot img{aspect-ratio:16/10;object-fit:cover;object-position:top}
+.thumbs .shot.phone img{aspect-ratio:9/16;max-height:180px;object-fit:cover;object-position:top}
+.choose{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);margin:16px -16px 0;padding:12px 16px;display:grid;gap:10px}
+.opts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+@media(max-width:600px){.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.opts button:nth-child(3){grid-column:1/-1;order:5}}
+.opts button{min-height:52px;border-radius:8px;border:2px solid var(--line);background:var(--panel);color:var(--ink);font-weight:600;cursor:pointer;padding:6px}
+.opts button[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:var(--on)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row input{flex:1 1 260px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:16px}
+.saved{font-size:15px;color:var(--soft)}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.dots button{width:28px;height:28px;border-radius:4px;border:1px solid var(--line);background:var(--bg);padding:0;cursor:pointer}
+.dots button.done{background:var(--acc);border-color:var(--acc)}
+.dots button[aria-current=true]{outline:2px solid var(--ink);outline-offset:1px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:8px;overflow:hidden;display:grid;align-content:start}
+.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--panel)}
+.card div{padding:10px 12px;display:grid;gap:8px}
+.card h3{margin:0;font-size:17px}
+.card label{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:15px}
+.card select{min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);padding:4px 8px;font-size:16px}
+.card input{min-height:44px;border:1px solid var(--line);border-radius:6px;padding:6px 10px;background:var(--bg);color:var(--ink);font-size:16px}
+.hint{font-size:16px;color:var(--soft);max-width:70ch}
+dialog{max-width:min(1200px,96vw);max-height:94vh;padding:0;border:0;border-radius:8px;background:var(--bg)}
+dialog img{display:block;max-width:100%;height:auto}
+dialog::backdrop{background:rgb(0 0 0/.7)}
+dialog button{position:sticky;top:8px;float:right;margin:8px}
+textarea{width:100%;min-height:120px;font:15px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--panel);color:var(--ink)}
+@media(max-width:600px){header,.choose{position:static}.choose{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <h1>Which one is better?</h1>
+  <div class="prog"><span id="progText">Loading the pairs…</span><div class="track"><i id="progBar"></i></div></div>
+  <nav aria-label="Views"><button class="tab" id="tabPairs" aria-pressed="true" type="button">Pairs</button><button class="tab" id="tabScores" aria-pressed="false" type="button">Scores</button><button class="tab" id="tabExport" aria-pressed="false" type="button">Export</button></nav>
+</div></header>
+<main>
+  <div class="note" id="dbNoteBox" hidden><span id="dbNote"></span> <button class="btn" type="button" id="dbNoteClose">Close</button></div>
+  <section id="viewPairs">
+    <p class="hint">Judge as you would judge a site for the team: the whole impression, the way you scored references before. Open the live site when the pictures are not enough. Keys: 1 to 5 choose, the left and right arrow keys move.</p>
+    <div class="pair" id="pair"></div>
+    <div class="choose">
+      <div class="opts" role="group" aria-label="Your choice">
+        <button type="button" data-c="2">A much better</button>
+        <button type="button" data-c="1">A better</button>
+        <button type="button" data-c="0">Can't choose</button>
+        <button type="button" data-c="-1">B better</button>
+        <button type="button" data-c="-2">B much better</button>
+      </div>
+      <div class="row">
+        <input id="reason" type="text" placeholder="Why, in a few words (optional)" aria-label="Why (optional)">
+        <button class="btn" id="prev" type="button">Previous</button>
+        <button class="btn main" id="next" type="button">Next</button>
+        <span class="saved" id="saved" aria-live="polite"></span>
+      </div>
+    </div>
+    <div class="dots" id="dots" aria-label="All pairs"></div>
+  </section>
+  <section id="viewScores" hidden>
+    <p class="hint">Optional: score a site on its own, 1-10. Visual = how good it looks to you. Ready to ship = would you send it to a client as an example that works.</p>
+    <div class="grid" id="cards"></div>
+  </section>
+  <section id="viewExport" hidden>
+    <p class="hint">Everything you chose, as text. The page saves as you go; this is a backup if saving is unavailable.</p>
+    <p><button class="btn main" id="copy" type="button">Copy all</button> <span class="saved" id="copied" aria-live="polite"></span></p>
+    <textarea id="dump" readonly aria-label="All choices as text"></textarea>
+  </section>
+</main>
+<dialog id="zoom"><button class="btn" type="button" id="zoomClose">Close</button><img id="zoomImg" alt=""></dialog>
+<script>
+{
+  const $ = (i) => document.getElementById(i);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const state = { pairs: [], items: {}, votes: {}, scores: {}, at: 0, db: null };
+  const LABEL = { first: 'First screen', 'scroll-a': 'Further down', 'scroll-b': 'Further down', phone: 'Phone' };
+
+  function side(letter, it) {
+    if (!it) return '<div class="side"><p>Missing site</p></div>';
+    const pics = it.pictures || [];
+    const first = pics.find((p) => p.kind === 'first') || pics[0];
+    const rest = pics.filter((p) => p !== first);
+    const link = /^https:\/\//.test(it.url) ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">Open the live site</a>` : '';
+    return `<div class="side"><h2><b>${letter}</b>${esc(it.site)} <small>${esc(it.sector)}</small>${link}</h2>
+      ${first ? `<button class="shot" type="button" data-z="${esc(first.src)}" aria-label="Enlarge: ${letter}, ${esc(LABEL[first.kind] || first.kind)}"><img src="${esc(first.src)}" alt="${esc(it.site)}, ${esc(LABEL[first.kind] || first.kind)}" width="960" height="600"></button>` : ''}
+      <div class="thumbs">${rest.map((p) => `<button class="shot${p.kind === 'phone' ? ' phone' : ''}" type="button" data-z="${esc(p.src)}" aria-label="Enlarge: ${letter}, ${esc(LABEL[p.kind] || p.kind)}"><img src="${esc(p.src)}" alt="${esc(it.site)}, ${esc(LABEL[p.kind] || p.kind)}" loading="lazy" decoding="async"></button>`).join('')}</div></div>`;
+  }
+
+  function render() {
+    const p = state.pairs[state.at];
+    if (!p) return;
+    $('pair').innerHTML = side('A', state.items[p.a]) + side('B', state.items[p.b]);
+    const v = state.votes[p.id];
+    document.querySelectorAll('.opts button').forEach((b) => b.setAttribute('aria-pressed', String(!!v && String(v.choice) === b.dataset.c)));
+    $('reason').value = v ? v.reason || '' : '';
+    $('saved').textContent = v ? 'Saved' : '';
+    $('prev').disabled = state.at === 0;
+    const done = Object.keys(state.votes).length;
+    $('progText').textContent = `Pair ${state.at + 1} of ${state.pairs.length} · ${done} answered`;
+    $('progBar').style.width = `${(done / Math.max(1, state.pairs.length)) * 100}%`;
+    $('dots').innerHTML = state.pairs.map((q, i) => `<button type="button" data-i="${i}" class="${state.votes[q.id] ? 'done' : ''}" aria-current="${i === state.at}" aria-label="Pair ${i + 1}${state.votes[q.id] ? ', answered' : ''}"></button>`).join('');
+    dump();
+  }
+
+  function cards() {
+    $('cards').innerHTML = Object.values(state.items).map((it) => {
+      const s = state.scores[it.id] || {};
+      const first = (it.pictures || []).find((p) => p.kind === 'first') || (it.pictures || [])[0];
+      const e = it.earlier || {};
+      const earlier = [e.visual != null ? `visual ${e.visual}` : '', e.ship != null ? `ship ${e.ship}` : '', e.overall != null && e.visual == null ? `overall ${e.overall}` : ''].filter(Boolean).join(', ');
+      const opts = (v) => ['<option value="">–</option>', ...Array.from({ length: 10 }, (_, i) => `<option${String(v) === String(i + 1) ? ' selected' : ''}>${i + 1}</option>`)].join('');
+      return `<article class="card">${first ? `<img src="${esc(first.src)}" alt="${esc(it.site)}" loading="lazy" decoding="async">` : ''}<div>
+        <h3>${esc(it.site)}</h3>
+        ${/^https:\/\//.test(it.url) ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">Open the live site</a>` : ''}
+        ${earlier ? `<span class="hint">Your earlier score: ${esc(earlier)}</span>` : ''}
+        <label for="v-${esc(it.id)}">Visual <select id="v-${esc(it.id)}" data-id="${esc(it.id)}" data-k="visual">${opts(s.visual)}</select></label>
+        <label for="s-${esc(it.id)}">Ready to ship <select id="s-${esc(it.id)}" data-id="${esc(it.id)}" data-k="ship">${opts(s.ship)}</select></label>
+        <input id="n-${esc(it.id)}" data-id="${esc(it.id)}" data-k="note" type="text" placeholder="Note (optional)" aria-label="Note for ${esc(it.site)}" value="${esc(s.note || '')}">
+      </div></article>`;
+    }).join('');
+  }
+
+  function dump() {
+    $('dump').value = JSON.stringify({ votes: Object.values(state.votes), scores: Object.entries(state.scores).map(([id, s]) => ({ id, ...s })) }, null, 1);
+  }
+
+  async function saveVote(pairId, patch) {
+    const p = state.pairs.find((q) => q.id === pairId);
+    const v = { ...(state.votes[pairId] || { pair: pairId, a: p.a, b: p.b }), ...patch, at: new Date().toISOString() };
+    if (!Number.isFinite(v.choice)) return;
+    state.votes[pairId] = v;
+    $('saved').textContent = state.db ? 'Saving…' : 'Kept on this page only';
+    if (state.db) {
+      try { await state.db.doc(`votes/${pairId}`).set(v); $('saved').textContent = 'Saved'; }
+      catch (e) { $('saved').textContent = 'Not saved: copy your choices from Export'; }
+    }
+    render();
+  }
+
+  async function saveScore(id, k, val) {
+    const s = { ...(state.scores[id] || {}), [k]: k === 'note' ? val : val === '' ? null : Number(val), at: new Date().toISOString() };
+    state.scores[id] = s;
+    dump();
+    if (state.db) { try { await state.db.doc(`scores/${id}`).set(s); } catch (e) { $('dbNoteBox').hidden = false; $('dbNote').textContent = 'A score was not saved: copy your choices from Export.'; } }
+  }
+
+  function go(i) { state.at = Math.max(0, Math.min(state.pairs.length - 1, i)); render(); window.scrollTo({ top: 0 }); }
+  function nextOpen() {
+    for (let k = 1; k <= state.pairs.length; k++) { const i = (state.at + k) % state.pairs.length; if (!state.votes[state.pairs[i].id]) return go(i); }
+    go(state.at + 1);
+  }
+  function view(name) {
+    for (const [t, v] of [['tabPairs', 'viewPairs'], ['tabScores', 'viewScores'], ['tabExport', 'viewExport']]) { $(t).setAttribute('aria-pressed', String(v === name)); $(v).hidden = v !== name; }
+    if (name === 'viewScores') cards();
+  }
+
+  document.querySelector('.opts').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) saveVote(state.pairs[state.at].id, { choice: Number(b.dataset.c), reason: $('reason').value.trim() }); });
+  $('reason').addEventListener('change', () => { const p = state.pairs[state.at]; if (state.votes[p.id]) saveVote(p.id, { reason: $('reason').value.trim() }); });
+  $('next').addEventListener('click', nextOpen);
+  $('prev').addEventListener('click', () => go(state.at - 1));
+  $('dots').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) go(Number(b.dataset.i)); });
+  $('pair').addEventListener('click', (e) => { const b = e.target.closest('[data-z]'); if (b) { $('zoomImg').src = b.dataset.z; $('zoomImg').alt = b.getAttribute('aria-label') || ''; $('zoom').showModal(); } });
+  $('zoomClose').addEventListener('click', () => $('zoom').close());
+  $('dbNoteClose').addEventListener('click', () => { $('dbNoteBox').hidden = true; });
+  $('zoom').addEventListener('click', (e) => { if (e.target === $('zoom')) $('zoom').close(); });
+  $('cards').addEventListener('change', (e) => { const t = e.target; if (t.dataset.id) saveScore(t.dataset.id, t.dataset.k, t.value); });
+  $('tabPairs').addEventListener('click', () => view('viewPairs'));
+  $('tabScores').addEventListener('click', () => view('viewScores'));
+  $('tabExport').addEventListener('click', () => view('viewExport'));
+  $('copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText($('dump').value); $('copied').textContent = 'Copied'; } catch (e) { $('dump').select(); $('copied').textContent = 'Selected: copy it by hand'; } });
+  addEventListener('keydown', (e) => {
+    if ($('viewPairs').hidden || e.target.matches('input, select, textarea') || $('zoom').open) return;
+    const map = { 1: 2, 2: 1, 3: 0, 4: -1, 5: -2 };
+    if (e.key in map) saveVote(state.pairs[state.at].id, { choice: map[e.key], reason: $('reason').value.trim() });
+    else if (e.key === 'ArrowRight') nextOpen();
+    else if (e.key === 'ArrowLeft') go(state.at - 1);
+  });
+
+  fetch('data.json').then((r) => r.json()).then(async (data) => {
+    state.pairs = data.pairs;
+    for (const it of data.items) state.items[it.id] = it;
+    render();
+    const timer = setTimeout(() => { $('dbNoteBox').hidden = false; $('dbNote').textContent = 'Saving is not available yet in this view. Your choices are kept on this page; copy them from Export before you close it.'; }, 10000);
+    const db = await (window.claude?.use ? window.claude.use('db') : null);
+    clearTimeout(timer);
+    if (!db) { $('dbNoteBox').hidden = false; $('dbNote').textContent = 'Saving is not available in this view. Your choices are kept on this page only; copy them from Export before you close it.'; return; }
+    state.db = db;
+    $('dbNoteBox').hidden = true;
+    try {
+      const [vs, ss] = await Promise.all([db.collection('votes').get(), db.collection('scores').get()]);
+      for (const d of vs.docs) { const v = d.data(); if (v && v.pair) state.votes[v.pair] = { ...v }; }
+      for (const d of ss.docs) state.scores[d.id] = { ...d.data() };
+      const firstOpen = state.pairs.findIndex((q) => !state.votes[q.id]);
+      state.at = firstOpen < 0 ? 0 : firstOpen;
+      render();
+    } catch (e) { $('dbNoteBox').hidden = false; $('dbNote').textContent = 'Your earlier choices could not be loaded. New choices still save.'; }
+  }).catch(() => { $('progText').textContent = 'The pairs could not be loaded.'; });
+}
+</script>
+</body>
+</html>

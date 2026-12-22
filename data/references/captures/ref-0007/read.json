@@ -1,0 +1,272 @@
+{
+  "url": "https://swehl.com/",
+  "readAt": "2026-12-22T15:00:46.655Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 10,
+      "visibleText": 4
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 4
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 4
+    }
+  ],
+  "scroll": [
+    {
+      "at": 300,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 8,
+        "examples": [
+          "<div.absolute>",
+          "<div.absolute>",
+          "<div.absolute>",
+          "<img.absolute>"
+        ]
+      },
+      "slower": {
+        "count": 3,
+        "examples": [
+          "<div.top-0> ×0.13",
+          "<div.h-screen> ×0.13",
+          "<div.sticky> ×0.13"
+        ]
+      },
+      "sideways": {
+        "count": 41,
+        "examples": [
+          "<ul.flex> ←48px",
+          "<li.flex-shrink-0> ←48px",
+          "<li.flex-shrink-0> ←48px",
+          "<div.relative> ←48px"
+        ]
+      }
+    },
+    {
+      "at": 600,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.top-0>",
+          "<div.h-screen>",
+          "<div.sticky>",
+          "<div.absolute>"
+        ]
+      },
+      "sideways": {
+        "count": 41,
+        "examples": [
+          "<ul.flex> ←45px",
+          "<li.flex-shrink-0> ←45px",
+          "<li.flex-shrink-0> ←45px",
+          "<div.relative> ←45px"
+        ]
+      }
+    },
+    {
+      "at": 900,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.top-0>",
+          "<div.h-screen>",
+          "<div.sticky>",
+          "<div.absolute>"
+        ]
+      },
+      "sideways": {
+        "count": 41,
+        "examples": [
+          "<ul.flex> ←45px",
+          "<li.flex-shrink-0> ←45px",
+          "<li.flex-shrink-0> ←45px",
+          "<div.relative> ←45px"
+        ]
+      }
+    },
+    {
+      "at": 1200,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.top-0>",
+          "<div.h-screen>",
+          "<div.sticky>",
+          "<div.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 1500,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.top-0>",
+          "<div.h-screen>",
+          "<div.sticky>",
+          "<div.absolute>"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.duration-500>",
+          "<div.duration-500>",
+          "<div.duration-500>"
+        ]
+      }
+    },
+    {
+      "at": 1800,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.top-0>",
+          "<div.h-screen>",
+          "<div.sticky>",
+          "<div.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 2100,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.top-0>",
+          "<div.h-screen>",
+          "<div.sticky>",
+          "<div.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 2270,
+      "scrolledPx": 170,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.top-0>",
+          "<div.h-screen>",
+          "<div.sticky>",
+          "<div.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 2270,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 2270,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "animate",
+      "bounce"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "all · 80ms · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.7s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 75ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.9s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.top-0.sticky>",
+        "height": 900
+      },
+      {
+        "el": "<div.sticky.top-0>",
+        "height": 64
+      },
+      {
+        "el": "<div.top-0.w-full>",
+        "height": 0
+      },
+      {
+        "el": "<div.bottom-0.sticky>",
+        "height": 0
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 3170,
+    "title": "✨Swehl✨"
+  },
+  "hover": [],
+  "phone": {
+    "note": "1396 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 22
+}

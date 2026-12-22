@@ -1,0 +1,182 @@
+{
+  "url": "https://www.theresolute.ai/",
+  "readAt": "2026-12-22T15:01:08.384Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 1,
+      "visibleText": 6
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 7
+    },
+    {
+      "atMs": 2500,
+      "running": 1,
+      "visibleText": 7
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 7
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "framerMotion"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "rsn-in",
+        "durationMs": 320,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.rsn-links.rsn-fade>"
+      }
+    ],
+    "keyframes": [
+      "__framer-editorbar-spinner-spin",
+      "rsn-in"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "background · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.4s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "background, color · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "color · 0.2s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Resolute | Personalised Health, backed by Science and AI"
+  },
+  "hover": [
+    {
+      "el": "\"Journeys\"",
+      "changes": [
+        "background"
+      ],
+      "transition": "background, color 0.2s, 0.2s ease, ease"
+    },
+    {
+      "el": "\"Stacks\"",
+      "changes": [
+        "background"
+      ],
+      "transition": "background, color 0.2s, 0.2s ease, ease"
+    },
+    {
+      "el": "\"About Us\"",
+      "changes": [
+        "background"
+      ],
+      "transition": "background, color 0.2s, 0.2s ease, ease"
+    },
+    {
+      "el": "\"Our Approach\"",
+      "changes": [
+        "background"
+      ],
+      "transition": "background, color 0.2s, 0.2s ease, ease"
+    },
+    {
+      "el": "\"Resources\"",
+      "changes": [
+        "background"
+      ],
+      "transition": "background, color 0.2s, 0.2s ease, ease"
+    }
+  ],
+  "phone": {
+    "note": "almost no text on the first load (a loader, a canvas, or a desktop-only page)"
+  },
+  "entered": [],
+  "seconds": 38
+}

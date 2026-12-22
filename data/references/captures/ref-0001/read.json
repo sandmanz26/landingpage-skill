@@ -1,0 +1,287 @@
+{
+  "url": "https://playfolly.com",
+  "readAt": "2026-12-22T14:59:30.152Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 2,
+      "visibleText": 9
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 9
+    },
+    {
+      "atMs": 4500,
+      "running": 2,
+      "visibleText": 9
+    }
+  ],
+  "scroll": [
+    {
+      "at": 667,
+      "scrolledPx": 667,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<div.absolute>",
+          "<div.relative>",
+          "<div.flex>",
+          "<button.overflow-hidden>"
+        ]
+      }
+    },
+    {
+      "at": 1334,
+      "scrolledPx": 667,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.relative>",
+          "<a.md:left-0>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 22,
+        "examples": [
+          "<div.absolute> ×0.69",
+          "<div.relative> ×0.69",
+          "<div.flex> ×0.69",
+          "<button.overflow-hidden> ×0.69"
+        ]
+      }
+    },
+    {
+      "at": 2001,
+      "scrolledPx": 667,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.relative>",
+          "<a.md:left-0>",
+          "<svg>",
+          "<path>"
+        ]
+      }
+    },
+    {
+      "at": 2668,
+      "scrolledPx": 667,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.relative>",
+          "<a.md:left-0>",
+          "<svg>",
+          "<path>"
+        ]
+      }
+    },
+    {
+      "at": 3335,
+      "scrolledPx": 667,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.relative>",
+          "<a.md:left-0>",
+          "<svg>",
+          "<path>"
+        ]
+      }
+    },
+    {
+      "at": 4002,
+      "scrolledPx": 667,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.relative>",
+          "<a.md:left-0>",
+          "<svg>",
+          "<path>"
+        ]
+      }
+    },
+    {
+      "at": 4669,
+      "scrolledPx": 667,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.relative>",
+          "<a.md:left-0>",
+          "<svg>",
+          "<path>"
+        ]
+      }
+    },
+    {
+      "at": 5336,
+      "scrolledPx": 667,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.relative>",
+          "<a.md:left-0>",
+          "<svg>",
+          "<path>"
+        ]
+      }
+    },
+    {
+      "at": 6003,
+      "scrolledPx": 667,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.relative>",
+          "<a.md:left-0>",
+          "<svg>",
+          "<path>"
+        ]
+      }
+    },
+    {
+      "at": 6669,
+      "scrolledPx": 666,
+      "pinned": {
+        "count": 9,
+        "examples": [
+          "<div.relative>",
+          "<a.md:left-0>",
+          "<svg>",
+          "<path>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "swiper"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "appearUp",
+        "durationMs": 750,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.absolute.top-0>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn",
+        "durationMs": 750,
+        "delayMs": 500,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.absolute.bottom-5>"
+      }
+    ],
+    "keyframes": [
+      "spin",
+      "pulse",
+      "appearDown",
+      "appearUp",
+      "appearLeft",
+      "appearRight",
+      "fadeIn",
+      "swiper-preloader-spin",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 2
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · 0.3s · var(--ease-out)",
+        "uses": 2
+      },
+      {
+        "rule": "all · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "transform, translate, scale, rotate · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.7s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 1s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 1.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · cubic-bezier(0.2, 0.9, 0.3, 1.5)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.absolute.bottom-5>",
+        "height": 900
+      },
+      {
+        "el": "<div.sticky.top-0>",
+        "height": 0
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 7569,
+    "title": "Playfolly - Play beautiful."
+  },
+  "hover": [],
+  "phone": {
+    "note": "3237 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 23
+}

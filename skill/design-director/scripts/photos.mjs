@@ -31,6 +31,7 @@ import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { launch, parseArgs } from './lib/browser.mjs';
 import { parseUnsplashLink, sizedImageUrl, linkCredit } from './lib/unsplash-link.mjs';
+import { toWebp } from './lib/webp.mjs';
 import { mapPexels, mapPixabay, creditLine, defaultProviders, generateUrl, retryAfterSeconds } from './lib/stock.mjs';
 
 // Node's fetch ignores HTTPS_PROXY unless NODE_USE_ENV_PROXY=1 is set at start: behind a proxy
@@ -312,35 +313,18 @@ if (cmd === 'search') {
   const credits = loadCredits();
   for (const file of files) {
     const mime = /png$/i.test(file) ? 'image/png' : /webp$/i.test(file) ? 'image/webp' : 'image/jpeg';
-    const data = `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`;
-    const out = await page.evaluate(async ({ data, widths, quality }) => {
-      const bmp = await createImageBitmap(await (await fetch(data)).blob());
-      const res = [];
-      for (const w0 of widths) {
-        const w = Math.min(w0, bmp.width);
-        const h = Math.round((bmp.height * w) / bmp.width);
-        const c = new OffscreenCanvas(w, h);
-        c.getContext('2d').drawImage(bmp, 0, 0, w, h);
-        const blob = await c.convertToBlob({ type: 'image/webp', quality });
-        const buf = new Uint8Array(await blob.arrayBuffer());
-        let bin = '';
-        for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode(...buf.subarray(i, i + 0x8000));
-        res.push({ w, h, b64: btoa(bin), type: blob.type });
-        if (w === bmp.width) break; // never enlarge
-      }
-      return { natural: [bmp.width, bmp.height], res };
-    }, { data, widths, quality });
+    const out = await toWebp(page, fs.readFileSync(file), mime, widths, quality);
     const to = path.resolve(args.to || path.dirname(file));
     fs.mkdirSync(to, { recursive: true });
     const base = path.basename(file).replace(/\.[^.]+$/, '');
     const made = [];
     for (const r of out.res) {
-      if (r.type !== 'image/webp') {
+      if (!r.webp) {
         console.error(`This browser cannot write WebP (${r.type}); keep the original and resize it elsewhere.`);
         process.exit(1);
       }
       const f = path.join(to, `${base}-${r.w}w.webp`);
-      fs.writeFileSync(f, Buffer.from(r.b64, 'base64'));
+      fs.writeFileSync(f, r.buf);
       made.push({ file: path.relative(process.cwd(), f), w: r.w, h: r.h, kb: Math.round(fs.statSync(f).size / 1024) });
     }
     const before = Math.round(fs.statSync(file).size / 1024);

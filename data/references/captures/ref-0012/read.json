@@ -1,0 +1,472 @@
+{
+  "url": "https://sunnywithin.com/",
+  "readAt": "2026-12-22T15:01:59.499Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 14,
+      "visibleText": 17
+    },
+    {
+      "atMs": 2500,
+      "running": 14,
+      "visibleText": 17
+    },
+    {
+      "atMs": 4500,
+      "running": 14,
+      "visibleText": 17
+    }
+  ],
+  "scroll": [
+    {
+      "at": 452,
+      "scrolledPx": 452,
+      "pinned": {
+        "count": 6,
+        "examples": [
+          "<section.shopify-section>",
+          "<sw-header.sw-header>",
+          "<header.sw-header__el>",
+          "<div.field>"
+        ]
+      },
+      "sideways": {
+        "count": 66,
+        "examples": [
+          "<div.promotion> ←48px",
+          "<div.sw-trust-banner__item> ←48px",
+          "<div.sw-trust-banner__item> ←47px",
+          "<div.sw-trust-banner__item> ←48px"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<svg> 161°"
+        ]
+      }
+    },
+    {
+      "at": 904,
+      "scrolledPx": 452,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<section.shopify-section>",
+          "<sw-header.sw-header>",
+          "<header.sw-header__el>",
+          "<div.field>"
+        ]
+      }
+    },
+    {
+      "at": 1356,
+      "scrolledPx": 452,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<section.shopify-section>",
+          "<sw-header.sw-header>",
+          "<header.sw-header__el>",
+          "<div.field>"
+        ]
+      }
+    },
+    {
+      "at": 1808,
+      "scrolledPx": 452,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<section.shopify-section>",
+          "<sw-header.sw-header>",
+          "<header.sw-header__el>",
+          "<div.field>"
+        ]
+      }
+    },
+    {
+      "at": 2260,
+      "scrolledPx": 452,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<section.shopify-section>",
+          "<sw-header.sw-header>",
+          "<header.sw-header__el>",
+          "<div.field>"
+        ]
+      }
+    },
+    {
+      "at": 2712,
+      "scrolledPx": 452,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<section.shopify-section>",
+          "<sw-header.sw-header>",
+          "<header.sw-header__el>",
+          "<div.field>"
+        ]
+      }
+    },
+    {
+      "at": 3164,
+      "scrolledPx": 452,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<section.shopify-section>",
+          "<sw-header.sw-header>",
+          "<header.sw-header__el>",
+          "<div.field>"
+        ]
+      }
+    },
+    {
+      "at": 3616,
+      "scrolledPx": 452,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<section.shopify-section>",
+          "<sw-header.sw-header>",
+          "<header.sw-header__el>",
+          "<div.field>"
+        ]
+      }
+    },
+    {
+      "at": 4053,
+      "scrolledPx": 437,
+      "pinned": {
+        "count": 6,
+        "examples": [
+          "<section.shopify-section>",
+          "<sw-header.sw-header>",
+          "<header.sw-header__el>",
+          "<div.field>"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<svg> 10°"
+        ]
+      }
+    },
+    {
+      "at": 4053,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "initial-loading",
+        "durationMs": 1500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.loading-bar>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "rotator",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dash",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "strokeDashoffset",
+          "transform"
+        ],
+        "on": "<circle>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolling-left",
+        "durationMs": 16848,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "visibility"
+        ],
+        "on": "<div.promotion.promotion--animated>"
+      }
+    ],
+    "keyframes": [
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "onward-spin",
+      "sf-pulse",
+      "sf-spin",
+      "enter",
+      "exit",
+      "shine",
+      "loading",
+      "animateHeaderLocalization",
+      "animateMenuOpen",
+      "animateOverlayOpen",
+      "zoom-fade",
+      "zoom-fade-small",
+      "appear-down",
+      "appear-up",
+      "bounce",
+      "fade-in",
+      "fade-out",
+      "preloading",
+      "animateAmbient",
+      "hlMarker",
+      "hlUnderline",
+      "airReviewsShowModal",
+      "airReviewsCloseModal",
+      "beat",
+      "initial-loading",
+      "placeholder-shimmer",
+      "remove-background",
+      "show-msg",
+      "rotator",
+      "dash",
+      "scrolling-left",
+      "scrolling-right"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 7
+      },
+      {
+        "rule": "background-size · var(--duration-default) · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, visibility · var(--duration-default) · ease",
+        "uses": 2
+      },
+      {
+        "rule": "background · 0.2s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.25s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "padding-bottom · 0.35s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "block-size, content-visibility · 0.35s, 0.35s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, background-color, color, box-shadow · 0.3s, 0.25s, 0.25s, 0.25s · ease, ease, ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.25s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "font-size · 0.12s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.4s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<section#shopify-section-sections--29391769993514__sw_header_qp4caF.shopify-section.shopify-section-group-header-group>",
+        "height": 88
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 5421,
+    "title": "Sunny Within | Supremely absorbable supplements"
+  },
+  "hover": [
+    {
+      "el": "\"SAVE NOW\"",
+      "changes": [
+        "opacity"
+      ],
+      "transition": "opacity 0.2s ease"
+    }
+  ],
+  "phone": {
+    "note": "4520 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 27
+}
