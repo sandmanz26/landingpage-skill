@@ -1,0 +1,301 @@
+{
+  "url": "https://podium.global/",
+  "readAt": "2026-12-23T09:08:45.641Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 18
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 9
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 9
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 9
+    }
+  ],
+  "scroll": [
+    {
+      "at": 622,
+      "scrolledPx": 619,
+      "pinned": {
+        "count": 73,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.c-hero_text>"
+        ]
+      }
+    },
+    {
+      "at": 1246,
+      "scrolledPx": 620,
+      "pinned": {
+        "count": 77,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      }
+    },
+    {
+      "at": 1872,
+      "scrolledPx": 620,
+      "pinned": {
+        "count": 77,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      }
+    },
+    {
+      "at": 2499,
+      "scrolledPx": 621,
+      "pinned": {
+        "count": 77,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      },
+      "fadedIn": {
+        "count": 13,
+        "examples": [
+          "<div.relative>",
+          "<div.grid>",
+          "<div.relative>",
+          "<div.grid>"
+        ]
+      }
+    },
+    {
+      "at": 3124,
+      "scrolledPx": 620,
+      "pinned": {
+        "count": 77,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      },
+      "fadedIn": {
+        "count": 10,
+        "examples": [
+          "<div.relative>",
+          "<div.grid>",
+          "<div.grid>",
+          "<div.grid>"
+        ]
+      },
+      "fadedOut": {
+        "count": 6,
+        "examples": [
+          "<div.relative>",
+          "<div.grid>",
+          "<div.relative>",
+          "<div.grid>"
+        ]
+      }
+    },
+    {
+      "at": 3751,
+      "scrolledPx": 621,
+      "pinned": {
+        "count": 77,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.relative>"
+        ]
+      }
+    },
+    {
+      "at": 4371,
+      "scrolledPx": 615,
+      "pinned": {
+        "count": 77,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      }
+    },
+    {
+      "at": 5000,
+      "scrolledPx": 618,
+      "pinned": {
+        "count": 77,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.relative>",
+          "<div.relative>"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<div.relative> 6°"
+        ]
+      }
+    },
+    {
+      "at": 5629,
+      "scrolledPx": 621,
+      "pinned": {
+        "count": 77,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.relative>"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<div.relative> 6°"
+        ]
+      }
+    },
+    {
+      "at": 6253,
+      "scrolledPx": 619,
+      "pinned": {
+        "count": 77,
+        "examples": [
+          "<div>",
+          "<div>",
+          "<canvas>",
+          "<a.block>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [],
+    "keyframes": [
+      "reveal",
+      "wwFlipRotate",
+      "wwFlipReverse",
+      "wwFlipSkew",
+      "wwFlipBrightness",
+      "noise",
+      "project-hero-fixed",
+      "project-footer-reveal"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "transform, translate, scale, rotate · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.15s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.7s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.4s · ease-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 30,
+    "autoplayVideos": 3,
+    "pageHeight": 7159,
+    "title": "Podium | Creative Studio & Video Production for Sports"
+  },
+  "hover": [],
+  "phone": {
+    "note": "1363 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 60
+}

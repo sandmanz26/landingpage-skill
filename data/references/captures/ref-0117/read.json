@@ -1,0 +1,354 @@
+{
+  "url": "https://heirest.com/",
+  "readAt": "2026-12-23T09:02:58.557Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 6,
+      "visibleText": 11
+    },
+    {
+      "atMs": 2500,
+      "running": 6,
+      "visibleText": 11
+    },
+    {
+      "atMs": 4500,
+      "running": 2,
+      "visibleText": 24
+    }
+  ],
+  "scroll": [
+    {
+      "at": 900,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 140,
+        "examples": [
+          "<div.navbar__announcement>",
+          "<div.announcement-bar>",
+          "<div.navbar__main>",
+          "<div.navbar-megamenu__container>"
+        ]
+      }
+    },
+    {
+      "at": 1800,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 182,
+        "examples": [
+          "<div.navbar__main>",
+          "<div.show-desktop>",
+          "<div.navbar-main>",
+          "<a.navbar-main__logo>"
+        ]
+      }
+    },
+    {
+      "at": 2700,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 182,
+        "examples": [
+          "<div.navbar__main>",
+          "<div.show-desktop>",
+          "<div.navbar-main>",
+          "<a.navbar-main__logo>"
+        ]
+      }
+    },
+    {
+      "at": 3600,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 182,
+        "examples": [
+          "<div.navbar__main>",
+          "<div.show-desktop>",
+          "<div.navbar-main>",
+          "<a.navbar-main__logo>"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<img> ×1.10"
+        ]
+      }
+    },
+    {
+      "at": 4500,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 182,
+        "examples": [
+          "<div.navbar__main>",
+          "<div.show-desktop>",
+          "<div.navbar-main>",
+          "<a.navbar-main__logo>"
+        ]
+      }
+    },
+    {
+      "at": 5400,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 182,
+        "examples": [
+          "<div.navbar__main>",
+          "<div.show-desktop>",
+          "<div.navbar-main>",
+          "<a.navbar-main__logo>"
+        ]
+      }
+    },
+    {
+      "at": 6300,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 182,
+        "examples": [
+          "<div.navbar__main>",
+          "<div.show-desktop>",
+          "<div.navbar-main>",
+          "<a.navbar-main__logo>"
+        ]
+      }
+    },
+    {
+      "at": 7200,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 182,
+        "examples": [
+          "<div.navbar__main>",
+          "<div.show-desktop>",
+          "<div.navbar-main>",
+          "<a.navbar-main__logo>"
+        ]
+      }
+    },
+    {
+      "at": 8100,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 182,
+        "examples": [
+          "<div.navbar__main>",
+          "<div.show-desktop>",
+          "<div.navbar-main>",
+          "<a.navbar-main__logo>"
+        ]
+      }
+    },
+    {
+      "at": 9000,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 182,
+        "examples": [
+          "<div.navbar__main>",
+          "<div.show-desktop>",
+          "<div.navbar-main>",
+          "<a.navbar-main__logo>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "swiper",
+      "viewTransitions"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "marquee-motion",
+        "durationMs": 25000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.marquee__wrapper>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "marquee-motion",
+        "durationMs": 25000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.marquee__wrapper>"
+      }
+    ],
+    "keyframes": [
+      "fadeInUp",
+      "travel-scale",
+      "travel-x",
+      "travel-y",
+      "grow",
+      "move-and-fade",
+      "slideInTopViewTransition",
+      "elementSlideInTop",
+      "elementSlideOutTop",
+      "elementSlideInBottom",
+      "elementSlideOutBottom",
+      "thumbnailsSlideInTop",
+      "thumbnailsSlideOutTop",
+      "thumbnailsSlideInBottom",
+      "thumbnailsSlideOutBottom",
+      "search-element-slide-in-bottom",
+      "search-element-slide-out-bottom",
+      "dialogZoom",
+      "thumbnail-selected",
+      "backdropFilter",
+      "fadeOut",
+      "fadeIn",
+      "modalSlideInTop",
+      "modalSlideOutTop",
+      "arrowsSlideIn",
+      "text-shimmer",
+      "atc-slide",
+      "swiper-preloader-spin",
+      "marquee",
+      "shimmer",
+      "spin",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "marquee-motion",
+      "ugc-marquee-motion",
+      "menu-drawer-nav-open",
+      "menu-drawer-subnav-open",
+      "pc-atc-spin",
+      "ijewel-freeze-shimmer"
+    ],
+    "cssScrollDriven": 2,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 14
+      },
+      {
+        "rule": "opacity, visibility · 0.3s, 0.3s · ease, ease",
+        "uses": 7
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "border-color, background-color · 0.2s, 0.2s · ease, ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.4s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.15s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "font-weight · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 1s · ease-in-out",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, visibility · 0.2s, 0.2s · ease, ease",
+        "uses": 2
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.mobile-menu__bottom-bar>",
+        "height": 0
+      },
+      {
+        "el": "<div.search__bar>",
+        "height": 49
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 447
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 0
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 0
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 0
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 447
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 0
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 0
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 0
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 0
+      },
+      {
+        "el": "<div.content-tabs__mo-image-wrap>",
+        "height": 0
+      }
+    ],
+    "videos": 5,
+    "autoplayVideos": 2,
+    "pageHeight": 11157,
+    "title": "HEIREST | Fine Jewellery, Authored By You"
+  },
+  "hover": [],
+  "phone": {
+    "note": "7859 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 36
+}

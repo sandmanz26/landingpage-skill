@@ -1,0 +1,246 @@
+{
+  "url": "https://safeertemplate.webflow.io/",
+  "readAt": "2026-12-23T09:05:44.804Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 9
+    },
+    {
+      "atMs": 2500,
+      "running": 1,
+      "visibleText": 9
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 9
+    }
+  ],
+  "scroll": [
+    {
+      "at": 658,
+      "scrolledPx": 658,
+      "sideways": {
+        "count": 4,
+        "examples": [
+          "<div.three-d_image-wrapper> →39px",
+          "<img.three-d_image> →39px",
+          "<div.three-d_image-wrapper> →36px",
+          "<img.three-d_image> →36px"
+        ]
+      }
+    },
+    {
+      "at": 1316,
+      "scrolledPx": 658,
+      "fadedIn": {
+        "count": 7,
+        "examples": [
+          "<div.section-subtitle>",
+          "<div.gsap_split_line> \"Perfect Desert Journeys\"",
+          "<div.gsap_split_line> \"for Every Explorer\"",
+          "<div.tour-home-cta>"
+        ]
+      }
+    },
+    {
+      "at": 1974,
+      "scrolledPx": 658,
+      "fadedIn": {
+        "count": 6,
+        "examples": [
+          "<div.tour-card>",
+          "<div.tour-card>",
+          "<div.tour-card>",
+          "<div.tour-card>"
+        ]
+      }
+    },
+    {
+      "at": 2632,
+      "scrolledPx": 658,
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.section-subtitle>",
+          "<div.gsap_split_line> \"Explore Scenic Routes\"",
+          "<div.gsap_split_line> \"Across Natural Landscapes\""
+        ]
+      }
+    },
+    {
+      "at": 3290,
+      "scrolledPx": 658,
+      "fadedIn": {
+        "count": 4,
+        "examples": [
+          "<div.trip-item>",
+          "<div.trip-item>",
+          "<div.trip-item>",
+          "<div.trip-item>"
+        ]
+      }
+    },
+    {
+      "at": 3948,
+      "scrolledPx": 658
+    },
+    {
+      "at": 4606,
+      "scrolledPx": 658,
+      "fadedIn": {
+        "count": 8,
+        "examples": [
+          "<div.section-subtitle>",
+          "<div.gsap_split_line> \"Travelers Share Their lovely\"",
+          "<div.gsap_split_line> \"Moments of Our Tours\"",
+          "<div.testimonail_featured-image-wrapper>"
+        ]
+      }
+    },
+    {
+      "at": 5264,
+      "scrolledPx": 658,
+      "fadedIn": {
+        "count": 4,
+        "examples": [
+          "<div.testimonial_right-top-text>",
+          "<div.section-subtitle>",
+          "<div.gsap_split_line> \"Everything You Need to\"",
+          "<div.gsap_split_line> \"Know, Answered Here\""
+        ]
+      }
+    },
+    {
+      "at": 5922,
+      "scrolledPx": 658,
+      "fadedIn": {
+        "count": 8,
+        "examples": [
+          "<div.faq_featured-image-wrapper>",
+          "<div.faq_featured-card>",
+          "<div.faq_accordion>",
+          "<div.faq_accordion>"
+        ]
+      }
+    },
+    {
+      "at": 6580,
+      "scrolledPx": 658,
+      "fadedIn": {
+        "count": 13,
+        "examples": [
+          "<div.gsap_split_line> \"Discover Your Next\"",
+          "<div.gsap_split_line> \"Perfect Desert Escape\"",
+          "<img.footer_image>",
+          "<img.footer_image>"
+        ]
+      },
+      "rotated": {
+        "count": 2,
+        "examples": [
+          "<img.footer_image> -14°",
+          "<img.footer_image> 18°"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "scrollTrigger"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "autoRun",
+        "durationMs": 50000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.three-d_track>"
+      }
+    ],
+    "keyframes": [
+      "spin",
+      "autoRun"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "all · 0.3s · cubic-bezier(0.645, 0.045, 0.355, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "inherit · inherit · inherit",
+        "uses": 1
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.1s, 0.1s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.3s · cubic-bezier(0.86, 0, 0.07, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "border · 0.3s · cubic-bezier(0.645, 0.045, 0.355, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "color · 0.3s · cubic-bezier(0.645, 0.045, 0.355, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "background-color · 0.3s · cubic-bezier(0.645, 0.045, 0.355, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity · 0.8s, 0.8s · cubic-bezier(0.075, 0.82, 0.165, 1), cubic-bezier(0.075, 0.82, 0.165, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.5s · cubic-bezier(0.34, 1.56, 0.64, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.faq_left>",
+        "height": 527
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 7480,
+    "title": "Safeer - Webflow HTML Website Template"
+  },
+  "hover": [],
+  "phone": {
+    "note": "3705 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 21
+}

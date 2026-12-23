@@ -1,0 +1,433 @@
+{
+  "url": "https://db-longbow.webflow.io/",
+  "readAt": "2026-12-23T08:56:01.093Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 9
+    },
+    {
+      "atMs": 2500,
+      "running": 17,
+      "visibleText": 9
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 9
+    }
+  ],
+  "scroll": [
+    {
+      "at": 833,
+      "scrolledPx": 738,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.noise> ×0.12",
+          "<div.noise> ×0.12"
+        ]
+      },
+      "sideways": {
+        "count": 24,
+        "examples": [
+          "<div.noise> →144px",
+          "<div.noise> →144px",
+          "<div.marquee-moving-line> →41px",
+          "<div.marquee-list> →41px"
+        ]
+      }
+    },
+    {
+      "at": 1729,
+      "scrolledPx": 858,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "sideways": {
+        "count": 2,
+        "examples": [
+          "<div.noise> ←360px",
+          "<div.noise> ←360px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<a.card>"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<a.card> ×1.12"
+        ]
+      }
+    },
+    {
+      "at": 2628,
+      "scrolledPx": 863,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "sideways": {
+        "count": 6,
+        "examples": [
+          "<div.noise> →72px",
+          "<div.noise> →72px",
+          "<div.marquee-moving-line> →48px",
+          "<div.marquee-list> →48px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<a.card>"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<a.card> ×1.12"
+        ]
+      }
+    },
+    {
+      "at": 3518,
+      "scrolledPx": 860,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "sideways": {
+        "count": 2,
+        "examples": [
+          "<div.noise> ←288px",
+          "<div.noise> ←288px"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.content>",
+          "<div.card>",
+          "<div.card>"
+        ]
+      },
+      "scaled": {
+        "count": 2,
+        "examples": [
+          "<div.card> ×1.12",
+          "<div.card> ×1.09"
+        ]
+      }
+    },
+    {
+      "at": 4424,
+      "scrolledPx": 867,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.noise> ×0.16",
+          "<div.noise> ×0.16"
+        ]
+      },
+      "sideways": {
+        "count": 6,
+        "examples": [
+          "<div.noise> →215px",
+          "<div.noise> →215px",
+          "<div.marquee-moving-line> →39px",
+          "<div.marquee-list> →39px"
+        ]
+      }
+    },
+    {
+      "at": 5324,
+      "scrolledPx": 864,
+      "pinned": {
+        "count": 42,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "sideways": {
+        "count": 4,
+        "examples": [
+          "<div.marquee-moving-line> ←375px",
+          "<div.marquee-list> ←375px",
+          "<div.heading-marquee> \"Speed\" ←375px",
+          "<div.heading-marquee> \"Speed\" ←374px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.content>"
+        ]
+      }
+    },
+    {
+      "at": 6218,
+      "scrolledPx": 872,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.noise> ×0.31",
+          "<div.noise> ×0.31"
+        ]
+      },
+      "sideways": {
+        "count": 28,
+        "examples": [
+          "<div.noise> →432px",
+          "<div.noise> →432px",
+          "<div.marquee-moving-line> →47px",
+          "<div.marquee-list> →47px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<p.heading>"
+        ]
+      }
+    },
+    {
+      "at": 7127,
+      "scrolledPx": 876,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "sideways": {
+        "count": 4,
+        "examples": [
+          "<div.noise> ←144px",
+          "<div.noise> ←144px",
+          "<div.marquee-moving-line> →33px",
+          "<div.marquee-list> →33px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.card>"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<div.card> ×1.11"
+        ]
+      }
+    },
+    {
+      "at": 8022,
+      "scrolledPx": 876,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "slower": {
+        "count": 10,
+        "examples": [
+          "<div.gallery__sticky-content> ×0.43",
+          "<div.marquee-wrapper> ×0.44",
+          "<div.marquee-parent> ×0.44",
+          "<div.marquee-moving-line> ×0.44"
+        ]
+      },
+      "sideways": {
+        "count": 6,
+        "examples": [
+          "<div.noise> ←144px",
+          "<div.noise> ←144px",
+          "<div.marquee-wrapper> ←1141px",
+          "<div.marquee-parent> ←1141px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.marquee-wrapper>"
+        ]
+      }
+    },
+    {
+      "at": 8927,
+      "scrolledPx": 879,
+      "pinned": {
+        "count": 47,
+        "examples": [
+          "<div.preloader-overlay>",
+          "<div.preloader-overlay__wrapper>",
+          "<div.background-overlay-blur>",
+          "<div.noise-wrapper>"
+        ]
+      },
+      "slower": {
+        "count": 5,
+        "examples": [
+          "<div.content-sticky> ×0.57",
+          "<div.content> ×0.57",
+          "<div.background> ×0.57",
+          "<div.background__image> ×0.57"
+        ]
+      },
+      "sideways": {
+        "count": 2,
+        "examples": [
+          "<div.marquee-wrapper> ←55px",
+          "<div.marquee-parent> ←55px"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "spin",
+      "marqueeMovingLine"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "opacity · 0.3s · ease-in-out",
+        "uses": 4
+      },
+      {
+        "rule": "border-radius · 0.3s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "inherit · inherit · inherit",
+        "uses": 1
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.1s, 0.1s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "text-decoration-color · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.35s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "overflow · 1ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.4s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease-in-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.gallery__sticky>",
+        "height": 0
+      },
+      {
+        "el": "<div#w-node-_52bc5c93-5561-4d6e-cb51-c125ebb8ff66-25e2aed5.content-sticky>",
+        "height": 900
+      }
+    ],
+    "videos": 19,
+    "autoplayVideos": 18,
+    "pageHeight": 16512,
+    "title": "Longbow | British Hand-Built Featherweight Sports Cars"
+  },
+  "hover": [],
+  "phone": {
+    "note": "3135 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 23
+}

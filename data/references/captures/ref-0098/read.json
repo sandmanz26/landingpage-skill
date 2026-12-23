@@ -1,0 +1,679 @@
+{
+  "url": "https://launch.joinautopilot.com/",
+  "readAt": "2026-12-23T08:56:24.450Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "scroll stopped at step 1 of 10",
+    "phone screen",
+    "time budget reached"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 127,
+      "visibleText": 4
+    },
+    {
+      "atMs": 2500,
+      "running": 63,
+      "visibleText": 4
+    },
+    {
+      "atMs": 4500,
+      "running": 46,
+      "visibleText": 4
+    }
+  ],
+  "scroll": [
+    {
+      "at": 900,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 46,
+        "examples": [
+          "<div.o-container--fluid>",
+          "<div.l-cluster>",
+          "<div.l-cluster>",
+          "<a.nav_logo>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.home_hero_scroll>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "stocks-marquee",
+        "durationMs": 30000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.stocks_marquee_track>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-blur-a",
+        "durationMs": 350,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "filter"
+        ],
+        "on": "<h3.steps_outro_title>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 12,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 25,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 37,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 50,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 62,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 74,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 87,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 99,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 111,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 124,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 136,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 149,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 161,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 173,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 186,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 198,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 210,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 223,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 235,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 248,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-blur-a",
+        "durationMs": 350,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "filter"
+        ],
+        "on": "<h3.steps_title>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 17,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 35,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 52,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 69,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 87,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 104,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 121,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 139,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 156,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 173,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 191,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 208,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 225,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 243,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-blur-a",
+        "durationMs": 350,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "filter"
+        ],
+        "on": "<h4.question_title>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.text-reveal_word.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 30,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.text-reveal_word.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 60,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.text-reveal_word.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 90,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.text-reveal_word.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 120,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.text-reveal_word.flicker_char>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tr-slide",
+        "durationMs": 550,
+        "delayMs": 150,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.text-reveal_word.flicker_char>"
+      }
+    ],
+    "keyframes": [
+      "spin"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "inherit · inherit · inherit",
+        "uses": 1
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.1s, 0.1s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.1s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.home_hero_scroll.l-cover>",
+        "height": 900
+      },
+      {
+        "el": "<div.steps_item>",
+        "height": 900
+      },
+      {
+        "el": "<div>",
+        "height": 0
+      },
+      {
+        "el": "<div.stats_value_wrap.l-stack>",
+        "height": 82
+      },
+      {
+        "el": "<div.stats_value_wrap.l-stack>",
+        "height": 82
+      },
+      {
+        "el": "<div.stats_value_wrap.l-stack>",
+        "height": 82
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 19432,
+    "title": "Home"
+  },
+  "hover": [],
+  "phone": null,
+  "entered": [],
+  "seconds": 98
+}

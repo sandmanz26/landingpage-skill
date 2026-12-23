@@ -1,0 +1,196 @@
+{
+  "url": "https://beautytools.dolcegabbana.com/gift-finder",
+  "readAt": "2026-12-23T08:55:42.542Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass",
+    "scroll stopped at step 4 of 10"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 11
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 14
+    }
+  ],
+  "scroll": [
+    {
+      "at": 321,
+      "scrolledPx": 300,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<canvas.absolute>",
+          "<header.pointer-events-none>",
+          "<div.flex>",
+          "<div.header-actions>"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<img.absolute> 62°"
+        ]
+      }
+    },
+    {
+      "at": 421,
+      "scrolledPx": 100,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<canvas.absolute>",
+          "<header.pointer-events-none>",
+          "<div.flex>",
+          "<div.header-actions>"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<img.absolute> -290°"
+        ]
+      }
+    },
+    {
+      "at": 421,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 421,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "rotate-f7d2b82e",
+        "durationMs": 20000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<figure.w-7.md:w-10>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "rotate-f7d2b82e",
+        "durationMs": 10000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<img.absolute.-top-[15%]>"
+      }
+    ],
+    "keyframes": [
+      "dash-1c594a0f",
+      "link-underline",
+      "onetrust-fade-in",
+      "ot-go-spin",
+      "swiper-preloader-spin",
+      "rotate-f7d2b82e"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "opacity · 0.6s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "all · 300ms · ease-in",
+        "uses": 3
+      },
+      {
+        "rule": "background-color · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "color · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.6s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.1s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.25s · ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.1s · ease-in",
+        "uses": 2
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div#ot-sel-blk>",
+        "height": 0
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 1321,
+    "title": "Dolce&Gabbana® Beauty Tools"
+  },
+  "hover": [],
+  "phone": {
+    "note": "839 characters of text on the first load"
+  },
+  "entered": [
+    "Start"
+  ],
+  "seconds": 83
+}

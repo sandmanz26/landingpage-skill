@@ -1,0 +1,300 @@
+{
+  "url": "https://www.1367studio.com/",
+  "readAt": "2026-12-23T09:09:10.541Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 3,
+      "visibleText": 13
+    },
+    {
+      "atMs": 2500,
+      "running": 1,
+      "visibleText": 13
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 13
+    }
+  ],
+  "scroll": [
+    {
+      "at": 888,
+      "scrolledPx": 838,
+      "pinned": {
+        "count": 51,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      }
+    },
+    {
+      "at": 1786,
+      "scrolledPx": 890,
+      "pinned": {
+        "count": 51,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      }
+    },
+    {
+      "at": 2687,
+      "scrolledPx": 893,
+      "pinned": {
+        "count": 51,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      }
+    },
+    {
+      "at": 3586,
+      "scrolledPx": 893,
+      "pinned": {
+        "count": 48,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.absolute>",
+          "<div.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 4181,
+      "scrolledPx": 586,
+      "pinned": {
+        "count": 36,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      }
+    },
+    {
+      "at": 5387,
+      "scrolledPx": 887,
+      "pinned": {
+        "count": 43,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.pointer-events-none> ×0.65",
+          "<div> ×0.65"
+        ]
+      }
+    },
+    {
+      "at": 6288,
+      "scrolledPx": 888,
+      "pinned": {
+        "count": 36,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      },
+      "slower": {
+        "count": 17,
+        "examples": [
+          "<p.relative> ×0.19",
+          "<div.reveal-mask> ×0.19",
+          "<div.reveal-line> \"A site that still sells last year's\" ×0.19",
+          "<div.reveal-mask> ×0.19"
+        ]
+      }
+    },
+    {
+      "at": 7189,
+      "scrolledPx": 890,
+      "pinned": {
+        "count": 36,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      }
+    },
+    {
+      "at": 8088,
+      "scrolledPx": 891,
+      "pinned": {
+        "count": 36,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.pointer-events-none>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.focus-content>"
+        ]
+      }
+    },
+    {
+      "at": 8986,
+      "scrolledPx": 889,
+      "pinned": {
+        "count": 36,
+        "examples": [
+          "<div.flex>",
+          "<div.pill-glass>",
+          "<div>",
+          "<div>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis",
+      "three"
+    ],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSTransition",
+        "name": "width",
+        "durationMs": 6000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "width"
+        ],
+        "on": "<div#testimonial-progress.h-full.bg-black>"
+      }
+    ],
+    "keyframes": [
+      "pulse"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "color · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform, opacity · 0.4s, 0.5s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "max-width, width, height, padding, background, backdrop-filter · 0.6s, 0.6s, 0.6s, 0.6s, 0.3s, 0.3s · cubic-bezier(0.65, 0, 0.35, 1), cubic-bezier(0.65, 0, 0.35, 1), cubic-bezier(0.65, 0, 0.35, 1), cubic-bezier(0.65, 0, 0.35, 1), ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "color, opacity · 0.3s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "filter · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.5s · cubic-bezier(0.16, 1, 0.3, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div#video-project-inner.sticky.top-0>",
+        "height": 900
+      },
+      {
+        "el": "<div>",
+        "height": 900
+      },
+      {
+        "el": "<section#featured-cases.sticky.top-0>",
+        "height": 900
+      }
+    ],
+    "videos": 3,
+    "autoplayVideos": 2,
+    "pageHeight": 14347,
+    "title": "Next.js & Sanity Agency for SaaS Teams | 1367 Studio"
+  },
+  "hover": [],
+  "phone": {
+    "note": "2327 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 25
+}

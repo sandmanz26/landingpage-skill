@@ -1,0 +1,159 @@
+{
+  "url": "https://aikawakenichi.com/",
+  "readAt": "2026-12-23T09:07:57.829Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 8
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 8
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 2
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 2
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [],
+    "keyframes": [],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "transform · 0.35s · cubic-bezier(0.306, 0.968, 0.632, 1)",
+        "uses": 5
+      },
+      {
+        "rule": "opacity · 0.25s · cubic-bezier(0.104, 0.204, 0.492, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "opacity, translate · 0.35s, 0.35s · cubic-bezier(0.104, 0.204, 0.492, 1), cubic-bezier(0.104, 0.204, 0.492, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "translate · 0.35s · cubic-bezier(0.104, 0.204, 0.492, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "scale · 0.35s · cubic-bezier(0.104, 0.204, 0.492, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "clip-path · 0.35s · cubic-bezier(0.104, 0.204, 0.492, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "translate · 0.35s · cubic-bezier(0.306, 0.968, 0.632, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "clip-path · 0.35s · cubic-bezier(0.306, 0.968, 0.632, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "scale · 0.35s · cubic-bezier(0.306, 0.968, 0.632, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "border-radius · 0.35s · cubic-bezier(0.104, 0.204, 0.492, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "clip-path · 0.25s · cubic-bezier(0.104, 0.204, 0.492, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "clip-path · 0.45s · cubic-bezier(0.104, 0.204, 0.492, 1)",
+        "uses": 2
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Kenichi Aikawa - Photographer"
+  },
+  "hover": [],
+  "phone": {
+    "note": "132 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 72
+}

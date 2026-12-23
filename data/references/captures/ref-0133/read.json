@@ -1,0 +1,112 @@
+{
+  "url": "https://elva-labs.com/",
+  "readAt": "2026-12-23T09:07:15.727Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "scroll stopped at step 1 of 10",
+    "phone screen"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 6
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 47
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 47
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 47
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [],
+    "keyframes": [
+      "btn-draw"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 8
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.4s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.3s · ease-in-out",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.4s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.25s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, visibility · 0.5s, 0.5s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · linear",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.4s · cubic-bezier(0.65, 0, 0.35, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 11,
+    "autoplayVideos": 2,
+    "pageHeight": 2505,
+    "title": "Elva"
+  },
+  "hover": [],
+  "phone": null,
+  "entered": [],
+  "seconds": 90
+}

@@ -1,0 +1,180 @@
+{
+  "url": "https://carnilove.ashfall.studio/",
+  "readAt": "2026-12-23T08:58:03.797Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 8
+    },
+    {
+      "atMs": 1200,
+      "running": 9,
+      "visibleText": 2
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 2
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 6
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [],
+    "running": [],
+    "keyframes": [],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "transform, translate, scale, rotate · var(--transition-duration-smooth) · var(--ease-out)",
+        "uses": 11
+      },
+      {
+        "rule": "opacity · var(--transition-duration-smooth) · var(--ease-out)",
+        "uses": 6
+      },
+      {
+        "rule": "opacity · var(--transition-duration-fast) · var(--ease-alpha)",
+        "uses": 2
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · 0.15s · var(--ease-out)",
+        "uses": 2
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "scale, background-color · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "transform, translate, scale, rotate · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · var(--transition-duration-fast) · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · var(--transition-duration-normal) · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · var(--transition-duration-smooth) · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.sticky.top-0>",
+        "height": 231
+      },
+      {
+        "el": "<c-filters.product-filters-desktop.filters>",
+        "height": 67
+      },
+      {
+        "el": "<c-filters.product-filters-sticky-mobile.filters>",
+        "height": 0
+      },
+      {
+        "el": "<div.sticky.bottom-0>",
+        "height": 0
+      },
+      {
+        "el": "<div.sticky.top-20>",
+        "height": 43
+      },
+      {
+        "el": "<div.sticky.bottom-0>",
+        "height": 87
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Carnilove | Products"
+  },
+  "hover": [],
+  "phone": {
+    "note": "2162 characters of text on the first load"
+  },
+  "entered": [
+    "EXPLORE DOG FOOD EXPLORE DOG FOOD"
+  ],
+  "seconds": 29
+}

@@ -1,0 +1,426 @@
+{
+  "url": "https://duyucare.dops.agency/",
+  "readAt": "2026-12-23T09:01:08.940Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 13
+    },
+    {
+      "atMs": 1200,
+      "running": 13,
+      "visibleText": 6
+    },
+    {
+      "atMs": 2500,
+      "running": 8,
+      "visibleText": 6
+    },
+    {
+      "atMs": 4500,
+      "running": 9,
+      "visibleText": 6
+    }
+  ],
+  "scroll": [
+    {
+      "at": 794,
+      "scrolledPx": 740,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.Video_wrapper__fhDxv> ×0.44",
+          "<video> ×0.44"
+        ]
+      }
+    },
+    {
+      "at": 1603,
+      "scrolledPx": 799,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>"
+        ]
+      }
+    },
+    {
+      "at": 2413,
+      "scrolledPx": 804,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>",
+          "<div.Terms_popup__TT3Ve>",
+          "<div.Terms_popup__header__Zt2BD>",
+          "<p.Terms_title__mzrxZ> \"Confirmation\""
+        ]
+      },
+      "slower": {
+        "count": 9,
+        "examples": [
+          "<div.animation__wrapper> ×0.34",
+          "<div.canvas__wrapper> ×0.34",
+          "<canvas> ×0.34",
+          "<h2.heading__dark> ×0.40"
+        ]
+      }
+    },
+    {
+      "at": 3221,
+      "scrolledPx": 800,
+      "pinned": {
+        "count": 14,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>",
+          "<div.animation__wrapper>",
+          "<div.canvas__wrapper>",
+          "<canvas>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.Main_advantages__animation_block__TiCuL>",
+          "<div.Main_advantages__animation_block__TiCuL>"
+        ]
+      }
+    },
+    {
+      "at": 4034,
+      "scrolledPx": 805,
+      "pinned": {
+        "count": 14,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>",
+          "<div.animation__wrapper>",
+          "<div.canvas__wrapper>",
+          "<canvas>"
+        ]
+      }
+    },
+    {
+      "at": 4841,
+      "scrolledPx": 798,
+      "pinned": {
+        "count": 14,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>",
+          "<div.animation__wrapper>",
+          "<div.canvas__wrapper>",
+          "<canvas>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.Main_functions__mask__MwWIh> ×0.28",
+          "<div.Main_functions__mask__MwWIh> ×0.10"
+        ]
+      }
+    },
+    {
+      "at": 5651,
+      "scrolledPx": 798,
+      "pinned": {
+        "count": 14,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>",
+          "<div.animation__wrapper>",
+          "<div.canvas__wrapper>",
+          "<canvas>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.Main_functions__mask__MwWIh> ×0.37",
+          "<div.Main_functions__mask__MwWIh> ×0.55"
+        ]
+      }
+    },
+    {
+      "at": 6463,
+      "scrolledPx": 800,
+      "pinned": {
+        "count": 14,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>",
+          "<div.animation__wrapper>",
+          "<div.canvas__wrapper>",
+          "<canvas>"
+        ]
+      },
+      "slower": {
+        "count": 21,
+        "examples": [
+          "<h3.heading__dark> ×0.31",
+          "<span> ×0.31",
+          "<span.active> \"Thyroid\" ×0.38",
+          "<span> ×0.31"
+        ]
+      },
+      "fadedIn": {
+        "count": 9,
+        "examples": [
+          "<span.active> \"Thyroid\"",
+          "<span.active> \"Hero\"",
+          "<span.active> \"—\"",
+          "<span.active>"
+        ]
+      }
+    },
+    {
+      "at": 7273,
+      "scrolledPx": 802,
+      "pinned": {
+        "count": 14,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>",
+          "<div.animation__wrapper>",
+          "<div.canvas__wrapper>",
+          "<canvas>"
+        ]
+      }
+    },
+    {
+      "at": 8083,
+      "scrolledPx": 805,
+      "pinned": {
+        "count": 14,
+        "examples": [
+          "<div.Preloader_cols__y9XEm>",
+          "<div.animation__wrapper>",
+          "<div.canvas__wrapper>",
+          "<canvas>"
+        ]
+      },
+      "slower": {
+        "count": 10,
+        "examples": [
+          "<div> ×0.78",
+          "<h2.heading__dark> ×0.78",
+          "<div.final__header> ×0.78",
+          "<div.animation__header_wrapper> ×0.78"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis",
+      "swiper"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSTransition",
+        "name": "transform",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "ease-in",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.Preloader_jarWrapper__BKSza.Preloader_above__ePnuk>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "before-leave",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.cta.dark>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "before-leave",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.cta.light>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "before-leave",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.cta.stroke>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "before-leave",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.cta.light>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "before-leave",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<button.cta.stroke>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "before-leave",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<button.cta.stroke>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "before-leave",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.cta.light>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "before-leave",
+        "durationMs": 300,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<a.cta.stroke-light>"
+      }
+    ],
+    "keyframes": [
+      "Header_revealFromTop__DQFnh",
+      "before-enter",
+      "before-leave",
+      "Different_before-enter__HGuiz",
+      "swiper-preloader-spin"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "top, opacity · 1s, 0.7s · ease-out, ease",
+        "uses": 13
+      },
+      {
+        "rule": "all · 0.7s · ease-out",
+        "uses": 7
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 5
+      },
+      {
+        "rule": "all · 0.4s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "top · 0.75s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.8s · cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.8s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.5s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.25s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 1s · linear",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 1s · ease-in-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<h2.heading__dark>",
+        "height": 215
+      },
+      {
+        "el": "<h2.heading__dark>",
+        "height": 108
+      },
+      {
+        "el": "<div.Main_functions__mask__MwWIh.Main_functions__mask_top__Uv7EG>",
+        "height": 378
+      },
+      {
+        "el": "<div.Main_functions__mask__MwWIh.Main_functions__mask_bottom__47uaL>",
+        "height": 378
+      },
+      {
+        "el": "<h3.heading__dark.font-medium>",
+        "height": 122
+      }
+    ],
+    "videos": 2,
+    "autoplayVideos": 0,
+    "pageHeight": 20254,
+    "title": "Duyu Care"
+  },
+  "hover": [],
+  "phone": {
+    "note": "7745 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 20
+}
