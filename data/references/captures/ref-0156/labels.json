@@ -1,7 +1,7 @@
 {
  "id": "ref-0156",
  "url": "https://karnery.com/",
- "measured": "2026-12-23T16:15:53.977Z",
+ "measured": "2026-12-23T16:45:06.033Z",
  "facts": {
   "motion": {
    "libraries": [],
@@ -16,7 +16,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 2.7,
+   "titleS": null,
+   "firstLoadKB": 10764,
+   "jsKB": 1880
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

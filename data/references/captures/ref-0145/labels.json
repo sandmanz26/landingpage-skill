@@ -1,7 +1,7 @@
 {
  "id": "ref-0145",
  "url": "https://numa.uprock.pro/",
- "measured": "2026-12-23T16:15:53.587Z",
+ "measured": "2026-12-23T16:45:06.018Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -20,7 +20,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 4.5,
+   "titleS": null,
+   "firstLoadKB": 22404,
+   "jsKB": 551
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

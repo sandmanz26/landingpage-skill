@@ -1,0 +1,246 @@
+{
+  "target": "https://www.prevent.es/",
+  "url": "https://www.prevent.es/",
+  "time": "2026-12-23T16:22:51.810Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30167,
+  "lcpMs": 2976,
+  "lcpElement": {
+    "time": 2976,
+    "size": 37677,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "COMUNIDADES DE VECINOS"
+  },
+  "fcpMs": 2976,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 21,
+  "firstLoad": {
+    "kb": 3459,
+    "requests": 26,
+    "byKind": {
+      "html": 24,
+      "font": 144,
+      "image": 69,
+      "css": 46,
+      "js": 83,
+      "video": 3092
+    }
+  },
+  "afterScroll": {
+    "kb": 3907,
+    "requests": 35,
+    "byKind": {
+      "html": 24,
+      "font": 144,
+      "image": 350,
+      "css": 46,
+      "js": 250,
+      "video": 3092
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.prevent.es/wp-content/themes/prevent/assets/img/prevent-logo-white.png",
+      "natural": [
+        329,
+        75
+      ],
+      "shown": [
+        140,
+        32
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://www.prevent.es/wp-content/themes/prevent/assets/hero/prevent-hero-poster-720x1280.avif?v=40s",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 63
+    },
+    {
+      "src": "https://www.prevent.es/wp-content/themes/prevent/assets/img/personas/comunidad-zonas-comunes.webp",
+      "natural": [
+        960,
+        541
+      ],
+      "shown": [
+        104,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 129
+    },
+    {
+      "src": "https://www.prevent.es/wp-content/themes/prevent/assets/img/personas/hogar-llegada.webp",
+      "natural": [
+        900,
+        675
+      ],
+      "shown": [
+        104,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://www.prevent.es/wp-content/themes/prevent/assets/img/personas/nave-logistica.webp",
+      "natural": [
+        1000,
+        563
+      ],
+      "shown": [
+        104,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 89
+    },
+    {
+      "src": "https://www.prevent.es/wp-content/themes/prevent/assets/img/arbitraje-consumo.png",
+      "natural": [
+        112,
+        216
+      ],
+      "shown": [
+        64,
+        116
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 17
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 144,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "JetBrains Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "JetBrains Mono",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Open Sans",
+        "weight": "300 800",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://www.prevent.es/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "https://www.prevent.es/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+    "https://www.prevent.es/wp-content/plugins/mailin/js/mailin-front.js?ver=1798028981"
+  ],
+  "domNodes": 1194,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.0 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "span COMUNIDADES DE VECINOS"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3459 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":24,\"font\":144,\"image\":69,\"css\":46,\"js\":83,\"video\":3092}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "3 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "960px file shown at 104px, 129 KB mes/prevent/assets/img/personas/comunidad-zonas-comunes.webp",
+        "900px file shown at 104px, 45 KB ontent/themes/prevent/assets/img/personas/hogar-llegada.webp",
+        "1000px file shown at 104px, 89 KB ntent/themes/prevent/assets/img/personas/nave-logistica.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "3 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://www.prevent.es/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://www.prevent.es/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "https://www.prevent.es/wp-content/plugins/mailin/js/mailin-front.js?ver=1798028981"
+      ]
+    }
+  ]
+}

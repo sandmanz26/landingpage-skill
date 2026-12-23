@@ -1,0 +1,123 @@
+{
+  "target": "https://thefold.news/",
+  "url": "https://thefold.news/",
+  "time": "2026-12-23T16:38:48.646Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 13176,
+  "lcpMs": 1296,
+  "lcpElement": {
+    "time": 1296,
+    "size": 50318,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "top half"
+  },
+  "fcpMs": 1296,
+  "titleMs": 1282,
+  "hasH1": true,
+  "blockingMs": 4859,
+  "firstLoad": {
+    "kb": 692,
+    "requests": 14,
+    "byKind": {
+      "html": 43,
+      "font": 500,
+      "js": 106,
+      "json": 0,
+      "other-text": 41,
+      "svg": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 899,
+    "requests": 25,
+    "byKind": {
+      "html": 43,
+      "font": 500,
+      "js": 106,
+      "json": 0,
+      "other-text": 245,
+      "svg": 4
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 6,
+    "kb": 500,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Pavilion",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Britti Sans",
+        "weight": "200 800",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Britti Sans",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Atelier Fleur",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Newsreader Variable",
+        "weight": "200 800",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Newsreader Variable",
+        "weight": "200 800",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1573,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 4859 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "6 font files on first load (500 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1573 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

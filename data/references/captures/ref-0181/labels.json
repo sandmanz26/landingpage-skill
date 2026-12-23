@@ -1,7 +1,7 @@
 {
  "id": "ref-0181",
  "url": "https://lucerra.co/",
- "measured": "2026-12-23T16:15:54.835Z",
+ "measured": "2026-12-23T16:45:06.047Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 5.6,
+   "titleS": null,
+   "firstLoadKB": 3793,
+   "jsKB": 727
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

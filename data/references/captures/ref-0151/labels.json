@@ -1,7 +1,7 @@
 {
  "id": "ref-0151",
  "url": "https://travel-transylvania.eu/",
- "measured": "2026-12-23T16:15:53.811Z",
+ "measured": "2026-12-23T16:45:06.028Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -20,7 +20,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.9,
+   "titleS": 1.5,
+   "firstLoadKB": 6092,
+   "jsKB": 197
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

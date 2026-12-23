@@ -1,0 +1,461 @@
+{
+  "target": "https://www.garcy.studio/",
+  "url": "https://www.garcy.studio/",
+  "time": "2026-12-23T16:39:01.588Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 11358,
+  "lcpMs": 4340,
+  "lcpElement": {
+    "time": 4340,
+    "size": 319352,
+    "url": "https://www.garcy.studio/assets/loader/opening.webp",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 4340,
+  "titleMs": 4338,
+  "hasH1": false,
+  "blockingMs": 134,
+  "firstLoad": {
+    "kb": 925,
+    "requests": 80,
+    "byKind": {
+      "html": 51,
+      "font": 282,
+      "image": 351,
+      "js": 144,
+      "svg": 20,
+      "video": 77
+    }
+  },
+  "afterScroll": {
+    "kb": 925,
+    "requests": 80,
+    "byKind": {
+      "html": 51,
+      "font": 282,
+      "image": 351,
+      "js": 144,
+      "svg": 20,
+      "video": 77
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.garcy.studio/assets/awwwards/sotd.svg",
+      "natural": [
+        53,
+        171
+      ],
+      "shown": [
+        40,
+        129
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.garcy.studio/assets/loader/opening.webp",
+      "natural": [
+        1920,
+        1362
+      ],
+      "shown": [
+        382,
+        836
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://www.garcy.studio/assets/asterisk.svg",
+      "natural": [
+        11,
+        12
+      ],
+      "shown": [
+        11,
+        12
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/loader/entry-sound-equalizer.svg",
+      "natural": [
+        53,
+        16
+      ],
+      "shown": [
+        52,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/testimonials/andy.webp",
+      "natural": [
+        180,
+        180
+      ],
+      "shown": [
+        45,
+        45
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://www.garcy.studio/assets/testimonials/play.svg",
+      "natural": [
+        45,
+        45
+      ],
+      "shown": [
+        45,
+        45
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/projects/arrow-back.svg",
+      "natural": [
+        10,
+        10
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/projects/arrow-forward.svg",
+      "natural": [
+        10,
+        10
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/logo.svg",
+      "natural": [
+        89,
+        15
+      ],
+      "shown": [
+        89,
+        15
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.garcy.studio/assets/controls/profile-square.svg",
+      "natural": [
+        44,
+        45
+      ],
+      "shown": [
+        38,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/controls/command.svg",
+      "natural": [
+        11,
+        11
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.garcy.studio/assets/controls/contact.svg",
+      "natural": [
+        46,
+        46
+      ],
+      "shown": [
+        39,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/controls/speaker.svg",
+      "natural": [
+        15,
+        11
+      ],
+      "shown": [
+        15,
+        11
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/controls/play.svg",
+      "natural": [
+        11,
+        12
+      ],
+      "shown": [
+        11,
+        12
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/controls/waveform.svg",
+      "natural": [
+        12,
+        14
+      ],
+      "shown": [
+        15,
+        14
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/menu/search.svg",
+      "natural": [
+        24,
+        22
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.garcy.studio/assets/menu/tesseral-logo.svg",
+      "natural": [
+        54,
+        13
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 6,
+    "kb": 282,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Restart Soft",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Restart Soft",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Restart Soft",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Restart Soft",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Perfectly Nineties",
+        "weight": "600",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1056,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://www.garcy.studio/assets/loader/opening.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://www.garcy.studio/assets/loader/entry-sound-equalizer.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "6 font files on first load (282 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    }
+  ]
+}

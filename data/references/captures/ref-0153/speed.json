@@ -1,0 +1,667 @@
+{
+  "target": "https://optikai.io/",
+  "url": "https://optikai.io/",
+  "time": "2026-12-23T16:21:58.774Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 12712,
+  "lcpMs": 2932,
+  "lcpElement": {
+    "time": 2932,
+    "size": 157170,
+    "url": "https://optikai.io/assets/6abd31fb42389737a4153cf8_home-hero-3d-p-800.avif",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "high",
+    "text": "Transparent 3D play button icon with glossy blue and purple "
+  },
+  "fcpMs": 1320,
+  "titleMs": 1242,
+  "hasH1": true,
+  "blockingMs": 357,
+  "firstLoad": {
+    "kb": 1004,
+    "requests": 44,
+    "byKind": {
+      "html": 47,
+      "font": 46,
+      "image": 428,
+      "css": 43,
+      "js": 434,
+      "json": 7,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 2165,
+    "requests": 74,
+    "byKind": {
+      "html": 47,
+      "font": 46,
+      "image": 682,
+      "css": 43,
+      "js": 493,
+      "json": 855,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://optikai.io/assets/6abd31fb42389737a4153cf8_home-hero-3d-p-800.avif",
+      "natural": [
+        390,
+        304
+      ],
+      "shown": [
+        517,
+        403
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://optikai.io/assets/6ac61bcfda674f85385e7de0_image-(2)-1.avif",
+      "natural": [
+        1016,
+        267
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://optikai.io/assets/6acdf29d82b1c4093930d788_image-935.avif",
+      "natural": [
+        200,
+        41
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa46425ce4a1e58653da77_Rectangle-3.avif",
+      "natural": [
+        215,
+        47
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa4636cb3de6427e4186b6_Vector-6.avif",
+      "natural": [
+        182,
+        32
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa4627feb255745f46045a_Rectangle-2.avif",
+      "natural": [
+        188,
+        58
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa46169ab99334e1908a5b_Rectangle-1.avif",
+      "natural": [
+        85,
+        65
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa460ef4bfad5c7e81f203_Vector-5.avif",
+      "natural": [
+        173,
+        72
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa46026b8e936aa9444698_Vector-4.avif",
+      "natural": [
+        214,
+        44
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa45ed2a3a2eeaf42afb61_Rectangle.avif",
+      "natural": [
+        129,
+        80
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa45e160f89a9ca5f7055d_Vector-3.avif",
+      "natural": [
+        164,
+        44
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa45d3011df9823cc16ad8_Vector-2.avif",
+      "natural": [
+        409,
+        52
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa45c05ce4a1e5865380f2_Vector-1.avif",
+      "natural": [
+        261,
+        76
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa45b59a50844e7209a1cb_Vector.avif",
+      "natural": [
+        190,
+        56
+      ],
+      "shown": [
+        96,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://optikai.io/assets/6abd30e32b6efca788e190c4_f21658d12c43a66fc22725def4597e7b_chain-p-800.avif",
+      "natural": [
+        390,
+        1846
+      ],
+      "shown": [
+        336,
+        1591
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 130
+    },
+    {
+      "src": "https://optikai.io/assets/6abcd14a90db86c450fbaf1f_home-1-p-800.avif",
+      "natural": [
+        390,
+        315
+      ],
+      "shown": [
+        350,
+        283
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://optikai.io/assets/6abcd14a7efe0c8f5f91c94c_home-2-p-800.avif",
+      "natural": [
+        390,
+        315
+      ],
+      "shown": [
+        350,
+        283
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://optikai.io/assets/6abcd14a223743ab7ce900d8_home-3-p-800.avif",
+      "natural": [
+        390,
+        315
+      ],
+      "shown": [
+        350,
+        283
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://optikai.io/assets/6abcd14a9c9981b64691af97_home-4-p-800.avif",
+      "natural": [
+        390,
+        315
+      ],
+      "shown": [
+        350,
+        283
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://optikai.io/assets/6abf647243ffd83202429802_bg-shape-h-p-800.avif",
+      "natural": [
+        390,
+        195
+      ],
+      "shown": [
+        390,
+        195
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa4aa3ff36a36f967f5ca5_6b0d260615f08c480d2d6f666abed4ac_405-p-800.avif",
+      "natural": [
+        390,
+        456
+      ],
+      "shown": [
+        332,
+        414
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa4aa3f91f40c3cde6ab2e_540e86bfffef6a643878134578b2a4da_406-p-800.avif",
+      "natural": [
+        390,
+        456
+      ],
+      "shown": [
+        332,
+        414
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://optikai.io/assets/6aaa4aa39a50844e720d1f13_a81e62109e31ae24d8163fe4248ebec0_407-p-800.avif",
+      "natural": [
+        390,
+        456
+      ],
+      "shown": [
+        332,
+        414
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://optikai.io/assets/6aba484fe96978707850b0a5_94492649e020668de1818792d607e56d_sticky-img-p-800.avif",
+      "natural": [
+        390,
+        238
+      ],
+      "shown": [
+        345,
+        230
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://optikai.io/assets/6abe1ba8cf9b326d5df39613_6e5665794ccdf69bea9b36dc1afa29fc2c5daf0c.avif",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        45,
+        45
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://optikai.io/assets/6abfd8499f7572e114efa942_images.avif",
+      "natural": [
+        547,
+        365
+      ],
+      "shown": [
+        37,
+        37
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://optikai.io/assets/6aa3b6d97bdf3a97f61aa7cb_image-873.avif",
+      "natural": [
+        112,
+        112
+      ],
+      "shown": [
+        36,
+        36
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://optikai.io/assets/6abfda62b073d7e1557e143a_Fabian-Libeau.avif",
+      "natural": [
+        200,
+        200
+      ],
+      "shown": [
+        38,
+        38
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://optikai.io/assets/6aa25bd5f4068703fc2c202f_image-919.avif",
+      "natural": [
+        288,
+        288
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 8
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 46,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "DM Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Mono",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Mono",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/0cz1d0mv5g_q7.js"
+  ],
+  "domNodes": 1337,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.9 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "img https://optikai.io/assets/6abd31fb42389737a4153cf8_home-hero-3d-p-800.avif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "434 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "8 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://optikai.io/assets/6abd31fb42389737a4153cf8_home-hero-3d-p-800.avif",
+        "ssets/6abd30e32b6efca788e190c4_f21658d12c43a66fc22725def4597e7b_chain-p-800.avif",
+        "https://optikai.io/assets/6abcd14a90db86c450fbaf1f_home-1-p-800.avif",
+        "https://optikai.io/assets/6abcd14a7efe0c8f5f91c94c_home-2-p-800.avif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    }
+  ]
+}

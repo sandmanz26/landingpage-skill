@@ -1,7 +1,7 @@
 {
  "id": "ref-0182",
  "url": "https://thefold.news/",
- "measured": "2026-12-23T16:15:54.860Z",
+ "measured": "2026-12-23T16:45:06.048Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "short",
-  "speed": null,
+  "speed": {
+   "weight": "light",
+   "lcpS": 1.3,
+   "titleS": 1.3,
+   "firstLoadKB": 692,
+   "jsKB": 106
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

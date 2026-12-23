@@ -1,0 +1,569 @@
+{
+  "target": "https://www.thetriadicballetai.com/",
+  "url": "https://www.thetriadicballetai.com/",
+  "time": "2026-12-23T16:27:46.128Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 19469,
+  "lcpMs": 13076,
+  "lcpElement": {
+    "time": 13076,
+    "size": 213330,
+    "url": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1a_new-hero-pic-2-2000-p-800.png",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "The triadic ballet"
+  },
+  "fcpMs": 1912,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 151,
+  "firstLoad": {
+    "kb": 3607,
+    "requests": 35,
+    "byKind": {
+      "html": 18,
+      "css": 14,
+      "js": 148,
+      "image": 2061,
+      "font": 96,
+      "video": 1271
+    }
+  },
+  "afterScroll": {
+    "kb": 3919,
+    "requests": 38,
+    "byKind": {
+      "html": 18,
+      "css": 14,
+      "js": 148,
+      "image": 2372,
+      "font": 96,
+      "video": 1271,
+      "svg": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1a_new-hero-pic-2-2000-p-800.png",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        390,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 156
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea4659fb_visual-resized-p-800.jpg",
+      "natural": [
+        390,
+        246
+      ],
+      "shown": [
+        222,
+        140
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 74
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a22_Act%201%20-%20pic%202.jpg",
+      "natural": [
+        356,
+        500
+      ],
+      "shown": [
+        98,
+        137
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 66
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a20_Act%201%20-%20main.jpg",
+      "natural": [
+        356,
+        500
+      ],
+      "shown": [
+        98,
+        137
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 60
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1d_Act%201%20-%20pic1.jpg",
+      "natural": [
+        356,
+        500
+      ],
+      "shown": [
+        98,
+        137
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 60
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea4659fe_Act%25201%2520-%2520pic%25202-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 136
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1b_Act%25201%2520-%2520main-2000-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        222,
+        311
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 119
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a02_Act%25203%2520-%2520main-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        98,
+        137
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 169
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a05_Act%25203%2520-%2520pic%25202-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        98,
+        137
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 142
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a00_e8e22e0ff7db266634f279d823a52a7a_Act%203%20-%20pic%201-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        97,
+        137
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 137
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a35_The%2520Spin%2520II-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        261,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 133
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea4659fc_Act%25203%2520-%2520the%2520Spirale-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        261,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 87
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a31_The%2520Abtrakt%2520II-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        261,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 117
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a12_9add51b3fbc45341c51e14df8d803e5d_Act%203%20-%20the%20abstrkt-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        261,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 149
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a32_28e03c8c31aa4b4f5fe749bdb69b6e5b_The%2520Neo%2520Couple-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        261,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 182
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a16_Act%25203%2520-%2520the%2520spin%2520II-p-800.jpg",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        261,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 181
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea4659ee_logo-white-new.svg",
+      "natural": [
+        1885,
+        1257
+      ],
+      "shown": [
+        354,
+        236
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1e_Act%203%20-%20main.jpg",
+      "natural": [
+        356,
+        500
+      ],
+      "shown": [
+        390,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 62
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1f_Act%203%20-%20the%20abstrkt.jpg",
+      "natural": [
+        356,
+        500
+      ],
+      "shown": [
+        390,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 69
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1c_Act%203%20-%20the%20Spirale.jpg",
+      "natural": [
+        356,
+        500
+      ],
+      "shown": [
+        390,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 50
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a23_Intro%20-%20The%20Ballet%20Dancer.jpg",
+      "natural": [
+        356,
+        500
+      ],
+      "shown": [
+        390,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 75
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a15_hero-picture-reframed-resized-p-800.png",
+      "natural": [
+        390,
+        547
+      ],
+      "shown": [
+        390,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 147
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 96,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "KH TEKA",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "KH TEKA",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cdnjs.cloudflare.com/ajax/libs/simplex-noise/2.4.0/simplex-noise.min.js"
+  ],
+  "domNodes": 493,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 13.1 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1a_new-hero-pic-2-2000-p-800.png"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3607 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":18,\"css\":14,\"js\":148,\"image\":2061,\"font\":96,\"video\":1271}"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://cdn.prod.website-files.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1a_new-hero-pic-2-2000-p-800.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "3 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "356px file shown at 98px, 66 KB 0ea4659d2/6a478ba93b2e8730ea465a22_Act%201%20-%20pic%202.jpg",
+        "356px file shown at 98px, 60 KB 8730ea4659d2/6a478ba93b2e8730ea465a20_Act%201%20-%20main.jpg",
+        "356px file shown at 98px, 60 KB 8730ea4659d2/6a478ba93b2e8730ea465a1d_Act%201%20-%20pic1.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "14 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a1a_new-hero-pic-2-2000-p-800.png",
+        "s.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea4659fb_visual-resized-p-800.jpg",
+        ".com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a22_Act%201%20-%20pic%202.jpg",
+        "les.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a20_Act%201%20-%20main.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "12 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "s.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea4659fb_visual-resized-p-800.jpg",
+        ".com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a22_Act%201%20-%20pic%202.jpg",
+        "les.com/6a478ba93b2e8730ea4659d2/6a478ba93b2e8730ea465a20_Act%201%20-%20main.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "12 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "156 KB 659d2/6a478ba93b2e8730ea465a1a_new-hero-pic-2-2000-p-800.png",
+        "136 KB 8ba93b2e8730ea4659fe_Act%25201%2520-%2520pic%25202-p-800.jpg",
+        "119 KB 8ba93b2e8730ea465a1b_Act%25201%2520-%2520main-2000-p-800.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cdnjs.cloudflare.com/ajax/libs/simplex-noise/2.4.0/simplex-noise.min.js"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

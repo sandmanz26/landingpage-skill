@@ -1,0 +1,366 @@
+{
+  "target": "https://lucerra.co/",
+  "url": "https://lucerra.co/",
+  "time": "2026-12-23T16:37:26.705Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30211,
+  "lcpMs": 5580,
+  "lcpElement": {
+    "time": 5580,
+    "size": 9048,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Immersive Brand experiences"
+  },
+  "fcpMs": 5580,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 4727,
+  "firstLoad": {
+    "kb": 3793,
+    "requests": 96,
+    "byKind": {
+      "html": 22,
+      "js": 727,
+      "font": 211,
+      "css": 42,
+      "svg": 14,
+      "image": 741,
+      "json": 1,
+      "video": 532,
+      "other": 1504
+    }
+  },
+  "afterScroll": {
+    "kb": 15256,
+    "requests": 110,
+    "byKind": {
+      "html": 22,
+      "js": 744,
+      "font": 211,
+      "css": 42,
+      "svg": 14,
+      "image": 741,
+      "json": 1,
+      "video": 11978,
+      "other": 1504
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://www.lucerra.co/images/projects/index/awards/awwwards.svg",
+      "natural": [
+        42,
+        7
+      ],
+      "shown": [
+        48,
+        8
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.lucerra.co/images/projects/index/awards/webby.svg",
+      "natural": [
+        35,
+        20
+      ],
+      "shown": [
+        41,
+        23
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://www.lucerra.co/images/projects/index/awards/fwa.svg",
+      "natural": [
+        33,
+        10
+      ],
+      "shown": [
+        38,
+        11
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://www.lucerra.co/images/projects/index/awards/cssda-mark.svg",
+      "natural": [
+        8,
+        7
+      ],
+      "shown": [
+        9,
+        8
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.lucerra.co/images/projects/index/awards/cssda-type.svg",
+      "natural": [
+        39,
+        5
+      ],
+      "shown": [
+        46,
+        5
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://www.lucerra.co/images/ai/claude.png",
+      "natural": [
+        76,
+        76
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://www.lucerra.co/images/ai/gpt.png",
+      "natural": [
+        76,
+        76
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://www.lucerra.co/images/ai/perp.png",
+      "natural": [
+        76,
+        76
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 211,
+    "formats": [
+      "ttf",
+      "otf",
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Apple Garamond Light",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Alfabet",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Serrif Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Preloader Wordmark",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Preloader Percent",
+        "weight": "300",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 427,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 5.6 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "span Immersive Brand experiences"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 4727 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3793 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":22,\"js\":727,\"font\":211,\"css\":42,\"svg\":14,\"image\":741,\"json\":1,\"video\":532,\"other\":1504}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "727 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (211 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf, otf: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "2 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Preloader Wordmark",
+        "Preloader Percent"
+      ]
+    }
+  ]
+}

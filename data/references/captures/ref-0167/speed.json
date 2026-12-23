@@ -1,0 +1,72 @@
+{
+  "target": "https://wrapped-party.activetheory.dev/en",
+  "url": "https://wrapped-party.activetheory.dev/en",
+  "time": "2026-12-23T16:28:25.790Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30016,
+  "lcpMs": null,
+  "lcpElement": null,
+  "fcpMs": null,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 42,
+  "firstLoad": {
+    "kb": 4315,
+    "requests": 16,
+    "byKind": {
+      "html": 985,
+      "js": 3330
+    }
+  },
+  "afterScroll": {
+    "kb": 5293,
+    "requests": 26,
+    "byKind": {
+      "html": 1313,
+      "js": 3960,
+      "json": 20
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 0,
+    "kb": 0,
+    "formats": [],
+    "faces": []
+  },
+  "headScripts": [],
+  "domNodes": 101,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4315 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":985,\"js\":3330}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "3330 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

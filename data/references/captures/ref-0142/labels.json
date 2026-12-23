@@ -1,7 +1,7 @@
 {
  "id": "ref-0142",
  "url": "https://aircenter.space/",
- "measured": "2026-12-23T16:15:53.499Z",
+ "measured": "2026-12-23T16:45:06.010Z",
  "facts": {
   "motion": {
    "libraries": [],
@@ -16,7 +16,13 @@
   },
   "entrance": "none",
   "length": "short",
-  "speed": null,
+  "speed": {
+   "weight": "medium",
+   "lcpS": 3,
+   "titleS": null,
+   "firstLoadKB": 1326,
+   "jsKB": 214
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

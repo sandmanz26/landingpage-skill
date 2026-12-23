@@ -1,7 +1,7 @@
 {
  "id": "ref-0152",
  "url": "https://www.siglitos.com/en/",
- "measured": "2026-12-23T16:15:53.835Z",
+ "measured": "2026-12-23T16:45:06.028Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "short",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.6,
+   "titleS": null,
+   "firstLoadKB": 7433,
+   "jsKB": 689
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

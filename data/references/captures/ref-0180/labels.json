@@ -1,7 +1,7 @@
 {
  "id": "ref-0180",
  "url": "https://noth.in/",
- "measured": "2026-12-23T16:15:54.811Z",
+ "measured": "2026-12-23T16:45:06.047Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -19,7 +19,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 12.8,
+   "titleS": null,
+   "firstLoadKB": 3245,
+   "jsKB": 416
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

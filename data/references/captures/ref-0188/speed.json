@@ -1,0 +1,354 @@
+{
+  "target": "https://patmos.studio/",
+  "url": "https://patmos.studio/",
+  "time": "2026-12-23T16:42:06.489Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30015,
+  "lcpMs": 17696,
+  "lcpElement": {
+    "time": 17696,
+    "size": 49140,
+    "url": "https://patmos.studio/assets/images/intro/sanu-grassland.webp",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 3140,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 200,
+  "firstLoad": {
+    "kb": 14496,
+    "requests": 69,
+    "byKind": {
+      "html": 12,
+      "css": 107,
+      "js": 557,
+      "font": 2322,
+      "image": 2255,
+      "video": 9244
+    }
+  },
+  "afterScroll": {
+    "kb": 14502,
+    "requests": 73,
+    "byKind": {
+      "html": 12,
+      "css": 107,
+      "js": 557,
+      "font": 2322,
+      "image": 2259,
+      "video": 9244,
+      "other-text": 1,
+      "svg": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-grassland.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 38
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-frosted-hills.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 73
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-snow-trees.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 57
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-sun-halo.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-snow-filming.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 24
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-forest-portrait.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-grassland-crew.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-dusk-crew.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-dusk-trail.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-dusk-cabin.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 12
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-particles.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://patmos.studio/assets/images/intro/sanu-birch-field.webp",
+      "natural": [
+        512,
+        768
+      ],
+      "shown": [
+        143,
+        214
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 24
+    }
+  ],
+  "fonts": {
+    "files": 27,
+    "kb": 2322,
+    "formats": [
+      "woff",
+      "application/font-woff2",
+      "font/opentype"
+    ],
+    "faces": [
+      {
+        "family": "EB Garamond",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 151,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 17.7 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://patmos.studio/assets/images/intro/sanu-grassland.webp"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 14496 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":12,\"css\":107,\"js\":557,\"font\":2322,\"image\":2255,\"video\":9244}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "557 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://patmos.studio/assets/images/intro/sanu-grassland.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "4 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "512px file shown at 143px, 73 KB ://patmos.studio/assets/images/intro/sanu-frosted-hills.webp",
+        "512px file shown at 143px, 57 KB tps://patmos.studio/assets/images/intro/sanu-snow-trees.webp",
+        "512px file shown at 143px, 43 KB /patmos.studio/assets/images/intro/sanu-forest-portrait.webp",
+        "512px file shown at 143px, 45 KB //patmos.studio/assets/images/intro/sanu-grassland-crew.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "27 font files on first load (2322 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff, font/opentype: serve WOFF2"
+    }
+  ]
+}

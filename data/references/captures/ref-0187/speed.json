@@ -1,0 +1,104 @@
+{
+  "target": "https://unhued.4wide.jp/en/",
+  "url": "https://unhued.4wide.jp/en/",
+  "time": "2026-12-23T16:41:34.670Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 13913,
+  "lcpMs": 3144,
+  "lcpElement": {
+    "time": 3144,
+    "size": 3750,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "This game can be played in a desktop browser."
+  },
+  "fcpMs": 3144,
+  "titleMs": 898,
+  "hasH1": true,
+  "blockingMs": 13,
+  "firstLoad": {
+    "kb": 730,
+    "requests": 10,
+    "byKind": {
+      "html": 4,
+      "css": 66,
+      "image": 330,
+      "js": 313,
+      "font": 16,
+      "svg": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 730,
+    "requests": 10,
+    "byKind": {
+      "html": 4,
+      "css": 66,
+      "image": 330,
+      "js": 313,
+      "font": 16,
+      "svg": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 1,
+    "kb": 16,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Caudex",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 175,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.1 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "p This game can be played in a desktop browser."
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "313 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

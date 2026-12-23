@@ -1,0 +1,932 @@
+{
+  "target": "https://ern.com.tr/en",
+  "url": "https://ern.com.tr/en",
+  "time": "2026-12-23T16:26:13.358Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30258,
+  "lcpMs": 12824,
+  "lcpElement": {
+    "time": 12824,
+    "size": 46550,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Cookie Notice—Cookies are used on our website in compliance "
+  },
+  "fcpMs": 8712,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 422,
+  "firstLoad": {
+    "kb": 6096,
+    "requests": 118,
+    "byKind": {
+      "html": 4,
+      "js": 754,
+      "font": 210,
+      "css": 31,
+      "other-text": 1,
+      "other": 0,
+      "json": 38,
+      "image": 5049,
+      "svg": 9
+    }
+  },
+  "afterScroll": {
+    "kb": 6096,
+    "requests": 119,
+    "byKind": {
+      "html": 4,
+      "js": 754,
+      "font": 210,
+      "css": 31,
+      "other-text": 1,
+      "other": 0,
+      "json": 38,
+      "image": 5049,
+      "svg": 9
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "data:image/webp;base64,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",
+      "natural": [
+        300,
+        212
+      ],
+      "shown": [
+        57,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003053_holding_hp_hero_slider_320x180_aydin.webp",
+      "natural": [
+        320,
+        180
+      ],
+      "shown": [
+        278,
+        157
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 76
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003008_holding_hp_slider_cop31_320x180.webp",
+      "natural": [
+        320,
+        180
+      ],
+      "shown": [
+        278,
+        157
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 64
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000002993_holding_hp_slider_320x180_gulpinar.webp",
+      "natural": [
+        400,
+        250
+      ],
+      "shown": [
+        278,
+        157
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 59
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000002980_holding_hp_slider_320x180_ankara.webp",
+      "natural": [
+        320,
+        180
+      ],
+      "shown": [
+        278,
+        157
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 85
+    },
+    {
+      "src": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cdefs%3e%3cclipPath%20id='clip-path'%3e%3crect%20id='Rectangle_51145'%20data-name='Rectangle%2051145'%20width='24.097'%20height='24'%20fill='none'/%3e%3c/clipPath%3e%3cclipPath%20id='clip-taah%C3%BCt'%3e%3crect%20width='24'%20height='24'/%3e%3c/clipPath%3e%3c/defs%3e%3cg%20id='taah%C3%BCt'%20clip-path='url(%23clip-taah%C3%BCt)'%3e%3cg%20id='Group_224417'%20data-name='Group%20224417'%20transform='translate(-0.048%200)'%3e%3cg%20id='Group_224416'%20data-name='Group%20224416'%20transform='translate(0%200)'%20clip-path='url(%23clip-path)'%3e%3cpath%20id='Path_157492'%20data-name='Path%20157492'%20d='M22.48,9.3a1.759,1.759,0,0,0-.783-.4V7.385h.783ZM20.923,7.385H20.14V9.3a1.759,1.759,0,0,1,.784-.4Zm.386,4.4a1.169,1.169,0,1,0-1.169-1.169,1.172,1.172,0,0,0,1.169,1.169m2.763-5.067a.288.288,0,0,1-.271.18H7.648V22.565h.184a.719.719,0,0,1,.716.716V24H3.435v-.716a.719.719,0,0,1,.716-.716h.183V6.895H.368A.3.3,0,0,1,.073,6.6V4.887a.361.361,0,0,1,.084-.521L7.049.06l.008,0a.37.37,0,0,1,.1-.041L7.178.009l.027,0,.036,0h.014A.375.375,0,0,1,7.382.02L21.92,4.811h.533l1.559,1.581a.289.289,0,0,1,.061.32ZM6.864,4.813V4.272H5.456l.359.541ZM5.657,1.853,5.417,2,6.864,3.094v-2l-1.207.754ZM5.12,3.489h.968L5.12,2.758Zm-.784,2.1V2.679L1.754,4.293h.629a.3.3,0,0,1,.294.294V5.595H4.336Zm1.12,13.94,1.408,2.125V19.534Zm1.072-.784L5.12,16.625V18.75Zm.337-.907V15.717H5.455Zm-.335-2.907L5.12,12.81v2.126Zm.335-.908V11.9H5.456ZM5.12,8.995v2.125H6.528Zm1.745,1.218V8.086H5.455ZM6.528,22.566,5.12,20.441v2.125ZM6.256,6.895H5.12v.411H6.529ZM19.417,4.814,7.648.934V4.814ZM22.533,16.69V24h-1.02V22.051a.834.834,0,0,0-.833-.833H18.556a.834.834,0,0,0-.833.833V24H16.7V16.187h5.326a.505.505,0,0,1,.5.5ZM20.926,19.7H18.312v.784h2.614Zm0-1.713H18.312v.784h2.614ZM20.681,21.8H18.557a.245.245,0,0,0-.245.245V24h2.614V22.049a.245.245,0,0,0-.245-.245Zm-6.3-.822H12.524a.244.244,0,0,0-.245.245V24h2.341V21.227a.245.245,0,0,0-.245-.245m1.839-6.7V24H15.209V21.227a.834.834,0,0,0-.833-.833H12.524a.834.834,0,0,0-.833.833V24H10.686V14.283a.472.472,0,0,1,.47-.471h4.587a.472.472,0,0,1,.47.471Zm-3.293,4.426h-.784V19.5h.784Zm0-1.658h-.784v.793h.784Zm0-1.658h-.784v.793h.784Zm1.84,3.316h-.784V19.5h.784Zm0-1.658h-.784v.793h.784Zm0-1.658h-.784v.793h.784Zm7.3-2.632c-.141-.1-.364-.211-.364-.4v-.041a1.79,1.79,0,0,1-.784,0v.041c0,.514.3.762.7,1.034a.5.5,0,0,1,.268.491.411.411,0,0,1-.32.327c-.156.026-.354-.064-.548-.341a.39.39,0,1,0-.64.447,1.331,1.331,0,0,0,1.311.665,1.188,1.188,0,0,0,.966-.96A1.242,1.242,0,0,0,22.064,12.762Z'%20transform='translate(0%200.001)'%20fill='%23b1ba1f'%20fill-rule='evenodd'/%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/svg%3e",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003111_airport_icon_hollding-01.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://ern.com.tr/assets/energy-icon-DZk4NkFw.svg",
+      "natural": [
+        33,
+        24
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://ern.com.tr/assets/realestate-icon-ueqHSJvx.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cdefs%3e%3cclipPath%20id='clip-path'%3e%3crect%20id='Rectangle_51143'%20data-name='Rectangle%2051143'%20width='24.385'%20height='20.855'%20transform='translate(0%20-1)'%20fill='none'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3c/clipPath%3e%3cclipPath%20id='clip-tar%C4%B1m'%3e%3crect%20width='24'%20height='24'/%3e%3c/clipPath%3e%3c/defs%3e%3cg%20id='tar%C4%B1m'%20clip-path='url(%23clip-tar%C4%B1m)'%3e%3cg%20id='Group_224415'%20data-name='Group%20224415'%20transform='translate(0%204.145)'%3e%3cg%20id='Group_224414'%20data-name='Group%20224414'%20clip-path='url(%23clip-path)'%3e%3cpath%20id='Path_157470'%20data-name='Path%20157470'%20d='M28.542,10.938h-.993a.323.323,0,0,1,0-.647h.67v-3.6L27.172.649H19.587L19.271,7.6a.323.323,0,1,1-.646-.029L18.955.31A.324.324,0,0,1,19.278,0h8.166a.323.323,0,0,1,.318.268l1.1,6.336a.309.309,0,0,1,0,.055v3.953a.323.323,0,0,1-.323.323'%20transform='translate(-15.017%20-0.002)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157471'%20data-name='Path%20157471'%20d='M16.693,44.131a.323.323,0,0,1-.268-.143,6.053,6.053,0,0,0-8.4-1.637.323.323,0,0,1-.362-.536,6.7,6.7,0,0,1,9.3,1.812.323.323,0,0,1-.268.5'%20transform='translate(-5.832%20-33.636)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157472'%20data-name='Path%20157472'%20d='M5.188,50.048a4.541,4.541,0,1,0,4.541,4.541,4.546,4.546,0,0,0-4.541-4.541m0,9.729a5.188,5.188,0,1,1,5.188-5.188,5.194,5.194,0,0,1-5.188,5.188'%20transform='translate(0.385%20-40.856)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157473'%20data-name='Path%20157473'%20d='M98.8,77.586a1.081,1.081,0,1,0,1.082,1.081A1.082,1.082,0,0,0,98.8,77.586m0,2.81a1.728,1.728,0,1,1,1.729-1.729A1.731,1.731,0,0,1,98.8,80.4'%20transform='translate(-79.892%20-63.63)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157474'%20data-name='Path%20157474'%20d='M18.572,66.232a1.741,1.741,0,1,0,1.741,1.741,1.743,1.743,0,0,0-1.741-1.741m0,4.13a2.388,2.388,0,1,1,2.388-2.388,2.391,2.391,0,0,1-2.388,2.388'%20transform='translate(-12.999%20-54.24)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157475'%20data-name='Path%20157475'%20d='M88.493,65.124a3.237,3.237,0,1,0,3.237,3.237,3.241,3.241,0,0,0-3.237-3.237m0,7.121a3.884,3.884,0,1,1,3.884-3.884,3.888,3.888,0,0,1-3.884,3.884'%20transform='translate(-69.588%20-53.324)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157476'%20data-name='Path%20157476'%20d='M82.963,46.854a.323.323,0,0,1-.323-.323v-3.3a2.113,2.113,0,0,0-1.958-2.1l-6.293-.445a.323.323,0,1,1,.046-.645l6.292.444a2.762,2.762,0,0,1,2.559,2.746v3.3a.323.323,0,0,1-.323.323'%20transform='translate(-60.887%20-33.115)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157477'%20data-name='Path%20157477'%20d='M86.486,17.378a.323.323,0,0,1-.323-.323v-3.81a1.528,1.528,0,0,1,1.359-1.52l.4-.045a.323.323,0,1,1,.071.643l-.4.045a.883.883,0,0,0-.784.877v3.81a.323.323,0,0,1-.323.323'%20transform='translate(-70.873%20-9.658)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157478'%20data-name='Path%20157478'%20d='M17.564.647h-.688a.323.323,0,1,1,0-.647h.688a.323.323,0,0,1,0,.647'%20transform='translate(-13.689)'%20fill='%23b1ba1f'%20stroke='%23b0ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157479'%20data-name='Path%20157479'%20d='M68.753.647h-.688a.323.323,0,1,1,0-.647h.688a.323.323,0,0,1,0,.647'%20transform='translate(-56.023)'%20fill='%23b1ba1f'%20stroke='%23b0ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157480'%20data-name='Path%20157480'%20d='M38.632,7.944a.323.323,0,0,1-.323-.323V.326a.323.323,0,1,1,.646,0V7.62a.323.323,0,0,1-.323.323'%20transform='translate(-31.297%20-0.002)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3cpath%20id='Path_157481'%20data-name='Path%20157481'%20d='M60.9,85.706H55.873a.323.323,0,0,1,0-.647H60.9a.323.323,0,0,1,0,.647'%20transform='translate(-45.556%20-70.345)'%20fill='%23b1ba1f'%20stroke='%23b1ba20'%20stroke-width='0.8'/%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/svg%3e",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001303_surdurulebilir-tarim.svg",
+      "natural": [
+        18,
+        20
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001304_organik-uretim.svg",
+      "natural": [
+        21,
+        21
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001305_akilli-sera-sistemleri.svg",
+      "natural": [
+        17,
+        19
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001306_akilli-sulama-sistemleri.svg",
+      "natural": [
+        19,
+        20
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001307_dijital-izleme-sistemleri.svg",
+      "natural": [
+        21,
+        19
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003113_e9f68bbd-f710-444c-9766-fecf4475d5b3.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003118_holding_hp_proje_slider_mobil_540x900_ankara.webp",
+      "natural": [
+        540,
+        900
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 219
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003147_holding_hp_proje_slider_mobil_540x900_izmir.webp",
+      "natural": [
+        540,
+        900
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 117
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003035_holding_proje_mobil_pop_up_458x256_aydin.webp",
+      "natural": [
+        458,
+        256
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 141
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003090_holding_proje_mobil_pop_up_458x256_samsun_1.webp",
+      "natural": [
+        458,
+        256
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 99
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000002829_holding_hp_proje_slider_mobil_540x900_iskenderun.webp",
+      "natural": [
+        540,
+        900
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 166
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001359_finans-merkezi.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001495_toplu_konut_holding_hp_proje_slider_mobil_540x900.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001369_van-kadin-dogum.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001365_nigde-otoban-jpg.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001339_gulpinar.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001635_holding_slider_mobil_kulp_hes.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001569_holding_slider_mobil_ges.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001437_batiyakasi_proje_slider_desk.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003096_holding_hp_proje_slider_mobil_540x900_koy.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        240
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001455_ern_holding_yeni_bina_gorsel-2.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "shown": [
+        356,
+        398
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1044
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000000045_photo-1441974231531-c6227db76b6e.webp",
+      "natural": [
+        1400,
+        933
+      ],
+      "shown": [
+        390,
+        1582
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 207
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000001092_6-ik_calisan_portre.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        358,
+        448
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000003041_holding_haber_liste_400x250_aydin.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        274,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000002995_holding_haber_liste_400x250_cop31_1.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        274,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000002967_holding_haber_liste_400x250_ankara.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        274,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000002982_holding_haber_liste_400x250_gulpinar.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        274,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000002909_tesab_liste.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        274,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://web-api.ern.com.tr/ernholding/cdn/uploads/000002877_holding_haber_liste.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        274,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='30.298'%20height='30.389'%20viewBox='0%200%2030.298%2030.389'%3e%3cpath%20id='Path_137562'%20data-name='Path%20137562'%20d='M963.042,8286.834v20.295h-6.284v-20.295Zm15.985-.508c6.354,0,7.531,4.2,7.531,9.668v11.135h-6.279v-9.867c0-2.359-.04-5.387-3.262-5.387-3.268,0-3.766,2.561-3.766,5.213v10.041h-6.271v-20.295H973v2.773h.084A6.588,6.588,0,0,1,979.027,8286.326ZM959.9,8276.74a3.66,3.66,0,1,1-3.641,3.654A3.649,3.649,0,0,1,959.9,8276.74Z'%20transform='translate(-956.26%20-8276.74)'%20fill='%23fff'/%3e%3c/svg%3e",
+      "natural": [
+        30,
+        30
+      ],
+      "shown": [
+        16,
+        16
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='123.5'%20height='256'%20viewBox='0%200%20123.5%20256'%3e%3cpath%20id='facebook-svgrepo-com'%20d='M-260.9,327.8c0-10.3,9.2-14,19.5-14s21.3,3.2,21.3,3.2l6.6-39.2s-14-4.8-47.4-4.8c-20.5,0-32.4,7.8-41.1,19.3-8.2,10.9-8.5,28.4-8.5,39.7v25.7H-337V396h26.5V529h49.6V396h39.3l2.9-38.3h-42.2Z'%20transform='translate(337%20-273)'%20fill='%23fff'/%3e%3c/svg%3e",
+      "natural": [
+        124,
+        256
+      ],
+      "shown": [
+        16,
+        16
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='29'%20height='20'%20viewBox='0%200%2029%2020'%3e%3cg%20id='svgexport-3'%20transform='translate(0%200)'%3e%3cg%20id='Group_217427'%20data-name='Group%20217427'%3e%3cpath%20id='Subtraction_1'%20data-name='Subtraction%201'%20d='M5715.484-376c-.091,0-9.089-.007-11.307-.6a3.73,3.73,0,0,1-2.579-2.53,37.394,37.394,0,0,1-.6-6.891,36.821,36.821,0,0,1,.6-6.839,3.671,3.671,0,0,1,2.579-2.53c2.218-.6,11.216-.611,11.307-.611s9.11.007,11.339.611a3.54,3.54,0,0,1,2.557,2.53,35.559,35.559,0,0,1,.62,6.839,36.112,36.112,0,0,1-.62,6.891,3.639,3.639,0,0,1-2.557,2.53C5724.595-376.007,5715.575-376,5715.484-376Zm-2.984-14.25v8.5L5720-386l-7.5-4.249Z'%20transform='translate(-5701%20396)'%20fill='%23fff'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e",
+      "natural": [
+        29,
+        20
+      ],
+      "shown": [
+        16,
+        16
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 210,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "TT Fors",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "TT Fors",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "TT Fors",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "TT Fors",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1267,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 12.8 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "div Cookie Notice—Cookies are used on our website in compliance "
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 6096 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":4,\"js\":754,\"font\":210,\"css\":31,\"other-text\":1,\"other\":0,\"json\":38,\"image\":5049,\"svg\":9}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "754 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "3 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "219 KB nholding/cdn/uploads/000003118_holding_hp_proje_slider_mobil_540x900_ankara.webp",
+        "1044 KB .ern.com.tr/ernholding/cdn/uploads/000001455_ern_holding_yeni_bina_gorsel-2.webp",
+        "207 KB rn.com.tr/ernholding/cdn/uploads/000000045_photo-1441974231531-c6227db76b6e.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "7 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "540px file shown at 144px, 219 KB /000003118_holding_hp_proje_slider_mobil_540x900_ankara.webp",
+        "540px file shown at 144px, 117 KB s/000003147_holding_hp_proje_slider_mobil_540x900_izmir.webp",
+        "458px file shown at 144px, 141 KB oads/000003035_holding_proje_mobil_pop_up_458x256_aydin.webp",
+        "458px file shown at 144px, 99 KB s/000003090_holding_proje_mobil_pop_up_458x256_samsun_1.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "2 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://ern.com.tr/assets/energy-icon-DZk4NkFw.svg",
+        "rn.com.tr/ernholding/cdn/uploads/000000045_photo-1441974231531-c6227db76b6e.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "5 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "nholding/cdn/uploads/000003118_holding_hp_proje_slider_mobil_540x900_ankara.webp",
+        "rnholding/cdn/uploads/000003147_holding_hp_proje_slider_mobil_540x900_izmir.webp",
+        "r/ernholding/cdn/uploads/000003035_holding_proje_mobil_pop_up_458x256_aydin.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "210 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    }
+  ]
+}

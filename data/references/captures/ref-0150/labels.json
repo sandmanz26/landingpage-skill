@@ -1,7 +1,7 @@
 {
  "id": "ref-0150",
  "url": "https://www.greenlock.io/",
- "measured": "2026-12-23T16:15:53.778Z",
+ "measured": "2026-12-23T16:45:06.027Z",
  "facts": {
   "motion": {
    "libraries": [],
@@ -16,7 +16,13 @@
   },
   "entrance": "none",
   "length": "medium",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 12.5,
+   "titleS": null,
+   "firstLoadKB": 3363,
+   "jsKB": 701
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

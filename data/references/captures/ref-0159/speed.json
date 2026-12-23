@@ -1,0 +1,737 @@
+{
+  "target": "https://rediscoversrilanka.com/",
+  "url": "https://rediscoversrilanka.com/",
+  "time": "2026-12-23T16:24:53.087Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 29897,
+  "lcpMs": 2912,
+  "lcpElement": {
+    "time": 2912,
+    "size": 34884,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "REDISCOVER JOURNEYS CRAFTS PRIVATE, SILENT, AND PURPOSEFUL L"
+  },
+  "fcpMs": 2628,
+  "titleMs": 5221,
+  "hasH1": true,
+  "blockingMs": 465,
+  "firstLoad": {
+    "kb": 2322,
+    "requests": 48,
+    "byKind": {
+      "html": 54,
+      "font": 147,
+      "image": 196,
+      "js": 437,
+      "css": 45,
+      "other-text": 2,
+      "video": 1440,
+      "json": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 3432,
+    "requests": 73,
+    "byKind": {
+      "html": 54,
+      "font": 147,
+      "image": 1305,
+      "js": 437,
+      "css": 45,
+      "other-text": 2,
+      "video": 1440,
+      "json": 1
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/rediscover-journeys-brand-logo.webp",
+      "natural": [
+        180,
+        61
+      ],
+      "shown": [
+        130,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/uploads/rj-img/galle-after-the-sun-a39d03ee-480w.webp",
+      "natural": [
+        480,
+        600
+      ],
+      "shown": [
+        240,
+        166
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/experiences/misty-tea-estate-mountain-landscape-sri-lanka.webp",
+      "natural": [
+        736,
+        1288
+      ],
+      "shown": [
+        240,
+        166
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 64
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+      "natural": [
+        1,
+        1
+      ],
+      "shown": [
+        240,
+        166
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-family-beach-sunset-experience.webp",
+      "natural": [
+        354,
+        440
+      ],
+      "shown": [
+        168,
+        318
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/hotels/shangri-la-colombo-luxury-hotel-interior.webp",
+      "natural": [
+        320,
+        448
+      ],
+      "shown": [
+        168,
+        318
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-group-lakeside-campfire.webp",
+      "natural": [
+        330,
+        440
+      ],
+      "shown": [
+        168,
+        318
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 15
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-honeymoon-tropical-beach-couple.webp",
+      "natural": [
+        352,
+        440
+      ],
+      "shown": [
+        168,
+        318
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 38
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/hotels/aarunya-nature-resort-infinity-pool-sri-lanka.webp",
+      "natural": [
+        667,
+        500
+      ],
+      "shown": [
+        168,
+        318
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 74
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-multigenerational-family-sunset.webp",
+      "natural": [
+        294,
+        440
+      ],
+      "shown": [
+        350,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-parent-child-elephant-safari.webp",
+      "natural": [
+        293,
+        440
+      ],
+      "shown": [
+        350,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-special-celebration-floating-breakfast.webp",
+      "natural": [
+        332,
+        440
+      ],
+      "shown": [
+        350,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-wild-elephants-lagoon.webp",
+      "natural": [
+        330,
+        440
+      ],
+      "shown": [
+        338,
+        400
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 15
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-hill-country-scenic-train.webp",
+      "natural": [
+        330,
+        440
+      ],
+      "shown": [
+        338,
+        400
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 33
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-ancient-stone-heritage-ruins.webp",
+      "natural": [
+        330,
+        440
+      ],
+      "shown": [
+        338,
+        400
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-tea-plantation-mountain-trail.webp",
+      "natural": [
+        330,
+        440
+      ],
+      "shown": [
+        338,
+        400
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-south-coast-rocky-shoreline.webp",
+      "natural": [
+        330,
+        440
+      ],
+      "shown": [
+        338,
+        400
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-east-coast-tropical-beach.webp",
+      "natural": [
+        330,
+        440
+      ],
+      "shown": [
+        338,
+        400
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 23
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-meditation-wellness-retreat.webp",
+      "natural": [
+        294,
+        440
+      ],
+      "shown": [
+        338,
+        400
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-traditional-rice-curry-meal.webp",
+      "natural": [
+        330,
+        440
+      ],
+      "shown": [
+        338,
+        400
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 22
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/sri-lanka-oceanfront-luxury-dining.webp",
+      "natural": [
+        330,
+        440
+      ],
+      "shown": [
+        338,
+        400
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 21
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/hill-country-infinity-pool-sun-over-clouds.webp",
+      "natural": [
+        1920,
+        1000
+      ],
+      "shown": [
+        390,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 193
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/private-terrace-breakfast-ella-mountain-view.webp",
+      "natural": [
+        1600,
+        900
+      ],
+      "shown": [
+        390,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 164
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/silhouette-sunrise-over-tea-hills-infinity-pool.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "shown": [
+        390,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 165
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/home/rediscover-journeys-tripadvisor-logo.webp",
+      "natural": [
+        1536,
+        1536
+      ],
+      "shown": [
+        23,
+        23
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 38
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/logos/visamaster-logos.jpg",
+      "natural": [
+        100,
+        36
+      ],
+      "shown": [
+        70,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/themes/rediscover-theme/assets/images/logos/boc-ipg.jpg",
+      "natural": [
+        100,
+        35
+      ],
+      "shown": [
+        70,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://rediscoversrilanka.com/wp-content/mu-plugins/rj-christmas/rjx-stag-tree-sm.webp",
+      "natural": [
+        109,
+        122
+      ],
+      "shown": [
+        114,
+        126
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 147,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Bodoni Moda",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Sans",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "League Gothic",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Montserrat",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Montserrat",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Montserrat",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://rediscoversrilanka.com/wp-content/plugins/wp-yandex-metrika/assets/YmEc.min.js?ver=1.2.4",
+    "https://rediscoversrilanka.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "https://rediscoversrilanka.com/wp-content/plugins/wp-yandex-metrika/assets/frontend.min.js?ver=1.2.4"
+  ],
+  "domNodes": 1770,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.9 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "p REDISCOVER JOURNEYS CRAFTS PRIVATE, SILENT, AND PURPOSEFUL L"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 5.2 s, 2.3 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 2322 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":54,\"font\":147,\"image\":196,\"js\":437,\"css\":45,\"other-text\":2,\"video\":1440,\"json\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "437 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "5 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "736px file shown at 240px, 64 KB periences/misty-tea-estate-mountain-landscape-sri-lanka.webp",
+        "667px file shown at 168px, 74 KB es/hotels/aarunya-nature-resort-infinity-pool-sri-lanka.webp",
+        "1920px file shown at 390px, 193 KB /images/home/hill-country-infinity-pool-sun-over-clouds.webp",
+        "1600px file shown at 390px, 164 KB mages/home/private-terrace-breakfast-ella-mountain-view.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "4 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "versrilanka.com/wp-content/uploads/rj-img/galle-after-the-sun-a39d03ee-480w.webp",
+        "eme/assets/images/experiences/misty-tea-estate-mountain-landscape-sri-lanka.webp",
+        "es/rediscover-theme/assets/images/home/rediscover-journeys-tripadvisor-logo.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (147 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "3 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://rediscoversrilanka.com/wp-content/plugins/wp-yandex-metrika/assets/YmEc.min.js?ver=1.2.4",
+        "https://rediscoversrilanka.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://rediscoversrilanka.com/wp-content/plugins/wp-yandex-metrika/assets/frontend.min.js?ver=1.2.4"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1770 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

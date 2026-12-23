@@ -1,0 +1,340 @@
+{
+  "target": "https://arunnm.com/",
+  "url": "https://arunnm.com/",
+  "time": "2026-12-23T16:32:20.885Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 18918,
+  "lcpMs": 8584,
+  "lcpElement": {
+    "time": 8584,
+    "size": 265200,
+    "url": "https://www.arunnm.com/videos/mobile/webm/1-helmet-day.webm",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 3648,
+  "titleMs": 6011,
+  "hasH1": true,
+  "blockingMs": 126,
+  "firstLoad": {
+    "kb": 4169,
+    "requests": 69,
+    "byKind": {
+      "html": 13,
+      "js": 347,
+      "font": 79,
+      "image": 241,
+      "svg": 7,
+      "css": 52,
+      "video": 3429,
+      "other-text": 2
+    }
+  },
+  "afterScroll": {
+    "kb": 4169,
+    "requests": 69,
+    "byKind": {
+      "html": 13,
+      "js": 347,
+      "font": 79,
+      "image": 241,
+      "svg": 7,
+      "css": 52,
+      "video": 3429,
+      "other-text": 2
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://www.arunnm.com/images/theride2_mobile.svg",
+      "natural": [
+        214,
+        59
+      ],
+      "shown": [
+        175,
+        48
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.arunnm.com/ride3d/art/yourturb.svg?v=1",
+      "natural": [
+        154,
+        150
+      ],
+      "shown": [
+        183,
+        178
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.arunnm.com/ride3d/art/keyboard.svg?v=1",
+      "natural": [
+        230,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.arunnm.com/ride3d/art/spacebar.svg?v=1",
+      "natural": [
+        230,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.arunnm.com/images/scene6_mobile.jpg",
+      "natural": [
+        1080,
+        1920
+      ],
+      "shown": [
+        390,
+        680
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 228
+    },
+    {
+      "src": "https://www.arunnm.com/images/thaztheride_mobile.svg",
+      "natural": [
+        218,
+        123
+      ],
+      "shown": [
+        144,
+        81
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.arunnm.com/images/logo.png?v=4",
+      "natural": [
+        186,
+        132
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 8
+    },
+    {
+      "src": "https://www.arunnm.com/images/more.svg",
+      "natural": [
+        67,
+        14
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.arunnm.com/images/r-arrow.svg",
+      "natural": [
+        24,
+        53
+      ],
+      "shown": [
+        10,
+        22
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 79,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Inter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "New Black",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "New Black",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "HomeMenuBlack",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+  ],
+  "domNodes": 600,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 8.6 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://www.arunnm.com/videos/mobile/webm/1-helmet-day.webm"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4169 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":13,\"js\":347,\"font\":79,\"image\":241,\"svg\":7,\"css\":52,\"video\":3429,\"other-text\":2}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "347 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "228 KB https://www.arunnm.com/images/scene6_mobile.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "1 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "228 KB https://www.arunnm.com/images/scene6_mobile.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

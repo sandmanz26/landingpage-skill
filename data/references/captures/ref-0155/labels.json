@@ -1,7 +1,7 @@
 {
  "id": "ref-0155",
  "url": "https://www.thedot.space/",
- "measured": "2026-12-23T16:15:53.938Z",
+ "measured": "2026-12-23T16:45:06.032Z",
  "facts": {
   "motion": {
    "libraries": [],
@@ -16,7 +16,13 @@
   },
   "entrance": "none",
   "length": "medium",
-  "speed": null,
+  "speed": {
+   "weight": "light",
+   "lcpS": 2.5,
+   "titleS": 1.2,
+   "firstLoadKB": 269,
+   "jsKB": 10
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

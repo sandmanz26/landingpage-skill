@@ -1,0 +1,605 @@
+{
+  "target": "https://orgnzm.studio/",
+  "url": "https://orgnzm.studio/",
+  "time": "2026-12-23T16:31:35.830Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 21682,
+  "lcpMs": 1772,
+  "lcpElement": {
+    "time": 1772,
+    "size": 40120,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Building digital ecosystems that grow and deliver results"
+  },
+  "fcpMs": 1772,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 2586,
+  "firstLoad": {
+    "kb": 39072,
+    "requests": 56,
+    "byKind": {
+      "html": 24,
+      "css": 19,
+      "js": 295,
+      "image": 1241,
+      "font": 144,
+      "svg": 1,
+      "json": 14,
+      "other": 37335
+    }
+  },
+  "afterScroll": {
+    "kb": 39314,
+    "requests": 72,
+    "byKind": {
+      "html": 24,
+      "css": 19,
+      "js": 295,
+      "image": 1466,
+      "font": 144,
+      "svg": 4,
+      "json": 28,
+      "other": 37335
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a15993985915d6ef9af6e63_Rectangle%20304-p-800.avif",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 193
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a0c9ae0b71f3ff80582822d_Ellipse%205.svg",
+      "natural": [
+        3,
+        3
+      ],
+      "shown": [
+        3,
+        3
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a159846be9e0314f9f58596_Ellipse%206.svg",
+      "natural": [
+        3,
+        3
+      ],
+      "shown": [
+        3,
+        3
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a15993985915d6ef9af6e63_Rectangle%20304-p-500.avif",
+      "natural": [
+        187,
+        187
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 83
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a2053b28c9faae608cd63d3_12-p-500.avif",
+      "natural": [
+        187,
+        187
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a159921ce85dee758e24589_Rectangle%20305-p-500.avif",
+      "natural": [
+        187,
+        187
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a159922ca39686b59498331_Rectangle%20307-p-500.avif",
+      "natural": [
+        187,
+        187
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a159d74c6ea457ac149a9d3_08-p-800.avif",
+      "natural": [
+        390,
+        291
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a159d7332aa8dc2957335db_02-p-800.avif",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a159dd1be2df6263229eecf_Rectangle%20301.avif",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a159d74debfa5f28bf8da8b_04-p-800.avif",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a159d74caf776dc15629d58_07-p-800.avif",
+      "natural": [
+        390,
+        395
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a30239d61b91ceb785052d4_l.svg",
+      "natural": [
+        350,
+        113
+      ],
+      "shown": [
+        350,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a186ad3c21a92c4ea623896_arrow_forward_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24%202.svg",
+      "natural": [
+        30,
+        30
+      ],
+      "shown": [
+        25,
+        25
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a186ad3e26efe4dcccaaac2_arrow_forward_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24%201.svg",
+      "natural": [
+        30,
+        30
+      ],
+      "shown": [
+        25,
+        25
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a186bd1884d0f352a28b4cc_Ellipse%207.png",
+      "natural": [
+        270,
+        270
+      ],
+      "shown": [
+        56,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 110
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a427f9926c54e121c9213a3_Ellipse%208.avif",
+      "natural": [
+        270,
+        270
+      ],
+      "shown": [
+        56,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a3a6a6acbb4dfa4268919d3_Ellipse%2010.avif",
+      "natural": [
+        270,
+        270
+      ],
+      "shown": [
+        56,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a427da8cf4f75b8a24299b9_Ellipse%209.avif",
+      "natural": [
+        270,
+        270
+      ],
+      "shown": [
+        56,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a427f99bed2820874a2aa8f_Ellipse%209.avif",
+      "natural": [
+        270,
+        270
+      ],
+      "shown": [
+        56,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a187865bb2a912aaee87181_red-background-with-pattern-stars-it%20(1)-p-800.avif",
+      "natural": [
+        390,
+        624
+      ],
+      "shown": [
+        390,
+        1034
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a187d6e60fca38340b0cd7a_Ellipse%206.svg",
+      "natural": [
+        3,
+        3
+      ],
+      "shown": [
+        3,
+        3
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a3031685a1112dec20c8bfa_%3B.svg",
+      "natural": [
+        350,
+        330
+      ],
+      "shown": [
+        350,
+        328
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a3031d605f5122a0d87755b_image%20121.avif",
+      "natural": [
+        390,
+        282
+      ],
+      "shown": [
+        322,
+        233
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c957c9265ff9ae8451bf7/6a3031d6092702a14fbda0a1_image%20120.avif",
+      "natural": [
+        390,
+        147
+      ],
+      "shown": [
+        322,
+        122
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 144,
+    "formats": [
+      "ttf"
+    ],
+    "faces": [
+      {
+        "family": "Ppneuemontreal",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Ppneuemontreal",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Suisse Intl Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cdn.jsdelivr.net/npm/lenis@1.2.3/dist/lenis.min.js"
+  ],
+  "domNodes": 1326,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 2586 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 39072 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":24,\"css\":19,\"js\":295,\"image\":1241,\"font\":144,\"svg\":1,\"json\":14,\"other\":37335}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "295 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "270px file shown at 56px, 110 KB 57c9265ff9ae8451bf7/6a186bd1884d0f352a28b4cc_Ellipse%207.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "10 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "com/6a0c957c9265ff9ae8451bf7/6a15993985915d6ef9af6e63_Rectangle%20304-p-500.avif",
+        "ebsite-files.com/6a0c957c9265ff9ae8451bf7/6a2053b28c9faae608cd63d3_12-p-500.avif",
+        "com/6a0c957c9265ff9ae8451bf7/6a159921ce85dee758e24589_Rectangle%20305-p-500.avif",
+        "com/6a0c957c9265ff9ae8451bf7/6a159922ca39686b59498331_Rectangle%20307-p-500.avif"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "1 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "110 KB 57c9265ff9ae8451bf7/6a186bd1884d0f352a28b4cc_Ellipse%207.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cdn.jsdelivr.net/npm/lenis@1.2.3/dist/lenis.min.js"
+      ]
+    }
+  ]
+}

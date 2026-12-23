@@ -1,0 +1,236 @@
+{
+  "target": "https://www.gianlucaboccia.me/",
+  "url": "https://www.gianlucaboccia.me/",
+  "time": "2026-12-23T16:35:18.796Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 15075,
+  "lcpMs": 4316,
+  "lcpElement": {
+    "time": 4316,
+    "size": 20328,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "May I use Google Analytics to understand which parts of my p"
+  },
+  "fcpMs": 2088,
+  "titleMs": 8009,
+  "hasH1": true,
+  "blockingMs": 30,
+  "firstLoad": {
+    "kb": 6412,
+    "requests": 53,
+    "byKind": {
+      "html": 4,
+      "css": 17,
+      "js": 179,
+      "other": 6114,
+      "json": 79,
+      "svg": 15,
+      "image": 4
+    }
+  },
+  "afterScroll": {
+    "kb": 6412,
+    "requests": 53,
+    "byKind": {
+      "html": 4,
+      "css": 17,
+      "js": 179,
+      "other": 6114,
+      "json": 79,
+      "svg": 15,
+      "image": 4
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.gianlucaboccia.me/assets/awards/cssda-wotd-dark.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.gianlucaboccia.me/assets/awards/cssda-wotd-white.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.gianlucaboccia.me/assets/awards/awwwards-honorable.svg",
+      "natural": [
+        53,
+        171
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.gianlucaboccia.me/assets/awards/cssda-best-ui-purple.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.gianlucaboccia.me/assets/awards/cssda-best-ux-orange.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.gianlucaboccia.me/assets/awards/cssda-best-inn-green.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.gianlucaboccia.me/assets/awards/awwwards-nominee-black.svg",
+      "natural": [
+        53,
+        171
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    }
+  ],
+  "fonts": {
+    "files": 0,
+    "kb": 0,
+    "formats": [],
+    "faces": []
+  },
+  "headScripts": [
+    "line-passage.js?v=67",
+    "legacy-links.js?v=60"
+  ],
+  "domNodes": 350,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p May I use Google Analytics to understand which parts of my p"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 8.0 s, 3.7 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 6412 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":4,\"css\":17,\"js\":179,\"other\":6114,\"json\":79,\"svg\":15,\"image\":4}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "179 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "line-passage.js?v=67",
+        "legacy-links.js?v=60"
+      ]
+    }
+  ]
+}

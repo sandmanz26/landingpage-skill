@@ -1,0 +1,140 @@
+{
+  "target": "https://youthnotes.xq.institute/",
+  "url": "https://youthnotes.xq.institute/",
+  "time": "2026-12-23T16:25:05.520Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 10416,
+  "lcpMs": 4868,
+  "lcpElement": {
+    "time": 4868,
+    "size": 23184,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "What does a decade of reimagining high school look like? Jus"
+  },
+  "fcpMs": 4220,
+  "titleMs": 4890,
+  "hasH1": true,
+  "blockingMs": 95,
+  "firstLoad": {
+    "kb": 740,
+    "requests": 44,
+    "byKind": {
+      "html": 56,
+      "font": 208,
+      "css": 32,
+      "js": 436,
+      "image": 3,
+      "other-text": 4
+    }
+  },
+  "afterScroll": {
+    "kb": 746,
+    "requests": 46,
+    "byKind": {
+      "html": 56,
+      "font": 208,
+      "css": 32,
+      "js": 436,
+      "image": 3,
+      "other-text": 11
+    }
+  },
+  "estimatedCompression": true,
+  "images": [],
+  "fonts": {
+    "files": 5,
+    "kb": 208,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Special Gothic Expanded One",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Cutive Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Brygada 1918",
+        "weight": "400 700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "tapeHand",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "tapeHand",
+        "weight": "700",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/immutable/chunks/0c0hxoamwjsbw.js"
+  ],
+  "domNodes": 1019,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.9 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p What does a decade of reimagining high school look like? Jus"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "436 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (208 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "3 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Special Gothic Expanded One",
+        "tapeHand",
+        "tapeHand"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/immutable/chunks/0c0hxoamwjsbw.js"
+      ]
+    }
+  ]
+}

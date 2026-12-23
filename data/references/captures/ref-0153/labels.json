@@ -1,7 +1,7 @@
 {
  "id": "ref-0153",
  "url": "https://optikai.io/",
- "measured": "2026-12-23T16:15:53.860Z",
+ "measured": "2026-12-23T16:45:06.029Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "light",
+   "lcpS": 2.9,
+   "titleS": 1.2,
+   "firstLoadKB": 1004,
+   "jsKB": 434
+  },
   "gallery": {
    "source": "cssda",
    "award": "special kudos",

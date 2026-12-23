@@ -1,0 +1,125 @@
+{
+  "target": "https://www.icare-game.world/",
+  "url": "https://www.icare-game.world/",
+  "time": "2026-12-23T16:27:54.162Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 6432,
+  "lcpMs": 1832,
+  "lcpElement": {
+    "time": 1832,
+    "size": 14824,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Icare is a desktop experience"
+  },
+  "fcpMs": 1832,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 0,
+  "firstLoad": {
+    "kb": 229,
+    "requests": 10,
+    "byKind": {
+      "html": 7,
+      "css": 1,
+      "js": 6,
+      "svg": 76,
+      "font": 140
+    }
+  },
+  "afterScroll": {
+    "kb": 229,
+    "requests": 10,
+    "byKind": {
+      "html": 7,
+      "css": 1,
+      "js": 6,
+      "svg": 76,
+      "font": 140
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.icare-game.world/assets/world-labs-logo-T_zbg0en.svg",
+      "natural": [
+        380,
+        83
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://www.icare-game.world/assets/spark-logo-5A-jfXg-.svg",
+      "natural": [
+        251,
+        99
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 72
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 140,
+    "formats": [
+      "woff2",
+      "ttf"
+    ],
+    "faces": [
+      {
+        "family": "Gilda Display",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inknut Antiqua",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 45,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf: serve WOFF2"
+    }
+  ]
+}

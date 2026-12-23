@@ -1,0 +1,469 @@
+{
+  "target": "https://burgez.com/",
+  "url": "https://burgez.com/",
+  "time": "2026-12-23T16:24:17.469Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 18918,
+  "lcpMs": 10096,
+  "lcpElement": {
+    "time": 10096,
+    "size": 278536,
+    "url": "https://images.prismic.io/burgez/0ITTgWuhqJ2LKNHJ_home_hero.webp?auto=format%2Ccompress&q=75&w=960",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "high",
+    "text": ""
+  },
+  "fcpMs": 4136,
+  "titleMs": 1976,
+  "hasH1": true,
+  "blockingMs": 1122,
+  "firstLoad": {
+    "kb": 1148,
+    "requests": 34,
+    "byKind": {
+      "html": 28,
+      "font": 211,
+      "css": 19,
+      "image": 437,
+      "js": 450,
+      "svg": 1,
+      "other-text": 2
+    }
+  },
+  "afterScroll": {
+    "kb": 1148,
+    "requests": 34,
+    "byKind": {
+      "html": 28,
+      "font": 211,
+      "css": 19,
+      "image": 437,
+      "js": 450,
+      "svg": 1,
+      "other-text": 2
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://images.prismic.io/burgez/0ITTgWuhqJ2LKNHJ_home_hero.webp?auto=format%2Ccompress&q=75&w=960",
+      "natural": [
+        444,
+        333
+      ],
+      "shown": [
+        362,
+        883
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 110
+    },
+    {
+      "src": "https://images.prismic.io/burgez/_OKfV57iwf-WoPRV_BGZ-001-THE_ORIGINAL-D-026-LVR-converted.webp?auto=format%2Ccompress&fit=crop&ar=1%3A1&q=75&w=1080",
+      "natural": [
+        507,
+        507
+      ],
+      "shown": [
+        507,
+        507
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 114
+    },
+    {
+      "src": "https://images.prismic.io/burgez/OTbP5Yb4nOx54Ovw_location_hero.webp?auto=format%2Ccompress&fit=crop&ar=4%3A3&q=75&w=960",
+      "natural": [
+        419,
+        314
+      ],
+      "shown": [
+        338,
+        304
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://images.prismic.io/burgez/QzVyIqvphHDaUv1F_home_about.webp?auto=format%2Ccompress&fit=crop&ar=3%3A4&q=75&w=960",
+      "natural": [
+        419,
+        559
+      ],
+      "shown": [
+        342,
+        547
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 167
+    },
+    {
+      "src": "https://images.prismic.io/burgez/x6S1HlQATLSLa-Ng_01.webp?auto=format%2Ccompress&q=75&w=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        243,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/6kYVRSvrYSts5Fgb_02.webp?auto=format%2Ccompress&q=75&w=1080",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        331,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/qdzvIwOuox_hacHK_03.webp?auto=format%2Ccompress&q=75&w=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        243,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/mGlXhvDGOB4dj9MB_04.webp?auto=format%2Ccompress&q=75&w=1080",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        331,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/_X4MtjiGSNw5mq2k_05.webp?auto=format%2Ccompress&q=75&w=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        243,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/Z1E9twRyKcpC23Wc_06.webp?auto=format%2Ccompress&q=75&w=1080",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        331,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/oAEA7LNhurM-4vyO_07.webp?auto=format%2Ccompress&q=75&w=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        243,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/H0O0Q5FzDKuID7kU_08.jpg?auto=format%2Ccompress&q=75&w=960",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        410,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/kQsZMtSAh6sl2xSQ_burgez-bite-memberz-club-verona.webp?auto=format%2Ccompress&q=75&w=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        243,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/ygk0E964ORt1b9JC_burgez-drink-gin-tonic-memberz-club-torino.webp?auto=format%2Ccompress&q=75&w=1080",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        331,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/59z1O6bj5JHl-HhY_burgez-memberz-club-torino.webp?auto=format%2Ccompress&q=75&w=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        243,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/gvOog7L-8-ZBzG3a_burgez-locations-memberz-club-verona.webp?auto=format%2Ccompress&q=75&w=1080",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        331,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/xOsQ4ZIf-LQX9Z0f_burgez-sides-memberz-club-bologna.webp?auto=format%2Ccompress&q=75&w=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        243,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.prismic.io/burgez/JE1dJDTHa3NoRzMT_burgez-memberz-club-verona.webp?auto=format%2Ccompress&q=75&w=1080",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        331,
+        256
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 211,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "narrow",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "narrow",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "roslindale",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "compacta",
+        "weight": "900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/0cz1d0mv5g_q7.js"
+  ],
+  "domNodes": 737,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 10.1 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://images.prismic.io/burgez/0ITTgWuhqJ2LKNHJ_home_hero.webp?auto=format%2Ccompress&q=75&w=960"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1122 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "450 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "211 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    }
+  ]
+}

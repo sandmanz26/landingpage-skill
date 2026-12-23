@@ -1,0 +1,1364 @@
+{
+  "target": "https://www.chandebootcamp.com/",
+  "url": "https://www.chandebootcamp.com/",
+  "time": "2026-12-23T16:27:19.134Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 20903,
+  "lcpMs": 6792,
+  "lcpElement": {
+    "time": 6792,
+    "size": 44006,
+    "url": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-1-mv5g9c2c.webp",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Kenny Ho — Chande Bootcamp"
+  },
+  "fcpMs": 6792,
+  "titleMs": 15586,
+  "hasH1": true,
+  "blockingMs": 401,
+  "firstLoad": {
+    "kb": 4466,
+    "requests": 70,
+    "byKind": {
+      "html": 22,
+      "css": 62,
+      "font": 51,
+      "svg": 2,
+      "image": 1471,
+      "js": 592,
+      "video": 2266,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 19379,
+    "requests": 208,
+    "byKind": {
+      "html": 22,
+      "css": 62,
+      "font": 74,
+      "svg": 7,
+      "image": 16316,
+      "js": 633,
+      "video": 2266,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/dot.svg",
+      "natural": [
+        4,
+        4
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/logo-mark.svg",
+      "natural": [
+        104,
+        72
+      ],
+      "shown": [
+        48,
+        33
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/story-walk.webp",
+      "natural": [
+        1815,
+        2000
+      ],
+      "shown": [
+        390,
+        428
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 330
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/story-invite.webp",
+      "natural": [
+        1815,
+        2000
+      ],
+      "shown": [
+        390,
+        428
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 362
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/land-bg-mobile.webp",
+      "natural": [
+        924,
+        2000
+      ],
+      "shown": [
+        449,
+        971
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 224
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/land-receipt-mv75a1na.webp",
+      "natural": [
+        1547,
+        1172
+      ],
+      "shown": [
+        382,
+        305
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 300
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/land-atom-mv75fbkx.webp",
+      "natural": [
+        907,
+        907
+      ],
+      "shown": [
+        273,
+        273
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 77
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/land-stickers-mv75tq9y.webp",
+      "natural": [
+        1750,
+        1602
+      ],
+      "shown": [
+        427,
+        400
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 337
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/about-butterfly-m.webp",
+      "natural": [
+        900,
+        1584
+      ],
+      "shown": [
+        449,
+        789
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 118
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-1-ring.svg",
+      "natural": [
+        468,
+        468
+      ],
+      "shown": [
+        365,
+        365
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-1-tex.webp",
+      "natural": [
+        904,
+        904
+      ],
+      "shown": [
+        497,
+        497
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-1-core.svg",
+      "natural": [
+        324,
+        324
+      ],
+      "shown": [
+        253,
+        253
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-2-ring.svg",
+      "natural": [
+        468,
+        468
+      ],
+      "shown": [
+        183,
+        183
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-2-tex.webp",
+      "natural": [
+        904,
+        904
+      ],
+      "shown": [
+        243,
+        243
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-2-core.svg",
+      "natural": [
+        324,
+        324
+      ],
+      "shown": [
+        127,
+        127
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-2-marble.webp",
+      "natural": [
+        858,
+        1200
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 141
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-3-ring.svg",
+      "natural": [
+        468,
+        468
+      ],
+      "shown": [
+        183,
+        183
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-3-core.svg",
+      "natural": [
+        324,
+        324
+      ],
+      "shown": [
+        127,
+        127
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-3-tex.webp",
+      "natural": [
+        904,
+        904
+      ],
+      "shown": [
+        243,
+        243
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/circle-3-water.webp",
+      "natural": [
+        900,
+        1350
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 120
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/about-who.webp",
+      "natural": [
+        1500,
+        2000
+      ],
+      "shown": [
+        252,
+        336
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 330
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/about-pottery.webp",
+      "natural": [
+        936,
+        1080
+      ],
+      "shown": [
+        449,
+        528
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 82
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-1-en-m600.webp",
+      "natural": [
+        600,
+        1067
+      ],
+      "shown": [
+        208,
+        370
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-2-en-m623.webp",
+      "natural": [
+        623,
+        857
+      ],
+      "shown": [
+        216,
+        297
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 57
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-3-en-m750.webp",
+      "natural": [
+        750,
+        628
+      ],
+      "shown": [
+        260,
+        218
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 75
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-4-jury-m599.webp",
+      "natural": [
+        599,
+        684
+      ],
+      "shown": [
+        207,
+        237
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 75
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-5-mv6jet9u-m614.webp",
+      "natural": [
+        614,
+        472
+      ],
+      "shown": [
+        213,
+        163
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 62
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-6-mv6iyhlw-m420.webp",
+      "natural": [
+        420,
+        315
+      ],
+      "shown": [
+        146,
+        109
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 25
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-7-mv6hfhon.webp",
+      "natural": [
+        1123,
+        1600
+      ],
+      "shown": [
+        340,
+        484
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 306
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-8-muzcegs7-m432.webp",
+      "natural": [
+        432,
+        227
+      ],
+      "shown": [
+        160,
+        101
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 23
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-9-mv6iwhxy-m322.webp",
+      "natural": [
+        322,
+        169
+      ],
+      "shown": [
+        111,
+        58
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-10-mv6lt0rf-m315.webp",
+      "natural": [
+        315,
+        302
+      ],
+      "shown": [
+        109,
+        104
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 12
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-9-mv6gn9je-m455.webp",
+      "natural": [
+        455,
+        239
+      ],
+      "shown": [
+        158,
+        83
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 24
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-10-mv6gpa1u-m424.webp",
+      "natural": [
+        424,
+        223
+      ],
+      "shown": [
+        147,
+        77
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/poster-stack-12-mv6l7oqd-m403.webp",
+      "natural": [
+        403,
+        572
+      ],
+      "shown": [
+        139,
+        198
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 33
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-day1-1-mvayavev.webp",
+      "natural": [
+        1370,
+        1151
+      ],
+      "shown": [
+        420,
+        353
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 236
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-left-1-muxzvonn.webp",
+      "natural": [
+        1370,
+        1152
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 146
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/agenda-right-1-muxzxmt3.webp",
+      "natural": [
+        1140,
+        1310
+      ],
+      "shown": [
+        420,
+        482
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 258
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/ag-arrow.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        12,
+        12
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/agenda-night-m.webp",
+      "natural": [
+        1125,
+        949
+      ],
+      "shown": [
+        449,
+        378
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 106
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv752dpyphv-m839.webp",
+      "natural": [
+        839,
+        588
+      ],
+      "shown": [
+        293,
+        207
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 77
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-tamdo.webp",
+      "natural": [
+        311,
+        350
+      ],
+      "shown": [
+        159,
+        179
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6xxnpjsen-m404.webp",
+      "natural": [
+        404,
+        529
+      ],
+      "shown": [
+        140,
+        183
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 44
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6wo523t3l-m626.webp",
+      "natural": [
+        626,
+        479
+      ],
+      "shown": [
+        221,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 72
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv71ic4bn92-m453.webp",
+      "natural": [
+        453,
+        530
+      ],
+      "shown": [
+        157,
+        183
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 70
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6x2ox9j9u-m639.webp",
+      "natural": [
+        639,
+        509
+      ],
+      "shown": [
+        221,
+        176
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 85
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv70pnxx28d-m290.webp",
+      "natural": [
+        290,
+        389
+      ],
+      "shown": [
+        100,
+        135
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 17
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6up9mev68-m262.webp",
+      "natural": [
+        262,
+        138
+      ],
+      "shown": [
+        91,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6vzjj5262-m656.webp",
+      "natural": [
+        656,
+        503
+      ],
+      "shown": [
+        230,
+        178
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 75
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv70ya2fjaz-m535.webp",
+      "natural": [
+        535,
+        287
+      ],
+      "shown": [
+        185,
+        99
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv71gltyfbd-m682.webp",
+      "natural": [
+        682,
+        893
+      ],
+      "shown": [
+        236,
+        310
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 71
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6y6f331vc-m354.webp",
+      "natural": [
+        354,
+        414
+      ],
+      "shown": [
+        123,
+        144
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6xuk65zxj-m406.webp",
+      "natural": [
+        406,
+        532
+      ],
+      "shown": [
+        142,
+        186
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-khet.webp",
+      "natural": [
+        223,
+        129
+      ],
+      "shown": [
+        159,
+        113
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 10
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6y999m91g-d214.webp",
+      "natural": [
+        214,
+        361
+      ],
+      "shown": [
+        98,
+        160
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6vpkifmpf-m326.webp",
+      "natural": [
+        326,
+        171
+      ],
+      "shown": [
+        113,
+        59
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv6w5o7j6o2-m291.webp",
+      "natural": [
+        291,
+        153
+      ],
+      "shown": [
+        111,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 11
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/wall-mv715vuo3c8-m288.webp",
+      "natural": [
+        288,
+        287
+      ],
+      "shown": [
+        103,
+        103
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/quotes-1-bg-mv8jqpa9.webp",
+      "natural": [
+        984,
+        1749
+      ],
+      "shown": [
+        234,
+        181
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 412
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/quotes-1-mv8jqlzl.webp",
+      "natural": [
+        754,
+        874
+      ],
+      "shown": [
+        179,
+        208
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 150
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/quote-arrow.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-1-mv5g9c2c.webp",
+      "natural": [
+        468,
+        468
+      ],
+      "shown": [
+        122,
+        140
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://www.chandebootcamp.com/assets/img/home/foot-logo.svg",
+      "natural": [
+        870,
+        600
+      ],
+      "shown": [
+        366,
+        252
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 6,
+    "kb": 51,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Google Sans Flex",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1185,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 6.8 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://www.chandebootcamp.com/assets/img/cms/index/hero-people-1-mv5g9c2c.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 15.6 s, 8.8 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4466 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":22,\"css\":62,\"font\":51,\"svg\":2,\"image\":1471,\"js\":592,\"video\":2266,\"other-text\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "592 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://www.chandebootcamp.com/assets/img/cms/index/hero-people-1-mv5g9c2c.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "10 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "330 KB https://www.chandebootcamp.com/assets/img/home/story-walk.webp",
+        "362 KB https://www.chandebootcamp.com/assets/img/home/story-invite.webp",
+        "224 KB https://www.chandebootcamp.com/assets/img/cms/index/land-bg-mobile.webp",
+        "300 KB https://www.chandebootcamp.com/assets/img/cms/index/land-receipt-mv75a1na.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "10 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1815px file shown at 390px, 330 KB tps://www.chandebootcamp.com/assets/img/home/story-walk.webp",
+        "1815px file shown at 390px, 362 KB s://www.chandebootcamp.com/assets/img/home/story-invite.webp",
+        "1547px file shown at 382px, 300 KB bootcamp.com/assets/img/cms/index/land-receipt-mv75a1na.webp",
+        "907px file shown at 273px, 77 KB ndebootcamp.com/assets/img/cms/index/land-atom-mv75fbkx.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "52 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://www.chandebootcamp.com/assets/img/home/story-walk.webp",
+        "https://www.chandebootcamp.com/assets/img/home/story-invite.webp",
+        "https://www.chandebootcamp.com/assets/img/cms/index/land-bg-mobile.webp",
+        "https://www.chandebootcamp.com/assets/img/cms/index/land-receipt-mv75a1na.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "17 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://www.chandebootcamp.com/assets/img/home/story-walk.webp",
+        "https://www.chandebootcamp.com/assets/img/home/story-invite.webp",
+        "https://www.chandebootcamp.com/assets/img/cms/index/land-bg-mobile.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "6 font files on first load (51 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "6 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Phudu",
+        "Phudu",
+        "Phudu"
+      ]
+    }
+  ]
+}

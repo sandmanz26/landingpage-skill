@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-23T13:03:43.525Z",
+  "builtAt": "2026-12-23T16:45:06.351Z",
   "source": "data/references (batch-*.json, captures/*/style.json)",
-  "count": 139,
+  "count": 187,
   "sectors": {
     "commerce": [
       "ref-0001",
@@ -12,7 +12,9 @@
       "ref-0078",
       "ref-0101",
       "ref-0107",
-      "ref-0123"
+      "ref-0123",
+      "ref-0144",
+      "ref-0147"
     ],
     "software": [
       "ref-0002",
@@ -25,7 +27,10 @@
       "ref-0103",
       "ref-0108",
       "ref-0116",
-      "ref-0133"
+      "ref-0133",
+      "ref-0146",
+      "ref-0153",
+      "ref-0155"
     ],
     "health": [
       "ref-0004",
@@ -43,7 +48,8 @@
       "ref-0056",
       "ref-0110",
       "ref-0112",
-      "ref-0119"
+      "ref-0119",
+      "ref-0145"
     ],
     "beauty": [
       "ref-0011",
@@ -68,7 +74,9 @@
       "ref-0077",
       "ref-0102",
       "ref-0109",
-      "ref-0122"
+      "ref-0122",
+      "ref-0152",
+      "ref-0158"
     ],
     "home": [
       "ref-0014"
@@ -76,7 +84,8 @@
     "finance": [
       "ref-0015",
       "ref-0017",
-      "ref-0098"
+      "ref-0098",
+      "ref-0150"
     ],
     "creative": [
       "ref-0019"
@@ -97,7 +106,16 @@
       "ref-0105",
       "ref-0129",
       "ref-0131",
-      "ref-0132"
+      "ref-0132",
+      "ref-0151",
+      "ref-0163",
+      "ref-0165",
+      "ref-0166",
+      "ref-0167",
+      "ref-0170",
+      "ref-0182",
+      "ref-0185",
+      "ref-0187"
     ],
     "agency": [
       "ref-0024",
@@ -118,7 +136,23 @@
       "ref-0135",
       "ref-0136",
       "ref-0137",
-      "ref-0139"
+      "ref-0139",
+      "ref-0169",
+      "ref-0171",
+      "ref-0172",
+      "ref-0173",
+      "ref-0174",
+      "ref-0175",
+      "ref-0176",
+      "ref-0177",
+      "ref-0178",
+      "ref-0179",
+      "ref-0180",
+      "ref-0181",
+      "ref-0183",
+      "ref-0184",
+      "ref-0186",
+      "ref-0188"
     ],
     "fashion": [
       "ref-0025",
@@ -130,7 +164,8 @@
       "ref-0073",
       "ref-0094",
       "ref-0113",
-      "ref-0117"
+      "ref-0117",
+      "ref-0143"
     ],
     "property": [
       "ref-0039",
@@ -138,7 +173,9 @@
       "ref-0049",
       "ref-0093",
       "ref-0120",
-      "ref-0124"
+      "ref-0124",
+      "ref-0142",
+      "ref-0157"
     ],
     "other": [
       "ref-0043",
@@ -155,7 +192,11 @@
       "ref-0106",
       "ref-0118",
       "ref-0125",
-      "ref-0138"
+      "ref-0138",
+      "ref-0154",
+      "ref-0156",
+      "ref-0162",
+      "ref-0168"
     ],
     "education": [
       "ref-0044",
@@ -163,22 +204,29 @@
       "ref-0050",
       "ref-0099",
       "ref-0114",
-      "ref-0127"
+      "ref-0127",
+      "ref-0160",
+      "ref-0161"
     ],
     "hospitality": [
       "ref-0052",
       "ref-0063",
       "ref-0126",
-      "ref-0128"
+      "ref-0128",
+      "ref-0159"
     ],
     "sport": [
       "ref-0070",
       "ref-0080",
-      "ref-0100"
+      "ref-0100",
+      "ref-0141",
+      "ref-0148",
+      "ref-0149"
     ],
     "event": [
       "ref-0086",
-      "ref-0140"
+      "ref-0140",
+      "ref-0164"
     ]
   },
   "groups": [
@@ -13947,6 +13995,3798 @@
             "ui": 8.48,
             "ux": 8.15,
             "innovation": 8.36
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0141",
+      "site": "aramco — shoot for the future",
+      "url": "https://sponsorships.aramco.com/cba/shoot-for-the-future/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Discover our website showcasing Aramco's partnership with the CBA (Chinese Basketball League) for a basketball court revamp project.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "sport",
+      "labels": {
+        "sector": "sport",
+        "note": "Not seen. Desktop load-400 to scroll frames show the browser error 'This site can't be reached' (read.md: net::ERR_HTTP2_PROTOCOL_ERROR); the phone frame shows only a dimmed stadium roof photo under a cookie consent sheet. Re-read from another network or by hand.",
+        "seen": false,
+        "entrance": "loader",
+        "length": "short",
+        "weight": "light",
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "sport",
+          "judges": {
+            "n": 6,
+            "ui": 8.47,
+            "ux": 8.52,
+            "innovation": 8.53
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0142",
+      "site": "air",
+      "url": "https://aircenter.space/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "The striking Grade A business center website",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "property",
+      "labels": {
+        "sector": "property",
+        "pageType": "brand-home",
+        "layout": "composed",
+        "compositions": [
+          "type-over-picture"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "grotesk",
+        "colour": "mono",
+        "colourEnergy": "calm",
+        "imagery": [
+          "3d"
+        ],
+        "motionRecipes": [
+          "staged-entrance"
+        ],
+        "avoid": [
+          "popup-first-screen"
+        ],
+        "brandDevice": "the name's three letters spaced across the screen with an architectural form between them",
+        "business": {
+          "primaryAction": "Choose an office"
+        },
+        "takeaways": [
+          {
+            "pattern": "A short name set as three letters spread to the screen edges",
+            "does": "turns the wordmark into the layout grid of the first screen"
+          },
+          {
+            "pattern": "One white sculptural render on a white ground",
+            "does": "suggests architecture and quality without showing a single room"
+          }
+        ],
+        "note": "Only the first screen was seen: after the cookie button the page did not scroll (read.md, every step at 0px). The header button reads like 'Choose an office' but is small in the frame; not verified.",
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "medium",
+        "lcpS": 3,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "real estate",
+          "judges": {
+            "n": 6,
+            "ui": 8.45,
+            "ux": 8.32,
+            "innovation": 8.22
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0143",
+      "site": "a journey of wonder",
+      "url": "https://d3m0q7z5oju837.cloudfront.net/#/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "A watercolor-illustrated gifting journey by MONOGRID for Brunello Cucinelli, turning editorial storytelling into greeting cards.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "fashion",
+      "labels": {
+        "sector": "fashion",
+        "pageType": "story",
+        "layout": "composed",
+        "compositions": [
+          "type-over-picture"
+        ],
+        "typeExpression": "firm",
+        "typeStyle": "serif-italic-mix",
+        "colour": "duo",
+        "colourEnergy": "calm",
+        "imagery": [
+          "illustration"
+        ],
+        "pictureTreatment": [
+          "full-bleed"
+        ],
+        "avoid": [
+          "loader"
+        ],
+        "brandDevice": "a hand-painted winter journey with a train crossing the scene",
+        "business": {
+          "primaryAction": "Find the perfect gift"
+        },
+        "takeaways": [
+          {
+            "pattern": "Gift guide opened as one painted scene with a single 'find a gift' button",
+            "does": "makes browsing presents feel like the start of a story"
+          },
+          {
+            "pattern": "Serif title with small italic connecting words",
+            "does": "gives a seasonal headline an engraved, card-like voice"
+          }
+        ],
+        "note": "Only the first scene was seen: the page did not scroll (read.md, every step at 0px); it may move on wheel or clicks. The train and a winged figure move across the scene between scroll-0 frames (live canvas, not scroll-linked). Phone stayed on the blank preloader paper.",
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "heavy",
+        "lcpS": 7.3,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "fashion",
+          "judges": {
+            "n": 6,
+            "ui": 8.27,
+            "ux": 8.17,
+            "innovation": 8.21
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0144",
+      "site": "otto — vase u (iii)",
+      "url": "https://ottoobjects.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "OTTO Objects. Vase U (III) is the brand's first steel and glass creation.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "commerce",
+      "labels": {
+        "sector": "commerce",
+        "pageType": "launch",
+        "layout": "composed",
+        "compositions": [
+          "object-thread",
+          "pedestal",
+          "scale-scatter"
+        ],
+        "typeExpression": "firm",
+        "typeStyle": "serif",
+        "colour": "mono",
+        "colourEnergy": "calm",
+        "imagery": [
+          "3d",
+          "photo-real"
+        ],
+        "pictureTreatment": [
+          "tilted",
+          "collage"
+        ],
+        "motionRecipes": [
+          "protagonist-travel",
+          "draw-line",
+          "scatter-land",
+          "type-as-image"
+        ],
+        "avoid": [
+          "loader"
+        ],
+        "brandDevice": "the vase's four circular openings as a mark that travels and becomes the object",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "choose a variant (I, II, III)",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "The product's cross-section used as a dot mark that becomes the product",
+            "does": "lets one simple shape carry the visitor from logo to object"
+          },
+          {
+            "pattern": "Counting the parts down screen by screen ('Four', 'Three') with the object alone in the middle",
+            "does": "explains the configurations as a sequence instead of a table"
+          },
+          {
+            "pattern": "Room photos scattered and tilted around one product card",
+            "does": "shows the object in use and ends on the choice"
+          }
+        ],
+        "note": "Primary action words on scroll-8980 are too small to read; the variant picker is what the frame shows.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "very-heavy",
+        "lcpS": 3.2,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "products",
+          "judges": {
+            "n": 6,
+            "ui": 8.22,
+            "ux": 8.18,
+            "innovation": 8.12
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0145",
+      "site": "numa",
+      "url": "https://numa.uprock.pro/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "A smart insulin pump that helps people with diabetes control glucose more easily in their daily lives.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "health",
+      "labels": {
+        "sector": "health",
+        "pageType": "launch",
+        "layout": "composed",
+        "compositions": [
+          "horizontal-track",
+          "type-over-picture",
+          "offset-pair"
+        ],
+        "typeExpression": "firm",
+        "typeStyle": "grotesk",
+        "colour": "duo",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real",
+          "photo-product",
+          "video"
+        ],
+        "pictureTreatment": [
+          "framed",
+          "full-bleed"
+        ],
+        "motionRecipes": [
+          "frame-grow",
+          "protagonist-travel",
+          "state-change"
+        ],
+        "avoid": [
+          "low-contrast"
+        ],
+        "brandDevice": "the pump's capsule outline used as the frame for every photo",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Pre-order Numa",
+          "visitorFacts": "no",
+          "proof": "numbers"
+        },
+        "takeaways": [
+          {
+            "pattern": "Crop every photo to the product's own outline",
+            "does": "repeats the object's silhouette until the visitor recognises it before seeing it"
+          },
+          {
+            "pattern": "Three stat cards in one row ('72 hours', '100', '50%')",
+            "does": "states the product's benefits as numbers in one glance"
+          },
+          {
+            "pattern": "Pinned short claim with photos changing beside it",
+            "does": "keeps one promise on screen while showing who it is for"
+          }
+        ],
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "very-heavy",
+        "lcpS": 4.5,
+        "webgl": false,
+        "pinned": true,
+        "sideways": true,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "wellbeing",
+          "judges": {
+            "n": 6,
+            "ui": 8,
+            "ux": 8,
+            "innovation": 8.03
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0146",
+      "site": "heron ai",
+      "url": "https://heronaiapp.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Heron is an AI agent that works inside your design tools, reviewing your model, identifies issues, and proposes solutions.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "software",
+      "labels": {
+        "sector": "software",
+        "note": "Not seen. Every frame (load-1200 to phone) shows a Cloudflare 'Performing security verification' page for heronaiapp.com; read.md title 'Just a moment...'. Re-read from another network or by hand.",
+        "seen": false,
+        "entrance": "none",
+        "length": "short",
+        "weight": "light",
+        "lcpS": 4.2,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "products",
+          "judges": {
+            "n": 6,
+            "ui": 7.97,
+            "ux": 8.07,
+            "innovation": 8
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0147",
+      "site": "finegoods.io",
+      "url": "https://finegoods.io/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "A walkable 3D gift town built with WebGL. Stroll Pine Street, step into gift shops, and find curated gift guides from Fine Goods.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "commerce",
+      "labels": {
+        "sector": "commerce",
+        "pageType": "shop",
+        "layout": "grid",
+        "compositions": [
+          "window-open"
+        ],
+        "typeExpression": "quiet",
+        "typeStyle": "serif",
+        "colour": "duo",
+        "colourEnergy": "bold",
+        "imagery": [
+          "3d",
+          "photo-product"
+        ],
+        "pictureTreatment": [
+          "framed"
+        ],
+        "avoid": [
+          "tiny-text"
+        ],
+        "brandDevice": "a walkable 3D street of gift shops as the front door of the store",
+        "business": {
+          "primaryAction": "Walk into town",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "An explorable scene offered first, with a 'skip to the guides' link under it",
+            "does": "gives a playful entry without blocking visitors who just want to shop"
+          },
+          {
+            "pattern": "Browse by occasion, recipient and department as separate card rows",
+            "does": "lets a gift buyer start from the person or the date instead of a product type"
+          }
+        ],
+        "note": "No scroll motion measured (read.md: no fades, scales or sideways movement); only hover colour changes. Prices on cards are not legible in the frames.",
+        "seen": true,
+        "entrance": "none",
+        "length": "medium",
+        "weight": "light",
+        "lcpS": 2.3,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": null,
+          "category": "products",
+          "judges": {
+            "n": 1,
+            "ui": 7.8,
+            "ux": 7.8,
+            "innovation": 7.8
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0148",
+      "site": "equinox",
+      "url": "https://www.equinox.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Equinox.com reimagined through a refined interplay of bold typography, cinematic imagery and disciplined motion.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "sport",
+      "labels": {
+        "sector": "sport",
+        "pageType": "brand-home",
+        "layout": "composed",
+        "compositions": [
+          "type-over-picture",
+          "offset-pair",
+          "statement-band"
+        ],
+        "typeExpression": "firm",
+        "typeStyle": "grotesk",
+        "colour": "dark",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real",
+          "video"
+        ],
+        "pictureTreatment": [
+          "full-bleed",
+          "staggered",
+          "framed"
+        ],
+        "motionRecipes": [
+          "reveal-on-entry"
+        ],
+        "avoid": [
+          "popup-first-screen"
+        ],
+        "brandDevice": "black ground with uppercase statements and dark, warm club photography",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Find a club",
+          "visitorFacts": "yes",
+          "proof": "numbers"
+        },
+        "takeaways": [
+          {
+            "pattern": "Nearby clubs as a map with photo, address and hours beside it",
+            "does": "answers where and when before the visitor asks"
+          },
+          {
+            "pattern": "Short visit form placed right after the map ('2 steps, and you're in')",
+            "does": "turns finding a club into booking a visit on the same screen"
+          },
+          {
+            "pattern": "One plain statement on black between photo sections",
+            "does": "resets the pace and states the brand line without imagery"
+          }
+        ],
+        "seen": true,
+        "entrance": "none",
+        "length": "medium",
+        "weight": "heavy",
+        "lcpS": 4.3,
+        "webgl": false,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": "special kudos",
+          "category": "sport",
+          "judges": {
+            "n": 5,
+            "ui": 7.7,
+            "ux": 7.38,
+            "innovation": 7.28
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0149",
+      "site": "rahwan.horse",
+      "url": "https://rahwan.horse/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "A horse ride told by scrolling, from first light to stars. One toggle turns Egypt into Türkiye. A self-initiated WebGL concept.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "sport",
+      "labels": {
+        "sector": "sport",
+        "pageType": "story",
+        "layout": "composed",
+        "compositions": [
+          "type-over-picture",
+          "offset-pair",
+          "statement-band"
+        ],
+        "typeExpression": "quiet",
+        "typeStyle": "serif-italic-mix",
+        "colour": "duo",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real"
+        ],
+        "pictureTreatment": [
+          "full-bleed",
+          "framed"
+        ],
+        "motionRecipes": [
+          "draw-line"
+        ],
+        "avoid": [
+          "endless-marquee"
+        ],
+        "brandDevice": "chapters of a ride laid out as photo prints and paper notes on sand",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Begin your tale",
+          "visitorFacts": "no",
+          "proof": "reviews"
+        },
+        "takeaways": [
+          {
+            "pattern": "Text set on small paper cards placed over full-bleed photos",
+            "does": "keeps copy readable on busy pictures while feeling like a travel journal"
+          },
+          {
+            "pattern": "Each place as one framed print beside a title, a line and a short list",
+            "does": "gives every stop of a tour the same readable unit, alternating sides"
+          },
+          {
+            "pattern": "Spaced capital chapter labels above italic serif headings",
+            "does": "marks the story's chapters without large type"
+          }
+        ],
+        "note": "Sector could also read as hospitality (a horseback tour offer). The Egypt/Türkiye toggle from the gallery description was not seen in the frames.",
+        "seen": true,
+        "entrance": "none",
+        "length": "medium",
+        "weight": "light",
+        "lcpS": 2.1,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": null,
+          "category": "sport",
+          "judges": {
+            "n": 3,
+            "ui": 7.67,
+            "ux": 7.33,
+            "innovation": 7.33
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0150",
+      "site": "greenlock.io",
+      "url": "https://www.greenlock.io/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Full redesign of Greenlock, independent oversight for family offices. 3D glass, animated product icons and illustrated insights.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "finance",
+      "labels": {
+        "sector": "finance",
+        "pageType": "service",
+        "layout": "grid",
+        "compositions": [
+          "statement-band"
+        ],
+        "typeExpression": "quiet",
+        "typeStyle": "serif",
+        "colour": "duo",
+        "colourEnergy": "calm",
+        "imagery": [
+          "3d",
+          "video"
+        ],
+        "pictureTreatment": [
+          "full-bleed"
+        ],
+        "motionRecipes": [
+          "reveal-on-entry"
+        ],
+        "brandDevice": "lavender and green glass blades with small glass objects as product icons",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "View products",
+          "visitorFacts": "no",
+          "proof": "press"
+        },
+        "takeaways": [
+          {
+            "pattern": "One audited figure as a centred sentence followed by press marks",
+            "does": "states scale and credibility in a single quiet band"
+          },
+          {
+            "pattern": "Service list as rows of name, small 3D icon and one-line description",
+            "does": "makes a long product range scannable and evenly weighted"
+          },
+          {
+            "pattern": "Two-colour abstract picture behind a small serif headline",
+            "does": "sets a calm, premium tone without photos of people or money"
+          }
+        ],
+        "note": "Bank logos (Julius Bär, Citibank, Morgan Stanley) appear as 'we keep tabs on all major private wealth managers', not as clients.",
+        "seen": true,
+        "entrance": "none",
+        "length": "medium",
+        "weight": "heavy",
+        "lcpS": 12.5,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": null,
+          "category": "products",
+          "judges": {
+            "n": 3,
+            "ui": 7.6,
+            "ux": 7.43,
+            "innovation": 7.43
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0151",
+      "site": "travel-transylvania.eu",
+      "url": "https://travel-transylvania.eu/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "A personal travel journal through Transylvania: cities, recipes and stories from Romania, told slowly in sepia, serif and motion.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "culture",
+      "labels": {
+        "sector": "culture",
+        "pageType": "editorial",
+        "layout": "composed",
+        "compositions": [
+          "statement-band",
+          "offset-pair"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "serif",
+        "colour": "chapter-colours",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real"
+        ],
+        "pictureTreatment": [
+          "framed",
+          "staggered"
+        ],
+        "motionRecipes": [
+          "type-as-image",
+          "chapter-ground",
+          "swap-reveal",
+          "reveal-on-entry"
+        ],
+        "avoid": [
+          "loader"
+        ],
+        "brandDevice": "one oversized serif word per chapter on a changing earth-toned ground",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "not seen",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Each chapter named by one oversized word that slides in, with two or three small photos around it",
+            "does": "gives every theme a clear title and a picture hint in one screen"
+          },
+          {
+            "pattern": "Pinned text column while the picture beside it swaps step by step",
+            "does": "tells a place as a sequence without leaving the reader's line of text"
+          },
+          {
+            "pattern": "Ground colour changes per chapter in muted earth tones",
+            "does": "marks where one theme ends and the next begins"
+          }
+        ],
+        "note": "Sector could also read as hospitality (travel). German-language site. A cookie notice sits bottom-left in every scroll frame.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "heavy",
+        "lcpS": 2.9,
+        "webgl": true,
+        "pinned": true,
+        "sideways": true,
+        "parallax": true,
+        "gallery": {
+          "award": null,
+          "category": "travel",
+          "judges": {
+            "n": 3,
+            "ui": 7.57,
+            "ux": 7.9,
+            "innovation": 7.73
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0152",
+      "site": "siglitos.com",
+      "url": "https://www.siglitos.com/en/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Siglitos is an ice pop brand with a playful new identity, expressed through an interactive website.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "food",
+      "labels": {
+        "sector": "food",
+        "avoid": [
+          "loader"
+        ],
+        "note": "Seen only as a loading screen (logo and bar on yellow, cookie banner below); the reader never reached the content. Re-read by hand.",
+        "seen": false,
+        "entrance": "none",
+        "length": "short",
+        "weight": "heavy",
+        "lcpS": 2.6,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": null,
+          "category": "products",
+          "judges": {
+            "n": 2,
+            "ui": 7.5,
+            "ux": 7,
+            "innovation": 8
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0153",
+      "site": "optik ai",
+      "url": "https://optikai.io/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Find the right accounts, reach buyers, keep deals moving, and know where to focus next, all in one platform.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "software",
+      "labels": {
+        "sector": "software",
+        "pageType": "brand-home",
+        "layout": "grid",
+        "compositions": [
+          "pedestal"
+        ],
+        "typeExpression": "quiet",
+        "typeStyle": "grotesk",
+        "colour": "mono",
+        "colourEnergy": "calm",
+        "imagery": [
+          "3d",
+          "ui"
+        ],
+        "motionRecipes": [
+          "staged-entrance",
+          "build-on-scroll"
+        ],
+        "avoid": [
+          "popup-first-screen"
+        ],
+        "brandDevice": "a glass version of the logo mark that the first screen is built around",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Get Started",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Headline split around a central 3D mark",
+            "does": "puts the brand symbol at the centre of the first screen and reads around it"
+          },
+          {
+            "pattern": "Pinned stack of product cards, one task per card (do the outreach, keep deals moving, know where to focus)",
+            "does": "explains a multi-part product as a day's sequence of jobs"
+          },
+          {
+            "pattern": "One-hue palette with glass surfaces",
+            "does": "keeps a feature-heavy page visually unified"
+          }
+        ],
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "light",
+        "lcpS": 2.9,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": "special kudos",
+          "category": "products",
+          "judges": {
+            "n": 5,
+            "ui": 7.38,
+            "ux": 7.36,
+            "innovation": 7.32
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0154",
+      "site": "prevent.es",
+      "url": "https://www.prevent.es/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "An immersive digital experience for PREVENT, combining cinematic motion, interactive storytelling and modern security solutions.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "other",
+      "labels": {
+        "sector": "other",
+        "pageType": "service",
+        "layout": "composed",
+        "compositions": [
+          "type-over-picture",
+          "pedestal"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "condensed",
+        "colour": "dark",
+        "colourEnergy": "bold",
+        "imagery": [
+          "photo-real",
+          "3d"
+        ],
+        "pictureTreatment": [
+          "full-bleed",
+          "cut-out"
+        ],
+        "motionRecipes": [
+          "staged-entrance",
+          "build-on-scroll",
+          "state-change"
+        ],
+        "avoid": [
+          "popup-first-screen"
+        ],
+        "brandDevice": "a security-camera viewfinder (REC, CAM 01, timestamp) framing the city and the products",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Más información",
+          "visitorFacts": "yes",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "One verb per product line set huge behind the product (see, control, protect)",
+            "does": "names what each product does for the customer before any copy is read"
+          },
+          {
+            "pattern": "The first screen framed as the brand's own camera view",
+            "does": "makes the service itself the frame of the page"
+          },
+          {
+            "pattern": "A product that opens into its parts as the visitor scrolls",
+            "does": "shows what is inside without a spec table"
+          }
+        ],
+        "note": "Sector is security installation for residential communities (no vocabulary value; could also read as property). Phone number in the header counted as visitor facts. Spanish-language site.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "heavy",
+        "lcpS": 3,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": null,
+          "category": "services",
+          "judges": {
+            "n": 4,
+            "ui": 7.35,
+            "ux": 7.35,
+            "innovation": 7.35
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0155",
+      "site": "thedot.space",
+      "url": "https://www.thedot.space/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Find the hours that feel like you. Try days that work for others, keep what feels right and change how you see and feel time.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "software",
+      "labels": {
+        "sector": "software",
+        "pageType": "launch",
+        "layout": "grid",
+        "compositions": [
+          "offset-pair"
+        ],
+        "typeExpression": "quiet",
+        "typeStyle": "grotesk",
+        "colour": "mono",
+        "colourEnergy": "calm",
+        "imagery": [
+          "ui"
+        ],
+        "pictureTreatment": [
+          "framed"
+        ],
+        "motionRecipes": [
+          "staged-entrance",
+          "reveal-on-entry"
+        ],
+        "brandDevice": "the page dressed as a product manual: edition number, side labels, lettered callouts and a barcode",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Join the beta",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Device screens drawn as outlines with lettered callout lines",
+            "does": "explains an app's features like a technical diagram rather than a glossy mockup"
+          },
+          {
+            "pattern": "Short two-line statements, each paired with one app screen",
+            "does": "walks through the product one idea per screen"
+          },
+          {
+            "pattern": "One pinned beta button through the whole scroll",
+            "does": "keeps the single action available at every step"
+          }
+        ],
+        "seen": true,
+        "entrance": "none",
+        "length": "medium",
+        "weight": "light",
+        "lcpS": 2.5,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": null,
+          "category": "products",
+          "judges": {
+            "n": 3,
+            "ui": 7.27,
+            "ux": 7.27,
+            "innovation": 7.27
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0156",
+      "site": "karnery.com",
+      "url": "https://karnery.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Live site of a working telecom design firm. Real engineering meets AI: Rhino CAD models, Blender and AI in one 3D scroll story.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "other",
+      "labels": {
+        "sector": "other",
+        "pageType": "service",
+        "layout": "composed",
+        "compositions": [
+          "object-thread",
+          "pedestal"
+        ],
+        "typeExpression": "firm",
+        "typeStyle": "grotesk",
+        "colour": "mono",
+        "colourEnergy": "calm",
+        "imagery": [
+          "3d",
+          "illustration"
+        ],
+        "pictureTreatment": [
+          "cut-out"
+        ],
+        "motionRecipes": [
+          "build-on-scroll",
+          "count-from-real",
+          "protagonist-travel"
+        ],
+        "brandDevice": "one antenna headframe that turns from a desk plan into a rotating 3D tower",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Contact us",
+          "visitorFacts": "no",
+          "proof": "numbers"
+        },
+        "takeaways": [
+          {
+            "pattern": "The firm's real deliverable drawn first as a plan, then built up into a model as the visitor scrolls",
+            "does": "shows the work process from drawing to result in one continuous object"
+          },
+          {
+            "pattern": "Year-by-year project counts beside a running total bar list",
+            "does": "turns track record into figures the visitor can read at a glance"
+          },
+          {
+            "pattern": "A small mono caption box naming the current view and angle",
+            "does": "gives an engineering tone and tells the visitor what they are looking at"
+          }
+        ],
+        "note": "Sector is telecom engineering design (no vocabulary value; could read as agency). The reader hit its time budget (read.md 'NOT DONE: time budget reached'); no phone frame was captured.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "very-heavy",
+        "lcpS": 2.7,
+        "webgl": true,
+        "pinned": true,
+        "sideways": true,
+        "parallax": true,
+        "gallery": {
+          "award": null,
+          "category": "services",
+          "judges": {
+            "n": 3,
+            "ui": 7.2,
+            "ux": 7.7,
+            "innovation": 7.7
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0157",
+      "site": "theresidentialeye.com",
+      "url": "https://www.theresidentialeye.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Las Vegas home appraiser. Every page draws its own blueprint, line by line, and the site turns day or night with the local sun.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "property",
+      "labels": {
+        "sector": "property",
+        "pageType": "service",
+        "layout": "grid",
+        "typeExpression": "quiet",
+        "typeStyle": "serif-italic-mix",
+        "colour": "duo",
+        "colourEnergy": "calm",
+        "imagery": [
+          "illustration"
+        ],
+        "motionRecipes": [
+          "draw-line",
+          "reveal-on-entry"
+        ],
+        "brandDevice": "architectural line drawings that draw themselves, one per section, like a set of blueprints",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Get a Fee Quote",
+          "visitorFacts": "yes",
+          "proof": "certificates"
+        },
+        "takeaways": [
+          {
+            "pattern": "Line drawing of the subject that draws itself under the headline",
+            "does": "shows the service's precision as the page loads without needing a photo"
+          },
+          {
+            "pattern": "Credential strip directly below the first screen",
+            "does": "puts licences and standards where a cautious professional buyer looks first"
+          },
+          {
+            "pattern": "Three-step request-inspection-report line with a stated turnaround",
+            "does": "makes the process and response time concrete before the contact band"
+          }
+        ],
+        "note": "Credential labels (NV Licensed, FHA, USPAP-type chips) read from scroll-719 at small size; day/night switch from the gallery note was not seen in the frames.",
+        "seen": true,
+        "entrance": "none",
+        "length": "medium",
+        "weight": "light",
+        "lcpS": 2.3,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": null,
+          "category": "real estate",
+          "judges": {
+            "n": 3,
+            "ui": 7.1,
+            "ux": 7.77,
+            "innovation": 7.1
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0158",
+      "site": "burgez.com",
+      "url": "https://burgez.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "BURGEZ® is an Italian fast food brand serving bold flavours, uncompromising taste and irreverent attitude.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "food",
+      "labels": {
+        "sector": "food",
+        "pageType": "brand-home",
+        "layout": "wild",
+        "compositions": [
+          "type-over-picture",
+          "pedestal"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "condensed",
+        "colour": "chapter-colours",
+        "colourEnergy": "bold",
+        "imagery": [
+          "photo-product",
+          "3d"
+        ],
+        "pictureTreatment": [
+          "full-bleed",
+          "cut-out",
+          "tilted"
+        ],
+        "motionRecipes": [
+          "type-as-image"
+        ],
+        "avoid": [
+          "loader",
+          "scroll-jacking",
+          "popup-first-screen"
+        ],
+        "brandDevice": "heavy condensed caps and warning-label tags ('Addiction', 'Craving', 'Excess') around the burger",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "ORDER NOW",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Mock warning labels pinned around the product",
+            "does": "turns the brand's tone of voice into the layout of the product section"
+          },
+          {
+            "pattern": "Locations as a wall of giant city names",
+            "does": "makes the list of places itself the picture of the section"
+          }
+        ],
+        "note": "Page moves on wheel events only, so scroll frames are labelled by order, all at 0px. Locations show city names, no addresses or hours seen.",
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "medium",
+        "lcpS": 10.1,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": null,
+          "category": "food/drink",
+          "judges": {
+            "n": 1,
+            "ui": 7,
+            "ux": 7,
+            "innovation": 7
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0159",
+      "site": "rediscoversrilanka.com",
+      "url": "https://rediscoversrilanka.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Private, tailor-made luxury holidays in Sri Lanka, crafted by local experts. Unhurried routes, secluded hideaways, deep culture.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "hospitality",
+      "labels": {
+        "sector": "hospitality",
+        "pageType": "service",
+        "layout": "composed",
+        "compositions": [
+          "horizontal-track"
+        ],
+        "typeExpression": "firm",
+        "typeStyle": "condensed",
+        "colour": "chapter-colours",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real",
+          "video"
+        ],
+        "pictureTreatment": [
+          "full-bleed",
+          "framed"
+        ],
+        "avoid": [
+          "loader",
+          "popup-first-screen"
+        ],
+        "brandDevice": "condensed caps with a gold italic second line, over dark photographic landscapes",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Begin a conversation",
+          "visitorFacts": "no",
+          "proof": "reviews"
+        },
+        "takeaways": [
+          {
+            "pattern": "Pinned chapter title while journey cards slide past sideways",
+            "does": "lets a visitor browse many itineraries without a long vertical list"
+          },
+          {
+            "pattern": "Traveller-type strip (family, couples, private groups, honeymoon) as tall photo panels",
+            "does": "lets visitors pick themselves before reading any itinerary"
+          },
+          {
+            "pattern": "Star-rated review row early in the page",
+            "does": "answers trust for a high-price, remote purchase before the offer details"
+          }
+        ],
+        "note": "Seasonal Christmas ornaments and 'Twelve days of a Ceylon Christmas' banner were on the page when read; they are a campaign layer, not the base design.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "medium",
+        "lcpS": 2.9,
+        "webgl": false,
+        "pinned": true,
+        "sideways": true,
+        "parallax": true,
+        "gallery": {
+          "award": null,
+          "category": "travel",
+          "judges": {
+            "n": 3,
+            "ui": 6.97,
+            "ux": 7.13,
+            "innovation": 7.13
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0160",
+      "site": "youthnotes.xq.institute",
+      "url": "https://youthnotes.xq.institute/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Press play to hear 18 graduates tell their high school stories. Flip the cassette for the songs that take them back.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "education",
+      "labels": {
+        "sector": "education",
+        "pageType": "story",
+        "layout": "grid",
+        "typeExpression": "firm",
+        "typeStyle": "custom-display",
+        "colour": "duo",
+        "colourEnergy": "bold",
+        "imagery": [
+          "illustration",
+          "photo-real"
+        ],
+        "pictureTreatment": [
+          "framed",
+          "tilted"
+        ],
+        "motionRecipes": [
+          "staged-entrance"
+        ],
+        "brandDevice": "a cassette tape: each story is a track, the second side holds songs ('Flip side')",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Play all",
+          "visitorFacts": "no",
+          "proof": "people"
+        },
+        "takeaways": [
+          {
+            "pattern": "Collection presented as one physical object with sides and tracks",
+            "does": "gives a set of testimonies an order and a reason to press play"
+          },
+          {
+            "pattern": "Flip-side switch next to the play button",
+            "does": "offers a second layer of content without a second page"
+          }
+        ],
+        "note": "Cassette intro at load-1200 covers the screen briefly but content follows by 2500 ms; treated as an intro animation, not a loader.",
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "light",
+        "lcpS": 4.9,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": null,
+          "category": "education",
+          "judges": {
+            "n": 3,
+            "ui": 6.83,
+            "ux": 7.17,
+            "innovation": 6.83
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0161",
+      "site": "vordingborg privatskole",
+      "url": "https://vordingborgprivatskole.dk/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Breaking the school uniform. A circular atrium becomes the heart of a school's visual identity and digital experience.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "education",
+      "labels": {
+        "sector": "education",
+        "pageType": "brand-home",
+        "layout": "composed",
+        "compositions": [
+          "offset-pair"
+        ],
+        "typeExpression": "firm",
+        "typeStyle": "serif-italic-mix",
+        "colour": "duo",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real"
+        ],
+        "pictureTreatment": [
+          "collage",
+          "framed"
+        ],
+        "motionRecipes": [
+          "staged-entrance",
+          "state-change"
+        ],
+        "brandDevice": "circles taken from the school's round atrium: round photos, round value badges, a faint ring at the page edge",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Bliv elev",
+          "visitorFacts": "yes",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Building's signature shape reused as the crop for every picture and badge",
+            "does": "ties the identity to a real place the families know"
+          },
+          {
+            "pattern": "Numbered four-step admission path with the action under it",
+            "does": "shows parents exactly what happens after they apply"
+          },
+          {
+            "pattern": "Two actions side by side: enrol and book a tour",
+            "does": "gives an undecided visitor a smaller first step"
+          }
+        ],
+        "note": "Page in Danish. Contact panel at scroll-5240 shows phone and email; footer shows address.",
+        "seen": true,
+        "entrance": "none",
+        "length": "medium",
+        "weight": "heavy",
+        "lcpS": 4.1,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "special kudos",
+          "category": "education",
+          "judges": {
+            "n": 5,
+            "ui": 6.74,
+            "ux": 6.74,
+            "innovation": 6.74
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0162",
+      "site": "ern holding",
+      "url": "https://ern.com.tr/en",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "An immersive corporate website uniting ERN Holding's diverse industries, bold visual storytelling and sustainability vision.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "other",
+      "labels": {
+        "sector": "other",
+        "pageType": "brand-home",
+        "layout": "grid",
+        "typeExpression": "quiet",
+        "typeStyle": "grotesk",
+        "colour": "dark",
+        "colourEnergy": "bold",
+        "imagery": [
+          "video"
+        ],
+        "pictureTreatment": [
+          "framed"
+        ],
+        "motionRecipes": [
+          "staged-entrance"
+        ],
+        "avoid": [
+          "loader",
+          "popup-first-screen"
+        ],
+        "brandDevice": "lime second lines and a green glow on black across every section",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Discover ERN Holding",
+          "visitorFacts": "no",
+          "proof": "numbers"
+        },
+        "takeaways": [
+          {
+            "pattern": "Two-line headline with the second line in the accent colour",
+            "does": "pairs a mission with a concrete claim in one glance, repeated per section"
+          },
+          {
+            "pattern": "Sustainability targets as a grid of stat cards",
+            "does": "turns a vision statement into checkable figures"
+          }
+        ],
+        "note": "Picture slots in many frames were dark or empty when read, so imagery is taken mostly from read.md. Primary action read from the scroll-3650 button at small size.",
+        "seen": true,
+        "entrance": "loader",
+        "length": "medium",
+        "weight": "heavy",
+        "lcpS": 12.8,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "special kudos",
+          "category": "services",
+          "judges": {
+            "n": 5,
+            "ui": 6.66,
+            "ux": 6.68,
+            "innovation": 6.56
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0163",
+      "site": "bulles",
+      "url": "https://experience.projetbulles.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Designed with students, Bulles turns their imaginations into a vivid, sensitive digital experience that feels like them.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "culture",
+      "labels": {
+        "sector": "culture",
+        "pageType": "story",
+        "layout": "wild",
+        "typeExpression": "quiet",
+        "typeStyle": "grotesk",
+        "colour": "full-palette",
+        "colourEnergy": "calm",
+        "imagery": [
+          "3d",
+          "illustration"
+        ],
+        "avoid": [
+          "loader",
+          "entrance-gate",
+          "popup-first-screen",
+          "scroll-jacking"
+        ],
+        "brandDevice": "soap bubbles that each hold one student's drawings, floating around a dream tree",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Découvrir les bulles",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Short first-person lines appear one at a time before the world opens",
+            "does": "sets the voice of the young authors before showing their work"
+          },
+          {
+            "pattern": "Each body of work held inside its own floating container",
+            "does": "gives every contributor a separate, equal place in one scene"
+          }
+        ],
+        "note": "Experience moves on wheel or click only; frames are in order but all at 0px. Final frames show a blank card opening over the scene, content not read.",
+        "seen": true,
+        "entrance": "gate",
+        "length": "short",
+        "weight": "very-heavy",
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "art",
+          "judges": {
+            "n": 6,
+            "ui": 8.68,
+            "ux": 8.35,
+            "innovation": 8.7
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0164",
+      "site": "chande bootcamp 2026",
+      "url": "https://www.chandebootcamp.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "A three-day gathering of Vietnam's design community — a return to nature, and a space to understand one another",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "event",
+      "labels": {
+        "sector": "event",
+        "pageType": "event",
+        "layout": "wild",
+        "compositions": [
+          "type-over-picture",
+          "statement-band"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "condensed",
+        "colour": "chapter-colours",
+        "colourEnergy": "bold",
+        "imagery": [
+          "photo-real",
+          "video"
+        ],
+        "pictureTreatment": [
+          "full-bleed",
+          "collage",
+          "tilted"
+        ],
+        "motionRecipes": [
+          "scatter-land"
+        ],
+        "avoid": [
+          "loader",
+          "endless-marquee"
+        ],
+        "brandDevice": "lime pill row and event-paper stickers (tickets, stamps, badges) over documentary photos",
+        "business": {
+          "priceVisible": "no",
+          "visitorFacts": "yes",
+          "proof": "people"
+        },
+        "takeaways": [
+          {
+            "pattern": "Programme printed as stickers and tickets that land on the event photo",
+            "does": "tells the schedule as souvenirs of the day instead of a table"
+          },
+          {
+            "pattern": "Full-width manifesto sentence with some words dimmed",
+            "does": "gives the gathering's reason in one read with the key words carried forward"
+          },
+          {
+            "pattern": "Speaker roles listed as large stacked lines",
+            "does": "shows who attends by craft rather than by logo"
+          }
+        ],
+        "note": "Primary action buttons in scroll-8087 too small to read. visitorFacts from '03 days' and dates in the header strip; place not legible.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "heavy",
+        "lcpS": 6.8,
+        "webgl": true,
+        "pinned": true,
+        "sideways": true,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "other",
+          "judges": {
+            "n": 6,
+            "ui": 8.47,
+            "ux": 8.35,
+            "innovation": 8.37
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0165",
+      "site": "the triadic ballet ai",
+      "url": "https://www.thetriadicballetai.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "A digital reinterpretation of Oskar Schlemmer's Triadic Ballet, blending AI imagery, motion and experimental web design.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "culture",
+      "labels": {
+        "sector": "culture",
+        "pageType": "story",
+        "layout": "composed",
+        "compositions": [
+          "type-over-picture",
+          "statement-band"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "grotesk",
+        "colour": "chapter-colours",
+        "colourEnergy": "bold",
+        "imagery": [
+          "photo-real"
+        ],
+        "pictureTreatment": [
+          "cut-out",
+          "framed"
+        ],
+        "motionRecipes": [
+          "chapter-ground"
+        ],
+        "avoid": [
+          "loader"
+        ],
+        "brandDevice": "one stage colour per act, laid over black-and-white archive photography",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "none seen",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "A ground colour assigned to each chapter of the story",
+            "does": "tells the visitor which part they are in without a heading"
+          },
+          {
+            "pattern": "Thin-ruled fact table beside one large photo",
+            "does": "gives each chapter a short, scannable summary next to its picture"
+          }
+        ],
+        "note": "Reader could not scroll by wheel at first (read.md 'the page does not scroll' on steps 1-3); frames from 900px on were captured. Layout under the phone loader not seen.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "heavy",
+        "lcpS": 13.1,
+        "webgl": false,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "art",
+          "judges": {
+            "n": 6,
+            "ui": 8.47,
+            "ux": 8.35,
+            "innovation": 8.15
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0166",
+      "site": "icare — a worldlabs showcase",
+      "url": "https://www.icare-game.world/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Icare is a story about history's greatest minds. This project was built as a showcase of World Lab's Marble and SparkJS 2.0.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "culture",
+      "labels": {
+        "sector": "culture",
+        "note": "Seen only as a loader/intro: every frame shows a drifting feather on a dark gradient with the World Labs logo, then a 'Marble' title (read.md: ta-drift, ta-sway running; 0 text elements; page did not scroll). The 3D world itself was not reached; phone not captured. Sector could also read as software.",
+        "seen": false,
+        "entrance": "loader",
+        "length": "short",
+        "weight": "light",
+        "lcpS": 1.8,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "entertainment",
+          "judges": {
+            "n": 6,
+            "ui": 8.47,
+            "ux": 8.22,
+            "innovation": 8.58
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0167",
+      "site": "spotify wrapped party",
+      "url": "https://wrapped-party.activetheory.dev/en",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Spotify's first multiplayer Wrapped experience, letting up to 10 friends compare 2025 listening in a real-time party.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "culture",
+      "labels": {
+        "sector": "culture",
+        "note": "Seen as a blank screen only: every load, scroll and phone frame is an empty cream field (read.md: 0 text elements at every load step, page did not scroll). Likely a loader or an app that needs interaction; nothing to describe. Sector could also read as software.",
+        "seen": false,
+        "entrance": "loader",
+        "length": "short",
+        "weight": "heavy",
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "entertainment",
+          "judges": {
+            "n": 6,
+            "ui": 8.47,
+            "ux": 8.33,
+            "innovation": 8.47
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0168",
+      "site": "awards racing",
+      "url": "https://awards.racing/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Browser racing game — drift mechanics meets vehicular combat in the world of design. Built with three.js + Bullet physics.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "other",
+      "labels": {
+        "sector": "other",
+        "imagery": [
+          "3d"
+        ],
+        "avoid": [
+          "entrance-gate"
+        ],
+        "brandDevice": "a cartoon 3D character holding the credits board",
+        "note": "Seen only as the game's intro sequence: black screen to 2500ms, title card, health-warning gate, credits screen, then 'Welcome Drifter-77'. The game itself was not played or seen; layout, type and colour of the game are not labelled.",
+        "seen": true,
+        "entrance": "gate",
+        "length": "short",
+        "weight": "very-heavy",
+        "lcpS": 29,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "web design/dev",
+          "judges": {
+            "n": 6,
+            "ui": 8.46,
+            "ux": 8.43,
+            "innovation": 8.84
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0169",
+      "site": "adrien quechon 2026 website",
+      "url": "https://adrienquechon.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Adrien Quéchon, a French freelance creative developer, presents his 2026 website. Co-founder of Okey Studio.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "portfolio",
+        "layout": "composed",
+        "typeExpression": "firm",
+        "typeStyle": "serif",
+        "colour": "mono",
+        "colourEnergy": "calm",
+        "imagery": [
+          "3d"
+        ],
+        "avoid": [
+          "loader"
+        ],
+        "brandDevice": "a fixed full-screen WebGL field with HUD-style mono labels in the corners",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Contact",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Pinned full-screen canvas while text blocks pass over it",
+            "does": "keeps one atmosphere for the whole page while the copy changes"
+          },
+          {
+            "pattern": "Small mono labels fixed in the four corners",
+            "does": "frames the screen like an instrument panel and keeps navigation in reach"
+          }
+        ],
+        "note": "read.md steps 1-4: '<canvas>' pinned at every step. Scroll stopped at step 4 of 10, the work section was not seen.",
+        "seen": true,
+        "entrance": "none",
+        "length": "medium",
+        "weight": "light",
+        "lcpS": 10.6,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "web design/dev",
+          "judges": {
+            "n": 6,
+            "ui": 8.45,
+            "ux": 8.08,
+            "innovation": 8.53
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0170",
+      "site": "spectral field",
+      "url": "https://www.robfwa.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Turn any track into a unique artwork that draws itself in sync with the music — entirely in your browser.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "culture",
+      "labels": {
+        "sector": "culture",
+        "layout": "composed",
+        "typeExpression": "quiet",
+        "typeStyle": "mono",
+        "colour": "dark",
+        "colourEnergy": "calm",
+        "imagery": [
+          "3d"
+        ],
+        "brandDevice": "a generated spiky star that the music draws",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Use your own track",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "One generated object above a three-line how-to and one action",
+            "does": "explains an experimental tool in the first screen before it starts"
+          }
+        ],
+        "note": "After pressing 'Skip to end — reveal the full artwork' (read.md Entrance) the screen is a black canvas with a player bar; the artwork did not draw in the headless frames. The start screen is content, not a gate.",
+        "seen": true,
+        "entrance": "gate",
+        "length": "short",
+        "weight": "light",
+        "lcpS": 6,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "art",
+          "judges": {
+            "n": 6,
+            "ui": 8.45,
+            "ux": 8.65,
+            "innovation": 8.53
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0171",
+      "site": "emotion agency",
+      "url": "https://emotion-agency.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Technology as emotion. We turn code into feeling, motion into meaning, and interaction into intention.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "note": "Seen only as an entrance gate: wordmark, one line, a progress bar (load-2500) and 'Enter with audio / Enter without audio' (load-4500, phone); read.md 'the page did not scroll' at every step. The site behind it was not seen.",
+        "seen": false,
+        "entrance": "none",
+        "length": "short",
+        "weight": "heavy",
+        "lcpS": 2.4,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "agency",
+          "judges": {
+            "n": 6,
+            "ui": 8.44,
+            "ux": 8.28,
+            "innovation": 9.07
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0172",
+      "site": "monolog",
+      "url": "https://bymonolog.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Building change-making web and brand experiences for founder-led brands who refuse to be underestimated.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "service",
+        "layout": "composed",
+        "compositions": [
+          "type-over-picture",
+          "index-in-type"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "grotesk",
+        "colour": "mono",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real",
+          "video"
+        ],
+        "pictureTreatment": [
+          "framed",
+          "collage"
+        ],
+        "motionRecipes": [
+          "frame-grow",
+          "reveal-on-entry"
+        ],
+        "brandDevice": "a giant faint wordmark behind the hero and client-win cards",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Schedule an intro call",
+          "visitorFacts": "no",
+          "proof": "numbers"
+        },
+        "takeaways": [
+          {
+            "pattern": "Client results as small cards laid on the hero photo",
+            "does": "puts a measured outcome in the first screen beside the promise"
+          },
+          {
+            "pattern": "A headline split in two by a picture that grows",
+            "does": "turns one statement into a chapter opening as the visitor scrolls"
+          },
+          {
+            "pattern": "Services listed as large type lines",
+            "does": "reads as a list and as a display at once, without icon cards"
+          }
+        ],
+        "note": "Proof also includes client logos (scroll-900) and a quote (scroll-1800). Header action reads 'Start a project'.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "light",
+        "lcpS": 6.8,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "agency",
+          "judges": {
+            "n": 6,
+            "ui": 8.43,
+            "ux": 8.47,
+            "innovation": 8.42
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0173",
+      "site": "arthur engel — portfolio",
+      "url": "https://aengel.io/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Fully immersive WebGPU experience with scroll-driven navigation, and a lite version for mobile devices.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "note": "Seen only as a loader and an entrance gate: load-400 to load-4500 show a counter running 0 → 95 beside a small 'variant / portfolio' card on a near-black ground, every scroll frame shows the counter at 100 and a small 'enter the experience' line; phone 390 shows the same card with 'READY' and '85'. Read.md: the page does not scroll (page height 900px, one WebGL canvas covering 100%). Nothing of the portfolio itself was seen; not described further.",
+        "seen": false,
+        "entrance": "none",
+        "length": "short",
+        "weight": "very-heavy",
+        "lcpS": 3.9,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "web design/dev",
+          "judges": {
+            "n": 6,
+            "ui": 8.42,
+            "ux": 8.46,
+            "innovation": 8.55
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0174",
+      "site": "orgnzm studio",
+      "url": "https://orgnzm.studio/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Building digital ecosystems that grow and deliver results.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "brand-home",
+        "layout": "composed",
+        "compositions": [
+          "object-thread",
+          "index-in-type"
+        ],
+        "typeExpression": "firm",
+        "typeStyle": "grotesk",
+        "colour": "duo",
+        "colourEnergy": "bold",
+        "imagery": [
+          "3d",
+          "photo-real"
+        ],
+        "pictureTreatment": [
+          "framed"
+        ],
+        "motionRecipes": [
+          "protagonist-travel",
+          "reveal-on-entry"
+        ],
+        "brandDevice": "a red-veined 3D rock that stays on screen and moves between sections",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Contact us",
+          "visitorFacts": "no",
+          "proof": "reviews"
+        },
+        "takeaways": [
+          {
+            "pattern": "One sculptural object pinned through the opening sections",
+            "does": "ties the promise, the numbers and the industries together as one thread"
+          },
+          {
+            "pattern": "Services as a stack of large type lines with only the current one in full ink",
+            "does": "lists the offer as a single readable column and marks where the visitor is"
+          },
+          {
+            "pattern": "Industries served as pills around the central object",
+            "does": "lets a visitor find their own field at a glance"
+          }
+        ],
+        "note": "Entrance fact says loader, but load-400 already shows the headline; no blocking loader seen. Pixelated pictures in scroll-2654 to scroll-3551 may resolve on scroll; not measured. Proof also includes numbers (scroll-859 '10', '86').",
+        "seen": true,
+        "entrance": "loader",
+        "length": "long",
+        "weight": "very-heavy",
+        "lcpS": 1.8,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "agency",
+          "judges": {
+            "n": 6,
+            "ui": 8.42,
+            "ux": 8.4,
+            "innovation": 8.4
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0175",
+      "site": "dobre agency",
+      "url": "https://dobre.agency/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "We start with brand, and craft digital solutions where design, technology and commercial thinking work as one.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "brand-home",
+        "layout": "composed",
+        "typeExpression": "quiet",
+        "typeStyle": "grotesk",
+        "colour": "mono",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real",
+          "ui",
+          "3d"
+        ],
+        "pictureTreatment": [
+          "full-bleed",
+          "framed"
+        ],
+        "avoid": [
+          "loader"
+        ],
+        "brandDevice": "particle clouds that form objects such as a pair of scales",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Contact",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Each case as the client's own photo full-screen with their site in a card on top",
+            "does": "shows the work in the client's world rather than as a thumbnail grid"
+          },
+          {
+            "pattern": "A drawn figure made of particles behind a two-word line",
+            "does": "gives the brand a symbol without a photo or logo"
+          }
+        ],
+        "note": "Read.md: scroll stopped at step 3 of 10, so only the first three cases were seen. Named client cases act as proof but no reviews or numbers were seen.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "medium",
+        "lcpS": 3.5,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "agency",
+          "judges": {
+            "n": 6,
+            "ui": 8.42,
+            "ux": 8.33,
+            "innovation": 8.47
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0176",
+      "site": "the ride",
+      "url": "https://arunnm.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "An experiment with AI, storytelling and interaction. A personal experience built as a first-person motorcycle ride.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "note": "Seen only as an entrance gate: load-400 is black, load-1200 a small play mark, load-2500 onward and every scroll frame show 'I'VE GOT AN EXTRA HELMET. Coming along?' with an 'I'm in' button over a dark blurred photo; phone 390 the same. Read.md: the page does not scroll (900px), 'preloader__enter' button, 2 videos (1 autoplay). Nothing behind the gate was seen; not described further.",
+        "seen": false,
+        "entrance": "none",
+        "length": "short",
+        "weight": "heavy",
+        "lcpS": 8.6,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "web design/dev",
+          "judges": {
+            "n": 6,
+            "ui": 8.4,
+            "ux": 7.8,
+            "innovation": 8.72
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0177",
+      "site": "the power of storytelling",
+      "url": "https://storytelling.noomoagency.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "An immersive 3D journey through fire and ice that reveals how digital storytelling shapes the brands you love.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "note": "Seen only as a loader: load-400 to load-4500, scroll-900 and scroll-1800 and phone 390 show only a small pixel-art bird flapping in the centre of a lavender gradient. Read.md counts 19-31 text elements and pinned headings at scroll 900-1800, but none were visible in the frames; scroll stopped at step 2 of 10. Not described further.",
+        "seen": false,
+        "entrance": "none",
+        "length": "very-long",
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "agency",
+          "judges": {
+            "n": 6,
+            "ui": 8.4,
+            "ux": 8.42,
+            "innovation": 8.62
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0178",
+      "site": "gianluca boccia — still drawing",
+      "url": "https://www.gianlucaboccia.me/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "A designer's life in one continuous line. An interactive portfolio and personal tribute to Osvaldo Cavandoli's La Linea.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "story",
+        "layout": "composed",
+        "compositions": [
+          "object-thread"
+        ],
+        "typeExpression": "quiet",
+        "typeStyle": "grotesk",
+        "colour": "chapter-colours",
+        "colourEnergy": "calm",
+        "imagery": [
+          "illustration"
+        ],
+        "motionRecipes": [
+          "draw-line",
+          "chapter-ground"
+        ],
+        "avoid": [
+          "popup-first-screen"
+        ],
+        "brandDevice": "one continuous drawn line that a pen extends as the visitor scrolls, carrying a small figure through each chapter",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Contact",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "A single line drawn by a visible hand as the page scrolls",
+            "does": "turns a CV into a sequence the visitor follows step by step"
+          },
+          {
+            "pattern": "Ground colour changes with each period of the story",
+            "does": "marks a turn in the narrative without headings or dividers"
+          }
+        ],
+        "note": "load-400 to load-4500: the first screen is empty white except the nav and the analytics card; the signature appears only at scroll-900 (read.md 'signature-title' scaled ×0.72 then ×0.45). Read.md: page height 52222px, the stage is pinned; only the first 9000px were read.",
+        "seen": true,
+        "entrance": "none",
+        "length": "very-long",
+        "weight": "heavy",
+        "lcpS": 4.3,
+        "webgl": true,
+        "pinned": true,
+        "sideways": true,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "web design/dev",
+          "judges": {
+            "n": 6,
+            "ui": 8.38,
+            "ux": 8.08,
+            "innovation": 8.5
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0179",
+      "site": "giordano betti",
+      "url": "https://giordanobetti.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "The website is a smooth visual experience designed to showcase his portfolio through rich imagery and fluid interactions.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "portfolio",
+        "layout": "composed",
+        "typeExpression": "quiet",
+        "typeStyle": "serif",
+        "colour": "dark",
+        "colourEnergy": "calm",
+        "avoid": [
+          "loader",
+          "scroll-jacking"
+        ],
+        "brandDevice": "film titles set like opening credits, one per screen",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Contact",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "One project title at a time with genre above and credits beside it",
+            "does": "presents each film as a credit card that can be read in a second"
+          }
+        ],
+        "note": "No project pictures were visible in any frame although read.md counts 3 WebGL canvases, the largest covering 100%: imagery left out. Titles appear clipped mid-line in several scroll frames (a masked text swap); the recipe was not measured.",
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "light",
+        "lcpS": 2,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "photography",
+          "judges": {
+            "n": 6,
+            "ui": 8.38,
+            "ux": 8.27,
+            "innovation": 8.27
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0180",
+      "site": "nothin'",
+      "url": "https://noth.in/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Paris augmented-creative studio. Branding, editorial, art direction & AI for fashion and luxury brands that refuse the generic.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "brand-home",
+        "layout": "composed",
+        "typeExpression": "expressive",
+        "typeStyle": "grotesk",
+        "colour": "mono",
+        "colourEnergy": "bold",
+        "imagery": [
+          "3d",
+          "photo-product",
+          "video"
+        ],
+        "pictureTreatment": [
+          "framed"
+        ],
+        "avoid": [
+          "loader",
+          "popup-first-screen"
+        ],
+        "brandDevice": "the apostrophe-cut name with a 3D object taking the place of the missing letters",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "View all",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Wordmark set edge to edge as the whole first screen",
+            "does": "makes the name the hero before any claim is read"
+          },
+          {
+            "pattern": "A two-line contrast statement ('they do X, we do Y') above the first picture",
+            "does": "states the position of the studio in one breath"
+          }
+        ],
+        "note": "The intro (logo with a morphing 3D object, then a black-to-white wipe) holds the page for the first five scroll steps; read.md steps 6-10 then scroll normally. 'View all' is the only action read in the frames; the small button under the wordmark was not legible.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "heavy",
+        "lcpS": 12.8,
+        "webgl": false,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "agency",
+          "judges": {
+            "n": 6,
+            "ui": 8.38,
+            "ux": 8.34,
+            "innovation": 8.42
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0181",
+      "site": "lucerra.co",
+      "url": "https://lucerra.co/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Lucerrá is an immersive brand experience studio, crafting digital spaces through storytelling, motion and technology.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "colour": "dark",
+        "avoid": [
+          "loader"
+        ],
+        "note": "Seen only as a loader: a logo, a ring and a percent counter, then a near-black screen with a small sound toggle; the WebGL site behind it was never reached, so layout, type and pictures are not labelled.",
+        "seen": true,
+        "entrance": "none",
+        "length": "long",
+        "weight": "heavy",
+        "lcpS": 5.6,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": null,
+          "category": "agency",
+          "judges": {
+            "n": 4,
+            "ui": 8.38,
+            "ux": 8.38,
+            "innovation": 8.38
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0182",
+      "site": "the fold",
+      "url": "https://thefold.news/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "The words the web took from print: fold, web, markup, leading, cut and paste. Hot off the press.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "culture",
+      "labels": {
+        "sector": "culture",
+        "pageType": "editorial",
+        "layout": "grid",
+        "compositions": [
+          "statement-band",
+          "chapter-cover"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "serif-italic-mix",
+        "colour": "duo",
+        "colourEnergy": "calm",
+        "imagery": [
+          "illustration",
+          "3d"
+        ],
+        "pictureTreatment": [
+          "framed",
+          "tilted"
+        ],
+        "motionRecipes": [
+          "staged-entrance",
+          "reveal-on-entry"
+        ],
+        "avoid": [
+          "tiny-text"
+        ],
+        "brandDevice": "a printed newspaper front page as the whole interface, down to press colour bars and page folds",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Press",
+          "visitorFacts": "no",
+          "proof": "numbers"
+        },
+        "takeaways": [
+          {
+            "pattern": "A familiar print object as the page grammar",
+            "does": "masthead, columns and folio lines make the structure readable before any word is read"
+          },
+          {
+            "pattern": "Headline with its key phrase reversed out in a dark band",
+            "does": "puts the stress of the sentence on one line without changing the font"
+          },
+          {
+            "pattern": "A row of big figures with tiny captions between articles",
+            "does": "breaks long reading with four quick facts"
+          }
+        ],
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "light",
+        "lcpS": 1.3,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "entertainment",
+          "judges": {
+            "n": 6,
+            "ui": 8.37,
+            "ux": 8.2,
+            "innovation": 8.5
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0183",
+      "site": "garcy.studio",
+      "url": "https://www.garcy.studio/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "An independent design studio brought to life through playful interactions, analog textures and an infinite portfolio.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "portfolio",
+        "layout": "wild",
+        "compositions": [
+          "scale-scatter",
+          "type-over-picture"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "grotesk",
+        "colour": "dark",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real",
+          "video"
+        ],
+        "pictureTreatment": [
+          "full-bleed",
+          "tilted",
+          "collage"
+        ],
+        "motionRecipes": [
+          "staged-entrance",
+          "scatter-land"
+        ],
+        "avoid": [
+          "entrance-gate",
+          "scroll-jacking"
+        ],
+        "brandDevice": "chat-style notification bubbles popping over a photo story",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Enter studio",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Messages arriving as phone notifications over full photos",
+            "does": "tells the studio story as if a friend were texting it"
+          },
+          {
+            "pattern": "Work as a cloud of tilted cards around one short line",
+            "does": "shows the volume of projects at a glance while the line stays the anchor"
+          }
+        ],
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "light",
+        "lcpS": 4.3,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "agency",
+          "judges": {
+            "n": 6,
+            "ui": 8.37,
+            "ux": 8.27,
+            "innovation": 8.36
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0184",
+      "site": "revelatio studio",
+      "url": "https://revelatio.studio/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Revelatio Studio is a Branding, Product & Code consultancy. Three disciplines, one team, one process. Recife-based, shipping every",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "brand-home",
+        "layout": "composed",
+        "compositions": [
+          "index-in-type",
+          "offset-pair"
+        ],
+        "typeExpression": "firm",
+        "typeStyle": "grotesk",
+        "colour": "mono",
+        "colourEnergy": "calm",
+        "imagery": [
+          "photo-real",
+          "video"
+        ],
+        "pictureTreatment": [
+          "framed"
+        ],
+        "motionRecipes": [
+          "reveal-on-entry",
+          "state-change",
+          "count-from-real",
+          "chapter-ground"
+        ],
+        "avoid": [
+          "loader"
+        ],
+        "brandDevice": "a list of cities where one name lights up at a time",
+        "business": {
+          "priceVisible": "no",
+          "visitorFacts": "no",
+          "proof": "numbers"
+        },
+        "takeaways": [
+          {
+            "pattern": "A paragraph of place names with one lit per scroll step",
+            "does": "turns a client-locations list into a paced, readable claim of reach"
+          },
+          {
+            "pattern": "Team photo shown on a curved old-screen frame",
+            "does": "makes a plain group picture feel like a broadcast"
+          }
+        ],
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "heavy",
+        "lcpS": 11.1,
+        "webgl": true,
+        "pinned": true,
+        "sideways": false,
+        "parallax": true,
+        "gallery": {
+          "award": "website of the day",
+          "category": "agency",
+          "judges": {
+            "n": 6,
+            "ui": 8.37,
+            "ux": 8.28,
+            "innovation": 8.32
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0185",
+      "site": "le mans classic",
+      "url": "https://lemansclassic.richardmille.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Born from a restriction, Classic Bootleg transforms exclusion into perspective.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "culture",
+      "labels": {
+        "sector": "culture",
+        "pageType": "story",
+        "layout": "composed",
+        "compositions": [
+          "type-over-picture"
+        ],
+        "typeExpression": "expressive",
+        "typeStyle": "condensed",
+        "colour": "duo",
+        "colourEnergy": "bold",
+        "imagery": [
+          "photo-real"
+        ],
+        "pictureTreatment": [
+          "framed",
+          "full-bleed"
+        ],
+        "motionRecipes": [
+          "frame-grow"
+        ],
+        "avoid": [
+          "entrance-gate"
+        ],
+        "brandDevice": "a giant yellow condensed title over black-and-white race photography",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "Start the experience",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Small framed photo that grows to fill the screen",
+            "does": "opens a photo story like a print being pulled up close"
+          },
+          {
+            "pattern": "One saturated colour on monochrome photography",
+            "does": "makes the title and the single action the only things that pop"
+          }
+        ],
+        "note": "The story behind 'Start the experience' was not reached; only the cover was seen.",
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "heavy",
+        "lcpS": 26.5,
+        "webgl": false,
+        "pinned": true,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "photography",
+          "judges": {
+            "n": 6,
+            "ui": 8.37,
+            "ux": 8.32,
+            "innovation": 8.37
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0186",
+      "site": "artemii lebedev — portfolio",
+      "url": "https://artemiilebedev.com/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "An independent art director and designer's portfolio featuring selected websites, motion experiments, and 3D visuals.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "pageType": "portfolio",
+        "layout": "composed",
+        "compositions": [
+          "index-in-type",
+          "type-over-picture"
+        ],
+        "typeExpression": "quiet",
+        "typeStyle": "mono",
+        "colour": "dark",
+        "colourEnergy": "calm",
+        "imagery": [
+          "video",
+          "photo-real"
+        ],
+        "pictureTreatment": [
+          "full-bleed",
+          "framed"
+        ],
+        "motionRecipes": [
+          "swap-reveal"
+        ],
+        "avoid": [
+          "heavy-video",
+          "tiny-text"
+        ],
+        "brandDevice": "a project index whose highlighted line plays that project's film behind it",
+        "business": {
+          "priceVisible": "no",
+          "primaryAction": "hello@artemiilebedev.com",
+          "visitorFacts": "no",
+          "proof": "none"
+        },
+        "takeaways": [
+          {
+            "pattern": "Project list that auto-advances with a progress bar per line",
+            "does": "walks the visitor through the work without a click while the index stays readable"
+          },
+          {
+            "pattern": "Contact card pinned in a corner from the first frame",
+            "does": "keeps the commission address visible over the whole show"
+          }
+        ],
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "heavy",
+        "lcpS": 5.1,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "web design/dev",
+          "judges": {
+            "n": 6,
+            "ui": 8.36,
+            "ux": 8.24,
+            "innovation": 8.21
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0187",
+      "site": "unhued",
+      "url": "https://unhued.4wide.jp/en/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "A short exploration game set in a forest drained of colour. Find your companions and bring its colour back. PC only.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "culture",
+      "labels": {
+        "sector": "culture",
+        "typeStyle": "serif",
+        "colour": "dark",
+        "imagery": [
+          "3d"
+        ],
+        "avoid": [
+          "loader",
+          "entrance-gate"
+        ],
+        "note": "Seen only as a loader and a quality-choice gate (desktop) and a 'desktop only' notice (phone); the game itself was not reached.",
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "light",
+        "lcpS": 3.1,
+        "webgl": true,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "other",
+          "judges": {
+            "n": 6,
+            "ui": 8.35,
+            "ux": 7.93,
+            "innovation": 9.22
+          }
+        }
+      },
+      "motion": {
+        "recipes": [],
+        "notes": []
+      },
+      "style": null,
+      "styleGroup": null
+    },
+    {
+      "id": "ref-0188",
+      "site": "patmos",
+      "url": "https://patmos.studio/",
+      "batch": "batch-019",
+      "review": "data/references/batch-019-review.md",
+      "business": "Founded in Tokyo in 2010 as BEES&HONEY, the studio has evolved into Patmos—a new identity rooted in the philosophy of Gestalting™.",
+      "actionThatPays": null,
+      "scores": {
+        "ai": null,
+        "ownerOverall": null,
+        "ownerVisual": null,
+        "ownerShip": null,
+        "final": null
+      },
+      "veto": null,
+      "patternOnly": false,
+      "patterns": [],
+      "avoid": [],
+      "sector": "agency",
+      "labels": {
+        "sector": "agency",
+        "typeStyle": "serif",
+        "colour": "mono",
+        "imagery": [
+          "photo-real"
+        ],
+        "avoid": [
+          "loader",
+          "tiny-text"
+        ],
+        "note": "Seen only as a loader (cycling landscape photos with a percent counter) and then a white screen with three small lines; the page did not scroll, so layout and content are not labelled.",
+        "seen": true,
+        "entrance": "none",
+        "length": "short",
+        "weight": "very-heavy",
+        "lcpS": 17.7,
+        "webgl": false,
+        "pinned": false,
+        "sideways": false,
+        "parallax": false,
+        "gallery": {
+          "award": "website of the day",
+          "category": "agency",
+          "judges": {
+            "n": 6,
+            "ui": 8.35,
+            "ux": 8.2,
+            "innovation": 8.38
           }
         }
       },

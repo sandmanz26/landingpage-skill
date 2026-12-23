@@ -1,0 +1,165 @@
+{
+  "target": "https://aengel.io/",
+  "url": "https://aengel.io/",
+  "time": "2026-12-23T16:31:03.027Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 35671,
+  "lcpMs": 3948,
+  "lcpElement": {
+    "time": 3948,
+    "size": 28405,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "AENGEL"
+  },
+  "fcpMs": 3948,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 6956,
+  "firstLoad": {
+    "kb": 12773,
+    "requests": 75,
+    "byKind": {
+      "html": 29,
+      "font": 78,
+      "image": 10706,
+      "css": 19,
+      "js": 894,
+      "other": 87,
+      "other-text": 1,
+      "svg": 4,
+      "json": 20,
+      "video": 935
+    }
+  },
+  "afterScroll": {
+    "kb": 12970,
+    "requests": 79,
+    "byKind": {
+      "html": 29,
+      "font": 78,
+      "image": 10903,
+      "css": 19,
+      "js": 894,
+      "other": 87,
+      "other-text": 1,
+      "svg": 4,
+      "json": 20,
+      "video": 935
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://aengel.io/_next/image?url=https%3A%2F%2Fassets.aengel.io%2FplantsFrame.webp&w=128&q=75",
+      "natural": [
+        53,
+        66
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://aengel.io/_next/image?url=https%3A%2F%2Fassets.aengel.io%2Fwireframe-arch.webp&w=828&q=75",
+      "natural": [
+        204,
+        320
+      ],
+      "shown": [
+        95,
+        150
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 78,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "League Spartan",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Manrope",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/0cz1d0mv5g_q7.js"
+  ],
+  "domNodes": 359,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.9 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "span AENGEL"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 6956 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 12773 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":29,\"font\":78,\"image\":10706,\"css\":19,\"js\":894,\"other\":87,\"other-text\":1,\"svg\":4,\"json\":20,\"video\":935}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "894 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    }
+  ]
+}

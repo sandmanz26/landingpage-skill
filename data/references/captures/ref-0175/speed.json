@@ -1,0 +1,128 @@
+{
+  "target": "https://dobre.agency/",
+  "url": "https://dobre.agency/",
+  "time": "2026-12-23T16:32:00.318Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 22346,
+  "lcpMs": 3532,
+  "lcpElement": {
+    "time": 3532,
+    "size": 54257,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "We start with brand, and craft digital solutions where desig"
+  },
+  "fcpMs": 3532,
+  "titleMs": 11199,
+  "hasH1": true,
+  "blockingMs": 3474,
+  "firstLoad": {
+    "kb": 2613,
+    "requests": 44,
+    "byKind": {
+      "html": 12,
+      "css": 26,
+      "js": 917,
+      "image": 709,
+      "font": 208,
+      "json": 13,
+      "other": 728
+    }
+  },
+  "afterScroll": {
+    "kb": 2711,
+    "requests": 58,
+    "byKind": {
+      "html": 12,
+      "css": 26,
+      "js": 938,
+      "image": 786,
+      "font": 208,
+      "json": 13,
+      "other": 728
+    }
+  },
+  "estimatedCompression": true,
+  "images": [],
+  "fonts": {
+    "files": 3,
+    "kb": 208,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "GT America",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "GT America",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "GT Alpina",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1064,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.5 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "span We start with brand, and craft digital solutions where desig"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 11.2 s, 7.7 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 3474 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 2613 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":12,\"css\":26,\"js\":917,\"image\":709,\"font\":208,\"json\":13,\"other\":728}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "917 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "208 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "target": "https://bymonolog.com/",
+  "url": "https://bymonolog.com/",
+  "time": "2026-12-23T16:30:25.314Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 12137,
+  "lcpMs": 6792,
+  "lcpElement": {
+    "time": 6792,
+    "size": 1269,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "CLIENT WINS • 2026"
+  },
+  "fcpMs": 2560,
+  "titleMs": 6595,
+  "hasH1": true,
+  "blockingMs": 743,
+  "firstLoad": {
+    "kb": 810,
+    "requests": 46,
+    "byKind": {
+      "html": 60,
+      "font": 189,
+      "js": 232,
+      "css": 25,
+      "image": 229,
+      "svg": 57,
+      "video": 17,
+      "other": 0,
+      "json": 1,
+      "other-text": 3
+    }
+  },
+  "afterScroll": {
+    "kb": 9047,
+    "requests": 76,
+    "byKind": {
+      "html": 60,
+      "font": 189,
+      "js": 232,
+      "css": 25,
+      "image": 566,
+      "svg": 62,
+      "video": 7911,
+      "other": 0,
+      "json": 1,
+      "other-text": 3
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://bymonolog.com/_astro/heroImage.DSooTm_Z_Z2gCx4s.avif",
+      "natural": [
+        366,
+        206
+      ],
+      "shown": [
+        364,
+        656
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://bymonolog.com/_astro/heroImage.DnvAFTMj_LL5zj.avif",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        364,
+        656
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 52
+    },
+    {
+      "src": "https://bymonolog.com/_astro/image.CXl_64Nv_Z1VX07g.svg",
+      "natural": [
+        351,
+        351
+      ],
+      "shown": [
+        68,
+        68
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://bymonolog.com/_astro/image.CBeex3yc_Z1JyHf4.avif",
+      "natural": [
+        80,
+        80
+      ],
+      "shown": [
+        65,
+        65
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://bymonolog.com/_astro/logo.B2-hKq3u_2nAHA2.svg",
+      "natural": [
+        351,
+        351
+      ],
+      "shown": [
+        121,
+        121
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://bymonolog.com/_astro/logo.BhiR7YWO_2nAHA2.svg",
+      "natural": [
+        351,
+        351
+      ],
+      "shown": [
+        121,
+        121
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://bymonolog.com/_astro/logo.DXGpt6X7_2nAHA2.svg",
+      "natural": [
+        351,
+        351
+      ],
+      "shown": [
+        121,
+        121
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://bymonolog.com/_astro/logo.iXYa32go_2nAHA2.svg",
+      "natural": [
+        351,
+        351
+      ],
+      "shown": [
+        121,
+        121
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://bymonolog.com/_astro/logo.Cc0bMoSa_2nAHA2.svg",
+      "natural": [
+        351,
+        351
+      ],
+      "shown": [
+        121,
+        121
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://bymonolog.com/_astro/logo.CXh3fw0V_2nAHA2.svg",
+      "natural": [
+        351,
+        351
+      ],
+      "shown": [
+        121,
+        121
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://bymonolog.com/_astro/logo.Pd47dqnv_2nAHA2.svg",
+      "natural": [
+        351,
+        351
+      ],
+      "shown": [
+        121,
+        121
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://bymonolog.com/_astro/logo.CBuTy6fi_2nAHA2.svg",
+      "natural": [
+        351,
+        351
+      ],
+      "shown": [
+        121,
+        121
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://bymonolog.com/_astro/headshot.CDlNruRm_Z14QTKv.avif",
+      "natural": [
+        40,
+        40
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://bymonolog.com/_astro/headshot.BKTLpTiK_ZdfhXz.avif",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://bymonolog.com/_astro/oh-sidney.D7ZIaFdT_2mQwWC.avif",
+      "natural": [
+        174,
+        261
+      ],
+      "shown": [
+        174,
+        218
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://bymonolog.com/_astro/inuse-uht-kd-180.MM1R2xdj_2fcRO4.avif",
+      "natural": [
+        174,
+        228
+      ],
+      "shown": [
+        174,
+        218
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://bymonolog.com/_astro/xavier-34190.18N6Ud3o_r6uTF.avif",
+      "natural": [
+        174,
+        261
+      ],
+      "shown": [
+        174,
+        218
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://bymonolog.com/_astro/bts-shot-02.CrbEgMI2_2iGUFA.avif",
+      "natural": [
+        174,
+        97
+      ],
+      "shown": [
+        174,
+        218
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://bymonolog.com/_astro/cleanshot-2024-11-09.D1YySI83_ZpWl53.avif",
+      "natural": [
+        174,
+        130
+      ],
+      "shown": [
+        174,
+        218
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://bymonolog.com/_astro/coverImage.YFGN1Q4L_1UXmVX.avif",
+      "natural": [
+        364,
+        364
+      ],
+      "shown": [
+        419,
+        419
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://bymonolog.com/_astro/coverImage.CRNjM7aF_ZOCf5A.avif",
+      "natural": [
+        364,
+        364
+      ],
+      "shown": [
+        419,
+        419
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://bymonolog.com/_astro/coverImage.Bb5Xsmwo_24GglP.avif",
+      "natural": [
+        364,
+        272
+      ],
+      "shown": [
+        419,
+        419
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 78
+    },
+    {
+      "src": "https://bymonolog.com/_astro/coverImage.CexKCMGf_Z1tb7WK.avif",
+      "natural": [
+        364,
+        364
+      ],
+      "shown": [
+        419,
+        419
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://bymonolog.com/_astro/coverImage.DZhijxqM_Z19kBDN.avif",
+      "natural": [
+        364,
+        364
+      ],
+      "shown": [
+        419,
+        419
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://bymonolog.com/_astro/coverImage.48cssqjv_ZDN1uE.avif",
+      "natural": [
+        364,
+        364
+      ],
+      "shown": [
+        419,
+        419
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://bymonolog.com/_astro/headshot.pkKz1ioQ_1Xq7he.avif",
+      "natural": [
+        40,
+        50
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://bymonolog.com/_astro/headshot.BNsv72PC_29cYHh.avif",
+      "natural": [
+        40,
+        50
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://bymonolog.com/_astro/image.Cwhjnq5H_Z2f2DGe.avif",
+      "natural": [
+        79,
+        98
+      ],
+      "shown": [
+        79,
+        99
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://bymonolog.com/_astro/image.Boa-SRNt_Z1dQsuP.avif",
+      "natural": [
+        79,
+        98
+      ],
+      "shown": [
+        79,
+        99
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 29
+    },
+    {
+      "src": "https://bymonolog.com/_astro/image.BtjTXNAc_zeXd2.avif",
+      "natural": [
+        79,
+        98
+      ],
+      "shown": [
+        79,
+        99
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://bymonolog.com/_astro/image.DfbU8Gle_ZrUx2s.avif",
+      "natural": [
+        79,
+        98
+      ],
+      "shown": [
+        79,
+        99
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://bymonolog.com/_astro/image.DEMlUYrm_1XkNu6.avif",
+      "natural": [
+        79,
+        98
+      ],
+      "shown": [
+        79,
+        99
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://bymonolog.com/_astro/dscf2544.BqCGCt9C_Z134AtC.avif",
+      "natural": [
+        40,
+        60
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://bymonolog.com/_astro/dscf2511.DmkK_rJ8_Z1cgoan.avif",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        390,
+        1329
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://bymonolog.com/images/Claude.svg",
+      "natural": [
+        191,
+        191
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://bymonolog.com/images/Gemini.svg",
+      "natural": [
+        191,
+        191
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://bymonolog.com/images/GPT.svg",
+      "natural": [
+        191,
+        191
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://bymonolog.com/images/Grok.svg",
+      "natural": [
+        191,
+        191
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://bymonolog.com/images/Perplex.svg",
+      "natural": [
+        191,
+        191
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 189,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Khteka-68c8c9f4c89c1113",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Khteka-68c8c9f4c89c1113",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Animo-e7d753fc234afb6e",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Suisse Mono-8fe3d4df0cbf3054",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1518,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 6.8 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "span CLIENT WINS • 2026"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 743 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "232 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "189 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1518 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

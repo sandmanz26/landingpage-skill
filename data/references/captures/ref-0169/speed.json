@@ -1,0 +1,162 @@
+{
+  "target": "https://adrienquechon.com/",
+  "url": "https://adrienquechon.com/",
+  "time": "2026-12-23T16:29:18.667Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 11616,
+  "lcpMs": 10596,
+  "lcpElement": {
+    "time": 10596,
+    "size": 12738,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "CREATIVE"
+  },
+  "fcpMs": 2980,
+  "titleMs": 10377,
+  "hasH1": true,
+  "blockingMs": 4155,
+  "firstLoad": {
+    "kb": 926,
+    "requests": 24,
+    "byKind": {
+      "html": 16,
+      "css": 9,
+      "js": 332,
+      "svg": 0,
+      "font": 164,
+      "image": 404
+    }
+  },
+  "afterScroll": {
+    "kb": 926,
+    "requests": 24,
+    "byKind": {
+      "html": 16,
+      "css": 9,
+      "js": 332,
+      "svg": 0,
+      "font": 164,
+      "image": 404
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.adrienquechon.com/smile.png",
+      "natural": [
+        188,
+        188
+      ],
+      "shown": [
+        31,
+        31
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://www.adrienquechon.com/logo.png",
+      "natural": [
+        100,
+        100
+      ],
+      "shown": [
+        36,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 164,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "PP Editorial Old",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "PP Playground",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Sometype Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Sometype Mono",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Sometype Mono",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 819,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 10.6 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "div CREATIVE"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 4155 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "332 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (164 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "target": "https://giordanobetti.com/",
+  "url": "https://giordanobetti.com/",
+  "time": "2026-12-23T16:35:50.448Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30099,
+  "lcpMs": 1964,
+  "lcpElement": {
+    "time": 1964,
+    "size": 20165,
+    "url": "",
+    "tag": "h2",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "AVAVAV X ADIDAS SS25"
+  },
+  "fcpMs": 1964,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 296,
+  "firstLoad": {
+    "kb": 930,
+    "requests": 47,
+    "byKind": {
+      "html": 11,
+      "json": 1,
+      "css": 14,
+      "js": 207,
+      "font": 52,
+      "other-text": 0,
+      "image": 645
+    }
+  },
+  "afterScroll": {
+    "kb": 930,
+    "requests": 47,
+    "byKind": {
+      "html": 11,
+      "json": 1,
+      "css": 14,
+      "js": 207,
+      "font": 52,
+      "other-text": 0,
+      "image": 645
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 2,
+    "kb": 52,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Instrument Serif",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Host Grotesk",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 399,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "207 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

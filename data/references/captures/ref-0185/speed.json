@@ -1,0 +1,762 @@
+{
+  "target": "https://lemansclassic.richardmille.com/",
+  "url": "https://lemansclassic.richardmille.com/",
+  "time": "2026-12-23T16:40:47.135Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30021,
+  "lcpMs": 26540,
+  "lcpElement": {
+    "time": 26540,
+    "size": 1292,
+    "url": "",
+    "tag": "button",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "(SOUND: OFF)"
+  },
+  "fcpMs": 4424,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 350,
+  "firstLoad": {
+    "kb": 6635,
+    "requests": 58,
+    "byKind": {
+      "html": 10,
+      "css": 13,
+      "font": 235,
+      "js": 389,
+      "json": 2,
+      "image": 4553,
+      "video": 1431,
+      "svg": 2
+    }
+  },
+  "afterScroll": {
+    "kb": 6655,
+    "requests": 60,
+    "byKind": {
+      "html": 10,
+      "css": 13,
+      "font": 235,
+      "js": 389,
+      "json": 2,
+      "image": 4553,
+      "video": 1450,
+      "svg": 2
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1152&h=820&url=%2Fmedias%2Flogo-lmc.png",
+      "natural": [
+        288,
+        205
+      ],
+      "shown": [
+        60,
+        46
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 58
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi0.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi1.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi2.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi3.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi4.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi5.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi6.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi7.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi8.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=2000&h=2000&fm=webp&url=%2Fmedias%2Fabout%2Fi9.png",
+      "natural": [
+        167,
+        212
+      ],
+      "shown": [
+        224,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-0.jpg",
+      "natural": [
+        1499,
+        1000
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 515
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-1.jpg",
+      "natural": [
+        1499,
+        1000
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 449
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-2.jpg",
+      "natural": [
+        1499,
+        1000
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 577
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-3.jpg",
+      "natural": [
+        1499,
+        1000
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 507
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-4.jpg",
+      "natural": [
+        1499,
+        1000
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 497
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=3456&h=2160&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi0.jpg",
+      "natural": [
+        1012,
+        675
+      ],
+      "shown": [
+        390,
+        780
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 289
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=3456&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi1.jpg",
+      "natural": [
+        1080,
+        675
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 298
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?h=2160&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi2-1.jpg",
+      "natural": [
+        519,
+        675
+      ],
+      "shown": [
+        390,
+        780
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 205
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?h=2160&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi2-2.jpg",
+      "natural": [
+        561,
+        675
+      ],
+      "shown": [
+        390,
+        780
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 138
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi0.jpg",
+      "natural": [
+        620,
+        413
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 92
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fcurtain%2Fi0.png",
+      "natural": [
+        131,
+        184
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fpodium%2Fi0.jpg",
+      "natural": [
+        620,
+        413
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 36
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Frituals%2Fi0.jpg",
+      "natural": [
+        620,
+        413
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 66
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fecosystem%2Fi0.png",
+      "natural": [
+        620,
+        347
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fguardians%2Fi0.png",
+      "natural": [
+        620,
+        413
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 119
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fpixel%2Fi0.png",
+      "natural": [
+        620,
+        241
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 72
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fcolors%2Fi0.png",
+      "natural": [
+        453,
+        680
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 113
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fnight%2Fi0.png",
+      "natural": [
+        620,
+        241
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 52
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fafter%2Fi0.png",
+      "natural": [
+        620,
+        413
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 67
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fbackstage%2Fi0.png",
+      "natural": [
+        620,
+        241
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 52
+    },
+    {
+      "src": "https://lemansclassic.richardmille.com/.netlify/images?w=1240&h=1360&fm=webp&url=%2Fmedias%2Fchapters%2Fwitness%2Fi0.png",
+      "natural": [
+        490,
+        327
+      ],
+      "shown": [
+        291,
+        319
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 113
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 235,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Arges-Condensed",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DieGroteskB",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DieGroteskC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DieGroteskC",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 475,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 26.5 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "button (SOUND: OFF)"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 6635 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":10,\"css\":13,\"font\":235,\"js\":389,\"json\":2,\"image\":4553,\"video\":1431,\"svg\":2}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "389 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "8 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "515 KB hardmille.com/.netlify/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-0.jpg",
+        "449 KB hardmille.com/.netlify/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-1.jpg",
+        "577 KB hardmille.com/.netlify/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-2.jpg",
+        "507 KB hardmille.com/.netlify/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-3.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "3 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "com/.netlify/images?w=3456&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi1.jpg",
+        "m/.netlify/images?h=2160&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi2-1.jpg",
+        "m/.netlify/images?h=2160&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi2-2.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "4 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "tlify/images?w=3456&h=2160&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi0.jpg",
+        "com/.netlify/images?w=3456&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi1.jpg",
+        "m/.netlify/images?h=2160&fm=webp&url=%2Fmedias%2Fchapters%2Fdeparture%2Fi2-1.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "12 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "515 KB fy/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-0.jpg",
+        "449 KB fy/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-1.jpg",
+        "577 KB fy/images?w=4000&h=2000&fm=webp&url=%2Fmedias%2Floader-2.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (235 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    }
+  ]
+}

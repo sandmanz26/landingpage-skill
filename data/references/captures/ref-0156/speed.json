@@ -1,0 +1,387 @@
+{
+  "target": "https://karnery.com/",
+  "url": "https://karnery.com/",
+  "time": "2026-12-23T16:23:41.062Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30036,
+  "lcpMs": 2672,
+  "lcpElement": {
+    "time": 2672,
+    "size": 4797,
+    "url": "",
+    "tag": "a",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Karnery\nPTY LTD"
+  },
+  "fcpMs": 2672,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 648,
+  "firstLoad": {
+    "kb": 10764,
+    "requests": 387,
+    "byKind": {
+      "html": 30,
+      "image": 8760,
+      "font": 57,
+      "js": 1880,
+      "css": 16,
+      "svg": 20,
+      "json": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 39014,
+    "requests": 493,
+    "byKind": {
+      "html": 30,
+      "image": 14755,
+      "font": 57,
+      "js": 1880,
+      "css": 16,
+      "svg": 20,
+      "json": 4,
+      "other": 22251
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://karnery.com/brand/vodafone.png",
+      "natural": [
+        1000,
+        500
+      ],
+      "shown": [
+        40,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://karnery.com/brand/onewifi.png",
+      "natural": [
+        262,
+        91
+      ],
+      "shown": [
+        52,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://karnery.com/brand/tfnsw.svg",
+      "natural": [
+        150,
+        57
+      ],
+      "shown": [
+        52,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://karnery.com/brand/ptv.svg",
+      "natural": [
+        300,
+        88
+      ],
+      "shown": [
+        52,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 8
+    },
+    {
+      "src": "https://karnery.com/brand/tpg.png",
+      "natural": [
+        1000,
+        500
+      ],
+      "shown": [
+        88,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://karnery.com/brand/telstra.png",
+      "natural": [
+        1000,
+        500
+      ],
+      "shown": [
+        88,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 80
+    },
+    {
+      "src": "https://karnery.com/brand/optus.png",
+      "natural": [
+        1000,
+        500
+      ],
+      "shown": [
+        88,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://karnery.com/brand/nokia.svg",
+      "natural": [
+        170,
+        40
+      ],
+      "shown": [
+        88,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://karnery.com/brand/telco-authority.svg",
+      "natural": [
+        259,
+        280
+      ],
+      "shown": [
+        88,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://karnery.com/brand/cps.png",
+      "natural": [
+        298,
+        97
+      ],
+      "shown": [
+        88,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://karnery.com/brand/ugl.png",
+      "natural": [
+        600,
+        152
+      ],
+      "shown": [
+        88,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 21
+    },
+    {
+      "src": "https://karnery.com/brand/myd.png",
+      "natural": [
+        560,
+        150
+      ],
+      "shown": [
+        88,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://karnery.com/cssda/cssda-nominee-dark-vote.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        46,
+        46
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 57,
+    "formats": [
+      "ttf"
+    ],
+    "faces": [
+      {
+        "family": "Figtree",
+        "weight": "300 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Share Tech Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 211,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.7 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "a Karnery\nPTY LTD"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 648 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 10764 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":30,\"image\":8760,\"font\":57,\"js\":1880,\"css\":16,\"svg\":20,\"json\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1880 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1000px file shown at 88px, 80 KB https://karnery.com/brand/telstra.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "11 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://karnery.com/brand/onewifi.png",
+        "https://karnery.com/brand/tfnsw.svg",
+        "https://karnery.com/brand/ptv.svg",
+        "https://karnery.com/brand/tpg.png"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "3 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://karnery.com/brand/vodafone.png",
+        "https://karnery.com/brand/telstra.png",
+        "https://karnery.com/brand/optus.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf: serve WOFF2"
+    }
+  ]
+}

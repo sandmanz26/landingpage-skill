@@ -1,0 +1,203 @@
+{
+  "target": "https://www.thedot.space/",
+  "url": "https://www.thedot.space/",
+  "time": "2026-12-23T16:23:01.010Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 6191,
+  "lcpMs": 2544,
+  "lcpElement": {
+    "time": 2544,
+    "size": 33540,
+    "url": "https://www.thedot.space/img/paper.webp",
+    "tag": "header",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "DOT\n(play sound)\nJoin the beta"
+  },
+  "fcpMs": 1076,
+  "titleMs": 1207,
+  "hasH1": true,
+  "blockingMs": 9,
+  "firstLoad": {
+    "kb": 269,
+    "requests": 9,
+    "byKind": {
+      "html": 24,
+      "image": 235,
+      "js": 10,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 378,
+    "requests": 11,
+    "byKind": {
+      "html": 24,
+      "image": 344,
+      "js": 10,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.thedot.space/img/shared-day.webp",
+      "natural": [
+        603,
+        1311
+      ],
+      "shown": [
+        105,
+        229
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://www.thedot.space/img/people.webp",
+      "natural": [
+        603,
+        1311
+      ],
+      "shown": [
+        135,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 44
+    },
+    {
+      "src": "https://www.thedot.space/img/preview.webp",
+      "natural": [
+        603,
+        1311
+      ],
+      "shown": [
+        135,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://www.thedot.space/img/trying.webp",
+      "natural": [
+        603,
+        1311
+      ],
+      "shown": [
+        135,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://www.thedot.space/img/rated.webp",
+      "natural": [
+        603,
+        1311
+      ],
+      "shown": [
+        135,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://www.thedot.space/img/capture.webp",
+      "natural": [
+        603,
+        1307
+      ],
+      "shown": [
+        131,
+        285
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 75
+    }
+  ],
+  "fonts": {
+    "files": 0,
+    "kb": 0,
+    "formats": [],
+    "faces": []
+  },
+  "headScripts": [],
+  "domNodes": 480,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.5 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "header https://www.thedot.space/img/paper.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "3 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "603px file shown at 135px, 44 KB https://www.thedot.space/img/people.webp",
+        "603px file shown at 135px, 45 KB https://www.thedot.space/img/preview.webp",
+        "603px file shown at 131px, 75 KB https://www.thedot.space/img/capture.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "5 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://www.thedot.space/img/people.webp",
+        "https://www.thedot.space/img/preview.webp",
+        "https://www.thedot.space/img/trying.webp",
+        "https://www.thedot.space/img/rated.webp"
+      ]
+    }
+  ]
+}

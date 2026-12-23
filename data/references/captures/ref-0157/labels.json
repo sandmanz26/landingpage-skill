@@ -1,7 +1,7 @@
 {
  "id": "ref-0157",
  "url": "https://www.theresidentialeye.com/",
- "measured": "2026-12-23T16:15:54.036Z",
+ "measured": "2026-12-23T16:45:06.033Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "medium",
-  "speed": null,
+  "speed": {
+   "weight": "light",
+   "lcpS": 2.3,
+   "titleS": 2.4,
+   "firstLoadKB": 691,
+   "jsKB": 381
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

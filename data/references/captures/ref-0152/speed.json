@@ -1,0 +1,116 @@
+{
+  "target": "https://www.siglitos.com/en/",
+  "url": "https://www.siglitos.com/en/",
+  "time": "2026-12-23T16:21:40.518Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30475,
+  "lcpMs": 2616,
+  "lcpElement": {
+    "time": 2616,
+    "size": 30360,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Siglitos are tiny, mischievous and incredibly powerful being"
+  },
+  "fcpMs": 2616,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 15585,
+  "firstLoad": {
+    "kb": 7433,
+    "requests": 50,
+    "byKind": {
+      "html": 33,
+      "css": 21,
+      "js": 689,
+      "svg": 8,
+      "font": 61,
+      "json": 35,
+      "image": 1965,
+      "video": 853,
+      "other": 3768
+    }
+  },
+  "afterScroll": {
+    "kb": 7433,
+    "requests": 50,
+    "byKind": {
+      "html": 33,
+      "css": 21,
+      "js": 689,
+      "svg": 8,
+      "font": 61,
+      "json": 35,
+      "image": 1965,
+      "video": 853,
+      "other": 3768
+    }
+  },
+  "estimatedCompression": true,
+  "images": [],
+  "fonts": {
+    "files": 2,
+    "kb": 61,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Golos Text",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Hobeaux",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 836,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.6 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "p Siglitos are tiny, mischievous and incredibly powerful being"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 15585 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 7433 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":33,\"css\":21,\"js\":689,\"svg\":8,\"font\":61,\"json\":35,\"image\":1965,\"video\":853,\"other\":3768}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "689 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

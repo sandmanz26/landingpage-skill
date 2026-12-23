@@ -1,7 +1,7 @@
 {
  "id": "ref-0158",
  "url": "https://burgez.com/",
- "measured": "2026-12-23T16:15:54.082Z",
+ "measured": "2026-12-23T16:45:06.034Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -19,7 +19,13 @@
   },
   "entrance": "none",
   "length": "short",
-  "speed": null,
+  "speed": {
+   "weight": "medium",
+   "lcpS": 10.1,
+   "titleS": 2,
+   "firstLoadKB": 1148,
+   "jsKB": 450
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

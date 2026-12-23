@@ -1,0 +1,319 @@
+{
+  "target": "https://rahwan.horse/",
+  "url": "https://rahwan.horse/",
+  "time": "2026-12-23T16:19:55.335Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 10228,
+  "lcpMs": 2112,
+  "lcpElement": {
+    "time": 2112,
+    "size": 49920,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Every ride is a tale."
+  },
+  "fcpMs": 2112,
+  "titleMs": 1897,
+  "hasH1": true,
+  "blockingMs": 43,
+  "firstLoad": {
+    "kb": 953,
+    "requests": 38,
+    "byKind": {
+      "html": 24,
+      "js": 248,
+      "font": 121,
+      "css": 13,
+      "image": 544,
+      "svg": 3,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 1016,
+    "requests": 40,
+    "byKind": {
+      "html": 24,
+      "js": 248,
+      "font": 121,
+      "css": 13,
+      "image": 606,
+      "svg": 4,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://rahwan.horse/media/gallery/e07.webp",
+      "natural": [
+        1600,
+        1067
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 293
+    },
+    {
+      "src": "https://rahwan.horse/media/gallery/e09.webp",
+      "natural": [
+        389,
+        584
+      ],
+      "shown": [
+        390,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 61
+    },
+    {
+      "src": "https://rahwan.horse/media/gallery/e15.webp",
+      "natural": [
+        389,
+        584
+      ],
+      "shown": [
+        390,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 151
+    },
+    {
+      "src": "https://rahwan.horse/media/gallery/e14-thumb.webp",
+      "natural": [
+        317,
+        476
+      ],
+      "shown": [
+        323,
+        401
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://rahwan.horse/media/tours/drawings/egypt-saqqara.svg",
+      "natural": [
+        300,
+        150
+      ],
+      "shown": [
+        138,
+        69
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://rahwan.horse/media/gallery/e17-thumb.webp",
+      "natural": [
+        317,
+        211
+      ],
+      "shown": [
+        320,
+        215
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://rahwan.horse/media/tours/drawings/egypt-dunes.svg",
+      "natural": [
+        300,
+        150
+      ],
+      "shown": [
+        138,
+        69
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://rahwan.horse/media/gallery/e08-thumb.webp",
+      "natural": [
+        317,
+        476
+      ],
+      "shown": [
+        323,
+        401
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 62
+    },
+    {
+      "src": "https://rahwan.horse/media/tours/drawings/egypt-waterline.svg",
+      "natural": [
+        300,
+        150
+      ],
+      "shown": [
+        138,
+        69
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 121,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "600",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Montserrat",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Montserrat",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Corinthia",
+        "weight": "700",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [
+    "/device-boot.js"
+  ],
+  "domNodes": 262,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "248 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "293 KB https://rahwan.horse/media/gallery/e07.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1600px file shown at 390px, 293 KB https://rahwan.horse/media/gallery/e07.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://rahwan.horse/media/gallery/e07.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (121 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Corinthia"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/device-boot.js"
+      ]
+    }
+  ]
+}

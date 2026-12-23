@@ -1,7 +1,7 @@
 {
  "id": "ref-0148",
  "url": "https://www.equinox.com/",
- "measured": "2026-12-23T16:15:53.674Z",
+ "measured": "2026-12-23T16:45:06.024Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "medium",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 4.3,
+   "titleS": 12.4,
+   "firstLoadKB": 4680,
+   "jsKB": 3704
+  },
   "gallery": {
    "source": "cssda",
    "award": "special kudos",

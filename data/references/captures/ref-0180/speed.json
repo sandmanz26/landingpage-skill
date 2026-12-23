@@ -1,0 +1,718 @@
+{
+  "target": "https://noth.in/",
+  "url": "https://noth.in/",
+  "time": "2026-12-23T16:36:33.061Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30325,
+  "lcpMs": 12772,
+  "lcpElement": {
+    "time": 12772,
+    "size": 86970,
+    "url": "https://noth-in.b-cdn.net/nothin-sharp-high.mp4",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 3056,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 1781,
+  "firstLoad": {
+    "kb": 3245,
+    "requests": 55,
+    "byKind": {
+      "html": 27,
+      "css": 17,
+      "js": 416,
+      "font": 214,
+      "image": 1331,
+      "video": 1238,
+      "json": 3,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 3245,
+    "requests": 55,
+    "byKind": {
+      "html": 27,
+      "css": 17,
+      "js": 416,
+      "font": 214,
+      "image": 1331,
+      "video": 1238,
+      "json": 3,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf4026551468ed05521_coeur-bulle-nb-p-500.webp",
+      "natural": [
+        156,
+        156
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf3288a762026817436_papier-froisse-p-500.webp",
+      "natural": [
+        156,
+        156
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf33377567d8f2bd507_asterix-p-500.webp",
+      "natural": [
+        156,
+        156
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084cbb4dfa4268c289f_smiley.webp",
+      "natural": [
+        500,
+        488
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf4d60716b3d6959657_bonbon-p-500.webp",
+      "natural": [
+        156,
+        156
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101c34913dd6111b16324e_chwing-p-500.webp",
+      "natural": [
+        156,
+        156
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a708485f3984771b5bfc0_sac-plastic.webp",
+      "natural": [
+        425,
+        500
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a708485f3984771b5bfd6_chien.webp",
+      "natural": [
+        500,
+        703
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084f7d5b72a2a90fb9f_piniata.webp",
+      "natural": [
+        500,
+        510
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 55
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084cd10902f9b8c60cb_ballon.webp",
+      "natural": [
+        500,
+        552
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a70847eeb828c7456d387_cube.webp",
+      "natural": [
+        500,
+        452
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a70843445399a04fbee92_bouee-p-500.webp",
+      "natural": [
+        156,
+        138
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a2679b9acc91890e34df140/6a319bb9740ace5d22b1065c_work-vignette-utopia-V2-p-800.webp",
+      "natural": [
+        390,
+        487
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 107
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a2679b9acc91890e34df140/6a319bce1522d2bb4973451c_work-vignette-aurbse-V2-p-800.webp",
+      "natural": [
+        390,
+        466
+      ],
+      "shown": [
+        216,
+        206
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a2679b9acc91890e34df140/6a319be381e9a44c6244424b_work-vignette-in-cognita-V3-p-800.webp",
+      "natural": [
+        390,
+        325
+      ],
+      "shown": [
+        350,
+        561
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a2679b9acc91890e34df140/6a319c01066b4f2379f3db78_work-vignette-lgm-V2-p-800.webp",
+      "natural": [
+        390,
+        494
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a2679b9acc91890e34df140/6a319bf45a0a1fa70477531a_work-vignette-haptify-V2-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        216,
+        206
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://noth-in.b-cdn.net/freepik__photography-frontal-shot-of-a-huge-large-169-white__495122.webp",
+      "natural": [
+        5504,
+        3072
+      ],
+      "shown": [
+        390,
+        422
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 277
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a281a4f86f15756a04aa88e_test-cadre-transparent-p-800.webp",
+      "natural": [
+        276,
+        160
+      ],
+      "shown": [
+        276,
+        155
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3171d9fb2a39d8054e9252_beton-plastic-V2.webp",
+      "natural": [
+        300,
+        328
+      ],
+      "shown": [
+        216,
+        238
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 83
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6b116de7279d0504d23bad31_boule-chelou-coline-V3-p-800.webp",
+      "natural": [
+        351,
+        216
+      ],
+      "shown": [
+        350,
+        462
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 29
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf3288a762026817436_papier-froisse-p-800.webp",
+      "natural": [
+        320,
+        320
+      ],
+      "shown": [
+        320,
+        256
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 88
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf33377567d8f2bd507_asterix-p-800.webp",
+      "natural": [
+        288,
+        288
+      ],
+      "shown": [
+        288,
+        288
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf4026551468ed05521_coeur-bulle-nb-p-800.webp",
+      "natural": [
+        302,
+        302
+      ],
+      "shown": [
+        302,
+        302
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 53
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a32453603101dc16b515779_a69d519b418ba234ececf4336989bfd0_260407_NOTHIN_KV08_1X1-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6b116de7caffa29b422a6add_saussice-V3-p-500.webp",
+      "natural": [
+        191,
+        156
+      ],
+      "shown": [
+        192,
+        141
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3172364e89f407c6f0469a_ballon-bureau-V2.webp",
+      "natural": [
+        213,
+        300
+      ],
+      "shown": [
+        112,
+        158
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 73
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 214,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Ppneuemontreal",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Ppneuemontreal",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Ppneuemontreal Book",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Ppneuemontreal",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+    "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7%2F689e5ba67671442434f3ca35%2F6adfb3a1a7b90ee5ba671ade%2Fchatfr-1.0.1.js",
+    "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7%2F689e5ba67671442434f3ca35%2F6adfb63e61417b162801f7a9%2Ftogglelangues-1.1.0.js"
+  ],
+  "domNodes": 1238,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 12.8 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://noth-in.b-cdn.net/nothin-sharp-high.mp4"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1781 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3245 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":27,\"css\":17,\"js\":416,\"font\":214,\"image\":1331,\"video\":1238,\"json\":3,\"other-text\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "416 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "277 KB cdn.net/freepik__photography-frontal-shot-of-a-huge-large-169-white__495122.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "5504px file shown at 390px, 277 KB tography-frontal-shot-of-a-huge-large-169-white__495122.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "15 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "79b9acc91890e34df140/6a319bb9740ace5d22b1065c_work-vignette-utopia-V2-p-800.webp",
+        "79b9acc91890e34df140/6a319bce1522d2bb4973451c_work-vignette-aurbse-V2-p-800.webp",
+        "acc91890e34df140/6a319be381e9a44c6244424b_work-vignette-in-cognita-V3-p-800.webp",
+        "a2679b9acc91890e34df140/6a319c01066b4f2379f3db78_work-vignette-lgm-V2-p-800.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "14 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        ".com/6a0c501c42b9751b78a9d1a7/6a101bf3288a762026817436_papier-froisse-p-500.webp",
+        ".website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084cbb4dfa4268c289f_smiley.webp",
+        "ite-files.com/6a0c501c42b9751b78a9d1a7/6a3a708485f3984771b5bfc0_sac-plastic.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (214 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "IBM Plex Mono"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "3 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+        "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7%2F689e5ba67671442434f3ca35%2F6adfb3a1a7b90ee5ba671ade%2Fchatfr-1.0.1.js",
+        "https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7%2F689e5ba67671442434f3ca35%2F6adfb63e61417b162801f7a9%2Ftogglelangues-1.1.0.js"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "2 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

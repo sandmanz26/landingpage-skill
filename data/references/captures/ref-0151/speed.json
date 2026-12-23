@@ -1,0 +1,618 @@
+{
+  "target": "https://travel-transylvania.eu/",
+  "url": "https://travel-transylvania.eu/",
+  "time": "2026-12-23T16:21:07.524Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30396,
+  "lcpMs": 2944,
+  "lcpElement": {
+    "time": 2944,
+    "size": 36330,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Das Land hinter den Wäldern"
+  },
+  "fcpMs": 2944,
+  "titleMs": 1485,
+  "hasH1": true,
+  "blockingMs": 1271,
+  "firstLoad": {
+    "kb": 6092,
+    "requests": 40,
+    "byKind": {
+      "html": 49,
+      "font": 94,
+      "css": 16,
+      "image": 2065,
+      "js": 197,
+      "video": 3672,
+      "svg": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 6575,
+    "requests": 45,
+    "byKind": {
+      "html": 49,
+      "font": 94,
+      "css": 16,
+      "image": 2547,
+      "js": 197,
+      "video": 3672,
+      "svg": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-hero-cluj.webp",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 97
+    },
+    {
+      "src": "https://travel-transylvania.eu/assets/img/cssda-nominee.png",
+      "natural": [
+        220,
+        220
+      ],
+      "shown": [
+        60,
+        60
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 12
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-gastfreundschaft.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        172,
+        311
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 149
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-essen.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        172,
+        311
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 101
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-hilfsbereitschaft.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        172,
+        311
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 101
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-karpaten-3.webp",
+      "natural": [
+        900,
+        675
+      ],
+      "shown": [
+        172,
+        311
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 33
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-karpaten-4.webp",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        350,
+        433
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 167
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-doerfer-8.webp",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        350,
+        433
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 70
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-doerfer-9.webp",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        350,
+        433
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 124
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-lokod-stube.webp",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        350,
+        433
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 93
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-doerfer-10.webp",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        350,
+        433
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 138
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-lokod-scheune.webp",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        350,
+        433
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-cluj-1.webp",
+      "natural": [
+        390,
+        293
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 82
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-sibiu-1.webp",
+      "natural": [
+        390,
+        293
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 91
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-brasov-1.webp",
+      "natural": [
+        390,
+        293
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-sighisoara-1.webp",
+      "natural": [
+        390,
+        293
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 100
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/m-timisoara-1.webp",
+      "natural": [
+        390,
+        517
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 146
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-gericht-sarmale.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        72,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 140
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-gericht-mici.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        72,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 113
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-gericht-ciorba-de-burta.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        72,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 118
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-gericht-mamaliga.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        72,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 104
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-gericht-papanasi.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        72,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 97
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-gericht-kurtoskalacs.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        72,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 103
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-gericht-cozonac.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        72,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 120
+    },
+    {
+      "src": "https://travel-transylvania.eu/uploads/w/t-gericht-zacusca.webp",
+      "natural": [
+        900,
+        1200
+      ],
+      "shown": [
+        72,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 126
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 94,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Instrument Serif",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Instrument Serif",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Instrument Serif",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Instrument Sans",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Instrument Sans",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 655,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.9 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "h1 Das Land hinter den Wäldern"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1271 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 6092 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":49,\"font\":94,\"css\":16,\"image\":2065,\"js\":197,\"video\":3672,\"svg\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "197 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "11 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "900px file shown at 172px, 149 KB s://travel-transylvania.eu/uploads/w/t-gastfreundschaft.webp",
+        "900px file shown at 172px, 101 KB https://travel-transylvania.eu/uploads/w/t-essen.webp",
+        "900px file shown at 172px, 101 KB ://travel-transylvania.eu/uploads/w/t-hilfsbereitschaft.webp",
+        "900px file shown at 72px, 140 KB ps://travel-transylvania.eu/uploads/w/t-gericht-sarmale.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "23 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://travel-transylvania.eu/uploads/w/t-gastfreundschaft.webp",
+        "https://travel-transylvania.eu/uploads/w/t-essen.webp",
+        "https://travel-transylvania.eu/uploads/w/t-hilfsbereitschaft.webp",
+        "https://travel-transylvania.eu/uploads/w/t-karpaten-3.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "15 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://travel-transylvania.eu/uploads/w/m-hero-cluj.webp",
+        "https://travel-transylvania.eu/uploads/w/m-karpaten-4.webp",
+        "https://travel-transylvania.eu/uploads/w/m-doerfer-8.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (94 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    }
+  ]
+}

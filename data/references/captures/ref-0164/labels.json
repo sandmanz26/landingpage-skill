@@ -1,7 +1,7 @@
 {
  "id": "ref-0164",
  "url": "https://www.chandebootcamp.com/",
- "measured": "2026-12-23T16:15:54.319Z",
+ "measured": "2026-12-23T16:45:06.038Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -20,7 +20,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 6.8,
+   "titleS": 15.6,
+   "firstLoadKB": 4466,
+   "jsKB": 592
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

@@ -1,0 +1,682 @@
+{
+  "target": "https://www.greenlock.io/",
+  "url": "https://www.greenlock.io/",
+  "time": "2026-12-23T16:20:28.008Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30148,
+  "lcpMs": 12456,
+  "lcpElement": {
+    "time": 12456,
+    "size": 26350,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Your Wealth.\nFully Accounted."
+  },
+  "fcpMs": 1992,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 868,
+  "firstLoad": {
+    "kb": 3363,
+    "requests": 52,
+    "byKind": {
+      "html": 13,
+      "css": 30,
+      "js": 701,
+      "svg": 59,
+      "image": 190,
+      "font": 122,
+      "video": 504,
+      "other-text": 1,
+      "json": 1742
+    }
+  },
+  "afterScroll": {
+    "kb": 3447,
+    "requests": 57,
+    "byKind": {
+      "html": 13,
+      "css": 30,
+      "js": 701,
+      "svg": 59,
+      "image": 274,
+      "font": 122,
+      "video": 504,
+      "other-text": 1,
+      "json": 1742
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682adfe69bd943a086d5e800_Logo.svg",
+      "natural": [
+        203,
+        32
+      ],
+      "shown": [
+        124,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bf8bcbacf7cbb7e6644_fee%20audit.avif",
+      "natural": [
+        200,
+        201
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bfa32df94885aba496b_PEVC%E2%80%A8oversight-3.png",
+      "natural": [
+        201,
+        201
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bf91d1bd5fe5b614944_PEVC%E2%80%A8oversight.png",
+      "natural": [
+        201,
+        201
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bfaf6da18a1ebceaba8_PEVC%E2%80%A8oversight-4.png",
+      "natural": [
+        201,
+        201
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bf96c3973877a0649b3_PEVC%E2%80%A8oversight-1.png",
+      "natural": [
+        200,
+        201
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bf8c0c884e1f48f994d_PEVC%E2%80%A8oversight-2.png",
+      "natural": [
+        200,
+        201
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 25
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682adfe69bd943a086d5e814_Arrow-cta.svg",
+      "natural": [
+        32,
+        32
+      ],
+      "shown": [
+        27,
+        27
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/68399dea9963486fbe253f94_logo.svg",
+      "natural": [
+        125,
+        48
+      ],
+      "shown": [
+        58,
+        22
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/68399ddecd40ea35bc377e1b_Jp-morgan.svg",
+      "natural": [
+        188,
+        48
+      ],
+      "shown": [
+        86,
+        22
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/68399dcca1b73949ee6316e6_goldman%20sachs.svg",
+      "natural": [
+        96,
+        48
+      ],
+      "shown": [
+        43,
+        22
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/68399db9399c76d7c984c67a_barclays.svg",
+      "natural": [
+        118,
+        48
+      ],
+      "shown": [
+        89,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/68399d9a9ce729d2f8366de4_julius-bar.svg",
+      "natural": [
+        196,
+        48
+      ],
+      "shown": [
+        113,
+        28
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682adfe69bd943a086d5e810_Citi.svg",
+      "natural": [
+        237,
+        64
+      ],
+      "shown": [
+        81,
+        22
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682adfe69bd943a086d5e811_Lombard.svg",
+      "natural": [
+        255,
+        64
+      ],
+      "shown": [
+        88,
+        22
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682adfe69bd943a086d5e812_morgan.svg",
+      "natural": [
+        446,
+        64
+      ],
+      "shown": [
+        152,
+        22
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682adfe69bd943a086d5e813_pictet.svg",
+      "natural": [
+        238,
+        64
+      ],
+      "shown": [
+        81,
+        22
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6818d75c6dea5adee5ebc691/6818d75c6dea5adee5ebc85c_content.png",
+      "natural": [
+        936,
+        276
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 23
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6818d75c6dea5adee5ebc691/6818d75c6dea5adee5ebc836_content%20(1).png",
+      "natural": [
+        1077,
+        276
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 46
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682adfe69bd943a086d5e815_Founders%20Hub.svg",
+      "natural": [
+        328,
+        95
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bee342f271baf09f7e5_fee%20audit.avif",
+      "natural": [
+        200,
+        201
+      ],
+      "shown": [
+        66,
+        66
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bef575970484cfc4015_PEVC%E2%80%A8oversight.png",
+      "natural": [
+        200,
+        201
+      ],
+      "shown": [
+        66,
+        66
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bef4b6c030270461237_PEVC%E2%80%A8oversight-1.png",
+      "natural": [
+        200,
+        201
+      ],
+      "shown": [
+        66,
+        66
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bf0cea35ae1ea465886_PEVC%E2%80%A8oversight-4.png",
+      "natural": [
+        200,
+        201
+      ],
+      "shown": [
+        66,
+        66
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bef1d1bd5fe5b6140d5_PEVC%E2%80%A8oversight-3.png",
+      "natural": [
+        200,
+        201
+      ],
+      "shown": [
+        66,
+        66
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682c4bef34283078bb1fcb9f_PEVC%E2%80%A8oversight-2.png",
+      "natural": [
+        200,
+        201
+      ],
+      "shown": [
+        66,
+        66
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/63fca69523dfba725518d390/682adfe69bd943a086d5e816_safe.avif",
+      "natural": [
+        302,
+        302
+      ],
+      "shown": [
+        114,
+        114
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 122,
+    "formats": [
+      "ttf",
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Reckless Neue Licensed",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Manrope",
+        "weight": "300",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Manrope",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Manrope",
+        "weight": "500",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Manrope",
+        "weight": "600",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Manrope",
+        "weight": "700",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
+  ],
+  "domNodes": 747,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 12.5 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "h1 Your Wealth.\nFully Accounted."
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 868 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3363 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":13,\"css\":30,\"js\":701,\"svg\":59,\"image\":190,\"font\":122,\"video\":504,\"other-text\":1,\"json\":1742}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "701 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "17 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "rod.website-files.com/63fca69523dfba725518d390/682adfe69bd943a086d5e800_Logo.svg",
+        "rod.website-files.com/63fca69523dfba725518d390/68399dea9963486fbe253f94_logo.svg",
+        "ebsite-files.com/63fca69523dfba725518d390/68399ddecd40ea35bc377e1b_Jp-morgan.svg",
+        "-files.com/63fca69523dfba725518d390/68399dcca1b73949ee6316e6_goldman%20sachs.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "5 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Manrope",
+        "Manrope",
+        "Manrope"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "2 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

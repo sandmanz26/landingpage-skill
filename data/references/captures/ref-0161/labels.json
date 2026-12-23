@@ -1,7 +1,7 @@
 {
  "id": "ref-0161",
  "url": "https://vordingborgprivatskole.dk/",
- "measured": "2026-12-23T16:15:54.217Z",
+ "measured": "2026-12-23T16:45:06.036Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "medium",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 4.1,
+   "titleS": 3.9,
+   "firstLoadKB": 3272,
+   "jsKB": 820
+  },
   "gallery": {
    "source": "cssda",
    "award": "special kudos",

@@ -1,7 +1,7 @@
 {
  "id": "ref-0162",
  "url": "https://ern.com.tr/en",
- "measured": "2026-12-23T16:15:54.252Z",
+ "measured": "2026-12-23T16:45:06.036Z",
  "facts": {
   "motion": {
    "libraries": [],
@@ -16,7 +16,13 @@
   },
   "entrance": "loader",
   "length": "medium",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 12.8,
+   "titleS": null,
+   "firstLoadKB": 6096,
+   "jsKB": 754
+  },
   "gallery": {
    "source": "cssda",
    "award": "special kudos",

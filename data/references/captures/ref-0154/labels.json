@@ -1,7 +1,7 @@
 {
  "id": "ref-0154",
  "url": "https://www.prevent.es/",
- "measured": "2026-12-23T16:15:53.891Z",
+ "measured": "2026-12-23T16:45:06.029Z",
  "facts": {
   "motion": {
    "libraries": [],
@@ -16,7 +16,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 3,
+   "titleS": null,
+   "firstLoadKB": 3459,
+   "jsKB": 83
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

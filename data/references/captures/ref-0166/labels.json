@@ -1,7 +1,7 @@
 {
  "id": "ref-0166",
  "url": "https://www.icare-game.world/",
- "measured": "2026-12-23T16:15:54.378Z",
+ "measured": "2026-12-23T16:45:06.039Z",
  "facts": {
   "motion": {
    "libraries": [],
@@ -16,7 +16,13 @@
   },
   "entrance": "loader",
   "length": "short",
-  "speed": null,
+  "speed": {
+   "weight": "light",
+   "lcpS": 1.8,
+   "titleS": null,
+   "firstLoadKB": 229,
+   "jsKB": 6
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

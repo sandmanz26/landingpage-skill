@@ -1,0 +1,290 @@
+{
+  "target": "https://www.theresidentialeye.com/",
+  "url": "https://www.theresidentialeye.com/",
+  "time": "2026-12-23T16:23:56.737Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 9459,
+  "lcpMs": 2304,
+  "lcpElement": {
+    "time": 2304,
+    "size": 44506,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Certified Residential Appraiser for Las Vegas & Clark County"
+  },
+  "fcpMs": 2304,
+  "titleMs": 2383,
+  "hasH1": true,
+  "blockingMs": 460,
+  "firstLoad": {
+    "kb": 691,
+    "requests": 35,
+    "byKind": {
+      "html": 128,
+      "font": 120,
+      "svg": 5,
+      "css": 24,
+      "js": 381,
+      "json": 1,
+      "other-text": 29,
+      "image": 3
+    }
+  },
+  "afterScroll": {
+    "kb": 1659,
+    "requests": 74,
+    "byKind": {
+      "html": 128,
+      "font": 120,
+      "svg": 9,
+      "css": 24,
+      "js": 434,
+      "json": 1,
+      "other-text": 820,
+      "image": 123
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://www.theresidentialeye.com/residential_eye_logo.svg",
+      "natural": [
+        284,
+        150
+      ],
+      "shown": [
+        106,
+        56
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://www.theresidentialeye.com/_next/image?url=%2Fnna-certified-2026.png&w=1920&q=75&dpl=dpl_5ToZnQ6TT9ngAAC83CyReYuevs8v",
+      "natural": [
+        344,
+        379
+      ],
+      "shown": [
+        51,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://www.theresidentialeye.com/_next/image?url=%2Fclha-emblem.png&w=3840&q=75&dpl=dpl_5ToZnQ6TT9ngAAC83CyReYuevs8v",
+      "natural": [
+        2218,
+        1798
+      ],
+      "shown": [
+        69,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 74
+    },
+    {
+      "src": "https://www.theresidentialeye.com/faa-part107.svg?v=3",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        56,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.theresidentialeye.com/_next/image?url=%2Frealtor-mls-blue.png&w=3840&q=75&dpl=dpl_5ToZnQ6TT9ngAAC83CyReYuevs8v",
+      "natural": [
+        685,
+        267
+      ],
+      "shown": [
+        113,
+        44
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://www.theresidentialeye.com/equal-housing.svg",
+      "natural": [
+        170,
+        150
+      ],
+      "shown": [
+        63,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.cssdesignawards.com/images/2024/monogram/cssda-nominee-dark-vote.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        56,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    }
+  ],
+  "fonts": {
+    "files": 7,
+    "kb": 120,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "__cormorant_83968c",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "__cormorant_83968c",
+        "weight": "500",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "__firaSans_4d5a07",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "__firaSans_4d5a07",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "__firaSans_4d5a07",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "__firaMono_7e5153",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "__firaMono_7e5153",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "__cormorant_83968c",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "__cormorant_83968c",
+        "weight": "500",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=dpl_5ToZnQ6TT9ngAAC83CyReYuevs8v"
+  ],
+  "domNodes": 1744,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "381 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://www.cssdesignawards.com/images/2024/monogram/cssda-nominee-dark-vote.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "7 font files on first load (120 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=dpl_5ToZnQ6TT9ngAAC83CyReYuevs8v"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1744 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

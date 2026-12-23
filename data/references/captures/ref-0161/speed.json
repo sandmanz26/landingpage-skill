@@ -1,0 +1,431 @@
+{
+  "target": "https://vordingborgprivatskole.dk/",
+  "url": "https://vordingborgprivatskole.dk/",
+  "time": "2026-12-23T16:25:39.157Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30551,
+  "lcpMs": 4096,
+  "lcpElement": {
+    "time": 4096,
+    "size": 78824,
+    "url": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-gruppearbejde.webp",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Elever arbejder i små grupper ved bordene i klassen"
+  },
+  "fcpMs": 3512,
+  "titleMs": 3885,
+  "hasH1": true,
+  "blockingMs": 619,
+  "firstLoad": {
+    "kb": 3272,
+    "requests": 78,
+    "byKind": {
+      "html": 57,
+      "js": 820,
+      "css": 36,
+      "image": 774,
+      "svg": 5,
+      "json": 1,
+      "font": 1579,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 4573,
+    "requests": 84,
+    "byKind": {
+      "html": 57,
+      "js": 820,
+      "css": 36,
+      "image": 2076,
+      "svg": 5,
+      "json": 1,
+      "font": 1579,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-logo-1024x342.png",
+      "natural": [
+        390,
+        130
+      ],
+      "shown": [
+        140,
+        47
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 74
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-dot-skoledag-17.webp",
+      "natural": [
+        1024,
+        768
+      ],
+      "shown": [
+        211,
+        211
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 132
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-gruppearbejde.webp",
+      "natural": [
+        1024,
+        768
+      ],
+      "shown": [
+        211,
+        211
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 78
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-dot-skoledag-36.webp",
+      "natural": [
+        768,
+        1024
+      ],
+      "shown": [
+        211,
+        211
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 63
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-barn-ved-atriet.webp",
+      "natural": [
+        389,
+        528
+      ],
+      "shown": [
+        54,
+        54
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 79
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-dot-skoledag-39.webp",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        89,
+        89
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 81
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-samtale-paa-gangen.webp",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        284,
+        354
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 175
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-barn-ved-skoleseglet.webp",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        156,
+        156
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 92
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-vandbakke.webp",
+      "natural": [
+        389,
+        519
+      ],
+      "shown": [
+        284,
+        354
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 245
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-idraet.webp",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        156,
+        156
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 184
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-kunstudstilling.webp",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        82,
+        82
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 138
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-facade-1024x768.webp",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        234,
+        234
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 214
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-skolestart.webp",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        125,
+        125
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 247
+    },
+    {
+      "src": "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-segl-1024x1024.png",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        124,
+        124
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 274
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 1579,
+    "formats": [
+      "ttf",
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "VpsSerif",
+        "weight": "600 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "VpsSerif",
+        "weight": "600 900",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "VpsInter",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://consent.cookiebot.com/uc.js"
+  ],
+  "domNodes": 606,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.1 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-gruppearbejde.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 619 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3272 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":57,\"js\":820,\"css\":36,\"image\":774,\"svg\":5,\"json\":1,\"font\":1579,\"other-text\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "820 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-gruppearbejde.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "4 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "245 KB //vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-vandbakke.webp",
+        "214 KB ingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-facade-1024x768.webp",
+        "247 KB /vordingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-skolestart.webp",
+        "274 KB rdingborgprivatskole.dk/wp-content/uploads/2026/12/vps-design-segl-1024x1024.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "3 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1024px file shown at 211px, 132 KB skole.dk/wp-content/uploads/2026/12/vps-dot-skoledag-17.webp",
+        "1024px file shown at 211px, 78 KB .dk/wp-content/uploads/2026/12/vps-design-gruppearbejde.webp",
+        "768px file shown at 211px, 63 KB skole.dk/wp-content/uploads/2026/12/vps-dot-skoledag-36.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "1 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "274 KB .dk/wp-content/uploads/2026/12/vps-design-segl-1024x1024.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "1579 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf, woff: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://consent.cookiebot.com/uc.js"
+      ]
+    }
+  ]
+}

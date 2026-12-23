@@ -1,0 +1,331 @@
+{
+  "target": "https://experience.projetbulles.com/",
+  "url": "https://experience.projetbulles.com/",
+  "time": "2026-12-23T16:26:45.081Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30022,
+  "lcpMs": null,
+  "lcpElement": null,
+  "fcpMs": 3660,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 50,
+  "firstLoad": {
+    "kb": 13005,
+    "requests": 50,
+    "byKind": {
+      "html": 18,
+      "js": 1153,
+      "css": 12,
+      "json": 91,
+      "image": 4800,
+      "other": 3020,
+      "video": 3850,
+      "font": 60
+    }
+  },
+  "afterScroll": {
+    "kb": 15882,
+    "requests": 76,
+    "byKind": {
+      "html": 18,
+      "js": 1162,
+      "css": 12,
+      "json": 93,
+      "image": 4959,
+      "other": 3020,
+      "video": 6555,
+      "font": 60,
+      "other-text": 1,
+      "svg": 2
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://experience.projetbulles.com/_nuxt/bulles_beige.BE0rb6hk.gif",
+      "natural": [
+        660,
+        630
+      ],
+      "shown": [
+        46,
+        46
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 144
+    },
+    {
+      "src": "https://experience.projetbulles.com/_nuxt/loader_wip.BRIRSK6G.gif",
+      "natural": [
+        360,
+        360
+      ],
+      "shown": [
+        104,
+        104
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 278
+    },
+    {
+      "src": "https://www.datocms-assets.com/185481/1771425482-saputo.png",
+      "natural": [
+        115,
+        40
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://www.datocms-assets.com/185481/1770841025-desjardins.png",
+      "natural": [
+        231,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://www.datocms-assets.com/185481/1770841024-ref.png",
+      "natural": [
+        231,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://www.datocms-assets.com/185481/1770841025-educationqc.png",
+      "natural": [
+        231,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://www.datocms-assets.com/185481/1770841025-sthubert.png",
+      "natural": [
+        231,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://www.datocms-assets.com/185481/1770841025-pglo.png",
+      "natural": [
+        231,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://www.datocms-assets.com/185481/1770841025-margueritebourgeoys.png",
+      "natural": [
+        231,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://www.datocms-assets.com/185481/1770841025-saultsaintlouis.png",
+      "natural": [
+        231,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://www.datocms-assets.com/185481/1770841025-loosefit.png",
+      "natural": [
+        231,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 5
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 60,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Apfel Grotesk",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Apfel Grotesk",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Apfel Grotesk",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://www.google.com/recaptcha/api.js?render=6Lc19FYsAAAAAPgcfrLeqlT3VsX9uJfIvtOL4FIi"
+  ],
+  "domNodes": 351,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 13005 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":18,\"js\":1153,\"css\":12,\"json\":91,\"image\":4800,\"other\":3020,\"video\":3850,\"font\":60}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1153 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "278 KB https://experience.projetbulles.com/_nuxt/loader_wip.BRIRSK6G.gif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "360px file shown at 104px, 278 KB ://experience.projetbulles.com/_nuxt/loader_wip.BRIRSK6G.gif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://www.google.com/recaptcha/api.js?render=6Lc19FYsAAAAAPgcfrLeqlT3VsX9uJfIvtOL4FIi"
+      ]
+    }
+  ]
+}
