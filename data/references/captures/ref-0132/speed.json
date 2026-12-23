@@ -1,0 +1,165 @@
+{
+  "target": "https://shutabug.com/",
+  "url": "https://shutabug.com/",
+  "time": "2026-12-23T12:57:01.271Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30094,
+  "lcpMs": 21392,
+  "lcpElement": {
+    "time": 21392,
+    "size": 3094,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "TAP A PAINTING TO LOOK CLOSER"
+  },
+  "fcpMs": 3368,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 4360,
+  "firstLoad": {
+    "kb": 8175,
+    "requests": 198,
+    "byKind": {
+      "html": 24,
+      "font": 141,
+      "svg": 6,
+      "css": 48,
+      "js": 1029,
+      "json": 24,
+      "other-text": 67,
+      "image": 6836
+    }
+  },
+  "afterScroll": {
+    "kb": 8299,
+    "requests": 200,
+    "byKind": {
+      "html": 24,
+      "font": 141,
+      "svg": 6,
+      "css": 48,
+      "js": 1029,
+      "json": 24,
+      "other-text": 67,
+      "image": 6960
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_qilzieMbqdOcGu/original/shutabug-logo-1.svg",
+      "natural": [
+        41,
+        34
+      ],
+      "shown": [
+        41,
+        34
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 141,
+    "formats": [
+      "woff2",
+      "application/font-woff2"
+    ],
+    "faces": [
+      {
+        "family": "kalice",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "kalice",
+        "weight": "400",
+        "style": "italic",
+        "display": "block"
+      },
+      {
+        "family": "kon-tiki-aloha-jf",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/immutable/chunks/0c0hxoamwjsbw.js"
+  ],
+  "domNodes": 301,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 21.4 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "span TAP A PAINTING TO LOOK CLOSER"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 4360 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 8175 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":24,\"font\":141,\"svg\":6,\"css\":48,\"js\":1029,\"json\":24,\"other-text\":67,\"image\":6836}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1029 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "3 font face(s) with font-display block/auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "kalice",
+        "kalice",
+        "kon-tiki-aloha-jf"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/immutable/chunks/0c0hxoamwjsbw.js"
+      ]
+    }
+  ]
+}

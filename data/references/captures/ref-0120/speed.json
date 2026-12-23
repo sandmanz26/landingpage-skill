@@ -1,0 +1,604 @@
+{
+  "target": "https://www.cobloc.archi/",
+  "url": "https://www.cobloc.archi/",
+  "time": "2026-12-23T12:49:46.340Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 20189,
+  "lcpMs": 13072,
+  "lcpElement": {
+    "time": 13072,
+    "size": 11340,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "CE SITE UTILISE DES COOKIES ET VOUS DONNE LE CONTRÔLE SUR CE"
+  },
+  "fcpMs": 3448,
+  "titleMs": 8196,
+  "hasH1": true,
+  "blockingMs": 1347,
+  "firstLoad": {
+    "kb": 3418,
+    "requests": 32,
+    "byKind": {
+      "html": 20,
+      "css": 30,
+      "js": 604,
+      "other-text": 2592,
+      "font": 166,
+      "svg": 4,
+      "image": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 6548,
+    "requests": 67,
+    "byKind": {
+      "html": 20,
+      "css": 30,
+      "js": 633,
+      "other-text": 2592,
+      "font": 166,
+      "svg": 6,
+      "image": 3101
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/05/01dff955-bd01-4c60-96e5-71857983f19c-DSC00089-768x513.jpg",
+      "natural": [
+        350,
+        234
+      ],
+      "shown": [
+        18,
+        58
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/05/39bdfc28-85d8-4d19-9d85-7fd755001ea5-VUE221-FINAL-768x470.jpg",
+      "natural": [
+        350,
+        214
+      ],
+      "shown": [
+        11,
+        40
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 73
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/05/a9b0447f-b610-4ea3-ac63-dfde4977e5e2-VUE2-FINAL-V1-768x611.jpg",
+      "natural": [
+        350,
+        279
+      ],
+      "shown": [
+        19,
+        26
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 141
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/cf3225eb-a965-4b3d-9a46-92b200e37358-230802PLAINESPORTIVE055Klight-768x434.jpg",
+      "natural": [
+        350,
+        198
+      ],
+      "shown": [
+        21,
+        19
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 70
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/a1dc6f10-56f6-450d-af09-1c2dbf3289f0-230801ECOLEDESIGN015K-V1-768x402.jpg",
+      "natural": [
+        350,
+        183
+      ],
+      "shown": [
+        22,
+        17
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 82
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/f666db7c-1a4a-450f-a889-f0830dda21e3-230803BUREAUX065K-768x384.jpg",
+      "natural": [
+        350,
+        175
+      ],
+      "shown": [
+        23,
+        15
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 76
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/06b7dc8d-b731-4073-a93c-2b98976cf09c-moodboardd1e7bb15-bb1f-41bf-a2d4-53f6b65efa1d-768x461.jpg",
+      "natural": [
+        350,
+        210
+      ],
+      "shown": [
+        23,
+        14
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 73
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/05/04055769-5226-4c39-9792-5003f2605692-EXTCAM004CourtyardRENDU-768x530.jpg",
+      "natural": [
+        350,
+        242
+      ],
+      "shown": [
+        23,
+        13
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 72
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/205b4b2d-00f7-48d3-80c1-98fcdd8018b4-COBLOCBCCSpaEntrance02-768x512.jpg",
+      "natural": [
+        350,
+        233
+      ],
+      "shown": [
+        23,
+        13
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 76
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/7aa8e77c-89b3-4010-8556-e503b8ed77ad-20252907MEKOV2-768x384.jpg",
+      "natural": [
+        350,
+        175
+      ],
+      "shown": [
+        23,
+        14
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 46
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/05/f00ab202-5431-437b-aa4c-b7767250a1ec-COT-illustration-768x388.jpg",
+      "natural": [
+        350,
+        177
+      ],
+      "shown": [
+        23,
+        15
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 93
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/05/c04b5f17-dab0-4afe-aba8-d2a60b91698e-VueaerienneBELEMBAHIAV2light-768x406.jpg",
+      "natural": [
+        350,
+        185
+      ],
+      "shown": [
+        23,
+        16
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/2a03b661-082a-475b-8b50-8f7b983ca5a8-COBLOCArchitectureVILLAD04-768x512.jpg",
+      "natural": [
+        350,
+        233
+      ],
+      "shown": [
+        21,
+        19
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 46
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/90ebd017-35e8-4664-a04f-726bc45468a5-COBLOCARCHITECTURECOUVENTZO03-768x512.jpg",
+      "natural": [
+        350,
+        233
+      ],
+      "shown": [
+        19,
+        23
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/ff6857ee-9f47-4509-865f-1cb5e80c64a4-COBLOCArchitectureVILLASAINTGEORGES04-768x512.jpg",
+      "natural": [
+        350,
+        233
+      ],
+      "shown": [
+        14,
+        36
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 84
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/04/88f63880-9463-4c45-a45a-b42c3e2f2e30-COBLOCARCHITECTUREVILLARCC03-768x512.jpg",
+      "natural": [
+        350,
+        233
+      ],
+      "shown": [
+        9,
+        53
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 102
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/2d0c7d07-7e00-4c7d-9def-c4b0451e1325-PALMEIRAVue2-768x533.jpg",
+      "natural": [
+        350,
+        243
+      ],
+      "shown": [
+        59,
+        74
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 102
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/03/acfa0903-b66d-4cdc-a38c-6a4861a23bcb-COBLOCArchitectureVILLABCC05copie-768x512.jpg",
+      "natural": [
+        350,
+        233
+      ],
+      "shown": [
+        133,
+        95
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 114
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/01/b7b47ff7-ed48-4065-83bb-c4a574a4fb8b-COBLOCARCHITECTUREANB07-768x549.jpg",
+      "natural": [
+        350,
+        250
+      ],
+      "shown": [
+        191,
+        108
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2026/01/9e21df57-d426-4977-af41-441e54750f62-22121401EXTERIEUR02PeopleUpdate02-768x546.jpg",
+      "natural": [
+        350,
+        249
+      ],
+      "shown": [
+        151,
+        99
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/uploads/2025/10/7961b5dc-8bb1-486c-a0be-4fdb9d4e534c-B80A9684-768x512.jpg",
+      "natural": [
+        350,
+        233
+      ],
+      "shown": [
+        75,
+        79
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 61
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/themes/solanum/public/icons/frontend/arrow-right.svg",
+      "natural": [
+        15,
+        8
+      ],
+      "shown": [
+        16,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/themes/solanum/public/icons/frontend/clock.svg",
+      "natural": [
+        14,
+        14
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.cobloc.archi/wp-content/themes/solanum/public/icons/frontend/arrow-ext.svg",
+      "natural": [
+        9,
+        16
+      ],
+      "shown": [
+        16,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 166,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "DM Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DM Mono",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Funnel Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Funnel Sans",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Ivory LL",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://www.cobloc.archi/wp-content/themes/solanum/public/tarteaucitron/tarteaucitron.min.js?v=1780056291",
+    "https://www.cobloc.archi/wp-content/themes/solanum/public/tarteaucitron/tarteaucitron.services.min.js?v=1780056291",
+    "https://www.cobloc.archi/wp-content/themes/solanum/public/tarteaucitron/lang/tarteaucitron.fr.min.js?v=1780056291",
+    "https://www.cobloc.archi/wp-content/themes/solanum/public/tarteaucitron/tarteaucitron-init.js?v=1780056291"
+  ],
+  "domNodes": 497,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 13.1 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "span CE SITE UTILISE DES COOKIES ET VOUS DONNE LE CONTRÔLE SUR CE"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1347 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3418 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":20,\"css\":30,\"js\":604,\"other-text\":2592,\"font\":166,\"svg\":4,\"image\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "604 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "5 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "nt/uploads/2026/03/2d0c7d07-7e00-4c7d-9def-c4b0451e1325-PALMEIRAVue2-768x533.jpg",
+        "fa0903-b66d-4cdc-a38c-6a4861a23bcb-COBLOCArchitectureVILLABCC05copie-768x512.jpg",
+        "2026/01/b7b47ff7-ed48-4065-83bb-c4a574a4fb8b-COBLOCARCHITECTUREANB07-768x549.jpg",
+        "21df57-d426-4977-af41-441e54750f62-22121401EXTERIEUR02PeopleUpdate02-768x546.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "4 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "141 KB b0447f-b610-4ea3-ac63-dfde4977e5e2-VUE2-FINAL-V1-768x611.jpg",
+        "102 KB 5-a45a-b42c3e2f2e30-COBLOCARCHITECTUREVILLARCC03-768x512.jpg",
+        "102 KB d0c7d07-7e00-4c7d-9def-c4b0451e1325-PALMEIRAVue2-768x533.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (166 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "4 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://www.cobloc.archi/wp-content/themes/solanum/public/tarteaucitron/tarteaucitron.min.js?v=1780056291",
+        "https://www.cobloc.archi/wp-content/themes/solanum/public/tarteaucitron/tarteaucitron.services.min.js?v=1780056291",
+        "https://www.cobloc.archi/wp-content/themes/solanum/public/tarteaucitron/lang/tarteaucitron.fr.min.js?v=1780056291"
+      ]
+    }
+  ]
+}

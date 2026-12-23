@@ -1,0 +1,525 @@
+{
+  "target": "https://www.zrk.technology/",
+  "url": "https://www.zrk.technology/",
+  "time": "2026-12-23T13:02:02.745Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30421,
+  "lcpMs": 2456,
+  "lcpElement": {
+    "time": 2456,
+    "size": 40135,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Zirka is a Shahed interceptor with auto-guidance"
+  },
+  "fcpMs": 2456,
+  "titleMs": 2514,
+  "hasH1": true,
+  "blockingMs": 464,
+  "firstLoad": {
+    "kb": 7363,
+    "requests": 29,
+    "byKind": {
+      "html": 61,
+      "css": 20,
+      "js": 229,
+      "image": 1687,
+      "font": 178,
+      "svg": 1,
+      "video": 5140,
+      "json": 48
+    }
+  },
+  "afterScroll": {
+    "kb": 7363,
+    "requests": 29,
+    "byKind": {
+      "html": 61,
+      "css": 20,
+      "js": 229,
+      "image": 1687,
+      "font": 178,
+      "svg": 1,
+      "video": 5140,
+      "json": 48
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece655f_logo%20(5).svg",
+      "natural": [
+        82,
+        40
+      ],
+      "shown": [
+        82,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece68c1_Layer%25201-p-800.webp",
+      "natural": [
+        390,
+        506
+      ],
+      "shown": [
+        390,
+        851
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a4281712b40a844defb5fa1/6a4281712b40a844defb5fe9_Cross%20Target.png",
+      "natural": [
+        2445,
+        2445
+      ],
+      "shown": [
+        28,
+        28
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 97
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece65a8_step-1.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        326,
+        282
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece6597_step-2.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        326,
+        282
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece659a_step-3.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        326,
+        282
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece6595_step-4.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        326,
+        282
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece6591_step-5.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        326,
+        282
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a96cc79ac3b024e22eebce8_proven%20in%20combat%20(2)%20(1).png",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        144,
+        152
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece68dc_system-1.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece68d2_ZIRKA%205.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece68d1_ANTENNA%201.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece68d3_RLS%201.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece68d5_CODE%201.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece68d6_COMMAND%201.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece68d4_PILOT%201.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a1999afa89c739b42fcf206/6a1999afa89c739b42fcf25b_Frame%20427320577%20(1).svg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        9,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a6b45050da8002d7ece655c/6a7060f2b4534034707ec4d1_footer%20(3).png",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 374
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 178,
+    "formats": [
+      "ttf",
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Inter display",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Geist mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js",
+    "https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"
+  ],
+  "domNodes": 2512,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 7363 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":61,\"css\":20,\"js\":229,\"image\":1687,\"font\":178,\"svg\":1,\"video\":5140,\"json\":48}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "229 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "374 KB ite-files.com/6a6b45050da8002d7ece655c/6a7060f2b4534034707ec4d1_footer%20(3).png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "2445px file shown at 28px, 97 KB 2b40a844defb5fa1/6a4281712b40a844defb5fe9_Cross%20Target.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "15 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "bsite-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece655f_logo%20(5).svg",
+        "les.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece68c1_Layer%25201-p-800.webp",
+        ".website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece65a8_step-1.webp",
+        ".website-files.com/6a6b45050da8002d7ece655c/6a6b45050da8002d7ece6597_step-2.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "1 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "374 KB 050da8002d7ece655c/6a7060f2b4534034707ec4d1_footer%20(3).png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "178 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js",
+        "https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2512 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

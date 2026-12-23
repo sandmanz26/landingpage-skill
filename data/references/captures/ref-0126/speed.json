@@ -1,0 +1,737 @@
+{
+  "target": "https://mykonosprivevillas.com/",
+  "url": "https://mykonosprivevillas.com/",
+  "time": "2026-12-23T12:52:59.673Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30218,
+  "lcpMs": 2492,
+  "lcpElement": {
+    "time": 2492,
+    "size": 170724,
+    "url": "https://mykonosprivevillas.com/wp-content/themes/prive-villas/assets/cinematic/media/prive-day-m-poster.webp?v=2026-12-20-day32",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "high",
+    "text": ""
+  },
+  "fcpMs": 2360,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 260,
+  "firstLoad": {
+    "kb": 1793,
+    "requests": 27,
+    "byKind": {
+      "html": 35,
+      "image": 655,
+      "css": 32,
+      "js": 262,
+      "font": 85,
+      "svg": 3,
+      "other-text": 1,
+      "video": 722
+    }
+  },
+  "afterScroll": {
+    "kb": 3651,
+    "requests": 42,
+    "byKind": {
+      "html": 35,
+      "image": 1549,
+      "css": 32,
+      "js": 262,
+      "font": 85,
+      "svg": 3,
+      "other-text": 1,
+      "video": 1685
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villas-mykonos-logo-300x139.png",
+      "natural": [
+        120,
+        55
+      ],
+      "shown": [
+        110,
+        51
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/themes/prive-villas/assets/cinematic/media/prive-day-m-poster.webp?v=2026-12-20-day32",
+      "natural": [
+        608,
+        1080
+      ],
+      "shown": [
+        475,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-oneiro-mykonos-01-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        304,
+        228
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-zefyros-mykonos-01-768x512.webp",
+      "natural": [
+        304,
+        202
+      ],
+      "shown": [
+        304,
+        228
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 47
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-thalassa-mykonos-01-768x512.webp",
+      "natural": [
+        304,
+        202
+      ],
+      "shown": [
+        304,
+        228
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 84
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-aithria-mykonos-01-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        304,
+        228
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/kostas-korros-prive-concierge-2026-768x768.webp",
+      "natural": [
+        231,
+        231
+      ],
+      "shown": [
+        231,
+        231
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 88
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-ammos-mykonos-06-768x516.webp",
+      "natural": [
+        350,
+        235
+      ],
+      "shown": [
+        350,
+        263
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 87
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-concierge-yacht-charter-mykonos-768x512.webp",
+      "natural": [
+        348,
+        232
+      ],
+      "shown": [
+        348,
+        261
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 52
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-concierge-private-driver-mykonos-768x512.webp",
+      "natural": [
+        348,
+        232
+      ],
+      "shown": [
+        348,
+        261
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 95
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-concierge-private-chef-mykonos-768x512.webp",
+      "natural": [
+        348,
+        232
+      ],
+      "shown": [
+        348,
+        261
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 86
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-event-dinner-mykonos-768x512.webp",
+      "natural": [
+        348,
+        232
+      ],
+      "shown": [
+        348,
+        261
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 89
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-thea-mykonos-01-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-aigli-mykonos-01-768x536.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-nisaki-mykonos-01-768x512.webp",
+      "natural": [
+        281,
+        187
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 43
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-petra-mykonos-01-767x511.webp",
+      "natural": [
+        281,
+        187
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 43
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-galini-mykonos-01-768x510.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-orizontas-mykonos-01-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-selini-mykonos-01-768x576.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-akrogiali-mykonos-01-767x511.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-gaia-mykonos-01-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-iris-mykonos-01-768x576.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-pyrgos-mykonos-01-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-lefki-mykonos-01-768x521.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-kallisti-mykonos-01-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-psithyros-mykonos-01-768x576.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-ourania-mykonos-01-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-pelagos-mykonos-01-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-megaro-mykonos-01-767x511.webp",
+      "natural": [
+        281,
+        187
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-kyma-mykonos-01-768x512.webp",
+      "natural": [
+        281,
+        187
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villa-zefyros-mykonos-03-768x512.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        281,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/2026/12/prive-villas-mykonos-logo-white-768x381.png",
+      "natural": [
+        170,
+        84
+      ],
+      "shown": [
+        170,
+        84
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 63
+    },
+    {
+      "src": "https://mykonosprivevillas.com/wp-content/uploads/pv-small/1489-96-1797920581.webp",
+      "natural": [
+        96,
+        96
+      ],
+      "shown": [
+        44,
+        44
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 85,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1863,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 1793 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":35,\"image\":655,\"css\":32,\"js\":262,\"font\":85,\"svg\":3,\"other-text\":1,\"video\":722}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "262 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1863 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

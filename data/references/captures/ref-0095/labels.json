@@ -1,7 +1,7 @@
 {
  "id": "ref-0095",
  "url": "https://premotio.com/",
- "measured": "2026-12-23T12:31:36.412Z",
+ "measured": "2026-12-23T13:03:43.019Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "very-long",
-  "speed": null,
+  "speed": {
+   "weight": "medium",
+   "lcpS": 1.2,
+   "titleS": 10,
+   "firstLoadKB": 1211,
+   "jsKB": 508
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

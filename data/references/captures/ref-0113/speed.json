@@ -1,0 +1,465 @@
+{
+  "target": "https://www.verostudio.com/",
+  "url": "https://www.verostudio.com/",
+  "time": "2026-12-23T12:45:04.323Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 21475,
+  "lcpMs": 3412,
+  "lcpElement": {
+    "time": 3412,
+    "size": 35088,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "YOUR MOST \nimportant DRESS"
+  },
+  "fcpMs": 3412,
+  "titleMs": 1112,
+  "hasH1": false,
+  "blockingMs": 713,
+  "firstLoad": {
+    "kb": 14278,
+    "requests": 62,
+    "byKind": {
+      "html": 23,
+      "css": 31,
+      "font": 111,
+      "js": 538,
+      "svg": 4,
+      "video": 10029,
+      "other-text": 2,
+      "json": 1,
+      "image": 2254,
+      "other": 1287
+    }
+  },
+  "afterScroll": {
+    "kb": 16596,
+    "requests": 119,
+    "byKind": {
+      "html": 23,
+      "css": 32,
+      "font": 111,
+      "js": 616,
+      "svg": 4,
+      "video": 10029,
+      "other-text": 30,
+      "json": 1,
+      "image": 4422,
+      "other": 1327
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/86f18c27c5853ee326c8418f1e8e97911092056d-1417x1999.jpg?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        550
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/7fe6426b99b805680fdde5f94132ac75697ea425-1286x2000.jpg?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        606
+      ],
+      "shown": [
+        430,
+        931
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/396f260c54896295fa31fe6985dd256a8da113e5-1521x2000.jpg?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        512
+      ],
+      "shown": [
+        430,
+        931
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/47390300c18860bb900a2917240973e7b33110f0-1658x1926.png?w=640&q=75&auto=format",
+      "natural": [
+        195,
+        226
+      ],
+      "shown": [
+        350,
+        482
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/b3b607284914f093fff0c6656892ff078ab7427a-800x670.png?w=640&q=90&auto=format",
+      "natural": [
+        195,
+        163
+      ],
+      "shown": [
+        227,
+        317
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/042f1a38d440362b5028b2c08b587898242a650a-814x1120.png?w=640&q=90&auto=format",
+      "natural": [
+        195,
+        268
+      ],
+      "shown": [
+        213,
+        297
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/506b316b2e93b2df03dbff106a6e92c634a37926-1416x2000.jpg?w=1200&q=90&auto=format",
+      "natural": [
+        560,
+        791
+      ],
+      "shown": [
+        184,
+        254
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/42de2234b2f357fcb7e1c2cebbe68a21fef5556c-800x660.png?w=640&q=90&auto=format",
+      "natural": [
+        195,
+        160
+      ],
+      "shown": [
+        227,
+        317
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/99a443e367fa310be12b24ac9df09078e8f2eb71-814x1120.png?w=640&q=90&auto=format",
+      "natural": [
+        195,
+        268
+      ],
+      "shown": [
+        213,
+        297
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/a43a60914f1f76d948a2cf72a4c0e4759efda568-1104x1424.png?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        503
+      ],
+      "shown": [
+        170,
+        255
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 44
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/798a2bae31abaa22aea57f8271e2e5aa34922192-2048x2048.jpg?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        170,
+        255
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 72
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/8d0d9c1168d88f934e97c750e95132558ebfb87e-1086x1448.png?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        170,
+        255
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 92
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/bf1d31c49733d5cbb2153d3de56e842d333e76c7-1106x1422.png?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        501
+      ],
+      "shown": [
+        170,
+        255
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/082bf91549fedb9a30fa95d86d85384d3a4e600d-1086x1448.png?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        170,
+        255
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 43
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/2974f2ef35e6f185f74b5acc2324293e36282896-1086x1448.png?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        170,
+        255
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/a164ad83f438edad6a80782f267f5ff9bbad0171-11648x8736.jpg?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        170,
+        255
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://cdn.sanity.io/images/xei5vqg0/production/32b29f4de18b32b265cba35e146d90f088650c63-3811x2597.jpg?w=828&q=75&auto=format",
+      "natural": [
+        390,
+        265
+      ],
+      "shown": [
+        170,
+        255
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 111,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Louize Display",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Louize Display",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Beausite Classic",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Beausite Classic",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_HnykAjQxM9S7CAJQjdCBETrFHLhR"
+  ],
+  "domNodes": 789,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.4 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "span YOUR MOST \nimportant DRESS"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 713 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 14278 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":23,\"css\":31,\"font\":111,\"js\":538,\"svg\":4,\"video\":10029,\"other-text\":2,\"json\":1,\"image\":2254,\"other\":1287}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "538 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_HnykAjQxM9S7CAJQjdCBETrFHLhR"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "2 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

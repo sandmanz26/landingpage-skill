@@ -1,0 +1,173 @@
+{
+  "target": "https://davidecattaneo.it/en",
+  "url": "https://davidecattaneo.it/en",
+  "time": "2026-12-23T12:50:32.624Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30168,
+  "lcpMs": 4160,
+  "lcpElement": {
+    "time": 4160,
+    "size": 41511,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Automation and\nOptimization Consultant."
+  },
+  "fcpMs": 4160,
+  "titleMs": 22016,
+  "hasH1": true,
+  "blockingMs": 5281,
+  "firstLoad": {
+    "kb": 7070,
+    "requests": 36,
+    "byKind": {
+      "html": 17,
+      "font": 93,
+      "css": 19,
+      "js": 663,
+      "video": 5936,
+      "image": 318,
+      "json": 22
+    }
+  },
+  "afterScroll": {
+    "kb": 7120,
+    "requests": 47,
+    "byKind": {
+      "html": 17,
+      "font": 93,
+      "css": 19,
+      "js": 670,
+      "video": 5936,
+      "image": 318,
+      "json": 66
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 3,
+    "kb": 93,
+    "formats": [
+      "woff2",
+      "woff",
+      "application/font-woff2"
+    ],
+    "faces": [
+      {
+        "family": "neue-haas-grotesk-display",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "basicallyAMono",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "basicallyAMono",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 2261,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.2 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "h1 Automation and\nOptimization Consultant."
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 22.0 s, 17.9 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 5281 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 7070 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":17,\"font\":93,\"css\":19,\"js\":663,\"video\":5936,\"image\":318,\"json\":22}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "663 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "neue-haas-grotesk-display"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2261 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "4 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

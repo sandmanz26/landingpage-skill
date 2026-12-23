@@ -1,7 +1,7 @@
 {
  "id": "ref-0131",
  "url": "https://youngmulti.itomdev.com/eng",
- "measured": "2026-12-23T12:31:38.341Z",
+ "measured": "2026-12-23T13:03:43.038Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 4.7,
+   "titleS": 2,
+   "firstLoadKB": 5865,
+   "jsKB": 595
+  },
   "gallery": {
    "source": "cssda",
    "award": null,

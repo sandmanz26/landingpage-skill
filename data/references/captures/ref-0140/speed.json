@@ -1,0 +1,251 @@
+{
+  "target": "https://www.future-human.de/",
+  "url": "https://www.future-human.de/",
+  "time": "2026-12-23T13:02:55.493Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30041,
+  "lcpMs": 1492,
+  "lcpElement": {
+    "time": 1492,
+    "size": 6916,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "S"
+  },
+  "fcpMs": 1304,
+  "titleMs": 1292,
+  "hasH1": true,
+  "blockingMs": 400,
+  "firstLoad": {
+    "kb": 82157,
+    "requests": 56,
+    "byKind": {
+      "html": 31,
+      "js": 459,
+      "font": 297,
+      "image": 204,
+      "svg": 1,
+      "json": 0,
+      "other": 81072,
+      "video": 94
+    }
+  },
+  "afterScroll": {
+    "kb": 83136,
+    "requests": 70,
+    "byKind": {
+      "html": 31,
+      "js": 459,
+      "font": 297,
+      "image": 206,
+      "svg": 1,
+      "json": 0,
+      "other": 81072,
+      "video": 1070
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/byN5JITGDpJS5uPjBYZNgrdYBc.webp?scale-down-to=512&width=1262&height=800",
+      "natural": [
+        80,
+        50
+      ],
+      "shown": [
+        53,
+        80
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 65
+    },
+    {
+      "src": "https://framerusercontent.com/images/vDbSa7PEB8DwTVdVLCO5S03G0E.webp?scale-down-to=512&width=1262&height=800",
+      "natural": [
+        80,
+        50
+      ],
+      "shown": [
+        53,
+        80
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://framerusercontent.com/images/RS69Ed1spgNQZP5bDKSkypnMeQA.webp?scale-down-to=512&width=1262&height=800",
+      "natural": [
+        80,
+        50
+      ],
+      "shown": [
+        53,
+        80
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://framerusercontent.com/images/nXXbEcLSHkFkWv8SoaEMsCWE2T0.webp?scale-down-to=512&width=1262&height=800",
+      "natural": [
+        80,
+        50
+      ],
+      "shown": [
+        53,
+        80
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 50
+    },
+    {
+      "src": "https://framerusercontent.com/images/bPlZYth7cs3PE7DXCGxqj6ZcC8.webp?scale-down-to=512&width=1262&height=800",
+      "natural": [
+        80,
+        50
+      ],
+      "shown": [
+        53,
+        80
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 46
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 297,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Spectral",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Spectral",
+        "weight": "300",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Plus Jakarta Sans",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Plus Jakarta Sans",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Plus Jakarta Sans",
+        "weight": "300",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1074,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 82157 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":31,\"js\":459,\"font\":297,\"image\":204,\"svg\":1,\"json\":0,\"other\":81072,\"video\":94}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "459 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (297 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    }
+  ]
+}

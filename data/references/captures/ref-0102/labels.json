@@ -1,7 +1,7 @@
 {
  "id": "ref-0102",
  "url": "https://carnilove.ashfall.studio/",
- "measured": "2026-12-23T12:31:36.680Z",
+ "measured": "2026-12-23T13:03:43.024Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "gate",
   "length": "short",
-  "speed": null,
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 12,
+   "titleS": null,
+   "firstLoadKB": 14295,
+   "jsKB": 300
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

@@ -1,7 +1,7 @@
 {
  "id": "ref-0128",
  "url": "https://safeertemplate.webflow.io/",
- "measured": "2026-12-23T12:31:38.225Z",
+ "measured": "2026-12-23T13:03:43.036Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -19,7 +19,13 @@
   },
   "entrance": "none",
   "length": "medium",
-  "speed": null,
+  "speed": {
+   "weight": "medium",
+   "lcpS": 7.7,
+   "titleS": 8.2,
+   "firstLoadKB": 1103,
+   "jsKB": 153
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

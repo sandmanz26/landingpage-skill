@@ -1,0 +1,611 @@
+{
+  "target": "https://fitosauna.com/",
+  "url": "https://fitosauna.com/",
+  "time": "2026-12-23T12:44:36.371Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30029,
+  "lcpMs": 3956,
+  "lcpElement": {
+    "time": 3956,
+    "size": 27126,
+    "url": "",
+    "tag": "h4",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Fitosauna® steam sauna is designed for people who want to su"
+  },
+  "fcpMs": 3956,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 1594,
+  "firstLoad": {
+    "kb": 25130,
+    "requests": 220,
+    "byKind": {
+      "html": 31,
+      "css": 85,
+      "js": 561,
+      "image": 21684,
+      "svg": 17,
+      "font": 115,
+      "video": 2638
+    }
+  },
+  "afterScroll": {
+    "kb": 26051,
+    "requests": 248,
+    "byKind": {
+      "html": 34,
+      "css": 85,
+      "js": 973,
+      "image": 22185,
+      "svg": 18,
+      "font": 115,
+      "video": 2638,
+      "other-text": 4
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/image-1.jpg",
+      "natural": [
+        288,
+        288
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/themes/fitosauna-theme/assets/images/play-button-brown.svg",
+      "natural": [
+        32,
+        32
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/09-02-26-FITOS20787-1-1-scaled.jpg",
+      "natural": [
+        2560,
+        1422
+      ],
+      "shown": [
+        390,
+        1182
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 277
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/1.jpg",
+      "natural": [
+        672,
+        368
+      ],
+      "shown": [
+        318,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/2.jpg",
+      "natural": [
+        672,
+        368
+      ],
+      "shown": [
+        318,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 44
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/09-02-26-FITOS20191-copy-1-e1773519398713.jpg",
+      "natural": [
+        2048,
+        1123
+      ],
+      "shown": [
+        318,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 282
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/4.jpg",
+      "natural": [
+        672,
+        368
+      ],
+      "shown": [
+        318,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/5.jpg",
+      "natural": [
+        672,
+        368
+      ],
+      "shown": [
+        318,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/Rectangle-33.jpg",
+      "natural": [
+        672,
+        368
+      ],
+      "shown": [
+        318,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/7.jpg",
+      "natural": [
+        672,
+        368
+      ],
+      "shown": [
+        318,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/02/1.jpg",
+      "natural": [
+        336,
+        424
+      ],
+      "shown": [
+        48,
+        59
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/02/2.jpg",
+      "natural": [
+        336,
+        424
+      ],
+      "shown": [
+        48,
+        59
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/02/3.jpg",
+      "natural": [
+        336,
+        424
+      ],
+      "shown": [
+        48,
+        59
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/02/4.jpg",
+      "natural": [
+        336,
+        424
+      ],
+      "shown": [
+        48,
+        59
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/02/5.jpg",
+      "natural": [
+        336,
+        424
+      ],
+      "shown": [
+        48,
+        59
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/02/6.jpg",
+      "natural": [
+        336,
+        424
+      ],
+      "shown": [
+        48,
+        59
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/themes/fitosauna-theme/assets/images/google-icon.svg",
+      "natural": [
+        12,
+        12
+      ],
+      "shown": [
+        12,
+        12
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/02/image-600-1-2.jpg",
+      "natural": [
+        1440,
+        1710
+      ],
+      "shown": [
+        390,
+        1393
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 253
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/Frame-427320745.svg",
+      "natural": [
+        152,
+        152
+      ],
+      "shown": [
+        112,
+        112
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/05/EU-logo-ENG-2-1.png",
+      "natural": [
+        798,
+        662
+      ],
+      "shown": [
+        174,
+        144
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 60
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/05/EU-logo-ENG-21.png",
+      "natural": [
+        557,
+        662
+      ],
+      "shown": [
+        121,
+        144
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://fitosauna.com/wp-content/uploads/2026/03/foot-bg.jpg",
+      "natural": [
+        1986,
+        594
+      ],
+      "shown": [
+        450,
+        339
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 161
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 115,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Archivo Narrow",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Archivo Narrow",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Archivo",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Archivo",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://fitosauna.com/wp-content/plugins/trustpilot-reviews/review/assets/js/headerScript.min.js?ver=1.0'%20async='async",
+    "//widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js?ver=1.0'%20async='async",
+    "https://fitosauna.com/wp-content/plugins/trustpilot-reviews/review/assets/js/trustBoxScript.min.js?ver=1.0'%20async='async",
+    "https://fitosauna.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "https://fitosauna.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+    "https://fitosauna.com/wp-includes/js/underscore.min.js?ver=1.13.8",
+    "https://fitosauna.com/wp-includes/js/backbone.min.js?ver=1.6.1",
+    "https://fitosauna.com/wp-content/plugins/ninja-forms/assets/js/min/front-end-deps.js?ver=3.16.2",
+    "https://fitosauna.com/wp-content/plugins/ninja-forms/assets/js/min/front-end.js?ver=3.16.2"
+  ],
+  "domNodes": 1056,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.0 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "h4 Fitosauna® steam sauna is designed for people who want to su"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1594 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 25130 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":31,\"css\":85,\"js\":561,\"image\":21684,\"svg\":17,\"font\":115,\"video\":2638}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "561 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "3 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "277 KB ps://fitosauna.com/wp-content/uploads/2026/03/09-02-26-FITOS20787-1-1-scaled.jpg",
+        "282 KB una.com/wp-content/uploads/2026/03/09-02-26-FITOS20191-copy-1-e1773519398713.jpg",
+        "253 KB https://fitosauna.com/wp-content/uploads/2026/02/image-600-1-2.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "7 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "2560px file shown at 390px, 277 KB p-content/uploads/2026/03/09-02-26-FITOS20787-1-1-scaled.jpg",
+        "2048px file shown at 318px, 282 KB ploads/2026/03/09-02-26-FITOS20191-copy-1-e1773519398713.jpg",
+        "336px file shown at 48px, 43 KB https://fitosauna.com/wp-content/uploads/2026/02/4.jpg",
+        "336px file shown at 48px, 41 KB https://fitosauna.com/wp-content/uploads/2026/02/5.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "19 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "ps://fitosauna.com/wp-content/uploads/2026/03/09-02-26-FITOS20787-1-1-scaled.jpg",
+        "https://fitosauna.com/wp-content/uploads/2026/03/1.jpg",
+        "https://fitosauna.com/wp-content/uploads/2026/03/2.jpg",
+        "una.com/wp-content/uploads/2026/03/09-02-26-FITOS20191-copy-1-e1773519398713.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "5 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://fitosauna.com/wp-content/uploads/2026/02/1.jpg",
+        "https://fitosauna.com/wp-content/uploads/2026/02/4.jpg",
+        "https://fitosauna.com/wp-content/uploads/2026/02/5.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "4 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "277 KB p-content/uploads/2026/03/09-02-26-FITOS20787-1-1-scaled.jpg",
+        "282 KB ploads/2026/03/09-02-26-FITOS20191-copy-1-e1773519398713.jpg",
+        "253 KB //fitosauna.com/wp-content/uploads/2026/02/image-600-1-2.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "9 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://fitosauna.com/wp-content/plugins/trustpilot-reviews/review/assets/js/headerScript.min.js?ver=1.0'%20async='async",
+        "//widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js?ver=1.0'%20async='async",
+        "https://fitosauna.com/wp-content/plugins/trustpilot-reviews/review/assets/js/trustBoxScript.min.js?ver=1.0'%20async='async"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

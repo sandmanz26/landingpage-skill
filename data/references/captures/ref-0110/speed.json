@@ -1,0 +1,412 @@
+{
+  "target": "https://duyucare.dops.agency/",
+  "url": "https://duyucare.dops.agency/",
+  "time": "2026-12-23T12:43:32.871Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30027,
+  "lcpMs": 6248,
+  "lcpElement": {
+    "time": 6248,
+    "size": 44649,
+    "url": "https://duyucare.dops.agency/videos/home.mp4",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 2788,
+  "titleMs": 1105,
+  "hasH1": true,
+  "blockingMs": 608,
+  "firstLoad": {
+    "kb": 13182,
+    "requests": 592,
+    "byKind": {
+      "html": 12,
+      "font": 137,
+      "css": 41,
+      "js": 394,
+      "video": 4131,
+      "svg": 2,
+      "image": 8463,
+      "other": 2
+    }
+  },
+  "afterScroll": {
+    "kb": 14926,
+    "requests": 618,
+    "byKind": {
+      "html": 12,
+      "font": 137,
+      "css": 48,
+      "js": 522,
+      "video": 4131,
+      "svg": 10,
+      "image": 10063,
+      "other": 2,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://duyucare.dops.agency/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffounder-1.cec01bef.png&w=384&q=75",
+      "natural": [
+        142,
+        142
+      ],
+      "shown": [
+        71,
+        71
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://duyucare.dops.agency/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffounder-2.8e6a3a06.png&w=384&q=75",
+      "natural": [
+        142,
+        142
+      ],
+      "shown": [
+        71,
+        71
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://duyucare.dops.agency/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fabout.9220a85a.jpg&w=3840&q=75",
+      "natural": [
+        600,
+        775
+      ],
+      "shown": [
+        346,
+        312
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 60
+    },
+    {
+      "src": "https://duyucare.dops.agency/images/Home/Different/image_01.png",
+      "natural": [
+        444,
+        577
+      ],
+      "shown": [
+        224,
+        291
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 393
+    },
+    {
+      "src": "https://duyucare.dops.agency/images/Home/Different/image_02.png",
+      "natural": [
+        444,
+        577
+      ],
+      "shown": [
+        224,
+        291
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 414
+    },
+    {
+      "src": "https://duyucare.dops.agency/images/Home/Different/image_03.png",
+      "natural": [
+        444,
+        577
+      ],
+      "shown": [
+        224,
+        291
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 303
+    },
+    {
+      "src": "https://duyucare.dops.agency/images/Home/Different/image_04.png",
+      "natural": [
+        444,
+        577
+      ],
+      "shown": [
+        224,
+        291
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 355
+    },
+    {
+      "src": "https://duyucare.dops.agency/_next/static/media/number_2.13d9c584.svg",
+      "natural": [
+        1544,
+        494
+      ],
+      "shown": [
+        5070,
+        10972
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://duyucare.dops.agency/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FImage.4009fd97.webp&w=1920&q=75",
+      "natural": [
+        336,
+        430
+      ],
+      "shown": [
+        346,
+        424
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://duyucare.dops.agency/icons/question.svg",
+      "natural": [
+        24,
+        25
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://duyucare.dops.agency/_next/static/media/lightlLogo.b54906d2.svg",
+      "natural": [
+        100,
+        36
+      ],
+      "shown": [
+        100,
+        36
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://duyucare.dops.agency/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffooter_gallery1.d3f7e7f8.jpg&w=1080&q=75",
+      "natural": [
+        249,
+        249
+      ],
+      "shown": [
+        165,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://duyucare.dops.agency/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffooter_gallery2.9e560019.jpg&w=1080&q=75",
+      "natural": [
+        249,
+        249
+      ],
+      "shown": [
+        165,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 137,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "__modernGothic_068821",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "__modernGothic_068821",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "__plantinMT_17c03f",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "__playfairDisplay_9729f4",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 603,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 6.2 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://duyucare.dops.agency/videos/home.mp4"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 608 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 13182 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":12,\"font\":137,\"css\":41,\"js\":394,\"video\":4131,\"svg\":2,\"image\":8463,\"other\":2}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "394 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "4 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "393 KB https://duyucare.dops.agency/images/Home/Different/image_01.png",
+        "414 KB https://duyucare.dops.agency/images/Home/Different/image_02.png",
+        "303 KB https://duyucare.dops.agency/images/Home/Different/image_03.png",
+        "355 KB https://duyucare.dops.agency/images/Home/Different/image_04.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "4 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://duyucare.dops.agency/images/Home/Different/image_01.png",
+        "https://duyucare.dops.agency/images/Home/Different/image_02.png",
+        "https://duyucare.dops.agency/images/Home/Different/image_03.png",
+        "https://duyucare.dops.agency/images/Home/Different/image_04.png"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "4 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "393 KB ps://duyucare.dops.agency/images/Home/Different/image_01.png",
+        "414 KB ps://duyucare.dops.agency/images/Home/Different/image_02.png",
+        "303 KB ps://duyucare.dops.agency/images/Home/Different/image_03.png"
+      ]
+    }
+  ]
+}

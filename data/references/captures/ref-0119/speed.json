@@ -1,0 +1,366 @@
+{
+  "target": "https://www.getblue.com/",
+  "url": "https://www.getblue.com/",
+  "time": "2026-12-23T12:48:42.311Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30068,
+  "lcpMs": 11364,
+  "lcpElement": {
+    "time": 11364,
+    "size": 21255,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Get Blue decodes your body’s data into clear daily actions. "
+  },
+  "fcpMs": 11364,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 1455,
+  "firstLoad": {
+    "kb": 11784,
+    "requests": 82,
+    "byKind": {
+      "html": 45,
+      "css": 46,
+      "js": 1462,
+      "image": 193,
+      "json": 1260,
+      "other-text": 0,
+      "font": 52,
+      "svg": 1,
+      "video": 8725,
+      "other": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 12123,
+    "requests": 101,
+    "byKind": {
+      "html": 45,
+      "css": 46,
+      "js": 1462,
+      "image": 425,
+      "json": 1344,
+      "other-text": 1,
+      "font": 52,
+      "svg": 3,
+      "video": 8745,
+      "other": 0
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a02226c7be241606e8df1dd_7669d79d23a61d355cc498cfb80cb6b4_split_inner-1.avif",
+      "natural": [
+        390,
+        506
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a022821562e8315b5b227e7_split_inner-2.avif",
+      "natural": [
+        390,
+        506
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 42
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a0232799ca3207450531f2e_split_inner-3.avif",
+      "natural": [
+        390,
+        506
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a023864315ebb34294d8799_split_inner-4.avif",
+      "natural": [
+        390,
+        506
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 38
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a023d31f853071c1c7d50c6_aaf38e90426fe6c42fba48502aa75ea4_split_inner-5.avif",
+      "natural": [
+        390,
+        506
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a033a50bafac4f33845fe2b_split_icon.png",
+      "natural": [
+        80,
+        80
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a14b5aa70a0b9f82fe15fc9_mobile-split-banner.png",
+      "natural": [
+        202,
+        162
+      ],
+      "shown": [
+        120,
+        110
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 63
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a03333ebca971cedb12ab31_image%20fill.svg",
+      "natural": [
+        20,
+        20
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a03333e7b3c26c59694421a_image%20fill%20(1).svg",
+      "natural": [
+        20,
+        20
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/693175b938da2d75ab78f392/6a03333e5fc9f8977d13b2c2_Image.svg",
+      "natural": [
+        20,
+        20
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 52,
+    "formats": [
+      "woff2",
+      "otf"
+    ],
+    "faces": [
+      {
+        "family": "webflow-icons",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Neue Montreal",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Aeonik Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cmp.osano.com/dyVRLBeDnA/6f3a7b8c-a6c8-479f-8e32-9e5af3ef6918/osano.js"
+  ],
+  "domNodes": 2232,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 11.4 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p Get Blue decodes your body’s data into clear daily actions. "
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1455 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 11784 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":45,\"css\":46,\"js\":1462,\"image\":193,\"json\":1260,\"other-text\":0,\"font\":52,\"svg\":1,\"video\":8725,\"other\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1462 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "es.com/693175b938da2d75ab78f392/6a14b5aa70a0b9f82fe15fc9_mobile-split-banner.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as otf: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "webflow-icons"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cmp.osano.com/dyVRLBeDnA/6f3a7b8c-a6c8-479f-8e32-9e5af3ef6918/osano.js"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2232 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

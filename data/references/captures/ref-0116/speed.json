@@ -1,0 +1,361 @@
+{
+  "target": "https://primero.com/",
+  "url": "https://primero.com/",
+  "time": "2026-12-23T12:46:51.921Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 19031,
+  "lcpMs": 12448,
+  "lcpElement": {
+    "time": 12448,
+    "size": 35076,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Sovereign AI for the Latin American enterprise"
+  },
+  "fcpMs": 3032,
+  "titleMs": 11395,
+  "hasH1": true,
+  "blockingMs": 4073,
+  "firstLoad": {
+    "kb": 7063,
+    "requests": 34,
+    "byKind": {
+      "html": 22,
+      "font": 72,
+      "image": 906,
+      "css": 55,
+      "js": 93,
+      "svg": 4,
+      "video": 5911
+    }
+  },
+  "afterScroll": {
+    "kb": 8233,
+    "requests": 44,
+    "byKind": {
+      "html": 678,
+      "font": 72,
+      "image": 1382,
+      "css": 60,
+      "js": 126,
+      "svg": 4,
+      "video": 5911
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://primero.com/_astro/hero-2000-claro2.CX2V0DLC.webp",
+      "natural": [
+        1333,
+        844
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 404
+    },
+    {
+      "src": "https://primero.com/_astro/fondo-26.DhxkD91P.webp",
+      "natural": [
+        1576,
+        998
+      ],
+      "shown": [
+        350,
+        438
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 176
+    },
+    {
+      "src": "https://primero.com/_astro/cuentas.B9LcRL3e.webp",
+      "natural": [
+        1000,
+        600
+      ],
+      "shown": [
+        117,
+        60
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 21
+    },
+    {
+      "src": "https://primero.com/_astro/ventas.BfjSMliV.webp",
+      "natural": [
+        1000,
+        480
+      ],
+      "shown": [
+        117,
+        60
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://primero.com/_astro/locales.B2IjiSAW.webp",
+      "natural": [
+        1000,
+        553
+      ],
+      "shown": [
+        117,
+        60
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://primero.com/_astro/embarques.DGOa9E1l.webp",
+      "natural": [
+        1000,
+        557
+      ],
+      "shown": [
+        117,
+        60
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://primero.com/_astro/sede-foto-1.wKDragCm.jpg",
+      "natural": [
+        800,
+        450
+      ],
+      "shown": [
+        149,
+        83
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 147
+    },
+    {
+      "src": "https://primero.com/_astro/press-reuters-mark.DDsS2lIE.png",
+      "natural": [
+        200,
+        200
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://primero.com/_astro/press-forbes-argentina.DgxvJfUl.png",
+      "natural": [
+        700,
+        181
+      ],
+      "shown": [
+        93,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 69
+    },
+    {
+      "src": "https://primero.com/_astro/press-milenio.BQFk3IV3.png",
+      "natural": [
+        512,
+        512
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 23
+    },
+    {
+      "src": "https://primero.com/_astro/press-el-economista.iMtWsCAC.png",
+      "natural": [
+        200,
+        200
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 72,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Rethink Sans",
+        "weight": "400 800",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Rethink Sans",
+        "weight": "400 800",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1912,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 12.4 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "h1 Sovereign AI for the Latin American enterprise"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 4073 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 7063 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":22,\"font\":72,\"image\":906,\"css\":55,\"js\":93,\"svg\":4,\"video\":5911}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "404 KB https://primero.com/_astro/hero-2000-claro2.CX2V0DLC.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "3 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1576px file shown at 350px, 176 KB https://primero.com/_astro/fondo-26.DhxkD91P.webp",
+        "800px file shown at 149px, 147 KB https://primero.com/_astro/sede-foto-1.wKDragCm.jpg",
+        "700px file shown at 93px, 69 KB tps://primero.com/_astro/press-forbes-argentina.DgxvJfUl.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "8 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://primero.com/_astro/hero-2000-claro2.CX2V0DLC.webp",
+        "https://primero.com/_astro/fondo-26.DhxkD91P.webp",
+        "https://primero.com/_astro/cuentas.B9LcRL3e.webp",
+        "https://primero.com/_astro/ventas.BfjSMliV.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "1 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "147 KB https://primero.com/_astro/sede-foto-1.wKDragCm.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1912 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

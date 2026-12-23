@@ -1,0 +1,145 @@
+{
+  "target": "https://dirtyhands.space/",
+  "url": "https://dirtyhands.space/",
+  "time": "2026-12-23T12:54:21.231Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30025,
+  "lcpMs": 1572,
+  "lcpElement": {
+    "time": 1572,
+    "size": 63180,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "DIRTY"
+  },
+  "fcpMs": 1572,
+  "titleMs": 5313,
+  "hasH1": true,
+  "blockingMs": 2124,
+  "firstLoad": {
+    "kb": 5871,
+    "requests": 51,
+    "byKind": {
+      "html": 96,
+      "js": 95,
+      "image": 5565,
+      "font": 115
+    }
+  },
+  "afterScroll": {
+    "kb": 6389,
+    "requests": 61,
+    "byKind": {
+      "html": 96,
+      "js": 95,
+      "image": 6082,
+      "font": 115
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://dirtyhands.space/skip-fav.png",
+      "natural": [
+        64,
+        64
+      ],
+      "shown": [
+        12,
+        12
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 115,
+    "formats": [
+      "woff2",
+      "otf"
+    ],
+    "faces": [
+      {
+        "family": "CoFo Cinema",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "CoFo Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+  ],
+  "domNodes": 454,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 5.3 s, 3.7 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 2124 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 5871 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":96,\"js\":95,\"image\":5565,\"font\":115}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as otf: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      ]
+    }
+  ]
+}

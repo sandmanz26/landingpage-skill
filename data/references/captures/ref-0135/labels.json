@@ -1,7 +1,7 @@
 {
  "id": "ref-0135",
  "url": "https://aikawakenichi.com/",
- "measured": "2026-12-23T12:31:38.492Z",
+ "measured": "2026-12-23T13:03:43.040Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -19,7 +19,13 @@
   },
   "entrance": "loader",
   "length": "short",
-  "speed": null,
+  "speed": {
+   "weight": "medium",
+   "lcpS": 1.8,
+   "titleS": 1.8,
+   "firstLoadKB": 1496,
+   "jsKB": 500
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

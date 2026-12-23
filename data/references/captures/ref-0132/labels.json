@@ -1,7 +1,7 @@
 {
  "id": "ref-0132",
  "url": "https://shutabug.com/",
- "measured": "2026-12-23T12:31:38.374Z",
+ "measured": "2026-12-23T13:03:43.038Z",
  "facts": {
   "motion": {
    "libraries": [],
@@ -16,7 +16,13 @@
   },
   "entrance": "gate",
   "length": "short",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 21.4,
+   "titleS": null,
+   "firstLoadKB": 8175,
+   "jsKB": 1029
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

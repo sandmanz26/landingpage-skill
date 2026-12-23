@@ -1,0 +1,215 @@
+{
+  "target": "https://invictus-elixir-experience.rabanne.com/",
+  "url": "https://invictus-elixir-experience.rabanne.com/",
+  "time": "2026-12-23T12:46:27.964Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 23325,
+  "lcpMs": 13120,
+  "lcpElement": {
+    "time": 13120,
+    "size": 217245,
+    "url": "https://invictus-elixir-experience.rabanne.com/images/smoke-1.jpg",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 6428,
+  "titleMs": 7495,
+  "hasH1": true,
+  "blockingMs": 921,
+  "firstLoad": {
+    "kb": 6101,
+    "requests": 35,
+    "byKind": {
+      "html": 2,
+      "js": 1255,
+      "css": 6,
+      "font": 104,
+      "json": 1,
+      "image": 434,
+      "other-text": 1,
+      "video": 4300
+    }
+  },
+  "afterScroll": {
+    "kb": 8169,
+    "requests": 57,
+    "byKind": {
+      "html": 2,
+      "js": 1293,
+      "css": 13,
+      "font": 104,
+      "json": 1,
+      "image": 2456,
+      "other-text": 1,
+      "video": 4300
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://invictus-elixir-experience.rabanne.com/images/smoke-1.jpg",
+      "natural": [
+        1500,
+        1000
+      ],
+      "shown": [
+        1521,
+        1097
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 209
+    },
+    {
+      "src": "https://invictus-elixir-experience.rabanne.com/images/smoke-3.jpg",
+      "natural": [
+        1600,
+        1067
+      ],
+      "shown": [
+        1404,
+        1013
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 212
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 104,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "DIN Pro Cond",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DIN Pro Cond",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "DIN Pro Cond",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cdn.jsdelivr.net/npm/scrolly-video@0.0.24/dist/scrolly-video.js"
+  ],
+  "domNodes": 47,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 13.1 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://invictus-elixir-experience.rabanne.com/images/smoke-1.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 921 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 6101 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":2,\"js\":1255,\"css\":6,\"font\":104,\"json\":1,\"image\":434,\"other-text\":1,\"video\":4300}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1255 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://invictus-elixir-experience.rabanne.com/images/smoke-1.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "2 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "209 KB https://invictus-elixir-experience.rabanne.com/images/smoke-1.jpg",
+        "212 KB https://invictus-elixir-experience.rabanne.com/images/smoke-3.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "2 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://invictus-elixir-experience.rabanne.com/images/smoke-1.jpg",
+        "https://invictus-elixir-experience.rabanne.com/images/smoke-3.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "2 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "209 KB ://invictus-elixir-experience.rabanne.com/images/smoke-1.jpg",
+        "212 KB ://invictus-elixir-experience.rabanne.com/images/smoke-3.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cdn.jsdelivr.net/npm/scrolly-video@0.0.24/dist/scrolly-video.js"
+      ]
+    }
+  ]
+}

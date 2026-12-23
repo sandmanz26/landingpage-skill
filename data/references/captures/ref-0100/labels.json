@@ -1,7 +1,7 @@
 {
  "id": "ref-0100",
  "url": "https://acmotorsport.eu/",
- "measured": "2026-12-23T12:31:36.611Z",
+ "measured": "2026-12-23T13:03:43.023Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -19,7 +19,13 @@
   },
   "entrance": "loader",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "medium",
+   "lcpS": 4.6,
+   "titleS": null,
+   "firstLoadKB": 1882,
+   "jsKB": 261
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

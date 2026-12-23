@@ -1,7 +1,7 @@
 {
  "id": "ref-0108",
  "url": "https://www.cula.tech/",
- "measured": "2026-12-23T12:31:37.039Z",
+ "measured": "2026-12-23T13:03:43.028Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2,
+   "titleS": null,
+   "firstLoadKB": 4889,
+   "jsKB": 345
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

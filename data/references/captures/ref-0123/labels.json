@@ -1,7 +1,7 @@
 {
  "id": "ref-0123",
  "url": "https://nota.uprock.pro/",
- "measured": "2026-12-23T12:31:37.889Z",
+ "measured": "2026-12-23T13:03:43.035Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -22,7 +22,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 14,
+   "titleS": null,
+   "firstLoadKB": 6394,
+   "jsKB": 589
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

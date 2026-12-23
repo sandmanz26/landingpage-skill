@@ -101,4 +101,10 @@ from another network or by hand; never work around the check.
   labelled from less (its `entrance` fact says so).
 - The labeller is an AI: descriptions are checked for vocabulary and evidence, not for truth. Spot
   checks by a person (10% of a batch) are the only check of truth; record them in the batch file.
+- Two loader flags, on purpose. The fact `entrance=loader` is strict (almost no text on screen at
+  2.5 s): measured against the labellers' `avoid=loader` on 127 seen sites on 2026-12-23 it was right
+  on 15 of its 16 flags but caught only 15 of their 69 (a counter or logo loader is visible text).
+  Looser rules (text at 2.5 s ≤ 6, loader class names) reached at most 65% agreement with 9 false
+  flags, so the fact stays strict. The labellers' flag is broad and may include intro animations.
+  Search with `--not avoid=loader` (the broad flag); the speed check's title time is the cost.
 - Gallery judges' scores measure their taste (UI, UX, innovation), not the owner's.

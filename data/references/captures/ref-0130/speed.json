@@ -1,0 +1,1490 @@
+{
+  "target": "https://emblematica.agency/",
+  "url": "https://emblematica.agency/",
+  "time": "2026-12-23T12:55:05.201Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30079,
+  "lcpMs": 5732,
+  "lcpElement": {
+    "time": 5732,
+    "size": 66183,
+    "url": "https://static.tildacdn.com/tild6263-6433-4163-b361-643066623664/grapes.webp",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 4764,
+  "titleMs": 5700,
+  "hasH1": true,
+  "blockingMs": 96,
+  "firstLoad": {
+    "kb": 8636,
+    "requests": 97,
+    "byKind": {
+      "html": 75,
+      "js": 80,
+      "css": 3,
+      "image": 5607,
+      "svg": 7,
+      "video": 2405,
+      "font": 460,
+      "json": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 8637,
+    "requests": 98,
+    "byKind": {
+      "html": 75,
+      "js": 80,
+      "css": 3,
+      "image": 5607,
+      "svg": 8,
+      "video": 2405,
+      "font": 460,
+      "json": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://static.tildacdn.com/tild6663-3333-4832-b362-653564633463/cow.webp",
+      "natural": [
+        1680,
+        1680
+      ],
+      "shown": [
+        191,
+        191
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 149
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6263-6433-4163-b361-643066623664/grapes.webp",
+      "natural": [
+        1680,
+        1680
+      ],
+      "shown": [
+        191,
+        224
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 87
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3836-3666-4838-b163-613434656365/brunette-head.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        154,
+        154
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 40
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6637-3036-4462-b532-636439363237/blob.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        173,
+        173
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3066-6166-4136-a133-666466393139/magnific_create-a-st.png",
+      "natural": [
+        643,
+        643
+      ],
+      "shown": [
+        207,
+        207
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 252
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3364-6164-4663-b539-326137373262/blonde-head.webp",
+      "natural": [
+        1680,
+        937
+      ],
+      "shown": [
+        227,
+        143
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 46
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3330-6662-4534-a336-353433663939/tv.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        218,
+        218
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6335-3638-4830-a636-346532363435/cup.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        82,
+        106
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3761-3632-4565-b532-353639626338/shawarma.webp",
+      "natural": [
+        1680,
+        1680
+      ],
+      "shown": [
+        229,
+        229
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 97
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3935-3262-4362-b264-663463373637/method-vision-main.webp",
+      "natural": [
+        491,
+        277
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6532-3863-4430-b665-323666386364/method-vision-photo-.webp",
+      "natural": [
+        491,
+        277
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3031-6234-4464-b030-396134346138/method-vision-concep.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 93
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3061-3261-4465-a132-353431373764/method-vision-concep.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 33
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3831-6262-4263-b536-373438396566/method-vision-concep.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 163
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3736-6464-4631-b735-343236386532/method-vision-concep.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6639-3432-4432-a139-646235643965/method-idea-concepts.webp",
+      "natural": [
+        490,
+        276
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3138-6664-4337-b664-366131343439/method-idea-scene.webp",
+      "natural": [
+        490,
+        276
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 11
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3535-6266-4435-a331-373833363162/method-mood-board-a.webp",
+      "natural": [
+        491,
+        277
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6466-3164-4337-a339-643866346536/method-mood-board-b.webp",
+      "natural": [
+        491,
+        277
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3364-3539-4532-b538-333233623831/method-mood-concept-.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 74
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3632-3539-4465-b730-636539653830/method-mood-concept-.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 81
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3234-6432-4131-b135-333538356461/method-mood-concept-.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 84
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3533-6666-4539-b537-343630383737/method-mood-concept-.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 103
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6439-3539-4131-b066-626230333039/about-founders-new.png",
+      "natural": [
+        1208,
+        1575
+      ],
+      "shown": [
+        362,
+        423
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1535
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3366-6462-4133-b835-386465323236/magnific_keep-the-ce.png",
+      "natural": [
+        583,
+        813
+      ],
+      "shown": [
+        214,
+        262
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 522
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3834-3539-4038-b833-373963346132/magnific_use-image-1.png",
+      "natural": [
+        643,
+        643
+      ],
+      "shown": [
+        302,
+        302
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 310
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6565-6533-4164-b339-636433653866/magnific_make-this-b.png",
+      "natural": [
+        594,
+        417
+      ],
+      "shown": [
+        219,
+        178
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 278
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6634-3435-4430-b533-346664613534/magnific_create-a-sm.png",
+      "natural": [
+        494,
+        494
+      ],
+      "shown": [
+        163,
+        163
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 276
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6261-6566-4139-b266-666232643362/ChatGPT_Image_Jun_13.png",
+      "natural": [
+        499,
+        499
+      ],
+      "shown": [
+        205,
+        205
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 299
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6133-3566-4636-b366-396161346661/ChatGPT_Image_Jun_9_.png",
+      "natural": [
+        567,
+        567
+      ],
+      "shown": [
+        200,
+        200
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 140
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6561-3736-4536-b536-656130663936/magnific_keep-the-ce.png",
+      "natural": [
+        547,
+        710
+      ],
+      "shown": [
+        188,
+        216
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 473
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3330-6662-4534-a336-353433663939/-/empty/tv.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3761-3632-4565-b532-353639626338/-/empty/shawarma.webp",
+      "natural": [
+        1680,
+        1680
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6566-3865-4337-a130-373165373065/-/empty/service-5.webp",
+      "natural": [
+        720,
+        720
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6432-6538-4034-a634-663864303438/-/empty/service-4.webp",
+      "natural": [
+        720,
+        720
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3734-3137-4131-b566-346636656434/-/empty/service-3.webp",
+      "natural": [
+        720,
+        720
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3236-3038-4435-b932-383061353335/-/empty/service-2.webp",
+      "natural": [
+        720,
+        656
+      ],
+      "shown": [
+        390,
+        355
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6136-3062-4764-b334-643933323464/-/empty/service-1.webp",
+      "natural": [
+        720,
+        720
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6638-3564-4433-a561-393161316534/menu-dot-b.svg",
+      "natural": [
+        300,
+        150
+      ],
+      "shown": [
+        300,
+        150
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://static.tildacdn.com/tild3531-3439-4666-a134-366431303435/menu-dot-a.svg",
+      "natural": [
+        300,
+        150
+      ],
+      "shown": [
+        300,
+        150
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6263-6433-4163-b361-643066623664/-/empty/grapes.webp",
+      "natural": [
+        1680,
+        1680
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3632-3539-4465-b730-636539653830/-/empty/method-mood-concept-.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        390,
+        219
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3364-3539-4532-b538-333233623831/-/empty/method-mood-concept-.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        390,
+        219
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3533-6666-4539-b537-343630383737/-/empty/method-mood-concept-.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        390,
+        219
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3234-6432-4131-b135-333538356461/-/empty/method-mood-concept-.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        390,
+        219
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3736-6464-4631-b735-343236386532/-/empty/method-vision-concep.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        390,
+        219
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3031-6234-4464-b030-396134346138/-/empty/method-vision-concep.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        390,
+        219
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3061-3261-4465-a132-353431373764/-/empty/method-vision-concep.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        390,
+        219
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3831-6262-4263-b536-373438396566/-/empty/method-vision-concep.webp",
+      "natural": [
+        1680,
+        945
+      ],
+      "shown": [
+        390,
+        219
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6466-3164-4337-a339-643866346536/-/empty/method-mood-board-b.webp",
+      "natural": [
+        491,
+        277
+      ],
+      "shown": [
+        390,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3535-6266-4435-a331-373833363162/-/empty/method-mood-board-a.webp",
+      "natural": [
+        491,
+        277
+      ],
+      "shown": [
+        390,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3138-6664-4337-b664-366131343439/-/empty/method-idea-scene.webp",
+      "natural": [
+        490,
+        276
+      ],
+      "shown": [
+        390,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6639-3432-4432-a139-646235643965/-/empty/method-idea-concepts.webp",
+      "natural": [
+        490,
+        276
+      ],
+      "shown": [
+        390,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6532-3863-4430-b665-323666386364/-/empty/method-vision-photo-.webp",
+      "natural": [
+        491,
+        277
+      ],
+      "shown": [
+        390,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3935-3262-4362-b264-663463373637/-/empty/method-vision-main.webp",
+      "natural": [
+        491,
+        277
+      ],
+      "shown": [
+        390,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://static.tildacdn.com/tild6337-6130-4839-b463-666433656139/logo.svg",
+      "natural": [
+        199,
+        31
+      ],
+      "shown": [
+        199,
+        31
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6439-3539-4131-b066-626230333039/-/empty/about-founders-new.png",
+      "natural": [
+        1208,
+        1575
+      ],
+      "shown": [
+        390,
+        508
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6565-6533-4164-b339-636433653866/-/empty/magnific_make-this-b.png",
+      "natural": [
+        594,
+        417
+      ],
+      "shown": [
+        390,
+        274
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3834-3539-4038-b833-373963346132/-/empty/magnific_use-image-1.png",
+      "natural": [
+        643,
+        643
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6561-3736-4536-b536-656130663936/-/empty/magnific_keep-the-ce.png",
+      "natural": [
+        547,
+        710
+      ],
+      "shown": [
+        390,
+        506
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3366-6462-4133-b835-386465323236/-/empty/magnific_keep-the-ce.png",
+      "natural": [
+        583,
+        813
+      ],
+      "shown": [
+        390,
+        544
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6634-3435-4430-b533-346664613534/-/empty/magnific_create-a-sm.png",
+      "natural": [
+        494,
+        494
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6261-6566-4139-b266-666232643362/-/empty/ChatGPT_Image_Jun_13.png",
+      "natural": [
+        499,
+        499
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6133-3566-4636-b366-396161346661/-/empty/ChatGPT_Image_Jun_9_.png",
+      "natural": [
+        567,
+        567
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3066-6166-4136-a133-666466393139/-/empty/magnific_create-a-st.png",
+      "natural": [
+        643,
+        643
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6637-3036-4462-b532-636439363237/-/empty/blob.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3364-6164-4663-b539-326137373262/-/empty/blonde-head.webp",
+      "natural": [
+        1680,
+        937
+      ],
+      "shown": [
+        390,
+        218
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild3836-3666-4838-b163-613434656365/-/empty/brunette-head.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6663-3333-4832-b362-653564633463/-/empty/cow.webp",
+      "natural": [
+        1680,
+        1680
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://thb.tildacdn.com/tild6335-3638-4830-a636-346532363435/-/empty/cup.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 460,
+    "formats": [
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "Inter Tight",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter Tight",
+        "weight": "600 700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter Tight",
+        "weight": "800",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://static.tildacdn.com/js/tilda-polyfill-1.0.min.js",
+    "https://static.tildacdn.com/js/jquery-1.10.2.min.js"
+  ],
+  "domNodes": 1175,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 5.7 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://static.tildacdn.com/tild6263-6433-4163-b361-643066623664/grapes.webp"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 8636 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":75,\"js\":80,\"css\":3,\"image\":5607,\"svg\":7,\"video\":2405,\"font\":460,\"json\":0}"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://static.tildacdn.com/tild6263-6433-4163-b361-643066623664/grapes.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "8 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "252 KB tatic.tildacdn.com/tild3066-6166-4136-a133-666466393139/magnific_create-a-st.png",
+        "1535 KB /static.tildacdn.com/tild6439-3539-4131-b066-626230333039/about-founders-new.png",
+        "522 KB tatic.tildacdn.com/tild3366-6462-4133-b835-386465323236/magnific_keep-the-ce.png",
+        "310 KB tatic.tildacdn.com/tild3834-3539-4038-b833-373963346132/magnific_use-image-1.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "9 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1680px file shown at 191px, 149 KB c.tildacdn.com/tild6663-3333-4832-b362-653564633463/cow.webp",
+        "1680px file shown at 191px, 87 KB ildacdn.com/tild6263-6433-4163-b361-643066623664/grapes.webp",
+        "643px file shown at 207px, 252 KB ild3066-6166-4136-a133-666466393139/magnific_create-a-st.png",
+        "1680px file shown at 227px, 46 KB dn.com/tild3364-6164-4663-b539-326137373262/blonde-head.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "56 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://static.tildacdn.com/tild6663-3333-4832-b362-653564633463/cow.webp",
+        "https://static.tildacdn.com/tild6263-6433-4163-b361-643066623664/grapes.webp",
+        "ps://static.tildacdn.com/tild3836-3666-4838-b163-613434656365/brunette-head.webp",
+        "https://static.tildacdn.com/tild6637-3036-4462-b532-636439363237/blob.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "24 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://static.tildacdn.com/tild6663-3333-4832-b362-653564633463/cow.webp",
+        "https://static.tildacdn.com/tild6263-6433-4163-b361-643066623664/grapes.webp",
+        "ps://static.tildacdn.com/tild3836-3666-4838-b163-613434656365/brunette-head.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "9 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "252 KB ild3066-6166-4136-a133-666466393139/magnific_create-a-st.png",
+        "1535 KB /tild6439-3539-4131-b066-626230333039/about-founders-new.png",
+        "522 KB ild3366-6462-4133-b835-386465323236/magnific_keep-the-ce.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "460 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://static.tildacdn.com/js/tilda-polyfill-1.0.min.js",
+        "https://static.tildacdn.com/js/jquery-1.10.2.min.js"
+      ]
+    }
+  ]
+}

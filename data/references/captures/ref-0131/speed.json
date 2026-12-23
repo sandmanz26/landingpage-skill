@@ -1,0 +1,199 @@
+{
+  "target": "https://youngmulti.itomdev.com/eng",
+  "url": "https://youngmulti.itomdev.com/eng",
+  "time": "2026-12-23T12:56:07.077Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 21304,
+  "lcpMs": 4688,
+  "lcpElement": {
+    "time": 4688,
+    "size": 4388,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "0:29:49"
+  },
+  "fcpMs": 3276,
+  "titleMs": 1966,
+  "hasH1": false,
+  "blockingMs": 8523,
+  "firstLoad": {
+    "kb": 5865,
+    "requests": 60,
+    "byKind": {
+      "html": 13,
+      "font": 187,
+      "css": 13,
+      "js": 595,
+      "image": 1924,
+      "video": 1074,
+      "other": 2056,
+      "json": 3
+    }
+  },
+  "afterScroll": {
+    "kb": 5937,
+    "requests": 62,
+    "byKind": {
+      "html": 13,
+      "font": 187,
+      "css": 13,
+      "js": 607,
+      "image": 1924,
+      "video": 1074,
+      "other": 2116,
+      "json": 3
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://youngmulti.itomdev.com/assets/logoyflczarne-uHN66SSI.webp",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        36,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    }
+  ],
+  "fonts": {
+    "files": 6,
+    "kb": 187,
+    "formats": [
+      "otf",
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Antonio",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Antonio",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "VT323",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Bernoru",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 546,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.7 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "span 0:29:49"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 8523 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 5865 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":13,\"font\":187,\"css\":13,\"js\":595,\"image\":1924,\"video\":1074,\"other\":2056,\"json\":3}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "595 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "6 font files on first load (187 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as otf: serve WOFF2"
+    }
+  ]
+}

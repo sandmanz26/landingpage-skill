@@ -1,0 +1,647 @@
+{
+  "target": "https://www.cula.tech/",
+  "url": "https://www.cula.tech/",
+  "time": "2026-12-23T12:40:49.591Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30037,
+  "lcpMs": 2048,
+  "lcpElement": {
+    "time": 2048,
+    "size": 294060,
+    "url": "https://cdn.jsdelivr.net/gh/simonstadlinger/cula-website-assets@hero-v1/hero/mobile/frame_0001.avif",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 1228,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 67,
+  "firstLoad": {
+    "kb": 4889,
+    "requests": 206,
+    "byKind": {
+      "html": 40,
+      "js": 345,
+      "image": 4418,
+      "font": 85,
+      "json": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 65021,
+    "requests": 773,
+    "byKind": {
+      "html": 40,
+      "js": 345,
+      "image": 18320,
+      "font": 85,
+      "json": 0,
+      "video": 46230
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.jsdelivr.net/gh/simonstadlinger/cula-website-assets@hero-v1/hero/mobile/frame_1417.avif",
+      "natural": [
+        560,
+        1080
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://framerusercontent.com/images/ywetKNMknReWQK9JQz0sq77v2Rk.png?scale-down-to=512&width=1275&height=1142",
+      "natural": [
+        109,
+        98
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://framerusercontent.com/images/lrxYaKeVFLNjGjAZYvDDFT1V7j4.png?width=512&height=458",
+      "natural": [
+        512,
+        458
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://framerusercontent.com/images/Ov5poAFjAwiec0TUcLdR4DK8jhA.png?width=512&height=458",
+      "natural": [
+        512,
+        458
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://framerusercontent.com/images/H6JBmrDkKMGbIGYjplOsm6Do5uw.png?width=512&height=458",
+      "natural": [
+        512,
+        458
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://framerusercontent.com/images/lUPh0TNK01lxNglREgJBGuW2Cyw.png?scale-down-to=512&width=612&height=548",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://framerusercontent.com/images/TcBsJtS5UkA4qkNw8l59JHrEkow.png?scale-down-to=512&width=612&height=548",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://framerusercontent.com/images/osLtlIfgCcwWwQfVTUeCLTqEJvk.png?scale-down-to=512&width=918&height=822",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://framerusercontent.com/images/7or1ZQzMjtnVtTV5iIjImZ6Za4.png?scale-down-to=512&width=612&height=548",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://framerusercontent.com/images/RSfNjblmKsygU5zmlsaHP12G6A.png?scale-down-to=512&width=612&height=548",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://framerusercontent.com/images/S5gcpBgLLAVjEcctiJqUE5ulhZY.png?scale-down-to=512&width=612&height=548",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://framerusercontent.com/images/LltSsrV3JcyHd013ld7Fpqkfc4.png?scale-down-to=512&width=612&height=548",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://framerusercontent.com/images/DeYvaziU8yTzvnYnNd3PVnLIU.png?width=417&height=373",
+      "natural": [
+        417,
+        373
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://framerusercontent.com/images/0yHk04dMgPTnrwldt5yLdo8ZE.png?scale-down-to=512&width=918&height=822",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://framerusercontent.com/images/r09tTbtWSeLB3OU0L31p6zjkICY.png?scale-down-to=512&width=918&height=822",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://framerusercontent.com/images/tD8FjLS6blWB2b5WO7syXwqew.png?scale-down-to=512&width=918&height=822",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://framerusercontent.com/images/r05ZqOic3UJgsXgUXHgmu8ZU4.png?scale-down-to=512&width=918&height=822",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://framerusercontent.com/images/lXpo1yBy3SZp1Kb9mMteKOJ7M.png?scale-down-to=512&width=918&height=822",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://framerusercontent.com/images/RWjkVleAG8s92tcMSyk96arI1o.png?width=417&height=373",
+      "natural": [
+        417,
+        373
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://framerusercontent.com/images/JfdiXAF2LD6sOBKW5PbrdSlx8.png?scale-down-to=512&width=918&height=822",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://framerusercontent.com/images/rtuexxGgGeFYs9vNT0ABfhIR5mY.png?scale-down-to=512&width=1275&height=1142",
+      "natural": [
+        109,
+        98
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://framerusercontent.com/images/QnpN22jAajLqo7Cd7mteLPUBYM.png?scale-down-to=512&width=918&height=822",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://framerusercontent.com/images/BpM0PFPjrQ6RlvSQRkoDbzISmw.png?scale-down-to=512&width=918&height=822",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://framerusercontent.com/images/Y7Y177K0F6uzvObqszJ5rTpv0A.png?scale-down-to=512&width=1275&height=1142",
+      "natural": [
+        109,
+        98
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://framerusercontent.com/images/uoMx344audH3pwzf6TXRn8sa5M.png?scale-down-to=512&width=1000&height=895",
+      "natural": [
+        109,
+        97
+      ],
+      "shown": [
+        109,
+        105
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://framerusercontent.com/images/kNvp4frmpg4ta0JLeSpyYDJuVk.jpg?scale-down-to=512&width=2048&height=1365",
+      "natural": [
+        156,
+        103
+      ],
+      "shown": [
+        156,
+        148
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://framerusercontent.com/images/6BRC9MRWKi1JHFYaqOw6QkpiKo.png?scale-down-to=1024&width=18667&height=7821",
+      "natural": [
+        328,
+        137
+      ],
+      "shown": [
+        328,
+        354
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 62
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 85,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Geist",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 954,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4889 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":40,\"js\":345,\"image\":4418,\"font\":85,\"json\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "345 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://cdn.jsdelivr.net/gh/simonstadlinger/cula-website-assets@hero-v1/hero/mobile/frame_0001.avif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "r.net/gh/simonstadlinger/cula-website-assets@hero-v1/hero/mobile/frame_1417.avif"
+      ]
+    }
+  ]
+}

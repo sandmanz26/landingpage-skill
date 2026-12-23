@@ -1,0 +1,773 @@
+{
+  "target": "https://www.become-a-yogi.com/",
+  "url": "https://www.become-a-yogi.com/",
+  "time": "2026-12-23T12:53:26.685Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 13184,
+  "lcpMs": 2308,
+  "lcpElement": {
+    "time": 2308,
+    "size": 45308,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Become the practice.\nCreate the path."
+  },
+  "fcpMs": 2104,
+  "titleMs": 2312,
+  "hasH1": true,
+  "blockingMs": 731,
+  "firstLoad": {
+    "kb": 815,
+    "requests": 33,
+    "byKind": {
+      "html": 73,
+      "font": 97,
+      "image": 352,
+      "js": 292,
+      "svg": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 1513,
+    "requests": 56,
+    "byKind": {
+      "html": 73,
+      "font": 97,
+      "image": 1021,
+      "js": 321,
+      "svg": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.becomeayogi.com/_astro/53dd38751b32451b50e105dbfdb9b27cf8e53ad1-5374x6718_Z1qXnOV.avif",
+      "natural": [
+        390,
+        487
+      ],
+      "shown": [
+        390,
+        928
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 56
+    },
+    {
+      "src": "https://www.becomeayogi.com/images/opt/founder-btn-ebaf0d26-96.avif",
+      "natural": [
+        32,
+        39
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/b40abb89064fab7121422eb0e24b4d4625b7fbb6-1280x1600_1cmnC1.avif",
+      "natural": [
+        389,
+        487
+      ],
+      "shown": [
+        294,
+        184
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/d0a8af5afbc3b076321b0dbd9d39cd104aa24eed-800x513_1zLeSS.avif",
+      "natural": [
+        456,
+        292
+      ],
+      "shown": [
+        195,
+        293
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/cb86f7447b5f7ac5e2a42f9e238dac6592506480-3024x4032_1nAWFA.avif",
+      "natural": [
+        220,
+        293
+      ],
+      "shown": [
+        219,
+        290
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/9592bd45d273aea5bc4e2ce6c87031c04b7e1173-1994x2046_Z225qQL.avif",
+      "natural": [
+        284,
+        292
+      ],
+      "shown": [
+        211,
+        266
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 106
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/a2de73edc01d90c2fd7a610c4456d52962dbac9e-184x267_1lBW.avif",
+      "natural": [
+        200,
+        291
+      ],
+      "shown": [
+        170,
+        205
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/e81bcc80d4cae3e34cbad4ee1074d0f94354192c-858x1000_2c8OOD.avif",
+      "natural": [
+        251,
+        293
+      ],
+      "shown": [
+        170,
+        205
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/99c29dca715a0e708f28e7fe728cae5b979e0fbc-640x360_2lu5sI.avif",
+      "natural": [
+        520,
+        292
+      ],
+      "shown": [
+        170,
+        205
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/ff545e82d8295f987d773c0087efbd6a758a9273-1286x1600_Z1ENbWr.avif",
+      "natural": [
+        235,
+        293
+      ],
+      "shown": [
+        211,
+        266
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/aeb4a2012d8cc0e70edd621f9389cd155b3d8e34-1066x1600_11Ibix.avif",
+      "natural": [
+        194,
+        292
+      ],
+      "shown": [
+        219,
+        290
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/1000x1000@2x_ZQxCkb.avif",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        390,
+        388
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/26e503cbea852c53a7df09b49f6df4e2d4c2cc62-1170x1463_2czSxW.avif",
+      "natural": [
+        356,
+        446
+      ],
+      "shown": [
+        326,
+        448
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/17bb4a91006a31173e2abc0b1aabd9fc2dfd478c-2160x2700_1jQ20k.avif",
+      "natural": [
+        356,
+        446
+      ],
+      "shown": [
+        326,
+        448
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/5e8af4d535eb1d5be6a8d64cf6b7a67c867b10da-4456x5570_1F8mnj.avif",
+      "natural": [
+        356,
+        446
+      ],
+      "shown": [
+        326,
+        448
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 80
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/5edfbd35a4bd6a4ba0f8956a85b535de014d24ac-2160x1440_Z1xP0Tk.avif",
+      "natural": [
+        669,
+        446
+      ],
+      "shown": [
+        326,
+        448
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/bbc7b595f470cd94daeaa1edd3dbb8fbab1a099a-1280x720_ZijAfo.avif",
+      "natural": [
+        701,
+        394
+      ],
+      "shown": [
+        311,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://www.becomeayogi.com/images/opt/cms-69d4b96b0fb326ab6c8e2e67_69d436296b6250cca27642e2__40becomeayogi_20p-f9b3ba7d-96.avif",
+      "natural": [
+        48,
+        59
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/9edf2b0354e6465bd571fdf68fe746a3599ca184-1280x720_Z2bE2qT.avif",
+      "natural": [
+        701,
+        394
+      ],
+      "shown": [
+        311,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/f9b3ba7d3ffaffda7d8a5791f3e4768bee73647f-1080x1350_1NeXmT.avif",
+      "natural": [
+        48,
+        60
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/b1210307d733e9034c808febc66f6a74e0da675d-1280x720_cboUV.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        311,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/5c7e7ccaa60c9ff6b34cc59ba5334b8829e4fbe2-1280x720_Z1FPDLd.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        311,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/be2b7f6f598e56e3236a959f0eb08f267282824c-1280x720_Zjld4y.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        311,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/2fa4ecd7220b0bfef41cd5efb534abb451ad1661-1280x720_2jo5tB.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        311,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/0db7285c1cbc7c011c02f432beab5636eb04dbc8-1280x720_2a5Psl.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        311,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/6113e4ce1f194a84b21404b65bb66f00f4db231b-1400x933_28QWsY.avif",
+      "natural": [
+        351,
+        234
+      ],
+      "shown": [
+        308,
+        210
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/dcb9bc566ff148e0e5b9bb4c10c6f2c5ec96a0a6-1400x933_Z189UMB.avif",
+      "natural": [
+        351,
+        234
+      ],
+      "shown": [
+        308,
+        210
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/195fb5a8f8a22cccc3bb37bd46f8b64f40d89c75-800x1200_cF7j5.avif",
+      "natural": [
+        351,
+        526
+      ],
+      "shown": [
+        308,
+        210
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/17bb4a91006a31173e2abc0b1aabd9fc2dfd478c-2160x2700_1fjIW1.avif",
+      "natural": [
+        48,
+        60
+      ],
+      "shown": [
+        32,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/2d5a3a4e16622af3e442010e9aa9743a69c33a86-2160x2700_1PWzBk.avif",
+      "natural": [
+        48,
+        60
+      ],
+      "shown": [
+        32,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/4c7c40ff3993a58a438a384f95a6bf6ebcd73135-2160x2700_Z1kaIIT.avif",
+      "natural": [
+        48,
+        60
+      ],
+      "shown": [
+        32,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/6cd1139a09acc1807a22f9c396ee8539aaf8c4de-2160x2700_aG3Iw.avif",
+      "natural": [
+        48,
+        60
+      ],
+      "shown": [
+        32,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/8c70c318fecbe7ce0a24ec40e854ac494d671a42-4530x5663_Z1UGLFG.avif",
+      "natural": [
+        48,
+        60
+      ],
+      "shown": [
+        32,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/5e8af4d535eb1d5be6a8d64cf6b7a67c867b10da-4456x5570_1g0BIY.avif",
+      "natural": [
+        48,
+        60
+      ],
+      "shown": [
+        32,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/9153c086e493bbd7ca0f24b45d420984238c0a15-2160x2700_2iENFL.avif",
+      "natural": [
+        48,
+        60
+      ],
+      "shown": [
+        32,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.becomeayogi.com/_astro/6113e4ce1f194a84b21404b65bb66f00f4db231b-1400x933_WsLLl.avif",
+      "natural": [
+        498,
+        332
+      ],
+      "shown": [
+        366,
+        745
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 106
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 97,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Fragment Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 2116,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 731 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "292 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "96b0fb326ab6c8e2e67_69d436296b6250cca27642e2__40becomeayogi_20p-f9b3ba7d-96.avif"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2116 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

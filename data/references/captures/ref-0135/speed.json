@@ -1,0 +1,113 @@
+{
+  "target": "https://aikawakenichi.com/",
+  "url": "https://aikawakenichi.com/",
+  "time": "2026-12-23T12:59:43.167Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 21146,
+  "lcpMs": 1800,
+  "lcpElement": {
+    "time": 1800,
+    "size": 7488,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Kenichi Aikawa"
+  },
+  "fcpMs": 1800,
+  "titleMs": 1791,
+  "hasH1": true,
+  "blockingMs": 9724,
+  "firstLoad": {
+    "kb": 1496,
+    "requests": 21,
+    "byKind": {
+      "html": 7,
+      "css": 8,
+      "json": 5,
+      "js": 500,
+      "image": 589,
+      "font": 387,
+      "svg": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 1496,
+    "requests": 21,
+    "byKind": {
+      "html": 7,
+      "css": 8,
+      "json": 5,
+      "js": 500,
+      "image": 589,
+      "font": 387,
+      "svg": 1
+    }
+  },
+  "estimatedCompression": true,
+  "images": [],
+  "fonts": {
+    "files": 4,
+    "kb": 387,
+    "formats": [
+      "woff2",
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "Neue Montreal",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Neue Montreal",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Editorial Old",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 204,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 9724 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "500 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "387 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    }
+  ]
+}

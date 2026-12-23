@@ -1,0 +1,454 @@
+{
+  "target": "https://www.1367studio.com/",
+  "url": "https://www.1367studio.com/",
+  "time": "2026-12-23T13:01:17.063Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30114,
+  "lcpMs": 2300,
+  "lcpElement": {
+    "time": 2300,
+    "size": 23391,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "We rebuild it on Next.js & Sanity."
+  },
+  "fcpMs": 2300,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 542,
+  "firstLoad": {
+    "kb": 9679,
+    "requests": 38,
+    "byKind": {
+      "html": 12,
+      "font": 52,
+      "css": 11,
+      "svg": 13,
+      "js": 300,
+      "image": 4486,
+      "video": 4806
+    }
+  },
+  "afterScroll": {
+    "kb": 16233,
+    "requests": 41,
+    "byKind": {
+      "html": 12,
+      "font": 52,
+      "css": 11,
+      "svg": 13,
+      "js": 463,
+      "image": 4488,
+      "video": 4806,
+      "other": 6389
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/5b9a85b6f783d5e004de647b745583d7d6aa3b67-50x16.svg",
+      "natural": [
+        50,
+        16
+      ],
+      "shown": [
+        50,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/43e955a55820ab56c8947690dcd501db701fbf5f-1440x1024.png",
+      "natural": [
+        1440,
+        1024
+      ],
+      "shown": [
+        143,
+        143
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 329
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/14c7df34217abe93ce616981386efad12a713954-680x798.png",
+      "natural": [
+        680,
+        798
+      ],
+      "shown": [
+        143,
+        143
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 65
+    },
+    {
+      "src": "https://www.1367studio.com/logos/d23126cd04223114d70ae3243e4de3acae8164db-3478x606.svg",
+      "natural": [
+        300,
+        52
+      ],
+      "shown": [
+        86,
+        15
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.1367studio.com/logos/19f40bcbd0234b908919f6b039872740c61e2a07-174x42.svg",
+      "natural": [
+        300,
+        69
+      ],
+      "shown": [
+        74,
+        17
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.1367studio.com/logos/2e3d0daabc120ddadbd091854b024da605b202d1-174x42.svg",
+      "natural": [
+        300,
+        36
+      ],
+      "shown": [
+        103,
+        12
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://www.1367studio.com/logos/cf76beb4102a7aa40feed62bec3f24e6d153c08e-174x42.svg",
+      "natural": [
+        146,
+        150
+      ],
+      "shown": [
+        32,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.1367studio.com/logos/8e644efd0da890175659f7ec2d043c2493a65fee-174x42.svg",
+      "natural": [
+        300,
+        116
+      ],
+      "shown": [
+        56,
+        22
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/20805d821e7312b82c09a0fe05a9afcff570bbed-73x98.png",
+      "natural": [
+        73,
+        98
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 12
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/c6030316f6eebddf59d560796c8db6254ebd23ec-800x800.jpg",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 73
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/f138a801521c5793427759d2f3f4b34d8e649ac6-162x162.jpg",
+      "natural": [
+        162,
+        162
+      ],
+      "shown": [
+        73,
+        98
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/1a4b6d8211d4e216da621ad2a0b5f23f8bfd2edb-1080x1920.png",
+      "natural": [
+        1080,
+        1920
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/e78b2a4c13cf80e575be3598cbcb03b0f09f0f71-1376x798.png",
+      "natural": [
+        1376,
+        798
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1443
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/3081686f616b79eea1bf8ba9328f1bc810acb342-680x798.png",
+      "natural": [
+        680,
+        798
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ydpqen8a/production/cd95bb0f50e0101f6d4c054d8a47acc016d2cb92-1600x900.png",
+      "natural": [
+        1600,
+        900
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 988
+    },
+    {
+      "src": "https://www.1367studio.com/logo-1367.svg",
+      "natural": [
+        2359,
+        763
+      ],
+      "shown": [
+        390,
+        126
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 52,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Geist",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 469,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 9679 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":12,\"font\":52,\"css\":11,\"svg\":13,\"js\":300,\"image\":4486,\"video\":4806}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "300 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "3 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "329 KB mages/ydpqen8a/production/43e955a55820ab56c8947690dcd501db701fbf5f-1440x1024.png",
+        "1443 KB images/ydpqen8a/production/e78b2a4c13cf80e575be3598cbcb03b0f09f0f71-1376x798.png",
+        "988 KB images/ydpqen8a/production/cd95bb0f50e0101f6d4c054d8a47acc016d2cb92-1600x900.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "7 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "io/images/ydpqen8a/production/5b9a85b6f783d5e004de647b745583d7d6aa3b67-50x16.svg",
+        "//www.1367studio.com/logos/d23126cd04223114d70ae3243e4de3acae8164db-3478x606.svg",
+        "s://www.1367studio.com/logos/19f40bcbd0234b908919f6b039872740c61e2a07-174x42.svg",
+        "s://www.1367studio.com/logos/2e3d0daabc120ddadbd091854b024da605b202d1-174x42.svg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "4 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "/images/ydpqen8a/production/c6030316f6eebddf59d560796c8db6254ebd23ec-800x800.jpg",
+        "mages/ydpqen8a/production/1a4b6d8211d4e216da621ad2a0b5f23f8bfd2edb-1080x1920.png",
+        "images/ydpqen8a/production/e78b2a4c13cf80e575be3598cbcb03b0f09f0f71-1376x798.png"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "3 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "329 KB ction/43e955a55820ab56c8947690dcd501db701fbf5f-1440x1024.png",
+        "1443 KB uction/e78b2a4c13cf80e575be3598cbcb03b0f09f0f71-1376x798.png",
+        "988 KB uction/cd95bb0f50e0101f6d4c054d8a47acc016d2cb92-1600x900.png"
+      ]
+    }
+  ]
+}

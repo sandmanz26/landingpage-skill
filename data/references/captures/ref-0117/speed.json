@@ -1,0 +1,1666 @@
+{
+  "target": "https://heirest.com/",
+  "url": "https://heirest.com/",
+  "time": "2026-12-23T12:47:29.102Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 31284,
+  "lcpMs": 20768,
+  "lcpElement": {
+    "time": 20768,
+    "size": 11449,
+    "url": "https://heirest.com/cdn/shop/files/1c29e418-5c97-4b52-af18-388b0823f3ab-0.png?v=1785797114&width=200",
+    "tag": "img",
+    "lazy": true,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 4496,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 12713,
+  "firstLoad": {
+    "kb": 4746,
+    "requests": 318,
+    "byKind": {
+      "html": 143,
+      "css": 154,
+      "js": 2073,
+      "image": 1730,
+      "other-text": 5,
+      "font": 213,
+      "video": 391,
+      "json": 34,
+      "other": 4
+    }
+  },
+  "afterScroll": {
+    "kb": 8214,
+    "requests": 429,
+    "byKind": {
+      "html": 143,
+      "css": 154,
+      "js": 2542,
+      "image": 2600,
+      "other-text": 7,
+      "font": 276,
+      "video": 2447,
+      "json": 38,
+      "other": 7
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://heirest.com/cdn/shop/files/IMG_3831.jpg?v=1785192792&width=828",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        366,
+        488
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 116
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Basket_Stud_Earrings_HoverImage.png?v=1785820388&width=510",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        366,
+        514
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 94
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Georgian_Pinky_Ring_HoverImage.png?v=1785820435&width=510",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 43
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Aleina_Ear_Ring_105534.png?v=1785136906&width=510",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        193,
+        271
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 103
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/1c29e418-5c97-4b52-af18-388b0823f3ab-0.png?v=1785797114&width=200",
+      "natural": [
+        99,
+        74
+      ],
+      "shown": [
+        107,
+        107
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/LauraStone.jpg?crop=center&height=1100&v=1795492331&width=640",
+      "natural": [
+        320,
+        550
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 78
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/ChristinaMcPherson.jpg?crop=center&height=1100&v=1795498118&width=640",
+      "natural": [
+        320,
+        550
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 72
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/NadiaFairfax.jpg?crop=center&height=1100&v=1795492336&width=640",
+      "natural": [
+        320,
+        550
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 55
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/image00013_1.jpg?crop=center&height=1100&v=1795492342&width=640",
+      "natural": [
+        320,
+        550
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 66
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/Melcarrerocarousel-1_1.jpg?crop=center&height=1100&v=1795492352&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/FredrickaAkander.jpg?crop=center&height=1100&v=1795492348&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/ChristinaMcPherson2.jpg?crop=center&height=1100&v=1795498118&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/AllyMayCarey.jpg?crop=center&height=1100&v=1795492337&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/IMG_5591.jpg?crop=center&height=1100&v=1795492353&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/NadiaFairfax2.jpg?crop=center&height=1100&v=1795492330&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/ChristinaMcPherson1.jpg?crop=center&height=1100&v=1795498119&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/Ayse_Tezel_Hay.jpg?crop=center&height=1100&v=1795492340&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/SophieLangridge.jpg?crop=center&height=1100&v=1795492337&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/image00015_1.jpg?crop=center&height=1100&v=1795492337&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/Heirest_x_Gracie_Hitchcock-56_2.jpg?crop=center&height=1100&v=1785194910&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/Heirest_x_Gracie_Hitchcock-33_2.jpg?crop=center&height=1100&v=1785194942&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/IMG_3554.heic?crop=center&height=1100&v=1795492335&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/StacyMiddleton.jpg?crop=center&height=1100&v=1795492333&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/IMG_3831.jpg?crop=center&height=1100&v=1785192792&width=640",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        320,
+        550
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/BR-TS-BTB-175-RD-06018YG-WLD_lifestyle.jpg?v=1785883785&width=1000",
+      "natural": [
+        390,
+        519
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 140
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/BR-TS-BTB-165-RD-02009WG-WLD.png?v=1785356268&width=248",
+      "natural": [
+        248,
+        302
+      ],
+      "shown": [
+        116,
+        141
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST-0199-WEB.jpg?v=1785137481&width=730",
+      "natural": [
+        730,
+        548
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Aleina_Ear_Ring_105515.png?v=1785137325&width=828",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 171
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Atlanta_Ring_105038.png?v=1786075217&width=828",
+      "natural": [
+        390,
+        584
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 99
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/All_Bracelets.png?v=1785841154&width=828",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 148
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Georgian_Solitaire_Necklace_HoverImage.png?v=1785820435&width=828",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 61
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST-0560-WEB.jpg?v=1785190401&width=828",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 71
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Atlanta_Ear_Ring_104855.png?v=1785843309&width=1024",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Aleina_Necklace_105710_Option_1.png?v=1785190824&width=1024",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST-0161-WEB.jpg?v=1785190886&width=1024",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Aleina_Necklace_105668.png?v=1785137022&width=1024",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST-0642-WEB.jpg?v=1785190662&width=1024",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Aleina_Necklace_105647.png?v=1785190468&width=1024",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        324,
+        456
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/5_8f96622f-632f-42f7-b9cc-bf12e6dab196.png?v=1789442591&width=730",
+      "natural": [
+        730,
+        730
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/NL-ST-PRO-CCB-RD-01014YG-WLD-14YG.png?v=1785353872",
+      "natural": [
+        1390,
+        1694
+      ],
+      "shown": [
+        366,
+        460
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 22
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-PY-BEZ-RSD-RD09YG-WLD.png?v=1785125097&width=800",
+      "natural": [
+        390,
+        474
+      ],
+      "shown": [
+        181,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Raised_Bezel_Pinky_Ring_HoverImage.png?v=1785820456&width=800",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        181,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 100
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-PY-GRG-CLS-RD-01009YG-WLD.png?v=1785125089&width=800",
+      "natural": [
+        390,
+        474
+      ],
+      "shown": [
+        181,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Georgian_Pinky_Ring_HoverImage.png?v=1785820435&width=800",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        181,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-ET-MPV-270-RD-09YG-WLD.png?v=1785124990&width=800",
+      "natural": [
+        390,
+        474
+      ],
+      "shown": [
+        181,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Pave_Eternity_Ring_HoverImage.png?v=1785820446&width=800",
+      "natural": [
+        390,
+        585
+      ],
+      "shown": [
+        181,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 83
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-5S-CLW-SIG-RD-09YG-WLD.png?v=1785126332&width=800",
+      "natural": [
+        390,
+        474
+      ],
+      "shown": [
+        181,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_5-Stone_Ring_HoverImage.jpg?v=1785820388&width=800",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        181,
+        220
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 61
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-NGR_no_bg.png?v=1796601056&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-NGR_ANGLE_no_bg.png?v=1796601054&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014YG-WLD-NAM_no_bg.png?v=1794351678&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014YG-WLD-NAM_ANGLE_no_bg.png?v=1794351675&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-NAQ_no_bg.png?v=1796601051&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-NAQ_ANGLE_no_bg.png?v=1796601048&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014RG-WLD-WLD_no_bg.png?v=1794351629&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014RG-WLD-WLD_ANGLE_no_bg.png?v=1794351626&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-ZEM_no_bg.png?v=1794351671&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-ZEM_ANGLE_no_bg.png?v=1794351668&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-NMO_no_bg.png?v=1794351649&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-NMO_ANGLE_no_bg.png?v=1794351646&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-PBR_no_bg.png?v=1794351664&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-PBR_ANGLE_no_bg.png?v=1794351661&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-NPE_no_bg.png?v=1794351658&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014WG-WLD-NPE_ANGLE_no_bg.png?v=1794351654&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014YG-WLD-RBS_no_bg.png?v=1794351692&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014YG-WLD-RBS_ANGLE_no_bg.png?v=1794351689&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014YG-WLD-PNT_no_bg.png?v=1794351685&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014YG-WLD-PNT_ANGLE_no_bg.png?v=1794351682&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014RG-WLD-NCI_no_bg.png?v=1794351623&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014RG-WLD-NCI_ANGLE_no_bg.png?v=1794351620&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014YG-WLD-SNT_no_bg.png?v=1794351699&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/RG-TM-BST-4ST-PE-02014YG-WLD-SNT_ANGLE_no_bg.png?v=1794351696&width=600",
+      "natural": [
+        390,
+        475
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/7938670c-f4c2-40ab-a7c4-47ff59123f46-0.png?v=1785795767&width=1000",
+      "natural": [
+        390,
+        519
+      ],
+      "shown": [
+        390,
+        360
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 94
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/articles/Marina_Cover.jpg?v=1795042355&width=832",
+      "natural": [
+        389,
+        500
+      ],
+      "shown": [
+        366,
+        456
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/articles/HEIREST-0265-WEB_a2b04a6e-42bc-4996-974b-29ef9db86ef8.jpg?v=1785912032&width=832",
+      "natural": [
+        389,
+        292
+      ],
+      "shown": [
+        366,
+        456
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 67
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Amanda_Ring_105386.png?v=1785462172&width=200",
+      "natural": [
+        97,
+        146
+      ],
+      "shown": [
+        194,
+        243
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Prong_Tennis_Bracelet_HoverImage.jpg?v=1785820457&width=200",
+      "natural": [
+        97,
+        130
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Prong_Tennis_Necklace_HoverImage.jpg?v=1785820456&width=200",
+      "natural": [
+        97,
+        73
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST-0156-WEB_c47c0ea8-0bb0-4872-80d9-9731b9fbb634.jpg?v=1785794159&width=200",
+      "natural": [
+        97,
+        73
+      ],
+      "shown": [
+        95,
+        119
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Sophia_Dog_Campaign_104244.png?v=1785462206&width=200",
+      "natural": [
+        97,
+        146
+      ],
+      "shown": [
+        115,
+        219
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://heirest.com/cdn/shop/files/HEIREST_Bezel_Drop_Earrings_HoverImage.png?v=1785820388&width=200",
+      "natural": [
+        97,
+        146
+      ],
+      "shown": [
+        46,
+        58
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 213,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Moderat-Regular",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Moderat",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Moderat",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "ModeratMono-Regular",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cdn.shopify.com/extensions/01a29938-39d8-7abb-ac92-f2650b395112/swym-relay-959-d34eb87e26ce752dfd2566663d1b9559901d6fdc1294a6326ec57a49e0cdd597/assets/swym-consent-manager.js"
+  ],
+  "domNodes": 3818,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 20.8 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://heirest.com/cdn/shop/files/1c29e418-5c97-4b52-af18-388b0823f3ab-0.png?v=1785797114&width=200"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 12713 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4746 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":143,\"css\":154,\"js\":2073,\"image\":1730,\"other-text\":5,\"font\":213,\"video\":391,\"json\":34,\"other\":4}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "2073 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp-lazy",
+      "message": "The largest picture of the first screen has loading=\"lazy\": the browser waits to fetch the one picture that matters most; remove it and add fetchpriority=\"high\"",
+      "sample": [
+        "https://heirest.com/cdn/shop/files/1c29e418-5c97-4b52-af18-388b0823f3ab-0.png?v=1785797114&width=200"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "5 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "116 KB irest.com/cdn/shop/files/IMG_3831.jpg?v=1785192792&width=828",
+        "103 KB es/HEIREST_Aleina_Ear_Ring_105534.png?v=1785136906&width=510",
+        "140 KB BTB-175-RD-06018YG-WLD_lifestyle.jpg?v=1785883785&width=1000"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "213 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cdn.shopify.com/extensions/01a29938-39d8-7abb-ac92-f2650b395112/swym-relay-959-d34eb87e26ce752dfd2566663d1b9559901d6fdc1294a6326ec57a49e0cdd597/assets/swym-consent-manager.js"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "3818 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

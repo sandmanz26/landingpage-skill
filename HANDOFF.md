@@ -51,7 +51,7 @@ not there yet: on 2026-11-12 the owner rejected all five test pages, two of them
 **Common jobs, step by step:**
 
 *The owner sends reference links (with or without scores).*
-1. Next free ids: look at the last `data/references/batch-0NN.json` (now batch-017, ref-0092; the next is batch-018, ref-0093). For an automated scan without the owner, follow `library/labels.md` → How labelling runs.
+1. Next free ids: look at the last `data/references/batch-0NN.json` (now batch-018, ref-0140; the next is batch-019, ref-0141). For an automated scan without the owner, follow `library/labels.md` → How labelling runs.
 2. Write `data/references/batch-0NN.txt` with `<id> <url>` lines.
 3. `node skill/design-director/scripts/read.mjs <url> --out data/references/captures/<id>` for each
    (20-45 s; it presses consent panels and "enter" buttons by itself). Read `read.md` and look at
@@ -1239,6 +1239,17 @@ false, left out of `find`. Findings (`batch-017-review.md`): labellers flagged a
 first load 4.0 MB, 14 of 47 show content and title within 2.5 s. **Library: 91 references, all
 labelled.** Cost of a scanned batch: about 1.5 min machine time and 16k tokens a site.
 
+**Batch-018** (owner: "Scan the next batch"): 48 more (ref-0093 to ref-0140; 36 in the skill's
+sectors, 4 nominees), labelled by 6 subagents (about 790k tokens), all pass the check; 5 not seen
+(Cartier access denied, a captcha, a stuck loader, a maintenance page, a sound gate). Median first
+load 5.8 MB, 12 of 46 show content and title within 2.5 s (`batch-018-review.md`). The machine
+restarted mid-read; the reads on disk survived, and the batch was committed in checkpoints (do
+the same: commit after reading and after labelling). The measured loader fact was checked against
+the labellers' flag on 127 sites: strict (15 of 16 right) but catches 15 of 69; looser rules were
+no better, so both flags are kept with their meanings (`library/labels.md` → Limits).
+**Library: 139 references, 128 searchable** (11 not seen). 190 CSS Design Awards candidates remain
+in `sources/cssda.json` (about 29 in the skill's sectors).
+
 **The judge, measured without new owner input** (`shadow.mjs history`: 30 pairs from the owner's
 earlier scores of 20 references; `rubric/shadow.md` → Measured on 2026-12-23):
 old jurors 57%, nearest neighbours by label 63%, **shadow juror v1 73%** (range 59-84%, both orders
@@ -1253,7 +1264,7 @@ the brief's pairs and never from another page of a judged site (selftest). An up
 waiting (0 votes on 2026-12-23). The shadow juror v1 reached 73% on past scores; the votes decide
 whether it may stand in. Also: a person's spot check of 10% of batch-017's labels (the only check of
 their truth), and more scanned batches when wanted (`library/labels.md` → How labelling runs:
-`gallery.mjs cssda --pages 13-24`, `label.mjs pick … --from 93`, `batch … --batch 018`).
+`gallery.mjs cssda --pages 13-24`, `label.mjs pick … --from 141 --out data/references/scan-picked-019.json`, `batch … --batch 019`).
 
 **1. Prove the new rules on one page (the most important open job, still open on 2026-12-22).**
 Speed and the fundamentals now come with it. Rebuild one blind-test brief

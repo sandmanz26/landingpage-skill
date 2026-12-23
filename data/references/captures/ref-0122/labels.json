@@ -1,7 +1,7 @@
 {
  "id": "ref-0122",
  "url": "https://mrblack-case.dolganev.com/",
- "measured": "2026-12-23T12:31:37.845Z",
+ "measured": "2026-12-23T13:03:43.034Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "medium",
+   "lcpS": 2.5,
+   "titleS": 1.5,
+   "firstLoadKB": 1554,
+   "jsKB": 55
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

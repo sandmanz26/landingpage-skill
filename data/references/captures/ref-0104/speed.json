@@ -1,0 +1,934 @@
+{
+  "target": "https://halfthesky.app/",
+  "url": "https://halfthesky.app/",
+  "time": "2026-12-23T12:38:40.730Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 25862,
+  "lcpMs": 15692,
+  "lcpElement": {
+    "time": 15692,
+    "size": 34651,
+    "url": "https://halfthesky.app/reliefs/sojourner-truth.webp",
+    "tag": "img",
+    "lazy": true,
+    "fetchpriority": "",
+    "text": "Sojourner Truth"
+  },
+  "fcpMs": 2648,
+  "titleMs": 2781,
+  "hasH1": true,
+  "blockingMs": 87,
+  "firstLoad": {
+    "kb": 3552,
+    "requests": 50,
+    "byKind": {
+      "html": 164,
+      "css": 92,
+      "js": 2,
+      "font": 987,
+      "image": 2307,
+      "other": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 3552,
+    "requests": 50,
+    "byKind": {
+      "html": 164,
+      "css": 92,
+      "js": 2,
+      "font": 987,
+      "image": 2307,
+      "other": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://halfthesky.app/reliefs/sofia-kovalevskaya.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        162,
+        162
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/charlotte-maxeke.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        166,
+        166
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/gabriela-mistral.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        160,
+        160
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/zaha-hadid.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        158,
+        158
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/lise-meitner.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        160,
+        160
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 33
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/lin-huiyin.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        173,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 131
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/ruth-bader-ginsburg.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        171,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 193
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/marie-curie.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        169,
+        169
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 123
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/ada-lovelace.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        173,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 104
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/hypatia.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        173,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 95
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/wu-zetian.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        169,
+        169
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 130
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/frida-kahlo.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        180,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 96
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/wangari-maathai.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        180,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 97
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/sojourner-truth.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        186,
+        186
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 46
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/rosalind-franklin.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        199,
+        199
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 80
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/emmeline-pankhurst.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        171,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 116
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/benazir-bhutto.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        173,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 87
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/harriet-tubman.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        171,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/simone-de-beauvoir.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        171,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 55
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/maya-angelou.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        173,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 106
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/artemisia-gentileschi.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        169,
+        169
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 95
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/amelia-earhart.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        182,
+        182
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 79
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/junko-tabei.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        175,
+        175
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 115
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/florence-nightingale.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        184,
+        184
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 74
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/mary-wollstonecraft.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        173,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 116
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/zheng-yuxiu.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        162,
+        162
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/olympe-de-gouges.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        171,
+        171
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 38
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/huda-shaarawi.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        180,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://halfthesky.app/reliefs/kate-sheppard.webp",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        180,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 46
+    },
+    {
+      "src": "https://halfthesky.app/",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        230,
+        230
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 164
+    }
+  ],
+  "fonts": {
+    "files": 15,
+    "kb": 987,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Noto Serif SC",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 288,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 15.7 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://halfthesky.app/reliefs/sojourner-truth.webp"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3552 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":164,\"css\":92,\"js\":2,\"font\":987,\"image\":2307,\"other\":0}"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp-lazy",
+      "message": "The largest picture of the first screen has loading=\"lazy\": the browser waits to fetch the one picture that matters most; remove it and add fetchpriority=\"high\"",
+      "sample": [
+        "https://halfthesky.app/reliefs/sojourner-truth.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "21 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1024px file shown at 173px, 131 KB https://halfthesky.app/reliefs/lin-huiyin.webp",
+        "1024px file shown at 171px, 193 KB https://halfthesky.app/reliefs/ruth-bader-ginsburg.webp",
+        "1024px file shown at 169px, 123 KB https://halfthesky.app/reliefs/marie-curie.webp",
+        "1024px file shown at 173px, 104 KB https://halfthesky.app/reliefs/ada-lovelace.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "30 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://halfthesky.app/reliefs/sofia-kovalevskaya.webp",
+        "https://halfthesky.app/reliefs/charlotte-maxeke.webp",
+        "https://halfthesky.app/reliefs/gabriela-mistral.webp",
+        "https://halfthesky.app/reliefs/zaha-hadid.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "15 font files on first load (987 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    }
+  ]
+}

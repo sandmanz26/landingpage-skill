@@ -1,7 +1,7 @@
 {
  "id": "ref-0107",
  "url": "https://www.ceragres.ca/",
- "measured": "2026-12-23T12:31:36.993Z",
+ "measured": "2026-12-23T13:03:43.027Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "medium",
-  "speed": null,
+  "speed": {
+   "weight": "medium",
+   "lcpS": 2.9,
+   "titleS": 11.5,
+   "firstLoadKB": 2634,
+   "jsKB": 1345
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

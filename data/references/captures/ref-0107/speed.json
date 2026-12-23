@@ -1,0 +1,509 @@
+{
+  "target": "https://www.ceragres.ca/",
+  "url": "https://www.ceragres.ca/",
+  "time": "2026-12-23T12:40:14.875Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 28729,
+  "lcpMs": 2940,
+  "lcpElement": {
+    "time": 2940,
+    "size": 79422,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Depuis 1990, Céragrès contribue à donner forme à des espaces"
+  },
+  "fcpMs": 2940,
+  "titleMs": 11514,
+  "hasH1": true,
+  "blockingMs": 2902,
+  "firstLoad": {
+    "kb": 2634,
+    "requests": 151,
+    "byKind": {
+      "html": 59,
+      "js": 1345,
+      "css": 29,
+      "image": 901,
+      "json": 75,
+      "font": 216,
+      "other-text": 5,
+      "svg": 4
+    }
+  },
+  "afterScroll": {
+    "kb": 2637,
+    "requests": 154,
+    "byKind": {
+      "html": 59,
+      "js": 1345,
+      "css": 29,
+      "image": 901,
+      "json": 75,
+      "font": 216,
+      "other-text": 8,
+      "svg": 4
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn-cookieyes.com/assets/images/revisit.svg",
+      "natural": [
+        36,
+        36
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn-cookieyes.com/assets/images/close.svg",
+      "natural": [
+        10,
+        10
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+      "natural": [
+        78,
+        13
+      ],
+      "shown": [
+        78,
+        13
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1775666159-produits_mapierre_002.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=400&h=400&q=80",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        366,
+        399
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1773077189-projet_maison-reid_001.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=400&h=400&q=80",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        366,
+        420
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1775666157-projet_sutton_016.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=400&h=400&q=80",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        366,
+        441
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1776706709-produits_001.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=400&h=400&q=80",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        366,
+        452
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0925/0684/9581/files/cottolitostop6x12.png?v=1770753246&crop=center&width=120&height=120&quality=80&fit=cover",
+      "natural": [
+        60,
+        60
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1772739183-projet_cath-st-laurent_header_001.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=692%3A460&w=640&h=425&q=80",
+      "natural": [
+        234,
+        155
+      ],
+      "shown": [
+        366,
+        243
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1773057124-piscine_complexe-laval_header_002.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=692%3A460&w=640&h=425&q=80",
+      "natural": [
+        234,
+        155
+      ],
+      "shown": [
+        366,
+        243
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1773057111-facade_stm_header_004.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=692%3A460&w=640&h=425&q=80",
+      "natural": [
+        234,
+        155
+      ],
+      "shown": [
+        366,
+        243
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1773257244-projet_royalmount_header_003.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=692%3A460&w=640&h=425&q=80",
+      "natural": [
+        234,
+        155
+      ],
+      "shown": [
+        366,
+        243
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 83
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1773077190-projet_maison-st-andre_004.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=640&h=640&q=80",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        214,
+        214
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1773077189-projet_maison-reid_001.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=640&h=640&q=80",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        214,
+        214
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 73
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1773316884-plomberie_catalano_horizon_003.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=640&h=640&q=80",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        214,
+        214
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1773677179-produits_001.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=640&h=640&q=80",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        214,
+        214
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 90
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1773057111-facade_stm_004.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=640&h=640&q=80",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        214,
+        214
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 51
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1772739183-piscine_peps_001.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=640&h=640&q=80",
+      "natural": [
+        195,
+        195
+      ],
+      "shown": [
+        214,
+        214
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 82
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1775666151-produits_cubix_004.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=400&h=400&q=80",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        340,
+        340
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://www.datocms-assets.com/150502/1769023850-mental-hospital-st-jerome18.jpg?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&ar=1%3A1&w=400&h=400&q=80",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        340,
+        340
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 15
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 216,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "PP Neue Book",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "PP Neue Medium",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "PP Neue Mono",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Ceragres_PP Neue Montreal Medium_V2",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://ct.pinterest.com/static/ct/token_create.js",
+    "https://www.youtube.com/iframe_api"
+  ],
+  "domNodes": 1314,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.9 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "p Depuis 1990, Céragrès contribue à donner forme à des espaces"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 11.5 s, 8.6 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 2902 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 2634 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":59,\"js\":1345,\"css\":29,\"image\":901,\"json\":75,\"font\":216,\"other-text\":5,\"svg\":4}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1345 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "216 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://ct.pinterest.com/static/ct/token_create.js",
+        "https://www.youtube.com/iframe_api"
+      ]
+    }
+  ]
+}

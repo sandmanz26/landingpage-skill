@@ -1,7 +1,7 @@
 {
  "id": "ref-0098",
  "url": "https://launch.joinautopilot.com/",
- "measured": "2026-12-23T12:31:36.530Z",
+ "measured": "2026-12-23T13:03:43.022Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.3,
+   "titleS": null,
+   "firstLoadKB": 4716,
+   "jsKB": 423
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

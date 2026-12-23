@@ -1,0 +1,523 @@
+{
+  "target": "https://carnilove.ashfall.studio/",
+  "url": "https://carnilove.ashfall.studio/",
+  "time": "2026-12-23T12:37:39.556Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 28311,
+  "lcpMs": 12024,
+  "lcpElement": {
+    "time": 12024,
+    "size": 185640,
+    "url": "https://carnilove.ashfall.studio/hero/background.webp",
+    "tag": "img",
+    "lazy": true,
+    "fetchpriority": "",
+    "text": "Background"
+  },
+  "fcpMs": 1900,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 849,
+  "firstLoad": {
+    "kb": 14295,
+    "requests": 55,
+    "byKind": {
+      "html": 79,
+      "css": 14,
+      "js": 300,
+      "image": 2220,
+      "font": 201,
+      "video": 11480
+    }
+  },
+  "afterScroll": {
+    "kb": 14295,
+    "requests": 55,
+    "byKind": {
+      "html": 79,
+      "css": 14,
+      "js": 300,
+      "image": 2220,
+      "font": 201,
+      "video": 11480
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/7fnHQR1iz3kJ5YYViyXOqa/5ae65facb2e8f7a783b3bc2ee667aee0/cat_dry_food.png?fm=webp&w=1024&q=80",
+      "natural": [
+        234,
+        179
+      ],
+      "shown": [
+        127,
+        99
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/3N6LXsMVpA4YF3GlX3iBZ/5f894b4c3e3310505652ee6b9d0750ca/cat_wet_food.png?fm=webp&w=1024&q=80",
+      "natural": [
+        234,
+        179
+      ],
+      "shown": [
+        127,
+        99
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/1hIAIEkRQA0fkF6gSntcWS/9a26be264e1404215d8a648b848a370a/cat_snacks.png?fm=webp&w=1024&q=80",
+      "natural": [
+        234,
+        179
+      ],
+      "shown": [
+        127,
+        99
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/5xOR0i9KFCjw9qMrdbjOYW/88a941c80ad5942f785aefb948e5a4ec/cat_all.png?fm=webp&w=1024&q=80",
+      "natural": [
+        234,
+        179
+      ],
+      "shown": [
+        127,
+        99
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/3PTOMPvTTuDDFZ8W0GJ1Uc/88797c856ba9c8af0f3069bdd60877ec/dog_dry_food.png?fm=webp&w=1024&q=80",
+      "natural": [
+        234,
+        179
+      ],
+      "shown": [
+        127,
+        99
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/66ygUFMwrl5BUGKg9xlB7L/0e437ab5a19322cb9f4c4ab48068e53e/dog_wet_food.png?fm=webp&w=1024&q=80",
+      "natural": [
+        234,
+        179
+      ],
+      "shown": [
+        127,
+        99
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/5BWVqeVJykaIh3eQFcH1gK/d6789cb4a84b54bf6c1e7196669eb0cc/dog_snacks.png?fm=webp&w=1024&q=80",
+      "natural": [
+        234,
+        179
+      ],
+      "shown": [
+        127,
+        99
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/3stdmbpg4AhLzAvhEV4Pbo/faf751c349b8fe31f66b4abb4687541e/dog_all.png?fm=webp&w=1024&q=80",
+      "natural": [
+        234,
+        179
+      ],
+      "shown": [
+        127,
+        99
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://carnilove.ashfall.studio/hero/sky.webp",
+      "natural": [
+        2560,
+        2979
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://carnilove.ashfall.studio/hero/background.webp",
+      "natural": [
+        2560,
+        1600
+      ],
+      "shown": [
+        780,
+        476
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 199
+    },
+    {
+      "src": "https://carnilove.ashfall.studio/hero/midground.webp",
+      "natural": [
+        2560,
+        1600
+      ],
+      "shown": [
+        780,
+        476
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 556
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/622XpCIYMWk8sif2xVt6Bw/f5fd3bf2cff87028b85ec38e6ccefc78/2025-09-11-Carnilove_05_UAL_1445.jpg?fm=webp&w=480&q=80",
+      "natural": [
+        480,
+        320
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/5S2hIWXhCwc3StRHBfH5Z4/403d655ecbdb3034e957b5648de6fa17/Carnilove54249-hires.jpg?fm=webp&w=480&q=80",
+      "natural": [
+        480,
+        600
+      ],
+      "shown": [
+        229,
+        229
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/3Vafb27QGkYndE5bnEeY1I/a082431a947ea750a2a051badcf71e5e/NZ8_3083_FINAL.jpg?fm=webp&w=480&q=80",
+      "natural": [
+        480,
+        320
+      ],
+      "shown": [
+        229,
+        229
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 29
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/3VhPJaNFIJVYkaHuu6oJLg/df7e1c36a1c5640e2148eb430dc0ee11/dog_and_lady_running.jpg?fm=webp&w=480&q=80",
+      "natural": [
+        480,
+        288
+      ],
+      "shown": [
+        418,
+        667
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 36
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/2MnnmNBvzWWWuA415iND9k/c602e075431939bef23dd87c64824796/Quiz_Image_Right.png?fm=webp&w=480&q=80",
+      "natural": [
+        480,
+        721
+      ],
+      "shown": [
+        166,
+        250
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://images.ctfassets.net/n0gsgpnh1lgp/3VzL6Z7LCeo68BRfo7ffBY/73eca74ad3f1538b7ea0d4dcaf84b6f4/Quiz_Asset_Right.png?fm=webp&w=480&q=80",
+      "natural": [
+        480,
+        788
+      ],
+      "shown": [
+        166,
+        273
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://carnilove.ashfall.studio/_astro/package.CIUiJqul.png",
+      "natural": [
+        298,
+        574
+      ],
+      "shown": [
+        244,
+        229
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 237
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 201,
+    "formats": [
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "TTBluescreens",
+        "weight": "800",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Matter",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 2191,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 12.0 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://carnilove.ashfall.studio/hero/background.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 849 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 14295 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":79,\"css\":14,\"js\":300,\"image\":2220,\"font\":201,\"video\":11480}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "300 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp-lazy",
+      "message": "The largest picture of the first screen has loading=\"lazy\": the browser waits to fetch the one picture that matters most; remove it and add fetchpriority=\"high\"",
+      "sample": [
+        "https://carnilove.ashfall.studio/hero/background.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "2 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "556 KB https://carnilove.ashfall.studio/hero/midground.webp",
+        "237 KB https://carnilove.ashfall.studio/_astro/package.CIUiJqul.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "2 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "2560px file shown at 780px, 199 KB https://carnilove.ashfall.studio/hero/background.webp",
+        "2560px file shown at 780px, 556 KB https://carnilove.ashfall.studio/hero/midground.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "6 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "cff87028b85ec38e6ccefc78/2025-09-11-Carnilove_05_UAL_1445.jpg?fm=webp&w=480&q=80",
+        "5Z4/403d655ecbdb3034e957b5648de6fa17/Carnilove54249-hires.jpg?fm=webp&w=480&q=80",
+        "E5bnEeY1I/a082431a947ea750a2a051badcf71e5e/NZ8_3083_FINAL.jpg?fm=webp&w=480&q=80",
+        "JLg/df7e1c36a1c5640e2148eb430dc0ee11/dog_and_lady_running.jpg?fm=webp&w=480&q=80"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "4 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "5Z4/403d655ecbdb3034e957b5648de6fa17/Carnilove54249-hires.jpg?fm=webp&w=480&q=80",
+        "JLg/df7e1c36a1c5640e2148eb430dc0ee11/dog_and_lady_running.jpg?fm=webp&w=480&q=80",
+        "15iND9k/c602e075431939bef23dd87c64824796/Quiz_Image_Right.png?fm=webp&w=480&q=80"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "1 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "237 KB https://carnilove.ashfall.studio/_astro/package.CIUiJqul.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "201 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2191 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "2 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

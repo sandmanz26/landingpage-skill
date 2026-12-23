@@ -1,0 +1,240 @@
+{
+  "target": "https://quynh.moe/",
+  "url": "https://quynh.moe/",
+  "time": "2026-12-23T12:59:19.737Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 16699,
+  "lcpMs": 9348,
+  "lcpElement": {
+    "time": 9348,
+    "size": 36074,
+    "url": "https://quynh.moe/media/travala-travel/travala-travel-hero-mobile-01-960.avif",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 1688,
+  "titleMs": 989,
+  "hasH1": false,
+  "blockingMs": 473,
+  "firstLoad": {
+    "kb": 799,
+    "requests": 20,
+    "byKind": {
+      "html": 7,
+      "font": 50,
+      "image": 332,
+      "js": 388,
+      "css": 18,
+      "other-text": 0,
+      "svg": 3
+    }
+  },
+  "afterScroll": {
+    "kb": 799,
+    "requests": 20,
+    "byKind": {
+      "html": 7,
+      "font": 50,
+      "image": 332,
+      "js": 388,
+      "css": 18,
+      "other-text": 0,
+      "svg": 3
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://quynh.moe/media/chat-artify/chat-artify-hero-01-960.avif",
+      "natural": [
+        960,
+        1056
+      ],
+      "shown": [
+        452,
+        979
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 105
+    },
+    {
+      "src": "https://quynh.moe/media/hyundai-tc-motor/hyundai-tc-motor-hero-mobile-01.avif",
+      "natural": [
+        1125,
+        2436
+      ],
+      "shown": [
+        119,
+        133
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://quynh.moe/media/yamaha-revzone/yamaha-revzone-hero-mobile-01-960.avif",
+      "natural": [
+        960,
+        2081
+      ],
+      "shown": [
+        119,
+        133
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 88
+    },
+    {
+      "src": "https://quynh.moe/media/trip-social/trip-social-hero-mobile-02-960.avif",
+      "natural": [
+        960,
+        2081
+      ],
+      "shown": [
+        119,
+        133
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://quynh.moe/media/run-x-ring/run-x-ring-hero-01-960.avif",
+      "natural": [
+        960,
+        1056
+      ],
+      "shown": [
+        119,
+        133
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 13
+    },
+    {
+      "src": "https://quynh.moe/media/monster-chat-app/monster-chat-app-hero-01-960.avif",
+      "natural": [
+        960,
+        1153
+      ],
+      "shown": [
+        119,
+        133
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://quynh.moe/media/travala-travel/travala-travel-hero-mobile-01-960.avif",
+      "natural": [
+        960,
+        2081
+      ],
+      "shown": [
+        119,
+        133
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 28
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 50,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Helvetica Now Display",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Helvetica Now Display",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "JetBrains Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 860,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 9.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://quynh.moe/media/travala-travel/travala-travel-hero-mobile-01-960.avif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "388 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://quynh.moe/media/travala-travel/travala-travel-hero-mobile-01-960.avif"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "target": "https://podium.global/",
+  "url": "https://podium.global/",
+  "time": "2026-12-23T13:00:35.809Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30300,
+  "lcpMs": 13656,
+  "lcpElement": {
+    "time": 13656,
+    "size": 181256,
+    "url": "https://stream.mux.com/51qqDDy8xLQ4IA95weUENp100WuHB4jUG/medium.mp4#t=0.001",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 2532,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 898,
+  "firstLoad": {
+    "kb": 25333,
+    "requests": 86,
+    "byKind": {
+      "html": 35,
+      "image": 3988,
+      "css": 10,
+      "js": 788,
+      "font": 78,
+      "svg": 15,
+      "other-text": 183,
+      "other": 3211,
+      "video": 17025
+    }
+  },
+  "afterScroll": {
+    "kb": 25404,
+    "requests": 88,
+    "byKind": {
+      "html": 35,
+      "image": 3988,
+      "css": 10,
+      "js": 800,
+      "font": 78,
+      "svg": 15,
+      "other-text": 183,
+      "other": 3270,
+      "video": 17025
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fwww.datocms-assets.com%2F170228%2F1775101353-puma-2.webp&w=828&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fwww.datocms-assets.com%2F170228%2F1796687491-nike-rituals-01.jpg&w=828&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fwww.datocms-assets.com%2F170228%2F1776216834-img_6352.jpeg%3Fauto%3Dformat%26w%3D800&w=256&q=75",
+      "natural": [
+        102,
+        137
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fimage.mux.com%2FEzq8ZkDg1epM5100nhYtgE7Qsx02Un02Y00e%2Fthumbnail.jpg&w=256&q=75",
+      "natural": [
+        102,
+        137
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fwww.datocms-assets.com%2F170228%2F1776219966-dsc09641.jpg%3Fauto%3Dformat%26w%3D800&w=256&q=75",
+      "natural": [
+        102,
+        137
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fimage.mux.com%2Fs5rSMY9C00vXcD9xN02SdkqrHvKcZPDbtT%2Fthumbnail.jpg&w=3840&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fimage.mux.com%2Fcy8ig01j4TYOCY2knVnRlF36fi01g701JbN%2Fthumbnail.jpg&w=3840&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fimage.mux.com%2FRYQvEV6fgtLaY8XYSuGLIGG0100SXM00K3y%2Fthumbnail.jpg&w=3840&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fimage.mux.com%2FsPMPHJ7A2NZD6YEtr2oRrCee2DIBL1tP%2Fthumbnail.jpg&w=3840&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fimage.mux.com%2FQjVLMJ01QuDiYPwNtZ015qKhd3ro7P00DXB%2Fthumbnail.jpg&w=3840&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fimage.mux.com%2F6004qT7Fk7XkBJZwuSbvfZbB8tA9jKU00R%2Fthumbnail.jpg&w=3840&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fimage.mux.com%2FAxQ00RHCjQl3prRak10201L14SXK2atlkoZ%2Fthumbnail.jpg&w=3840&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fimage.mux.com%2FvFQzwsDyHxVBB01q54zOUqxcMU6qiuwys%2Fthumbnail.jpg&w=3840&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://podium.global/_next/image?url=https%3A%2F%2Fwww.datocms-assets.com%2F170228%2F1776216821-f96fbf53-79e2-4ff6-a363-091fcbefa436.jpg%3Fauto%3Dformat%26w%3D800&w=256&q=75",
+      "natural": [
+        102,
+        154
+      ],
+      "shown": [
+        349,
+        460
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 78,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Futura",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Futura",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Futura",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Univers Condensed",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t"
+  ],
+  "domNodes": 2558,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 13.7 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://stream.mux.com/51qqDDy8xLQ4IA95weUENp100WuHB4jUG/medium.mp4#t=0.001"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 898 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 25333 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":35,\"image\":3988,\"css\":10,\"js\":788,\"font\":78,\"svg\":15,\"other-text\":183,\"other\":3211,\"video\":17025}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "788 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "9 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "Fimage.mux.com%2FEzq8ZkDg1epM5100nhYtgE7Qsx02Un02Y00e%2Fthumbnail.jpg&w=256&q=75",
+        "2Fimage.mux.com%2Fs5rSMY9C00vXcD9xN02SdkqrHvKcZPDbtT%2Fthumbnail.jpg&w=3840&q=75",
+        "Fimage.mux.com%2Fcy8ig01j4TYOCY2knVnRlF36fi01g701JbN%2Fthumbnail.jpg&w=3840&q=75",
+        "Fimage.mux.com%2FRYQvEV6fgtLaY8XYSuGLIGG0100SXM00K3y%2Fthumbnail.jpg&w=3840&q=75"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2558 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

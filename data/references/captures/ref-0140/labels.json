@@ -1,7 +1,7 @@
 {
  "id": "ref-0140",
  "url": "https://www.future-human.de/",
- "measured": "2026-12-23T12:31:38.671Z",
+ "measured": "2026-12-23T13:03:43.041Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -18,7 +18,13 @@
   },
   "entrance": "gate",
   "length": "short",
-  "speed": null,
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 1.5,
+   "titleS": 1.3,
+   "firstLoadKB": 82157,
+   "jsKB": 459
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

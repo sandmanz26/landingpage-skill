@@ -1,0 +1,147 @@
+{
+  "target": "https://hubtown.co.in/",
+  "url": "https://hubtown.co.in/",
+  "time": "2026-12-23T12:52:05.584Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30408,
+  "lcpMs": 2124,
+  "lcpElement": {
+    "time": 2124,
+    "size": 31500,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "For over 40 years, Hubtown has created some of India's most "
+  },
+  "fcpMs": 2124,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 1448,
+  "firstLoad": {
+    "kb": 21769,
+    "requests": 84,
+    "byKind": {
+      "html": 8,
+      "js": 1179,
+      "css": 13,
+      "font": 291,
+      "json": 37,
+      "other-text": 0,
+      "svg": 1,
+      "video": 1671,
+      "other": 17941,
+      "image": 628
+    }
+  },
+  "afterScroll": {
+    "kb": 21769,
+    "requests": 84,
+    "byKind": {
+      "html": 8,
+      "js": 1179,
+      "css": 13,
+      "font": 291,
+      "json": 37,
+      "other-text": 0,
+      "svg": 1,
+      "video": 1671,
+      "other": 17941,
+      "image": 628
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 4,
+    "kb": 291,
+    "formats": [
+      "woff2",
+      "otf"
+    ],
+    "faces": [
+      {
+        "family": "Grotesk Bold",
+        "weight": "700",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Grotesk Light",
+        "weight": "300",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Commit Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [
+    "/gtag-init.js"
+  ],
+  "domNodes": 772,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1448 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 21769 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":8,\"js\":1179,\"css\":13,\"font\":291,\"json\":37,\"other-text\":0,\"svg\":1,\"video\":1671,\"other\":17941,\"image\":628}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1179 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "291 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as otf: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "3 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Grotesk Bold",
+        "Grotesk Light",
+        "Commit Mono"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/gtag-init.js"
+      ]
+    }
+  ]
+}

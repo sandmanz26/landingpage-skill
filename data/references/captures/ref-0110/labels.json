@@ -1,7 +1,7 @@
 {
  "id": "ref-0110",
  "url": "https://duyucare.dops.agency/",
- "measured": "2026-12-23T12:31:37.289Z",
+ "measured": "2026-12-23T13:03:43.028Z",
  "facts": {
   "motion": {
    "libraries": [
@@ -19,7 +19,13 @@
   },
   "entrance": "none",
   "length": "long",
-  "speed": null,
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 6.2,
+   "titleS": 1.1,
+   "firstLoadKB": 13182,
+   "jsKB": 394
+  },
   "gallery": {
    "source": "cssda",
    "award": "website of the day",

@@ -1,0 +1,759 @@
+{
+  "target": "https://plisse.accentoluce.it/it/",
+  "url": "https://plisse.accentoluce.it/it/",
+  "time": "2026-12-23T12:36:55.891Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30137,
+  "lcpMs": 1984,
+  "lcpElement": {
+    "time": 1984,
+    "size": 10500,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Accento Plissé"
+  },
+  "fcpMs": 1984,
+  "titleMs": 11153,
+  "hasH1": true,
+  "blockingMs": 1441,
+  "firstLoad": {
+    "kb": 4321,
+    "requests": 133,
+    "byKind": {
+      "html": 57,
+      "js": 782,
+      "css": 13,
+      "image": 3440,
+      "font": 24,
+      "json": 4,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 14431,
+    "requests": 271,
+    "byKind": {
+      "html": 57,
+      "js": 782,
+      "css": 13,
+      "image": 11342,
+      "font": 24,
+      "json": 4,
+      "other-text": 1,
+      "video": 2208
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/2880x1480/bc87a19f0d/plisse-landing-background-top.png/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        200
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1800x1013/97465c974d/plisse-design-lampada-on.jpg/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        219
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1800x1013/145f05a7cc/plisse-design-lampada-off.jpg/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        219
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1537x1023/2dab24f69e/plisse-corpo-nero.png/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        259
+      ],
+      "shown": [
+        429,
+        928
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1602x982/7d5b8f58e9/plisse-testa-versione-bianca.png/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        238
+      ],
+      "shown": [
+        429,
+        928
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1750x899/eee36e56ec/plisse-design-eleganza-4.png/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        200
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1273x1236/9b233bee94/plisse-ambientazione-ristorante-lampada-bianca-tavolo.png/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        378
+      ],
+      "shown": [
+        429,
+        557
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 70
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/64ce04ff53/plisse-ambientazione-ristorante-lampada-nera-soft.png/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        389
+      ],
+      "shown": [
+        429,
+        557
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/68f09c6f5a/plisse-ambientazione-ristorante-rossa-tavolo.png/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        389
+      ],
+      "shown": [
+        390,
+        506
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 56
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/800x1009/3985c513c0/plisse-base.jpg/m/800x0/filters:format(webp)",
+      "natural": [
+        390,
+        491
+      ],
+      "shown": [
+        242,
+        305
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 29
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/800x1008/f41481f1a3/plisse-sotto-tovaglia.jpg/m/800x0/filters:format(webp)",
+      "natural": [
+        390,
+        491
+      ],
+      "shown": [
+        242,
+        305
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 43
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/800x1008/4d1fd76c5e/plisse-magnetico.jpg/m/800x0/filters:format(webp)",
+      "natural": [
+        390,
+        491
+      ],
+      "shown": [
+        242,
+        305
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1023x1537/b72f738280/vassoio-plisse-cameriere-tavolo.png/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        585
+      ],
+      "shown": [
+        211,
+        316
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 38
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/982x1602/d1f73cde66/plisse-lampada-mulriricarica.png/m/960x0/filters:format(webp)",
+      "natural": [
+        389,
+        636
+      ],
+      "shown": [
+        211,
+        344
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 38
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/669x441/6c96232c14/adi-design-compasso-doro-plisse-erresei.png/m/669x0/filters:format(webp)",
+      "natural": [
+        390,
+        257
+      ],
+      "shown": [
+        176,
+        116
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/670x441/1cca57aada/archiproducts-plisse-erresei.png/m/670x0/filters:format(webp)",
+      "natural": [
+        390,
+        256
+      ],
+      "shown": [
+        176,
+        116
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/40cbc5f8e7/red-1.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/d6e7ece3ee/white-1.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 100
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/134565c984/green-4.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 69
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/6073d6fab4/black-3.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 80
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/f68ff03631/light-blue-3.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/cad6fcdaa5/blue-1.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/4d5316523f/ambientazione-red.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 72
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/5b689a5bd8/white-4.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 73
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/635d528423/green-2.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 55
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/c14aae81bf/black-4.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 51
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/8ea4d12f07/light-blue-2.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 42
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1254x1254/d11702ced9/blue-4.png/m/640x0/filters:format(webp)",
+      "natural": [
+        273,
+        273
+      ],
+      "shown": [
+        273,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 51
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/2000x3000/f8dd68a0af/plisse-touch-accensione.jpg/m/640x0/filters:format(webp)",
+      "natural": [
+        312,
+        467
+      ],
+      "shown": [
+        260,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/2000x3000/880b2bdc1c/plisse-lampada-ristorante-lusso.jpg/m/640x0/filters:format(webp)",
+      "natural": [
+        312,
+        467
+      ],
+      "shown": [
+        260,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/2000x3000/5c0cc64bc5/plisse-luce-soffusa.jpg/m/640x0/filters:format(webp)",
+      "natural": [
+        312,
+        467
+      ],
+      "shown": [
+        260,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/1330x2364/025575d0bf/plisse-lampada-ristorante-stellato.jpg/m/640x0/filters:format(webp)",
+      "natural": [
+        312,
+        554
+      ],
+      "shown": [
+        219,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/2000x3000/fc4766d428/plisse-lampada-base-ricaricabile.jpg/m/640x0/filters:format(webp)",
+      "natural": [
+        312,
+        467
+      ],
+      "shown": [
+        260,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://plisse.accentoluce.it/storyblokasset/f/293719172476315/2000x3000/16084a8793/plisse-lampada-tavolo.jpg/m/640x0/filters:format(webp)",
+      "natural": [
+        312,
+        467
+      ],
+      "shown": [
+        260,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 24,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Manrope",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Manrope",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Manrope",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Manrope",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Manrope",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Manrope",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 720,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 11.2 s, 9.2 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1441 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4321 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":57,\"js\":782,\"css\":13,\"image\":3440,\"font\":24,\"json\":4,\"other-text\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "782 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

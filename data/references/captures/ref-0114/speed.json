@@ -1,0 +1,450 @@
+{
+  "target": "https://www.quakerschool.org/",
+  "url": "https://www.quakerschool.org/",
+  "time": "2026-12-23T12:45:43.166Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30192,
+  "lcpMs": 3756,
+  "lcpElement": {
+    "time": 3756,
+    "size": 164843,
+    "url": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-hero-first-frame.jpg&w=1024&q=90",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "high",
+    "text": ""
+  },
+  "fcpMs": 3756,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 969,
+  "firstLoad": {
+    "kb": 4821,
+    "requests": 51,
+    "byKind": {
+      "html": 35,
+      "font": 231,
+      "css": 40,
+      "image": 169,
+      "js": 898,
+      "svg": 5,
+      "video": 3431,
+      "json": 12,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 11039,
+    "requests": 85,
+    "byKind": {
+      "html": 35,
+      "font": 231,
+      "css": 44,
+      "image": 424,
+      "js": 1362,
+      "svg": 47,
+      "video": 8735,
+      "json": 159,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fhome-hero-2.jpg&w=384&q=75",
+      "natural": [
+        128,
+        123
+      ],
+      "shown": [
+        59,
+        81
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fhome-hero-1.jpg&w=384&q=75",
+      "natural": [
+        128,
+        101
+      ],
+      "shown": [
+        59,
+        81
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F07%2F060-TQS-050526-scaled-e1784292638483.jpg&w=384&q=75",
+      "natural": [
+        128,
+        154
+      ],
+      "shown": [
+        59,
+        81
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-hero-first-frame.jpg&w=1024&q=90",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        273,
+        650
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F06%2FFocus_laughing_young_student_yellow_shirt_classroom_1.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        361,
+        420
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F07%2F409-TQS-050526.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        361,
+        248
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F06%2FOutdoors_student_running_with_backpack_outside.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        361,
+        248
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F07%2FCopy-of-006-TQS-050526-scaled.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        361,
+        380
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 44
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F07%2F07_20_2024_quaker_school_horsham-3-e1784008335337.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        324
+      ],
+      "shown": [
+        319,
+        226
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F06%2FFocus_Desk_Classroom_student_focusing_laptop_classroom.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        319,
+        226
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F06%2FFocus_smiling_orange_hoodie_warehouse_large.px_-e1783409218214.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        349
+      ],
+      "shown": [
+        319,
+        226
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F07%2F417-TQS-050526.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        312
+      ],
+      "shown": [
+        361,
+        420
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F06%2FGreeting_students_parents_arriving_at_school.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        361,
+        420
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F06%2FWhiteboard_teacher_explaining_whiteboard_to_student.jpg&w=1024&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        291,
+        190
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.quakerschool.org/images/accreditation/nais.svg",
+      "natural": [
+        196,
+        57
+      ],
+      "shown": [
+        144,
+        42
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 13
+    },
+    {
+      "src": "https://www.quakerschool.org/images/accreditation/pais.svg",
+      "natural": [
+        191,
+        45
+      ],
+      "shown": [
+        141,
+        33
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 30
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 231,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "fontSeasonSans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fontSeasonMix",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fontSeasonMix",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 990,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.8 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "img https://www.quakerschool.org/_next/image?url=https%3A%2F%2Fcms.quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-hero-first-frame.jpg&w=1024&q=90"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 969 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4821 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":35,\"font\":231,\"css\":40,\"image\":169,\"js\":898,\"svg\":5,\"video\":3431,\"json\":12,\"other-text\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "898 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "14 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fhome-hero-2.jpg&w=384&q=75",
+        "quakerschool.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fhome-hero-1.jpg&w=384&q=75",
+        "tent%2Fuploads%2F2026%2F07%2F060-TQS-050526-scaled-e1784292638483.jpg&w=384&q=75",
+        "l.org%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-hero-first-frame.jpg&w=1024&q=90"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "231 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "target": "https://jeskojets.com/",
+  "url": "https://jeskojets.com/",
+  "time": "2026-12-23T12:47:59.141Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 21821,
+  "lcpMs": 17688,
+  "lcpElement": {
+    "time": 17688,
+    "size": 88236,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Private jet charter"
+  },
+  "fcpMs": 2224,
+  "titleMs": 21565,
+  "hasH1": true,
+  "blockingMs": 531,
+  "firstLoad": {
+    "kb": 3374,
+    "requests": 43,
+    "byKind": {
+      "html": 31,
+      "css": 19,
+      "image": 1700,
+      "svg": 8,
+      "js": 582,
+      "font": 215,
+      "json": 819
+    }
+  },
+  "afterScroll": {
+    "kb": 3374,
+    "requests": 43,
+    "byKind": {
+      "html": 31,
+      "css": 19,
+      "image": 1700,
+      "svg": 8,
+      "js": 582,
+      "font": 215,
+      "json": 819
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68d9ddb4432de688d8f96eb1_img_hero-front-over.webp",
+      "natural": [
+        2160,
+        1080
+      ],
+      "shown": [
+        2535,
+        5486
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68d9dfe10f1c8a1d719c1e63_917d8b944f7f57b7fbe3969bf2719a2e_img_hero-front.webp",
+      "natural": [
+        5000,
+        2500
+      ],
+      "shown": [
+        2535,
+        5486
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 84
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68d9d827d5233a3ae348505b_img_window-knob-2-p-800.webp",
+      "natural": [
+        390,
+        70
+      ],
+      "shown": [
+        2080,
+        377
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68d9d1aae1383a58699853ed_img_window-knob-p-800.webp",
+      "natural": [
+        390,
+        70
+      ],
+      "shown": [
+        2080,
+        377
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68d27a91bc0bf516a17a3f69_img_hero-back.webp",
+      "natural": [
+        4320,
+        2160
+      ],
+      "shown": [
+        2535,
+        5486
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 62
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68bf31df0eb6b62331d8e35a_9557f7de34f540aa715092b1bcdbbf57_img_sky-hero.webp",
+      "natural": [
+        2240,
+        2240
+      ],
+      "shown": [
+        390,
+        1441
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 71
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68ee74b1f45fbfb23fb6405a_clouds.webp",
+      "natural": [
+        2800,
+        380
+      ],
+      "shown": [
+        5473,
+        743
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 193
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68bf3a7535c381d724ba24f3_3d4cd5b30d8e5eb5ac2c6f3736aef35b_img_sky-about.avif",
+      "natural": [
+        2000,
+        4000
+      ],
+      "shown": [
+        390,
+        1080
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 218
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68d9baf6224ae03a0c240aad_img_jet-blue-print.avif",
+      "natural": [
+        1056,
+        1416
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68d9bcdd5313e51b91eb59c9_img_m_jet-blue-print.avif",
+      "natural": [
+        1056,
+        1416
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/69834ca922d650666343a7a4_img_jet.webp",
+      "natural": [
+        2160,
+        2400
+      ],
+      "shown": [
+        667,
+        741
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 518
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b5ebb0b83342b0b2bbd5ee/68d9a3daa04c725a21d89d3f_img_benefits-2.webp",
+      "natural": [
+        1248,
+        2229
+      ],
+      "shown": [
+        340,
+        453
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 121
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b5ebb0b83342b0b2bbd5ee/68d9a43945c6f790cee01dd3_img_benefits-3.webp",
+      "natural": [
+        2048,
+        3656
+      ],
+      "shown": [
+        340,
+        453
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 117
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b5ebb0b83342b0b2bbd5ee/68e923fd81c2d3933a1661f7_img_benefit-3.webp",
+      "natural": [
+        1056,
+        1416
+      ],
+      "shown": [
+        340,
+        453
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 102
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b5ebb0b83342b0b2bbd5ee/68e9240bc0c8bd03a98e8c97_img_benefit-4.webp",
+      "natural": [
+        1056,
+        1416
+      ],
+      "shown": [
+        340,
+        453
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 33
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68b964263e6bec5732882c2d_569e84cc4860d163d99dd3d99d2396c9_Globe.webp",
+      "natural": [
+        1056,
+        1056
+      ],
+      "shown": [
+        340,
+        340
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/68b57ef5ef86011d9b251e8e/68fb29621db5bec757204250_bd047a5208d9d1f5339a58235598af09_section.svg",
+      "natural": [
+        812,
+        372
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 8
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 215,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "GT America Expanded",
+        "weight": "500",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "GT America Extended",
+        "weight": "500",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "GT America Extended",
+        "weight": "700",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1530,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 17.7 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "div Private jet charter"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 21.6 s, 3.9 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3374 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":31,\"css\":19,\"image\":1700,\"svg\":8,\"js\":582,\"font\":215,\"json\":819}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "582 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "2 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "218 KB e8e/68bf3a7535c381d724ba24f3_3d4cd5b30d8e5eb5ac2c6f3736aef35b_img_sky-about.avif",
+        "518 KB website-files.com/68b57ef5ef86011d9b251e8e/69834ca922d650666343a7a4_img_jet.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "6 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "2240px file shown at 390px, 71 KB 331d8e35a_9557f7de34f540aa715092b1bcdbbf57_img_sky-hero.webp",
+        "2000px file shown at 390px, 218 KB 24ba24f3_3d4cd5b30d8e5eb5ac2c6f3736aef35b_img_sky-about.avif",
+        "2160px file shown at 667px, 518 KB b57ef5ef86011d9b251e8e/69834ca922d650666343a7a4_img_jet.webp",
+        "1248px file shown at 340px, 121 KB 83342b0b2bbd5ee/68d9a3daa04c725a21d89d3f_img_benefits-2.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "14 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "s.com/68b57ef5ef86011d9b251e8e/68d9ddb4432de688d8f96eb1_img_hero-front-over.webp",
+        "8e/68d9dfe10f1c8a1d719c1e63_917d8b944f7f57b7fbe3969bf2719a2e_img_hero-front.webp",
+        "m/68b57ef5ef86011d9b251e8e/68d9d827d5233a3ae348505b_img_window-knob-2-p-800.webp",
+        "com/68b57ef5ef86011d9b251e8e/68d9d1aae1383a58699853ed_img_window-knob-p-800.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "6 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "e8e/68bf3a7535c381d724ba24f3_3d4cd5b30d8e5eb5ac2c6f3736aef35b_img_sky-about.avif",
+        "website-files.com/68b57ef5ef86011d9b251e8e/69834ca922d650666343a7a4_img_jet.webp",
+        "-files.com/68b5ebb0b83342b0b2bbd5ee/68d9a3daa04c725a21d89d3f_img_benefits-2.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "215 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "3 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "GT America Expanded",
+        "GT America Extended",
+        "GT America Extended"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1530 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "target": "https://acmotorsport.eu/",
+  "url": "https://acmotorsport.eu/",
+  "time": "2026-12-23T12:36:19.557Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 19398,
+  "lcpMs": 4632,
+  "lcpElement": {
+    "time": 4632,
+    "size": 8768,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "CINQUANT’ANNI DI CULTURA INGEGNERISTICA E SPORTIVA: UN TRIBU"
+  },
+  "fcpMs": 4632,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 2369,
+  "firstLoad": {
+    "kb": 1882,
+    "requests": 27,
+    "byKind": {
+      "html": 27,
+      "js": 261,
+      "font": 339,
+      "css": 18,
+      "image": 432,
+      "video": 805,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 4531,
+    "requests": 48,
+    "byKind": {
+      "html": 27,
+      "js": 261,
+      "font": 339,
+      "css": 18,
+      "image": 2710,
+      "video": 1168,
+      "other-text": 1,
+      "svg": 7
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/intro-hp-michelottoGR4tributo-mob-1.jpg",
+      "natural": [
+        1080,
+        2500
+      ],
+      "shown": [
+        515,
+        1104
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 306
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/01-hp-michelottoGR4tributo.webp",
+      "natural": [
+        467,
+        650
+      ],
+      "shown": [
+        420,
+        583
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/02-hp-michelottoGR4tributo-1-1024x0-c-default.webp",
+      "natural": [
+        467,
+        325
+      ],
+      "shown": [
+        420,
+        292
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 80
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/03-hp-michelottoGR4tributo-mob-1.jpg",
+      "natural": [
+        1080,
+        1920
+      ],
+      "shown": [
+        515,
+        915
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 452
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/04-hp-michelottoGR4tributo-2.webp",
+      "natural": [
+        467,
+        650
+      ],
+      "shown": [
+        420,
+        583
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 122
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/05-hp-michelottoGR4tributo-2-1024x0-c-default.webp",
+      "natural": [
+        467,
+        325
+      ],
+      "shown": [
+        420,
+        292
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/06-hp-michelottoGR4tributo.webp",
+      "natural": [
+        467,
+        650
+      ],
+      "shown": [
+        420,
+        583
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 96
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/07-hp-michelottoGR4tributo-1-480x0-c-default.webp",
+      "natural": [
+        233,
+        325
+      ],
+      "shown": [
+        210,
+        292
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/08-hp-michelottoGR4tributo-1-1024x0-c-default.webp",
+      "natural": [
+        467,
+        649
+      ],
+      "shown": [
+        468,
+        650
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/09-hp-michelottoGR4tributo-1.webp",
+      "natural": [
+        467,
+        650
+      ],
+      "shown": [
+        420,
+        583
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 98
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/10-hp-michelottoGR4tributo-mob-1.jpg",
+      "natural": [
+        1080,
+        1920
+      ],
+      "shown": [
+        515,
+        915
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 358
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/09/logo-acm.svg",
+      "natural": [
+        152,
+        50
+      ],
+      "shown": [
+        152,
+        50
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/09/logo-michelotto.svg",
+      "natural": [
+        202,
+        38
+      ],
+      "shown": [
+        202,
+        38
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/01-hp-michelottoGR4tributo-rally-mob-1.jpg",
+      "natural": [
+        1080,
+        1920
+      ],
+      "shown": [
+        515,
+        915
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 205
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/04-hp-michelottoGR4tributo-rally-1024x0-c-default.webp",
+      "natural": [
+        467,
+        649
+      ],
+      "shown": [
+        420,
+        583
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 142
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/02-hp-michelottoGR4tributo-rally-2-1024x0-c-default.webp",
+      "natural": [
+        467,
+        325
+      ],
+      "shown": [
+        468,
+        325
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/03-hp-michelottoGR4tributo-rally-2-1024x0-c-default.webp",
+      "natural": [
+        467,
+        325
+      ],
+      "shown": [
+        468,
+        325
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/genesi.svg",
+      "natural": [
+        1369,
+        102
+      ],
+      "shown": [
+        350,
+        26
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/History-Gallery01-hp-michelottoGR4tributo-rally.webp",
+      "natural": [
+        330,
+        220
+      ],
+      "shown": [
+        305,
+        213
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 72
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/History-Gallery02-hp-michelottoGR4tributo-rally.webp",
+      "natural": [
+        330,
+        457
+      ],
+      "shown": [
+        248,
+        343
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/History-Gallery03-hp-michelottoGR4tributo-rally.webp",
+      "natural": [
+        330,
+        457
+      ],
+      "shown": [
+        196,
+        272
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 76
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/09/History-Gallery04-hp-michelottoGR4tributo-rally.webp",
+      "natural": [
+        330,
+        220
+      ],
+      "shown": [
+        323,
+        213
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://acmotorsport.eu/app/uploads/2026/10/prefooter-hp-michelottoGR4tributo-rally-mob-1.jpg",
+      "natural": [
+        1080,
+        1920
+      ],
+      "shown": [
+        515,
+        915
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 344
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 339,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Grtsk",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Grtsk Mega",
+        "weight": "700",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Grtsk Tera",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Grtsk Tera",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Instrument Serif",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1744,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.6 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p CINQUANT’ANNI DI CULTURA INGEGNERISTICA E SPORTIVA: UN TRIBU"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 2369 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 1882 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":27,\"js\":261,\"font\":339,\"css\":18,\"image\":432,\"video\":805,\"other-text\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "261 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "5 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "306 KB ps://acmotorsport.eu/app/uploads/2026/10/intro-hp-michelottoGR4tributo-mob-1.jpg",
+        "452 KB https://acmotorsport.eu/app/uploads/2026/10/03-hp-michelottoGR4tributo-mob-1.jpg",
+        "358 KB https://acmotorsport.eu/app/uploads/2026/10/10-hp-michelottoGR4tributo-mob-1.jpg",
+        "205 KB //acmotorsport.eu/app/uploads/2026/10/01-hp-michelottoGR4tributo-rally-mob-1.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "3 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://acmotorsport.eu/app/uploads/2026/09/logo-acm.svg",
+        "https://acmotorsport.eu/app/uploads/2026/09/logo-michelotto.svg",
+        "https://acmotorsport.eu/app/uploads/2026/10/genesi.svg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "5 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "306 KB /app/uploads/2026/10/intro-hp-michelottoGR4tributo-mob-1.jpg",
+        "452 KB .eu/app/uploads/2026/10/03-hp-michelottoGR4tributo-mob-1.jpg",
+        "358 KB .eu/app/uploads/2026/10/10-hp-michelottoGR4tributo-mob-1.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (339 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1744 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

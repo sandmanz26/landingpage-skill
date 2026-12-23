@@ -1,0 +1,168 @@
+{
+  "target": "https://www.daoism.systems/",
+  "url": "https://www.daoism.systems/",
+  "time": "2026-12-23T12:38:13.193Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30261,
+  "lcpMs": 2668,
+  "lcpElement": {
+    "time": 2668,
+    "size": 16072,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "PLEASE STAND BY"
+  },
+  "fcpMs": 2668,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 878,
+  "firstLoad": {
+    "kb": 8808,
+    "requests": 64,
+    "byKind": {
+      "html": 12,
+      "css": 36,
+      "js": 840,
+      "svg": 11,
+      "font": 137,
+      "other-text": 1,
+      "image": 6470,
+      "other": 1302
+    }
+  },
+  "afterScroll": {
+    "kb": 9771,
+    "requests": 69,
+    "byKind": {
+      "html": 12,
+      "css": 36,
+      "js": 852,
+      "svg": 11,
+      "font": 137,
+      "other-text": 1,
+      "image": 6470,
+      "other": 2253
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.daoism.systems/icons/logo.svg",
+      "natural": [
+        133,
+        47
+      ],
+      "shown": [
+        101,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://www.daoism.systems/icons/plus.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        12,
+        12
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 137,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "IBM Plex Mono",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "KH Interference TRIAL",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 375,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.7 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "p PLEASE STAND BY"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 878 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 8808 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":12,\"css\":36,\"js\":840,\"svg\":11,\"font\":137,\"other-text\":1,\"image\":6470,\"other\":1302}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "840 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}
