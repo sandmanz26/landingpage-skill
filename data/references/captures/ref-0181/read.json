@@ -1,0 +1,182 @@
+{
+  "url": "https://lucerra.co/",
+  "readAt": "2026-12-23T16:12:04.401Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "scroll stopped at step 4 of 10"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 6
+    },
+    {
+      "atMs": 2500,
+      "running": 1,
+      "visibleText": 8
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 8
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "preloader-ring-in",
+        "durationMs": 3000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<svg>"
+      }
+    ],
+    "keyframes": [
+      "preloader-ring-in",
+      "accordion-up",
+      "accordion-down",
+      "collapsible-up",
+      "collapsible-down",
+      "toast-slide-in-from-top",
+      "toast-slide-in-from-bottom",
+      "toast-slide-up",
+      "toast-slide-down",
+      "toast-pulse-a",
+      "toast-pulse-b",
+      "toast-collapsed-closed",
+      "toast-closed",
+      "toast-slide-left",
+      "toast-slide-right",
+      "fade-in",
+      "fade-out",
+      "scale-in",
+      "scale-out",
+      "slide-in-from-top",
+      "slide-out-to-top",
+      "slide-in-from-right",
+      "slide-out-to-right",
+      "slide-in-from-bottom",
+      "slide-out-to-bottom",
+      "slide-in-from-left",
+      "slide-out-to-left",
+      "slide-in-from-top-and-fade",
+      "slide-out-to-top-and-fade",
+      "slide-in-from-right-and-fade",
+      "slide-out-to-right-and-fade",
+      "slide-in-from-bottom-and-fade",
+      "slide-out-to-bottom-and-fade",
+      "slide-in-from-left-and-fade",
+      "slide-out-to-left-and-fade",
+      "enter-from-right",
+      "enter-from-left",
+      "exit-to-right",
+      "exit-to-left",
+      "carousel"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "transform · 0.735s · cubic-bezier(0.625, 0.05, 0, 1)",
+        "uses": 9
+      },
+      {
+        "rule": "all · 10ms · ease",
+        "uses": 5
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.63s · cubic-bezier(0.31, 0.46, 0.66, 0.32)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, color · 0.4s, 0.24s · ease-out, ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "r · 0.78s · cubic-bezier(0.45, 0, 0.55, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "overflow · 1ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.15s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.4s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 1s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 10,
+    "autoplayVideos": 0,
+    "pageHeight": 12423,
+    "title": "LUCERRÁ | Immersive Web Design & 3D Studio"
+  },
+  "hover": [],
+  "phone": {
+    "note": "2332 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 85
+}

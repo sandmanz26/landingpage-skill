@@ -1,0 +1,452 @@
+{
+  "url": "https://bymonolog.com/",
+  "readAt": "2026-12-23T16:08:37.614Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 20
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 10
+    },
+    {
+      "atMs": 2500,
+      "running": 1,
+      "visibleText": 19
+    },
+    {
+      "atMs": 4500,
+      "running": 1,
+      "visibleText": 19
+    }
+  ],
+  "scroll": [
+    {
+      "at": 900,
+      "scrolledPx": 897,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      },
+      "slower": {
+        "count": 1,
+        "examples": [
+          "<img.image> ×0.84"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.hero_aside_item>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.hero_aside_item>"
+        ]
+      }
+    },
+    {
+      "at": 1800,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div> \"M\"",
+          "<div> \"m\"",
+          "<div> \"m\""
+        ]
+      }
+    },
+    {
+      "at": 2700,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      },
+      "slower": {
+        "count": 30,
+        "examples": [
+          "<section.problems_home_wrap> ×0.54",
+          "<header.problems_home_header> ×0.54",
+          "<div.services_home_stats> ×0.54",
+          "<div.services_home_item> ×0.54"
+        ]
+      },
+      "sideways": {
+        "count": 18,
+        "examples": [
+          "<div.gap_home_inner_heading-contain> →258px",
+          "<h2.gap_home_inner_heading> →258px",
+          "<div> \"W\" →281px",
+          "<div> \"e\" →295px"
+        ]
+      },
+      "fadedIn": {
+        "count": 15,
+        "examples": [
+          "<div.problems_home_overlay>",
+          "<div> \"W\"",
+          "<div> \"e\"",
+          "<div> \"c\""
+        ]
+      }
+    },
+    {
+      "at": 3600,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      },
+      "slower": {
+        "count": 30,
+        "examples": [
+          "<div.gap_home_contain> ×0.11",
+          "<div.gap_home_inner> ×0.11",
+          "<div.gap_home_inner_content> ×0.11",
+          "<div.gap_home_inner_heading-contain> ×0.11"
+        ]
+      },
+      "sideways": {
+        "count": 18,
+        "examples": [
+          "<div.gap_home_inner_heading-contain> →164px",
+          "<h2.gap_home_inner_heading> →164px",
+          "<div> \"W\" →221px",
+          "<div> \"e\" →207px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<img.image>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<img.image>"
+        ]
+      }
+    },
+    {
+      "at": 4500,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      },
+      "faster": {
+        "count": 3,
+        "examples": [
+          "<div.reel_home_cover> ×1.25",
+          "<div.reel_home_video> ×1.25",
+          "<video.g_visual_video> ×1.25"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.works_home_overlay>",
+          "<div.reel_home_cover>"
+        ]
+      }
+    },
+    {
+      "at": 5400,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      },
+      "slower": {
+        "count": 4,
+        "examples": [
+          "<div.reel_home_cover> ×0.70",
+          "<div.reel_home_video> ×0.70",
+          "<video.g_visual_video> ×0.70",
+          "<img.image> ×0.81"
+        ]
+      },
+      "faster": {
+        "count": 3,
+        "examples": [
+          "<div.reel_home_cover> ×1.24",
+          "<div.reel_home_video> ×1.24",
+          "<video.g_visual_video> ×1.24"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.works_home_overlay>",
+          "<div.reel_home_cover>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.reel_home_cover>"
+        ]
+      }
+    },
+    {
+      "at": 6300,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      },
+      "slower": {
+        "count": 5,
+        "examples": [
+          "<img.image> ×0.84",
+          "<div.reel_home_cover> ×0.70",
+          "<div.reel_home_video> ×0.70",
+          "<video.g_visual_video> ×0.70"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.reel_home_cover>"
+        ]
+      }
+    },
+    {
+      "at": 7200,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      },
+      "slower": {
+        "count": 14,
+        "examples": [
+          "<img.image> ×0.81",
+          "<img.image> ×0.83",
+          "<div.services_home_img-wrap> ×0.84",
+          "<div.services_home_img-collection> ×0.84"
+        ]
+      },
+      "faster": {
+        "count": 3,
+        "examples": [
+          "<div.reel_home_cover> ×1.25",
+          "<div.reel_home_video> ×1.25",
+          "<video.g_visual_video> ×1.25"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.works_home_overlay>",
+          "<div.reel_home_cover>",
+          "<div.services_home_img-wrap>"
+        ]
+      }
+    },
+    {
+      "at": 8100,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      },
+      "slower": {
+        "count": 12,
+        "examples": [
+          "<div.services_home_img-wrap> ×0.50",
+          "<div.services_home_img-collection> ×0.50",
+          "<div.services_home_img-item> ×0.50",
+          "<img.image> ×0.50"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.services_home_service_item>",
+          "<img.image>"
+        ]
+      },
+      "fadedOut": {
+        "count": 2,
+        "examples": [
+          "<div.services_home_service_item>",
+          "<img.image>"
+        ]
+      }
+    },
+    {
+      "at": 9000,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 30,
+        "examples": [
+          "<div.cursor-bubble>",
+          "<button.about_overlay_close>",
+          "<div.about_modal_wrap>",
+          "<div.about_modal_close>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis",
+      "locomotive"
+    ],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "grain-animation",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.g_grain_overlay>"
+      }
+    ],
+    "keyframes": [
+      "grain-animation"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "color, background-color · 0.25s, 0.25s · ease, ease",
+        "uses": 3
+      },
+      {
+        "rule": "transform · 0.65s · cubic-bezier(0.16, 1, 0.35, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.35s · cubic-bezier(0.16, 1, 0.35, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.01ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "clip-path, opacity, transform · 0.45s, 0.2s, 0.45s · cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.2s, 0.2s · cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform, color, background-color · 0.65s, 0.25s, 0.25s · cubic-bezier(0.16, 1, 0.35, 1), ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity, filter · 0.65s, 0.3s, 0.3s · cubic-bezier(0.16, 1, 0.35, 1), cubic-bezier(0.16, 1, 0.35, 1), cubic-bezier(0.16, 1, 0.35, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "grid-template-rows · 0.6s · cubic-bezier(0.625, 0.05, 0, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "background-color · 0.65s · cubic-bezier(0.16, 1, 0.35, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform, background-color · 0.65s, 0.65s · cubic-bezier(0.16, 1, 0.35, 1), cubic-bezier(0.16, 1, 0.35, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.about_modal_close>",
+        "height": 36
+      },
+      {
+        "el": "<div.gap_home_contain>",
+        "height": 900
+      }
+    ],
+    "videos": 10,
+    "autoplayVideos": 0,
+    "pageHeight": 14230,
+    "title": "MONOLOG | Brand and Web Design Studio founded By Huy"
+  },
+  "hover": [],
+  "phone": {
+    "note": "9554 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 22
+}

@@ -1,0 +1,300 @@
+{
+  "url": "https://rahwan.horse/",
+  "readAt": "2026-12-23T16:00:50.463Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 4,
+      "visibleText": 10
+    },
+    {
+      "atMs": 2500,
+      "running": 3,
+      "visibleText": 10
+    },
+    {
+      "atMs": 4500,
+      "running": 3,
+      "visibleText": 10
+    }
+  ],
+  "scroll": [
+    {
+      "at": 563,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>",
+          "<div.hidden>"
+        ]
+      }
+    },
+    {
+      "at": 1126,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>",
+          "<div.hidden>"
+        ]
+      }
+    },
+    {
+      "at": 1689,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>",
+          "<div.hidden>"
+        ]
+      }
+    },
+    {
+      "at": 2252,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>",
+          "<div.hidden>"
+        ]
+      }
+    },
+    {
+      "at": 2815,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>",
+          "<div.hidden>"
+        ]
+      }
+    },
+    {
+      "at": 3378,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 6,
+        "examples": [
+          "<div.tl-chrome-paper>",
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>"
+        ]
+      }
+    },
+    {
+      "at": 3941,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 6,
+        "examples": [
+          "<div.tl-chrome-paper>",
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>"
+        ]
+      }
+    },
+    {
+      "at": 4504,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 6,
+        "examples": [
+          "<div.tl-chrome-paper>",
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>"
+        ]
+      },
+      "sideways": {
+        "count": 15,
+        "examples": [
+          "<div.tl-marquee-row> ←38px",
+          "<div.flex> ←38px",
+          "<span.font-display> ←38px",
+          "<span.font-display> ←38px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 5067,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 6,
+        "examples": [
+          "<div.tl-chrome-paper>",
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>"
+        ]
+      },
+      "sideways": {
+        "count": 15,
+        "examples": [
+          "<div.tl-marquee-row> ←37px",
+          "<div.flex> ←37px",
+          "<span.font-display> ←37px",
+          "<span.font-display> ←38px"
+        ]
+      }
+    },
+    {
+      "at": 5630,
+      "scrolledPx": 563,
+      "pinned": {
+        "count": 6,
+        "examples": [
+          "<div.tl-chrome-paper>",
+          "<div.flex>",
+          "<a.pointer-events-auto>",
+          "<span.block>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": false
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "tl-rule-draw",
+        "durationMs": 700,
+        "delayMs": 150,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tl-rule-draw",
+        "durationMs": 1700,
+        "delayMs": 500,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "strokeDashoffset"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tl-marquee",
+        "durationMs": 48000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.tl-marquee-row.flex>"
+      }
+    ],
+    "keyframes": [
+      "tl-drift",
+      "tl-rule-draw",
+      "tl-chrome-paper-in",
+      "tl-marquee"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "transform · 0.4s · cubic-bezier(0.65, 0, 0.35, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.6s · cubic-bezier(0.65, 0, 0.35, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.6s, 0.24s · cubic-bezier(0.65, 0, 0.35, 1), cubic-bezier(0.2, 0.7, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "stroke-dashoffset · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "transform, border-color, background-color · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "transform, translate, scale, rotate · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 6534,
+    "title": "Rahwan · Horse Riding in Egypt"
+  },
+  "hover": [],
+  "phone": {
+    "note": "3152 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 19
+}

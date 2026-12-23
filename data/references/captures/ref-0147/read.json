@@ -1,0 +1,268 @@
+{
+  "url": "https://finegoods.io/",
+  "readAt": "2026-12-23T16:00:29.052Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 33
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 33
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 33
+    }
+  ],
+  "scroll": [
+    {
+      "at": 762,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    },
+    {
+      "at": 1524,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    },
+    {
+      "at": 2286,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    },
+    {
+      "at": 3048,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    },
+    {
+      "at": 3810,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    },
+    {
+      "at": 4572,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    },
+    {
+      "at": 5334,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    },
+    {
+      "at": 6096,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    },
+    {
+      "at": 6858,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    },
+    {
+      "at": 7620,
+      "scrolledPx": 762,
+      "pinned": {
+        "count": 15,
+        "examples": [
+          "<header.site>",
+          "<div.wrap>",
+          "<a.brand>",
+          "<span> \"goods\""
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "aiIn",
+      "aiPulse",
+      "aiDot",
+      "psychReveal",
+      "psychCelebrate",
+      "sheetUp",
+      "stripRot",
+      "fgPoster"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity, transform · 0.2s, 0.2s · ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.01ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, border-color, color · 0.2s, 0.2s, 0.2s · ease, ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.28s · cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "background · 0.28s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "background-color · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, box-shadow · 0.22s, 0.22s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, box-shadow · 0.15s, 0.22s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.18s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, visibility · 0.15s, 0s · ease, linear",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.15s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<header#top.site>",
+        "height": 65
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 8523,
+    "title": "Fine Goods: Personalized Gifts, Guides & a Walkable Shop"
+  },
+  "hover": [
+    {
+      "el": "\"✨\nGift finder\"",
+      "changes": [
+        "background",
+        "shadow"
+      ],
+      "transition": "color, box-shadow 0.15s, 0.15s ease, ease"
+    },
+    {
+      "el": "\"Fine Goods town\"",
+      "changes": [
+        "background",
+        "shadow"
+      ],
+      "transition": "color, box-shadow 0.15s, 0.15s ease, ease"
+    },
+    {
+      "el": "\"New Year & Valentine's\"",
+      "changes": [
+        "background",
+        "shadow"
+      ],
+      "transition": "color, box-shadow 0.15s, 0.15s ease, ease"
+    }
+  ],
+  "phone": {
+    "note": "12874 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 21
+}

@@ -1,0 +1,197 @@
+{
+  "url": "https://dobre.agency/",
+  "readAt": "2026-12-23T16:09:44.984Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "scroll stopped at step 3 of 10"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 66
+    },
+    {
+      "atMs": 1200,
+      "running": 24,
+      "visibleText": 33
+    },
+    {
+      "atMs": 2500,
+      "running": 4,
+      "visibleText": 39
+    },
+    {
+      "atMs": 4500,
+      "running": 2,
+      "visibleText": 37
+    }
+  ],
+  "scroll": [
+    {
+      "at": 692,
+      "scrolledPx": 647,
+      "pinned": {
+        "count": 167,
+        "examples": [
+          "<div.c-site-header__inner>",
+          "<div.c-site-header__panel>",
+          "<div.c-site-header__panel__content>",
+          "<div.c-site-header__panel__content__inner>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<p.c-opening-splash__type> \"Curated\" ×0.21",
+          "<p.c-pro-carousel__type> \"Curated\" ×0.21"
+        ]
+      }
+    },
+    {
+      "at": 2290,
+      "scrolledPx": 715,
+      "pinned": {
+        "count": 183,
+        "examples": [
+          "<div.c-site-header__inner>",
+          "<div.c-site-header__panel>",
+          "<div.c-site-header__panel__content>",
+          "<div.c-site-header__panel__content__inner>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.c-pro-carousel__image>",
+          "<div.c-pro-carousel__image>"
+        ]
+      }
+    },
+    {
+      "at": 3380,
+      "scrolledPx": 680,
+      "pinned": {
+        "count": 188,
+        "examples": [
+          "<div.c-site-header__inner>",
+          "<div.c-site-header__panel>",
+          "<div.c-site-header__panel__content>",
+          "<div.c-site-header__panel__content__inner>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.c-pro-carousel__image>",
+          "<div.c-pro-carousel__image>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis",
+      "swiper"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      }
+    ],
+    "running": [],
+    "keyframes": [
+      "marquee-scroll",
+      "scroll"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.6s · cubic-bezier(0.39, 0.575, 0.565, 1)",
+        "uses": 8
+      },
+      {
+        "rule": "opacity · 0.6s · ease",
+        "uses": 7
+      },
+      {
+        "rule": "color · 0.25s · ease",
+        "uses": 5
+      },
+      {
+        "rule": "width · 0.5s · ease",
+        "uses": 5
+      },
+      {
+        "rule": "width, height, left, top · 0.8s, 0.8s, 0.8s, 0.8s · cubic-bezier(0.5, 0, 0, 1), cubic-bezier(0.5, 0, 0, 1), cubic-bezier(0.5, 0, 0, 1), cubic-bezier(0.5, 0, 0, 1)",
+        "uses": 4
+      },
+      {
+        "rule": "padding-left, padding-right · 0.5s, 0.5s · ease, ease",
+        "uses": 4
+      },
+      {
+        "rule": "left · 0.5s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "right · 0.5s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "opacity, left · 0.4s, 0s · linear, linear",
+        "uses": 4
+      },
+      {
+        "rule": "opacity · 0.75s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity, left · 0.75s, 0s · ease, ease",
+        "uses": 3
+      },
+      {
+        "rule": "clip-path · 0.75s · cubic-bezier(0.47, 0, 0.745, 0.715)",
+        "uses": 3
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.c-deep-dive__button>",
+        "height": 28
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 12921,
+    "title": "Dobre"
+  },
+  "hover": [],
+  "phone": {
+    "note": "6323 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 82
+}

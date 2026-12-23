@@ -1,0 +1,235 @@
+{
+  "url": "https://noth.in/",
+  "readAt": "2026-12-23T16:11:49.298Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 16
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 15
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 15
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 895,
+      "scrolledPx": 895,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.menu-links-w>"
+        ]
+      }
+    },
+    {
+      "at": 1796,
+      "scrolledPx": 896,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.menu-links-w>",
+          "<div.nw-shell>",
+          "<section.nw-panel>",
+          "<div.nw-head>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.video-showreel-full-w> ×0.40",
+          "<video.showreel-light> ×0.40"
+        ]
+      }
+    },
+    {
+      "at": 2687,
+      "scrolledPx": 889,
+      "pinned": {
+        "count": 11,
+        "examples": [
+          "<div.menu-links-w>",
+          "<div.nw-shell>",
+          "<section.nw-panel>",
+          "<div.nw-head>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.works-word-w> ×0.38",
+          "<div.div-block-2> ×0.38"
+        ]
+      },
+      "faster": {
+        "count": 1,
+        "examples": [
+          "<img.img-work> ×1.16"
+        ]
+      }
+    },
+    {
+      "at": 3586,
+      "scrolledPx": 891,
+      "pinned": {
+        "count": 13,
+        "examples": [
+          "<div.menu-links-w>",
+          "<div.works-word-w>",
+          "<div.div-block-2>",
+          "<div.nw-shell>"
+        ]
+      }
+    },
+    {
+      "at": 4486,
+      "scrolledPx": 893,
+      "pinned": {
+        "count": 13,
+        "examples": [
+          "<div.menu-links-w>",
+          "<div.works-word-w>",
+          "<div.div-block-2>",
+          "<div.nw-shell>"
+        ]
+      },
+      "faster": {
+        "count": 1,
+        "examples": [
+          "<img.img-work> ×1.16"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.work-view-all-w>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "lenis"
+    ],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "spin",
+      "nwdot"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "background, color · 0.25s, 0.25s · ease, ease",
+        "uses": 3
+      },
+      {
+        "rule": "inherit · inherit · inherit",
+        "uses": 1
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.1s, 0.1s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "border-color · 0.4s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.25s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.22s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.3s, 0.65s · ease, cubic-bezier(0.34, 1.56, 0.64, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity · 0.22s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity · 0.26s, 0.18s · cubic-bezier(0.34, 1.56, 0.64, 1), ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.works-word-w>",
+        "height": 43
+      },
+      {
+        "el": "<div.glitch-text-sticky-w>",
+        "height": 900
+      }
+    ],
+    "videos": 4,
+    "autoplayVideos": 2,
+    "pageHeight": 13489,
+    "title": "Nothin' | Creative studio in Paris: branding, campaigns, events"
+  },
+  "hover": [],
+  "phone": {
+    "note": "6289 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 26
+}

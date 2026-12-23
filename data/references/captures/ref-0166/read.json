@@ -1,0 +1,187 @@
+{
+  "url": "https://www.icare-game.world/",
+  "readAt": "2026-12-23T16:05:51.967Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass",
+    "time budget reached",
+    "scroll stopped at step 5 of 10",
+    "phone screen",
+    "sheet: browser.newPage: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /usr/bin/google-chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-0cYAwt --remote-debugging-pipe --no-startup-window\n<launched> pid=6267\n[pid=6267][err] [6267:6288:1223/160552.145543:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=6267][err] [6267:6288:1223/160552.145606:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6288:1223/160552.149614:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=6267][err] [6267:6288:1223/160552.149662:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=6267][err] [6267:6288:1223/160552.149680:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=6267][err] [6267:6288:1223/160552.149742:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6288:1223/160552.150604:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6293:1223/160552.155872:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6293:1223/160552.155913:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6293:1223/160552.155921:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6288:1223/160552.178498:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6267:1223/160552.200358:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=6267][err] [6267:6267:1223/160552.200500:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=6267][err] [6267:6288:1223/160552.201776:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6288:1223/160552.201909:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6267:1223/160552.204776:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=6267][err] [6267:6267:1223/160552.205755:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=6267][err] [6267:6267:1223/160552.205803:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=6267][err] [6267:6288:1223/160552.209827:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=6267][err] [6267:6288:1223/160552.209845:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=6267][err] [6267:6288:1223/160552.209850:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6267:1223/160552.211231:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: \n[pid=6267][err] [6267:6267:1223/160552.211241:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=6267][err] [6267:6288:1223/160552.211566:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6267:1223/160552.211577:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=6267][err] [6267:6288:1223/160552.211594:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=6267][err] [6267:6267:1223/160552.211600:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=6267][err] [6307:6307:1223/160553.384192:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x17c40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels\n[pid=6267][err] [6307:6307:1223/160553.455874:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x17c40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels\n[pid=6267][err] [6307:6307:1223/160553.457540:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x17c40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels\n[pid=6267][err] [6307:6307:1223/160553.458699:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x17c40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)\n[pid=6267] <gracefully close start>"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 6,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 6,
+      "visibleText": 0
+    },
+    {
+      "atMs": 2500,
+      "running": 6,
+      "visibleText": 0
+    },
+    {
+      "atMs": 4500,
+      "running": 6,
+      "visibleText": 0
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "ta-brand-item-in",
+        "durationMs": 720,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.ta-brand-kicker>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ta-brand-item-in",
+        "durationMs": 720,
+        "delayMs": 140,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<img.ta-brand-logo.ta-brand-logo--world-labs>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ta-drift",
+        "durationMs": 47000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity",
+          "top"
+        ],
+        "on": "<div.ta-feather>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ta-sway",
+        "durationMs": 13000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.ta-feather>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ta-svg-rotate",
+        "durationMs": 37000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ta-glow",
+        "durationMs": 9000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "filter"
+        ],
+        "on": "<svg>"
+      }
+    ],
+    "keyframes": [
+      "ta-drift",
+      "ta-sway",
+      "ta-svg-rotate",
+      "ta-glow",
+      "ta-brand-item-in"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.8s · ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 1.2s · cubic-bezier(0.4, 0, 0.6, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.55s, 0.55s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "width · 0.5s · cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Icare | A 3D Dreamworld Adventure"
+  },
+  "hover": [],
+  "phone": null,
+  "entered": [],
+  "seconds": 101
+}

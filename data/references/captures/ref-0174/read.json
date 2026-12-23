@@ -1,0 +1,320 @@
+{
+  "url": "https://orgnzm.studio/",
+  "readAt": "2026-12-23T16:09:20.356Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 2
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 2
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 2
+    }
+  ],
+  "scroll": [
+    {
+      "at": 859,
+      "scrolledPx": 767,
+      "pinned": {
+        "count": 5,
+        "examples": [
+          "<div.statue>",
+          "<div.st-an>",
+          "<div>",
+          "<svg>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.split-char> \"—\"",
+          "<div.split-char> \"m\""
+        ]
+      }
+    },
+    {
+      "at": 1755,
+      "scrolledPx": 884,
+      "pinned": {
+        "count": 6,
+        "examples": [
+          "<div.hamburger-nav>",
+          "<div.statue>",
+          "<div.st-an>",
+          "<div>"
+        ]
+      }
+    },
+    {
+      "at": 2654,
+      "scrolledPx": 891,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.hamburger-nav>"
+        ]
+      },
+      "slower": {
+        "count": 5,
+        "examples": [
+          "<div.statue> ×0.17",
+          "<div.st-an> ×0.17",
+          "<div> ×0.17",
+          "<svg> ×0.17"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.split-char> \"W\""
+        ]
+      }
+    },
+    {
+      "at": 3551,
+      "scrolledPx": 883,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.hamburger-nav>"
+        ]
+      }
+    },
+    {
+      "at": 4454,
+      "scrolledPx": 886,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.hamburger-nav>"
+        ]
+      },
+      "sideways": {
+        "count": 1,
+        "examples": [
+          "<div._100px> \"Branding Identity\" →45px"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div._16px>",
+          "<div._100px> \"Branding Identity\"",
+          "<img.web-des>"
+        ]
+      }
+    },
+    {
+      "at": 5320,
+      "scrolledPx": 852,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.hamburger-nav>"
+        ]
+      },
+      "slower": {
+        "count": 6,
+        "examples": [
+          "<div.images> ×0.51",
+          "<img.web-des> ×0.51",
+          "<img.web-des> ×0.51",
+          "<img.web-des> ×0.51"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<img.web-des>"
+        ]
+      }
+    },
+    {
+      "at": 6252,
+      "scrolledPx": 854,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.hamburger-nav>"
+        ]
+      }
+    },
+    {
+      "at": 7179,
+      "scrolledPx": 879,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.hamburger-nav>"
+        ]
+      }
+    },
+    {
+      "at": 8069,
+      "scrolledPx": 870,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.hamburger-nav>"
+        ]
+      }
+    },
+    {
+      "at": 8955,
+      "scrolledPx": 879,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<div.hamburger-nav>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "scrollTrigger",
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [],
+    "keyframes": [
+      "spin"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "all · 0.7s · cubic-bezier(0.5, 0.5, 0, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "transform · 0.7s · cubic-bezier(0.5, 0.5, 0, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "transform, opacity · 0.4s, 0.2s · cubic-bezier(0.625, 0.05, 0, 1), ease",
+        "uses": 3
+      },
+      {
+        "rule": "border-color · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "inherit · inherit · inherit",
+        "uses": 1
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.1s, 0.1s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "color · 0.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color · 0.5s, 0.5s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "filter · 0.5s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.statue>",
+        "height": 900
+      },
+      {
+        "el": "<div.images>",
+        "height": 322
+      },
+      {
+        "el": "<div._20-s.white>",
+        "height": 39
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 12222,
+    "title": "Orgnzm Studio — Design & Development Studio"
+  },
+  "hover": [
+    {
+      "el": "\"CONTACT US\"",
+      "changes": [
+        "background"
+      ],
+      "transition": ""
+    }
+  ],
+  "phone": {
+    "note": "2981 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 24
+}

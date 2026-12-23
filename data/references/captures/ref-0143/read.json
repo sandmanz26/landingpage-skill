@@ -1,0 +1,291 @@
+{
+  "url": "https://d3m0q7z5oju837.cloudfront.net/#/",
+  "readAt": "2026-12-23T15:59:27.350Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 8,
+      "visibleText": 3
+    },
+    {
+      "atMs": 2500,
+      "running": 7,
+      "visibleText": 3
+    },
+    {
+      "atMs": 4500,
+      "running": 11,
+      "visibleText": 0
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "grain-ad7e382a",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "backgroundPositionX",
+          "backgroundPositionY"
+        ],
+        "on": "<div.grain.absolute>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "preloader-scale-in-4cf16d49",
+        "durationMs": 2400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "width"
+        ],
+        "on": "<div.preloader-brand>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "preloader-fade-in-4cf16d49",
+        "durationMs": 1900,
+        "delayMs": 300,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "preloader-logo-unblur-4cf16d49",
+        "durationMs": 2400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "filter"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "logo-sweep-02c936dd",
+        "durationMs": 3000,
+        "delayMs": 2400,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.logo-sweep>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "preloader-fade-in-4cf16d49",
+        "durationMs": 1900,
+        "delayMs": 300,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.preloader-progress>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "preloader-text-unblur-4cf16d49",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "filter"
+        ],
+        "on": "<div.preloader-progress>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "grain-ad7e382a",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "backgroundPositionX",
+          "backgroundPositionY"
+        ],
+        "on": "<div.grain.absolute>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "grain-ad7e382a",
+        "durationMs": 1000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "backgroundPositionX",
+          "backgroundPositionY"
+        ],
+        "on": "<div.grain.absolute>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "logo-sweep-02c936dd",
+        "durationMs": 3000,
+        "delayMs": 800,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.logo-sweep>"
+      }
+    ],
+    "keyframes": [
+      "logo-sweep-02c936dd",
+      "grain-ad7e382a",
+      "preloader-scale-in-4cf16d49",
+      "preloader-fade-in-4cf16d49",
+      "preloader-logo-unblur-4cf16d49",
+      "preloader-text-unblur-4cf16d49",
+      "preloader-fade-out-4cf16d49",
+      "preloader-blur-out-4cf16d49",
+      "scene-loader-uncover-32080c33",
+      "griffin-crop-4bf1f47a"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.6s · linear",
+        "uses": 2
+      },
+      {
+        "rule": "background-size · 0.4s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.4s · cubic-bezier(0.645, 0.045, 0.355, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 1s · linear",
+        "uses": 2
+      },
+      {
+        "rule": "scale · 0.6s · linear",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.3s · step-end",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, -webkit-text-decoration-color, text-decoration-color, fill, stroke, --un-gradient-from, --un-gradient-via, --un-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter · var(--un-duration,var(--default-transition-duration)) · var(--un-ease,var(--default-transition-timingFunction))",
+        "uses": 1
+      },
+      {
+        "rule": "border · var(--un-duration,var(--default-transition-duration)) · var(--un-ease,var(--default-transition-timingFunction))",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · var(--un-duration,var(--default-transition-duration)) · var(--un-ease,var(--default-transition-timingFunction))",
+        "uses": 1
+      },
+      {
+        "rule": "transform, translate, scale, rotate · var(--un-duration,var(--default-transition-duration)) · var(--un-ease,var(--default-transition-timingFunction))",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.6s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.7s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Gift Guide - A Journey of Wonder | Brunello Cucinelli"
+  },
+  "hover": [],
+  "phone": {
+    "note": "almost no text on the first load (a loader, a canvas, or a desktop-only page)"
+  },
+  "entered": [],
+  "seconds": 61
+}

@@ -1,0 +1,165 @@
+{
+  "url": "https://awards.racing/",
+  "readAt": "2026-12-23T16:06:42.790Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 1
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 1
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 1
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 1
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [],
+    "keyframes": [
+      "online-counter-pulse-01f842bc",
+      "welcomeLetterPop",
+      "welcomeTitleFlyOutLeft",
+      "welcomeTitleFlyOutRight",
+      "revealCircle",
+      "share-link-press"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "color · 0.2s · ease-in-out",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, transform, -webkit-transform · 0.3s · var(--ease-out-cubic)",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "color · 0.3s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "box-shadow, -webkit-box-shadow · 0.3s, 0.3s · ease-in-out, ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.3s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, visibility · 0.3s, 0s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, visibility · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.8s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "background, color · 0.2s, 0.2s · ease-in-out, ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.2s · ease-in-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Awards Racing"
+  },
+  "hover": [],
+  "phone": {
+    "note": "almost no text on the first load (a loader, a canvas, or a desktop-only page)"
+  },
+  "entered": [
+    "SKIP"
+  ],
+  "seconds": 28
+}

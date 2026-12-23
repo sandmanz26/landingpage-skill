@@ -1,0 +1,228 @@
+{
+  "url": "https://emotion-agency.com/",
+  "readAt": "2026-12-23T16:07:59.066Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "scroll stopped at step 4 of 10"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 3,
+      "visibleText": 18
+    },
+    {
+      "atMs": 1200,
+      "running": 5,
+      "visibleText": 8
+    },
+    {
+      "atMs": 2500,
+      "running": 3,
+      "visibleText": 8
+    },
+    {
+      "atMs": 4500,
+      "running": 2,
+      "visibleText": 10
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 1,
+        "webgl": false
+      },
+      {
+        "share": 100,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "arrow-25a66d7e",
+        "durationMs": 2000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.h-projects__title__icon>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "arrow-25a66d7e",
+        "durationMs": 2000,
+        "delayMs": -1000,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.h-projects__title__icon.h-projects__title__icon--ghost>"
+      }
+    ],
+    "keyframes": [
+      "dots-2ee5db77",
+      "ai-bubble-morph-e2f13c5d",
+      "arrow-25a66d7e",
+      "ai-glow-spin-1ad4dabb",
+      "ai-dot-pulse-4802e666",
+      "rotate-5d5662a1",
+      "dash-5d5662a1",
+      "ai-decode-cursor-ba0c6b61",
+      "ai-ring-spin-ae3abfb1",
+      "ai-dictation-in-ae3abfb1",
+      "applePanelClose",
+      "appleBlobOpen",
+      "appleContentReveal",
+      "appleItemsClip",
+      "appleBlobClose",
+      "appleContentBlurOut",
+      "appleItemsClipClose",
+      "slideUpAndFade",
+      "slideRightAndFade",
+      "slideDownAndFade",
+      "slideLeftAndFade"
+    ],
+    "cssScrollDriven": 2,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "background-color, filter · 0.4s · cubic-bezier(0.16, 1, 0.3, 1)",
+        "uses": 8
+      },
+      {
+        "rule": "transform · 0.3s · ease",
+        "uses": 6
+      },
+      {
+        "rule": "transform · 0.4s · cubic-bezier(0.16, 1, 0.3, 1)",
+        "uses": 4
+      },
+      {
+        "rule": "opacity, visibility, transform · 0.4s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "transform · 0.2s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "color · 0.3s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "opacity · 0.45s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "transform · 0.12s · linear",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, transform · 0.4s, 0.4s · ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "width, opacity, border-radius, background-color · 0.2s, 0.3s, 0.3s, 0.3s · ease, ease, ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.5s · cubic-bezier(0.16, 1, 0.3, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "transform, opacity, visibility · 0.4s, 0.4s, 0s · ease, ease, ease",
+        "uses": 2
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.hero-storytelling__screens>",
+        "height": 900
+      },
+      {
+        "el": "<div.what-we-do__s-container>",
+        "height": 442
+      },
+      {
+        "el": "<div.awards__model>",
+        "height": 300
+      }
+    ],
+    "videos": 2,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Emotion Agency — Interfaces People Remember"
+  },
+  "hover": [],
+  "phone": {
+    "note": "3414 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 81
+}

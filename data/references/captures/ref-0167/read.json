@@ -1,0 +1,147 @@
+{
+  "url": "https://wrapped-party.activetheory.dev/en",
+  "readAt": "2026-12-23T16:06:23.975Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 0
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "reveal",
+      "pulse",
+      "muted",
+      "pulseOuter",
+      "pulseInner",
+      "lrotate",
+      "ldash",
+      "ldash-small",
+      "spin",
+      "horizontal-shaking"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "color · 0.6s · ease-in-out",
+        "uses": 5
+      },
+      {
+        "rule": "transform · 0.4s · cubic-bezier(0.215, 0.61, 0.355, 1)",
+        "uses": 5
+      },
+      {
+        "rule": "all · 0.4s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.3s · ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "clip-path · 1.2s · cubic-bezier(0.16, 0.74, 0.36, 0.92)",
+        "uses": 2
+      },
+      {
+        "rule": "border-color · 0.6s · ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.2s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "fill · 0.2s · cubic-bezier(0.215, 0.61, 0.355, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "stroke · 0.2s · cubic-bezier(0.215, 0.61, 0.355, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.4s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.8s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.6s · ease-in-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Wrapped Party"
+  },
+  "hover": [],
+  "phone": {
+    "note": "almost no text on the first load (a loader, a canvas, or a desktop-only page)"
+  },
+  "entered": [],
+  "seconds": 18
+}

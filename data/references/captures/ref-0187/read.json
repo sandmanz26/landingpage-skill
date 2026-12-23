@@ -1,0 +1,205 @@
+{
+  "url": "https://unhued.4wide.jp/en/",
+  "readAt": "2026-12-23T16:14:03.609Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 11
+    },
+    {
+      "atMs": 1200,
+      "running": 3,
+      "visibleText": 2
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 3
+    },
+    {
+      "atMs": 4500,
+      "running": 2,
+      "visibleText": 3
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      },
+      {
+        "share": 100,
+        "webgl": false
+      },
+      {
+        "share": 3,
+        "webgl": true
+      },
+      {
+        "share": 3,
+        "webgl": true
+      },
+      {
+        "share": 1,
+        "webgl": false
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "gate-breathe",
+        "durationMs": 3200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<span.gate__glow>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "wave",
+        "durationMs": 3200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<path>"
+      }
+    ],
+    "keyframes": [
+      "gate-breathe",
+      "caret",
+      "named",
+      "log-in",
+      "fadein",
+      "wave"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "opacity · 1.2s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "opacity, visibility · 1.6s, 1.6s · ease, ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.8s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.5s · cubic-bezier(0.25, 0.7, 0.3, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 1s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "background, border-color · 0.15s, 0.15s · ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, transform · 3.5s, 40s · ease, cubic-bezier(0.2, 0.6, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 2.4s, 40s · cubic-bezier(0.25, 0.7, 0.3, 1), cubic-bezier(0.2, 0.6, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 2.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.6s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 2,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Unhued"
+  },
+  "hover": [],
+  "phone": {
+    "note": "129 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 34
+}

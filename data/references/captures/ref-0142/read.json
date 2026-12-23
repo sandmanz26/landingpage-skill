@@ -1,0 +1,168 @@
+{
+  "url": "https://aircenter.space/",
+  "readAt": "2026-12-23T15:59:06.845Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 6
+    },
+    {
+      "atMs": 2500,
+      "running": 1,
+      "visibleText": 6
+    },
+    {
+      "atMs": 4500,
+      "running": 5,
+      "visibleText": 5
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "spin",
+        "durationMs": 1500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.spinner.js-carousel-webgl-spinner>"
+      }
+    ],
+    "keyframes": [
+      "spin"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "transform · 2s · cubic-bezier(0.7, 0, 0.3, 1)",
+        "uses": 4
+      },
+      {
+        "rule": "filter, opacity · 1s, 1s · cubic-bezier(0.25, 0.74, 0.22, 0.99), cubic-bezier(0.25, 0.74, 0.22, 0.99)",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.6s · cubic-bezier(0.25, 0.74, 0.22, 0.99)",
+        "uses": 2
+      },
+      {
+        "rule": "color · 1s · cubic-bezier(0.25, 0.74, 0.22, 0.99)",
+        "uses": 2
+      },
+      {
+        "rule": "color, border-color, background-color · 0.6s, 0.6s, 1ms · cubic-bezier(0.25, 0.74, 0.22, 0.99), cubic-bezier(0.25, 0.74, 0.22, 0.99), ease-in-out",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.3s · cubic-bezier(0.7, 0, 0.3, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.6s · cubic-bezier(0.29, 0.73, 0.45, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "all · 1.2s · cubic-bezier(0.25, 0.74, 0.22, 0.99)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.6s · cubic-bezier(0.7, 0, 0.3, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity · 0.6s · cubic-bezier(0.7, 0, 0.3, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.6s · cubic-bezier(0.29, 0.73, 0.45, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.6s · cubic-bezier(0.25, 0.74, 0.22, 0.99)",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "AIR business center"
+  },
+  "hover": [],
+  "phone": {
+    "note": "2954 characters of text on the first load"
+  },
+  "entered": [
+    "Accept all cookies ACCEPT"
+  ],
+  "seconds": 25
+}

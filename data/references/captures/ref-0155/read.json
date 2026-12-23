@@ -1,0 +1,356 @@
+{
+  "url": "https://www.thedot.space/",
+  "readAt": "2026-12-23T16:02:40.377Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 7,
+      "visibleText": 5
+    },
+    {
+      "atMs": 1200,
+      "running": 23,
+      "visibleText": 7
+    },
+    {
+      "atMs": 2500,
+      "running": 7,
+      "visibleText": 7
+    },
+    {
+      "atMs": 4500,
+      "running": 7,
+      "visibleText": 7
+    }
+  ],
+  "scroll": [
+    {
+      "at": 790,
+      "scrolledPx": 790,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<ol.pre>",
+          "<blockquote.q>"
+        ]
+      }
+    },
+    {
+      "at": 1580,
+      "scrolledPx": 790,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      }
+    },
+    {
+      "at": 2370,
+      "scrolledPx": 790,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.txt>",
+          "<div.dev>"
+        ]
+      }
+    },
+    {
+      "at": 3160,
+      "scrolledPx": 790,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.txt>",
+          "<div.tday>"
+        ]
+      }
+    },
+    {
+      "at": 3950,
+      "scrolledPx": 790,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.dev>"
+        ]
+      }
+    },
+    {
+      "at": 4740,
+      "scrolledPx": 790,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.txt>",
+          "<div.dev>"
+        ]
+      }
+    },
+    {
+      "at": 5530,
+      "scrolledPx": 790,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.txt>",
+          "<div.dev>"
+        ]
+      }
+    },
+    {
+      "at": 6320,
+      "scrolledPx": 790,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.txt>"
+        ]
+      }
+    },
+    {
+      "at": 7110,
+      "scrolledPx": 790,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<ul.whol>",
+          "<form.fx>"
+        ]
+      }
+    },
+    {
+      "at": 7898,
+      "scrolledPx": 788,
+      "pinned": {
+        "count": 1,
+        "examples": [
+          "<a.j> \"Join the beta\""
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "grow",
+        "durationMs": 0,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.prog>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tdin",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<li>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tdin",
+        "durationMs": 500,
+        "delayMs": 60,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<li>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tdin",
+        "durationMs": 500,
+        "delayMs": 120,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<li>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tdin",
+        "durationMs": 500,
+        "delayMs": 180,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<li>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tdin",
+        "durationMs": 500,
+        "delayMs": 240,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<li>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "tdin",
+        "durationMs": 500,
+        "delayMs": 300,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<li>"
+      }
+    ],
+    "keyframes": [
+      "grow",
+      "sfill",
+      "tdin"
+    ],
+    "cssScrollDriven": 5,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.6s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "color · 0.35s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 1.1s · cubic-bezier(0.2, 0.75, 0.15, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.8s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity · 1.3s, 0.8s · cubic-bezier(0.6, 0, 0.2, 1), ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity, background-color, box-shadow · 0.9s, 0.7s, 0.6s, 0.6s · cubic-bezier(0.3, 0.8, 0.2, 1), ease, ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.5s, 0.6s · ease, cubic-bezier(0.3, 0.8, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "color, border-color · 0.5s, 0.5s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "background, color · 0.3s, 0.3s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "color · 0.3s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 8798,
+    "title": "DOT, The Department of Time"
+  },
+  "hover": [
+    {
+      "el": "\"Join the beta\"",
+      "changes": [
+        "opacity"
+      ],
+      "transition": "opacity 0.3s ease"
+    }
+  ],
+  "phone": {
+    "note": "2945 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 18
+}

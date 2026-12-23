@@ -1,0 +1,432 @@
+{
+  "url": "https://www.theresidentialeye.com/",
+  "readAt": "2026-12-23T16:02:58.544Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 8,
+      "visibleText": 15
+    },
+    {
+      "atMs": 2500,
+      "running": 8,
+      "visibleText": 15
+    },
+    {
+      "atMs": 4500,
+      "running": 8,
+      "visibleText": 15
+    }
+  ],
+  "scroll": [
+    {
+      "at": 719,
+      "scrolledPx": 666,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<h2> \"Appraisals for legal, tax & lending prof\"",
+          "<p.s-lede> \"Estate attorneys, family law attorneys, \""
+        ]
+      }
+    },
+    {
+      "at": 1446,
+      "scrolledPx": 725,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 9,
+        "examples": [
+          "<li>",
+          "<li>",
+          "<li>",
+          "<li>"
+        ]
+      }
+    },
+    {
+      "at": 2174,
+      "scrolledPx": 724,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<li>",
+          "<h2> \"Measured, room by room\"",
+          "<p.s-lede> \"The appraiser inspects the home in perso\""
+        ]
+      }
+    },
+    {
+      "at": 2902,
+      "scrolledPx": 725,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<table>",
+          "<h2> \"Serving Las Vegas, Henderson, Summerlin,\""
+        ]
+      }
+    },
+    {
+      "at": 3630,
+      "scrolledPx": 725,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 5,
+        "examples": [
+          "<p.s-lede> \"Appraisal coverage runs across all of Cl\"",
+          "<li>",
+          "<li>",
+          "<li>"
+        ]
+      }
+    },
+    {
+      "at": 4358,
+      "scrolledPx": 725,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<li>"
+        ]
+      }
+    },
+    {
+      "at": 5086,
+      "scrolledPx": 724,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 7,
+        "examples": [
+          "<h2> \"Who orders an appraisal\"",
+          "<p.s-lede> \"Most assignments come from professionals\"",
+          "<li>",
+          "<li>"
+        ]
+      }
+    },
+    {
+      "at": 5814,
+      "scrolledPx": 725,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<h2> \"From request to report\"",
+          "<p.s-lede> \"Every assignment is quoted, inspected, a\""
+        ]
+      }
+    },
+    {
+      "at": 6542,
+      "scrolledPx": 724,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 7,
+        "examples": [
+          "<div.dimline> \"Written quote within one hour\"",
+          "<li>",
+          "<li>",
+          "<li>"
+        ]
+      }
+    },
+    {
+      "at": 7265,
+      "scrolledPx": 720,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<nav.s-nav>",
+          "<b>",
+          "<a.plate>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<a.s-btn> \"Get a Fee Quote\"",
+          "<a.s-btn> \"(702) 582-9491\""
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 48,
+        "webgl": false
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "s-nav-lift",
+        "durationMs": 0,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "boxShadow"
+        ],
+        "on": "<nav.s-nav>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "studio-reveal",
+        "durationMs": 0,
+        "delayMs": 8000,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "studio-reveal",
+        "durationMs": 0,
+        "delayMs": 8000,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "studio-reveal",
+        "durationMs": 0,
+        "delayMs": 8000,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "studio-reveal",
+        "durationMs": 0,
+        "delayMs": 8000,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "visibility"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "Animation",
+        "name": "",
+        "durationMs": 281,
+        "delayMs": 3327,
+        "easing": "ease-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<text>"
+      },
+      {
+        "kind": "Animation",
+        "name": "",
+        "durationMs": 281,
+        "delayMs": 3425,
+        "easing": "ease-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<text>"
+      },
+      {
+        "kind": "Animation",
+        "name": "",
+        "durationMs": 281,
+        "delayMs": 3489,
+        "easing": "ease-out",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<text>"
+      }
+    ],
+    "keyframes": [
+      "tre-reveal",
+      "tre-rule",
+      "tre-open",
+      "tre-rise",
+      "s-nav-lift",
+      "studio-reveal"
+    ],
+    "cssScrollDriven": 4,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "background-color, color · 0.16s, 0.16s · ease-out, ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.01ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, border-color · 0.16s, 0.16s · ease-out, ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.6s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "overflow · 1ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.5s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "stroke-dashoffset · 0.8s · ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "border-color, background-color · 0.16s, 0.16s · ease-out, ease-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<nav.s-nav>",
+        "height": 96
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 8175,
+    "title": "Las Vegas Residential Appraiser | The Residential Eye"
+  },
+  "hover": [
+    {
+      "el": "\"\"",
+      "changes": [
+        "color",
+        "shadow"
+      ],
+      "transition": ""
+    }
+  ],
+  "phone": {
+    "note": "6810 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 21
+}

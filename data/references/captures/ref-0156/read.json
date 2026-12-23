@@ -1,0 +1,420 @@
+{
+  "url": "https://karnery.com/",
+  "readAt": "2026-12-23T16:02:41.564Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "time budget reached",
+    "sheet: browser.newPage: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /usr/bin/google-chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-2SaOFA --remote-debugging-pipe --no-startup-window\n<launched> pid=4182\n[pid=4182][err] [4182:4207:1223/160241.737807:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4207:1223/160241.737887:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4207:1223/160241.737903:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4203:1223/160241.739614:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=4182][err] [4182:4203:1223/160241.739635:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4203:1223/160241.739647:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=4182][err] [4182:4203:1223/160241.739657:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=4182][err] [4182:4203:1223/160241.739715:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=4182][err] [4182:4203:1223/160241.739724:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4203:1223/160241.739730:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4203:1223/160241.763584:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4182:1223/160241.774925:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=4182][err] [4182:4203:1223/160241.775570:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4182:1223/160241.775797:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=4182][err] [4182:4203:1223/160241.775823:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4182:1223/160241.780568:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=4182][err] [4182:4182:1223/160241.782540:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=4182][err] [4182:4182:1223/160241.782572:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=4182][err] [4182:4203:1223/160241.783223:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=4182][err] [4182:4203:1223/160241.783353:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=4182][err] [4182:4203:1223/160241.783383:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4182:1223/160241.784484:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: \n[pid=4182][err] [4182:4182:1223/160241.785886:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=4182][err] [4182:4203:1223/160241.786002:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4182:1223/160241.790330:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=4182][err] [4182:4203:1223/160241.790437:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4182][err] [4182:4182:1223/160241.793078:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=4182][err] [4219:4219:1223/160243.389922:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x37ec00aacc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels\n[pid=4182][err] [4219:4219:1223/160244.424655:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x37ec00aacc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels\n[pid=4182][err] [4219:4219:1223/160245.966436:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x37ec00ab7a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels\n[pid=4182][err] [4219:4219:1223/160247.873092:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x37ec00ab7a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)\n[pid=4182] <gracefully close start>"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 6
+    },
+    {
+      "atMs": 1200,
+      "running": 4,
+      "visibleText": 13
+    },
+    {
+      "atMs": 2500,
+      "running": 5,
+      "visibleText": 13
+    },
+    {
+      "atMs": 4500,
+      "running": 3,
+      "visibleText": 13
+    }
+  ],
+  "scroll": [
+    {
+      "at": 900,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 24,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a> \"About\""
+        ]
+      }
+    },
+    {
+      "at": 1800,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 22,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a> \"About\""
+        ]
+      },
+      "slower": {
+        "count": 123,
+        "examples": [
+          "<div.stage> ×0.56",
+          "<canvas> ×0.56",
+          "<div> ×0.56",
+          "<div.em-beam> ×0.56"
+        ]
+      }
+    },
+    {
+      "at": 2700,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 145,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a.on> \"About\""
+        ]
+      },
+      "sideways": {
+        "count": 2,
+        "examples": [
+          "<h2> \"Managed from start to close.\" ←50px",
+          "<p> \"Each project runs on its timeline and bu\" ←50px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<canvas>"
+        ]
+      }
+    },
+    {
+      "at": 3600,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 144,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a.on> \"About\""
+        ]
+      },
+      "slower": {
+        "count": 3,
+        "examples": [
+          "<div> ×0.44",
+          "<canvas> ×0.44",
+          "<canvas> ×0.44"
+        ]
+      }
+    },
+    {
+      "at": 4500,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 144,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a.on> \"About\""
+        ]
+      }
+    },
+    {
+      "at": 5400,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 144,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a.on> \"About\""
+        ]
+      }
+    },
+    {
+      "at": 6300,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 144,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a> \"About\""
+        ]
+      },
+      "sideways": {
+        "count": 18,
+        "examples": [
+          "<div.beat> →70px",
+          "<div.yhead> →70px",
+          "<p.num> \"2020\" →70px",
+          "<p.count> →70px"
+        ]
+      },
+      "fadedIn": {
+        "count": 6,
+        "examples": [
+          "<div.em-beam>",
+          "<div.em-layer>",
+          "<div.em-beam>",
+          "<div.em-layer>"
+        ]
+      }
+    },
+    {
+      "at": 7200,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 142,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a> \"About\""
+        ]
+      },
+      "sideways": {
+        "count": 9,
+        "examples": [
+          "<div.em-beam> →34px",
+          "<div.em-layer> →34px",
+          "<div.dr-root> →34px",
+          "<canvas.dr-bloom> →34px"
+        ]
+      }
+    },
+    {
+      "at": 8100,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 141,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a> \"About\""
+        ]
+      },
+      "sideways": {
+        "count": 18,
+        "examples": [
+          "<div.em-beam> →76px",
+          "<div.em-layer> →76px",
+          "<div.dr-root> →76px",
+          "<canvas.dr-bloom> →76px"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<p.num> \"2023\""
+        ]
+      }
+    },
+    {
+      "at": 9000,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 141,
+        "examples": [
+          "<a.brand>",
+          "<nav.nav>",
+          "<div.navcap>",
+          "<a> \"About\""
+        ]
+      },
+      "sideways": {
+        "count": 18,
+        "examples": [
+          "<div.em-beam> ←86px",
+          "<div.em-layer> ←86px",
+          "<div.dr-root> ←86px",
+          "<canvas.dr-bloom> ←86px"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 99,
+        "webgl": true
+      },
+      {
+        "share": 78,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "k-nudge-l",
+        "durationMs": 1800,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "k-nudge-r",
+        "durationMs": 1800,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<svg>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "k-wheel",
+        "durationMs": 1800,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<span.k-mouse>"
+      }
+    ],
+    "keyframes": [
+      "drip",
+      "dr-fade-in",
+      "k-pulse",
+      "yr-up",
+      "k-wheel",
+      "k-nudge-l",
+      "k-nudge-r",
+      "k-in"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.25s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.6s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, transform, visibility · 0.25s, 0.25s, 0s · ease, ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, visibility · 0.4s, 0s · ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "width, opacity · 0.2s, 0.6s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "filter, opacity · 0.3s, 0.3s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "border-color, opacity, width, margin · 0.25s, 0.25s, 0.25s, 0.25s · ease, ease, ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "translate · 0.35s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div#hero-stage>",
+        "height": 900
+      },
+      {
+        "el": "<div.stage>",
+        "height": 900
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 22014,
+    "title": "Karnery – SAED Telecom Services"
+  },
+  "hover": [],
+  "phone": {
+    "note": "2864 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 117
+}

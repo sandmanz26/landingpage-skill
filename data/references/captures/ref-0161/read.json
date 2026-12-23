@@ -1,0 +1,498 @@
+{
+  "url": "https://vordingborgprivatskole.dk/",
+  "readAt": "2026-12-23T16:04:38.583Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 8,
+      "visibleText": 13
+    },
+    {
+      "atMs": 2500,
+      "running": 9,
+      "visibleText": 12
+    },
+    {
+      "atMs": 4500,
+      "running": 14,
+      "visibleText": 13
+    }
+  ],
+  "scroll": [
+    {
+      "at": 655,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      }
+    },
+    {
+      "at": 1310,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      }
+    },
+    {
+      "at": 1965,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      },
+      "scaled": {
+        "count": 2,
+        "examples": [
+          "<div.elementor-element> ×1.11",
+          "<div.elementor-element> ×0.88"
+        ]
+      }
+    },
+    {
+      "at": 2620,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      },
+      "sideways": {
+        "count": 4,
+        "examples": [
+          "<div.elementor-element> →60px",
+          "<a.elementor-button> →60px",
+          "<span.elementor-button-content-wrapper> →60px",
+          "<span.elementor-button-text> \"Nærvær\" →60px"
+        ]
+      },
+      "scaled": {
+        "count": 2,
+        "examples": [
+          "<div.elementor-element> ×0.91",
+          "<div.elementor-element> ×1.09"
+        ]
+      }
+    },
+    {
+      "at": 3275,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      }
+    },
+    {
+      "at": 3930,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      }
+    },
+    {
+      "at": 4585,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-element>"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<div.elementor-element> ×0.77"
+        ]
+      }
+    },
+    {
+      "at": 5240,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      }
+    },
+    {
+      "at": 5895,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      }
+    },
+    {
+      "at": 6550,
+      "scrolledPx": 655,
+      "pinned": {
+        "count": 21,
+        "examples": [
+          "<div.elementor-element>",
+          "<div.elementor-element>",
+          "<div.elementor-widget-container>",
+          "<div.elementor-template>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "swiper"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "vps-ringbane",
+        "durationMs": 11618,
+        "delayMs": -10100,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "translate"
+        ],
+        "on": "<div.elementor-element.elementor-element-0002729>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vps-finish-photo-drift",
+        "durationMs": 14000,
+        "delayMs": -3000,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.elementor-element.elementor-element-0002711>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vps-finish-photo-drift",
+        "durationMs": 10800,
+        "delayMs": -4000,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.elementor-element.elementor-element-0002724>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vps-finish-photo-drift",
+        "durationMs": 12800,
+        "delayMs": -8000,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.elementor-element.elementor-element-0002725>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vps-dybde",
+        "durationMs": 0,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.elementor-element.elementor-element-000273b>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vps-afsnit",
+        "durationMs": 0,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "translate",
+          "opacity"
+        ],
+        "on": "<div.elementor-element.elementor-element-0002742>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vps-afsnit",
+        "durationMs": 0,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "translate",
+          "opacity"
+        ],
+        "on": "<div.elementor-element.elementor-element-000276a>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vps-dybde",
+        "durationMs": 0,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.elementor-element.elementor-element-0002760>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vps-dybde",
+        "durationMs": 0,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.elementor-element.elementor-element-0002761>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vp-float",
+        "durationMs": 20390,
+        "delayMs": -18320,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.vp-ring>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vp-float",
+        "durationMs": 23420,
+        "delayMs": -3840,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.vp-ring>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vp-float",
+        "durationMs": 19610,
+        "delayMs": -4880,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.vp-ring>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vp-float",
+        "durationMs": 23960,
+        "delayMs": -12620,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.vp-ring>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vp-float",
+        "durationMs": 22610,
+        "delayMs": -8060,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.vp-ring>"
+      }
+    ],
+    "keyframes": [
+      "eicon-spin",
+      "hide-scroll",
+      "fadeInRight",
+      "slideInRight",
+      "swiper-preloader-spin",
+      "vps-afsnit",
+      "vps-ringbane",
+      "vps-dybde",
+      "vps-count-arrive",
+      "vps-drift",
+      "vps-finish-photo-drift",
+      "vps-finish-ring-float",
+      "vp-float"
+    ],
+    "cssScrollDriven": 7,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 6
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 5
+      },
+      {
+        "rule": "max-height, transform · 0.3s, 0.3s · ease, ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity, height, width · 0.02s, 0.1s, 0.1s · ease, ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 200ms · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.15s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.21s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "clip-path · 0.27s · cubic-bezier(0.56, 0.02, 0.28, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "background-color · 0.24s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.15s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease-in-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.elementor-element.elementor-element-881e102>",
+        "height": 76
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 7451,
+    "title": "Vordingborg Privatskole | Fra 0. til 9. klasse"
+  },
+  "hover": [
+    {
+      "el": "\"Om skolen\"",
+      "changes": [
+        "color"
+      ],
+      "transition": "background-color, color, border-color 0.18s, 0.18s, 0.18s ease, ease, ease"
+    },
+    {
+      "el": "\"Værdigrundlag\"",
+      "changes": [
+        "color",
+        "deco"
+      ],
+      "transition": ""
+    },
+    {
+      "el": "\"Historie\"",
+      "changes": [
+        "color",
+        "deco"
+      ],
+      "transition": ""
+    },
+    {
+      "el": "\"Logo og identitet\"",
+      "changes": [
+        "color",
+        "deco"
+      ],
+      "transition": ""
+    },
+    {
+      "el": "\"Bestyrelse\"",
+      "changes": [
+        "color",
+        "deco"
+      ],
+      "transition": ""
+    }
+  ],
+  "phone": {
+    "note": "2931 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 21
+}

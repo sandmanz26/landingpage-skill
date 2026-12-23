@@ -1,0 +1,287 @@
+{
+  "url": "https://thefold.news/",
+  "readAt": "2026-12-23T16:12:15.371Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 4,
+      "visibleText": 20
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 26
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 26
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 26
+    }
+  ],
+  "scroll": [
+    {
+      "at": 406,
+      "scrolledPx": 397,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      }
+    },
+    {
+      "at": 813,
+      "scrolledPx": 406,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      }
+    },
+    {
+      "at": 1219,
+      "scrolledPx": 405,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      }
+    },
+    {
+      "at": 1628,
+      "scrolledPx": 407,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      },
+      "fadedIn": {
+        "count": 3,
+        "examples": [
+          "<section.band>",
+          "<section.band>",
+          "<section.band>"
+        ]
+      }
+    },
+    {
+      "at": 2034,
+      "scrolledPx": 406,
+      "pinned": {
+        "count": 503,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      }
+    },
+    {
+      "at": 2441,
+      "scrolledPx": 406,
+      "pinned": {
+        "count": 503,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      }
+    },
+    {
+      "at": 2848,
+      "scrolledPx": 406,
+      "pinned": {
+        "count": 503,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      }
+    },
+    {
+      "at": 3255,
+      "scrolledPx": 406,
+      "pinned": {
+        "count": 499,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      }
+    },
+    {
+      "at": 3662,
+      "scrolledPx": 406,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      },
+      "slower": {
+        "count": 254,
+        "examples": [
+          "<div.reel__body> ×0.59",
+          "<div.sheet> ×0.59",
+          "<header.folio> ×0.59",
+          "<a.folio__name> \"The Fold\" ×0.59"
+        ]
+      }
+    },
+    {
+      "at": 4069,
+      "scrolledPx": 406,
+      "pinned": {
+        "count": 12,
+        "examples": [
+          "<div.slug__group>",
+          "<a.slug__home>",
+          "<button.slug__page>",
+          "<div.slug__group>"
+        ]
+      },
+      "slower": {
+        "count": 70,
+        "examples": [
+          "<div.reel__body> ×0.71",
+          "<div.sheet> ×0.80",
+          "<section.band> ×0.84",
+          "<header.page__head> ×0.85"
+        ]
+      },
+      "faster": {
+        "count": 100,
+        "examples": [
+          "<div.legs> ×1.18",
+          "<p> ×1.18",
+          "<p> \"The inventor did not see what followed. \" ×1.18",
+          "<p> \"A second web arrived in 1990. Tim Berner\" ×1.16"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 3,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [],
+    "keyframes": [
+      "register",
+      "press-cover",
+      "press-mark",
+      "press-register",
+      "pencil-draw",
+      "lead-in",
+      "pressview-in",
+      "pressview-out",
+      "passed-for-press",
+      "typo-written",
+      "typo-miss",
+      "stone-open",
+      "spike-in",
+      "spike-read",
+      "stamp-word",
+      "stamp-block",
+      "slab-block",
+      "piece-down",
+      "mark-draw"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "transform · 0.52s · cubic-bezier(0.3, 0, 0.1, 1)",
+        "uses": 5
+      },
+      {
+        "rule": "overflow · 1ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.42s · cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 3543,
+    "title": "The Fold. Every story true. None of it new."
+  },
+  "hover": [],
+  "phone": {
+    "note": "606 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 36
+}
