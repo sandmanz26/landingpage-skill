@@ -37,7 +37,86 @@
    "about": "A warm, accessible digital experience that reflects The Quaker School's individual approach to learning and student support."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "education",
+   "evidence": "facts gallery: education; scroll-3588 'Individualized learning for children with complex challenges'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-8988 'Pathways' cards K-8, Upper School, Real World Ready; scroll-7188 'Upcoming events'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-891: small photos placed at uneven positions around one giant word"
+  },
+  "compositions": {
+   "value": [
+    "scale-scatter"
+   ],
+   "evidence": "scroll-891 and scroll-4488: photos at several sizes scattered over the field with empty space between"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-891 'Everyday' and scroll-8088 'Pathways' span the full width"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "scroll-891 'Everyday', scroll-8088 'Pathways' in a light serif"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "load-400 yellow, load-2500 sage, load-4500 blue, phone lilac; scroll-3588 yellow panel, scroll-7188 sage panel, scroll-8988 yellow, sage and coral cards"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load and scroll frames: pastel fields on a cream ground"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-891 to scroll-6288 photos of children; scroll-891 'Watch now' on a video frame; read.md 'videos: 2 (1 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "staggered"
+   ],
+   "evidence": "scroll-891 and scroll-4488: small rectangular photos at offset heights"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md steps 3-4: lines 'At TQS, your child is seen and', 'Building a future' faded in as the section entered"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500: colour fields change with one small photo and no text for 4.5s"
+  },
+  "brandDevice": "one giant serif word with small photos of children scattered around and over it",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Explore",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "A single large word with small photos placed around and across it",
+    "does": "makes a warm first screen out of ordinary photos without a full-bleed hero"
+   },
+   {
+    "pattern": "Each audience path as its own colour card with a photo",
+    "does": "lets a parent find their child's stage by colour before reading"
+   }
+  ],
+  "note": "scroll-6288 shows a row of facts (small classes, enrolment and district figures)."
+ },
  "scores": {
   "gallery": {
    "ui": 8.11,

@@ -38,7 +38,76 @@
    "about": "Davide Cattaneo turns complex data into smart processes, clear insights and strategies that optimize resources."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery line: 'turns complex data into smart processes, clear insights and strategies'; scroll-8993 'Your company deserves data-driven decisions: I transform ...'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-8993: 'Your success starts Now.' with 'Book a call'; nav 'Services', 'Case history', 'Contact'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-889/1788: one paragraph alone on white; scroll-4492 to 8993: lines and nodes across the screen with text set bottom right"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll-889 and scroll-4492: paragraphs about twice body size; nav in small mono"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-889, scroll-8993: neo-grotesk text, nav and node labels in mono"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll-3579 to scroll-8993 and load frames: near-black ground with one green accent; scroll-889 single white chapter"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-4492 to scroll-8993: dark ground, thin green lines, no large colour areas"
+  },
+  "imagery": {
+   "value": [
+    "illustration"
+   ],
+   "evidence": "scroll-2688: pixel-block pattern; scroll-4492 to 8993: green line diagram with labelled nodes"
+  },
+  "motionRecipes": {
+   "value": [
+    "draw-line",
+    "chapter-ground",
+    "reveal-on-entry"
+   ],
+   "evidence": "scroll-4492 → 8993: lines grow between nodes and meet at the call to action, read.md step 3 'faded in 41 (<path>...)'; scroll-1788 → 2688 → 3579: white ground broken by pixel blocks into dark; read.md step 5 'faded in 14 (<span.word> \"transform\" ...)'"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "tiny-text",
+    "endless-marquee"
+   ],
+   "evidence": "load-400 to load-4500: outline logo only, phone still on the logo with scrambled letters; scroll-4492 node labels and mono nav very small; read.md every step 'sideways 28 (<span.footer__marquee-text> \"Work with me\" ←85px)'"
+  },
+  "brandDevice": "thin green data lines that branch through the page and join at the booking button",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Book a call",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Lines that converge on the call to action",
+    "does": "makes the final button the end point of the page's diagram"
+   },
+   {
+    "pattern": "Ground change carried by a pixel-block wipe",
+    "does": "marks the turn from statement to method without a section heading"
+   }
+  ],
+  "note": "Solo data consultant; 'agency' is the closest sector. Load frames show a logo build (entrance fact: none) and the phone frame never left it."
+ },
  "scores": {
   "gallery": {
    "ui": 8.06,

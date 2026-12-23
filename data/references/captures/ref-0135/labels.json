@@ -39,7 +39,69 @@
    "about": "Portfolio of Kenichi Aikawa, a Photographer based in Tokyo. Active in Fashion, Portrait, Life style, Food, Corporate Advertising."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery line: 'Photographer based in Tokyo. Active in Fashion, Portrait, Life style, Food, Corporate Advertising'; scroll-01 'Kenichi Aikawa is a photographer from Japan'"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll-01: 'PORTFOLIO' title over a ring of photographs and a 'Category WORK' control"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-01: one giant word across the top, a curved band of photos in front of its lower half, a small control under it"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "scroll-01: the cylinder of photographs stands in front of the full-width word 'PORTFOLIO', which crosses behind it"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-01: 'PORTFOLIO' spans the full width of the screen"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "scroll-01: high-contrast display serif for 'PORTFOLIO'; load-400 name set in a small serif"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-400 to scroll-10: white ground and black type; colour only inside the photographs"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-01: white ground, pastel photographs"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "3d"
+   ],
+   "evidence": "scroll-01: landscape photographs wrapped on a curved WebGL band; read.md 'canvases: 1 (WebGL), largest covers 100%'"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500: name with a percentage while a circle draws round it; phone: the same loader with a ring of pictures"
+  },
+  "brandDevice": "photographs wrapped as a turning cylinder in front of a giant serif word",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Category WORK",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Pictures bent onto a curved band in front of one display word",
+    "does": "turns a photo archive into a single object on the first screen"
+   }
+  ],
+  "note": "read.md: the page did not scroll (900px, WebGL); every scroll frame shows the same first screen. Sector could also read as culture."
+ },
  "scores": {
   "gallery": {
    "ui": 8.5,

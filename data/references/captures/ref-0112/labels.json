@@ -40,7 +40,74 @@
    "about": "We built a layered 3D-like hero using video elements. Background and product move independently, creating depth and interactivity."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "facts gallery: wellbeing; scroll-2700 'Our saunas use moist heat to \"reset\" body, mind, and muscle'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-2700 to 6300 benefits (Relaxation, Sleep, Recovery) and read.md step 7 'Get a consultation'"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-2700 to scroll-6300: a fixed left statement column and a right column of cards on a ruled two-column grid"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll-900 centred sentence at mid size; scroll-2700 heading about four lines of body"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-900, scroll-2700: plain sans headings and labels"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll-2700 to scroll-9000: cream ground with warm wood and beige photos, one orange mark in scroll-900"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-2700 to scroll-6300: cream fields, soft warm photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-900 woman resting by the sauna; read.md 'videos: 1 (1 autoplay)'; scroll-8100 to 9000 woman walking past the barrel"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-900 and scroll-7200 edge-to-edge; scroll-2700 and scroll-3600 photos inside cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md steps 1, 3-7: line-wrapper lines faded in from -9° to -10° rotation ('Our saunas use', 'Sleep', 'Mind clarity')"
+  },
+  "brandDevice": "a wooden barrel sauna in sunlit rooms on a cream ground",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Get a consultation",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One claim held in the left column while benefit cards pass on the right",
+    "does": "keeps the promise in view while the reader collects the reasons"
+   },
+   {
+    "pattern": "Headline lines that tilt up into place as they enter",
+    "does": "gives plain text a soft arrival without moving pictures"
+   }
+  ],
+  "note": "load-400 to load-2500 show an empty dark field and load-4500 and phone a blurred picture: the first screen arrived late in the reader."
+ },
  "scores": {
   "gallery": {
    "ui": 8.12,

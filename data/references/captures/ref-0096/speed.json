@@ -1,0 +1,207 @@
+{
+  "target": "https://beautytools.dolcegabbana.com/gift-finder",
+  "url": "https://beautytools.dolcegabbana.com/gift-finder",
+  "time": "2026-12-23T12:33:30.465Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30207,
+  "lcpMs": 18200,
+  "lcpElement": {
+    "time": 18200,
+    "size": 4836,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Discover the ideal gift with Dolce&Gabbana’s\nsignature elega"
+  },
+  "fcpMs": 2640,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 2314,
+  "firstLoad": {
+    "kb": 6323,
+    "requests": 108,
+    "byKind": {
+      "html": 5,
+      "js": 1651,
+      "css": 27,
+      "font": 139,
+      "other-text": 2,
+      "svg": 6,
+      "json": 69,
+      "image": 1441,
+      "other": 2983
+    }
+  },
+  "afterScroll": {
+    "kb": 6329,
+    "requests": 110,
+    "byKind": {
+      "html": 5,
+      "js": 1657,
+      "css": 27,
+      "font": 139,
+      "other-text": 2,
+      "svg": 6,
+      "json": 69,
+      "image": 1441,
+      "other": 2983
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://beautytools.dolcegabbana.com/media/b6f5c8110896edfc55048d6706045516be4903ec56d77b4c687d75ba7cf2e01d.png",
+      "natural": [
+        100,
+        74
+      ],
+      "shown": [
+        68,
+        68
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/27547a65-c8b5-4c3a-b28e-006b7c51e3a8/01922423-4a38-7647-904e-905c098ffa44/6fe0c653-f28e-443f-950a-ea490936b084/50x140.png",
+      "natural": [
+        140,
+        50
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "natural": [
+        568,
+        53
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 139,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "FuturaLTPro",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "FuturaLTPro",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "FuturaLTPro",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Walbaum120Pro",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "FuturaLTPro",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 251,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 18.2 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p Discover the ideal gift with Dolce&Gabbana’s\nsignature elega"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 2314 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 6323 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":5,\"js\":1651,\"css\":27,\"font\":139,\"other-text\":2,\"svg\":6,\"json\":69,\"image\":1441,\"other\":2983}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1651 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "a.com/media/b6f5c8110896edfc55048d6706045516be4903ec56d77b4c687d75ba7cf2e01d.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (139 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    }
+  ]
+}

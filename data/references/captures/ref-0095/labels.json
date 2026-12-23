@@ -38,7 +38,84 @@
    "about": "premotio turns finished design into polished motion without sending you into a video editor."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "gallery about: 'premotio turns finished design into polished motion without sending you into a video editor'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-4500: header with Library, How it works, FAQ, Pricing, Contact and a sign-in; hero states the product"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500: 'Designed already' top left against 'Now make it (move)' top right; scroll-3600: tilted picture wall on the left, heading in the right column"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair",
+    "index-in-type"
+   ],
+   "evidence": "scroll-3600 to scroll-5400: tilted wall of samples beside 'Start with the good part' and its text; scroll-8100/9000: 'Carousels, Rings, Grids, Rolls, Fields, Reveals, Trails' as large type lines with small samples scattered to the right"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-4500: two headline pairs at about a fifth of the width each; phone 390: 'Designed already' across the width"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500, scroll-3600, scroll-8100: tight neutral sans for every heading"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "all frames: off-white ground, black type and buttons; colour comes only from the red sample pictures"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-4500, scroll-6300/7200: mostly empty off-white screens"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted",
+    "collage"
+   ],
+   "evidence": "scroll-3600 to scroll-5400: many sample posters laid on a rotated, receding plane; scroll-8100: small samples at mixed positions"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 4: 'faded in 13 (<div.library__wall>; <div.reveal-char> \"S\" ...)'; step 9: reveal-line elements faded in"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "endless-marquee"
+   ],
+   "evidence": "load-400 to load-2500: only a small logo on an empty screen; read.md 'hero-marquee 3000ms linear ∞ [transform] on <span.hero__marquee-track>' (the word 'move' runs in the hero)"
+  },
+  "brandDevice": "a word in the headline set in motion inside brackets: 'Now make it (move)'",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Explore presets",
+   "visitorFacts": "no"
+  },
+  "takeaways": [
+   {
+    "pattern": "Two-part headline split to opposite corners",
+    "does": "states the before and after of the product in one screen"
+   },
+   {
+    "pattern": "Category names as a large type list with small samples beside it",
+    "does": "lets a visitor scan the range by name and see one example of each"
+   },
+   {
+    "pattern": "The product word itself animates in the headline",
+    "does": "demonstrates what the tool does before any explanation"
+   }
+  ],
+  "note": "Page is 50734px; scroll-900 to 2700 and 6300/7200 showed empty screens (a sticky story stage, read.md), so part of the story was not seen. Imagery is design samples (posters with photos), not classified."
+ },
  "scores": {
   "gallery": {
    "ui": 8.42,

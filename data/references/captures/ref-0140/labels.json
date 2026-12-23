@@ -38,7 +38,80 @@
    "about": "An immersive experience for FUTURE HUMAN featuring 3D animations. Designed & developed in-house using Framer."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "event",
+   "evidence": "page title 'A Shared Year of Co-Creation & Presence'; after Enter: 'The Multidimensional Human'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "scroll frames: chapter titles 'The Park & The Sanctuary', 'The Circle & The Encounter' over one scene each"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "after Enter to scroll frames: one full-screen 3D scene per chapter, small title top centre, a five-dot progress mark at the bottom"
+  },
+  "compositions": {
+   "value": [
+    "chapter-cover"
+   ],
+   "evidence": "scroll frames: each chapter opens on a full-screen aerial scene with its title at the top"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "after Enter: small serif chapter titles; phone: spaced capitals 'FUTURE HUMAN'"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll frames: 'The Park & The Sanctuary', 'The Circle & The Encounter' with the last word in italic serif"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll frames: dusk and night scenes, near-black ground at load"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll frames: earth greens, stone and pink blossom in low light"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "video"
+   ],
+   "evidence": "scroll frames: rendered park, stone circle and stairs from above; read.md 'videos: 5 (0 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "after Enter and scroll frames: scenes fill the screen"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate",
+    "scroll-jacking"
+   ],
+   "evidence": "read.md 'the page did not scroll until this was pressed: Enter'; read.md page height 900px and 'did not scroll' at every step while the frames move the camera into the circle"
+  },
+  "brandDevice": "an aerial 3D park whose stone circle the camera descends into",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Click to explore",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Chapter titles as pairs of nouns with the second in italic",
+    "does": "names each part of a story in a consistent rhythm"
+   },
+   {
+    "pattern": "Small dot row as chapter progress",
+    "does": "shows where the visitor is in a wheel-driven story"
+   }
+  ],
+  "note": "Sector could also read as culture (a year-long programme). Content moves on wheel events only; no further page content beyond the scenes was seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.48,

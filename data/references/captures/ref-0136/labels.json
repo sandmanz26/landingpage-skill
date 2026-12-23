@@ -38,7 +38,94 @@
    "about": "Podium help sports brands tell stories through fieldwork, narrative, and creative research, with deep production expertise."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery line: 'Podium help sports brands tell stories through fieldwork, narrative, and creative research'; scroll-3751 the same sentence on the page"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-2499 to scroll-6253: project grid, what they do, behind the scenes, clients, contact close"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll-622 to scroll-1872: photos float tilted at different depths on black inside soft white blobs; scroll-4371 to scroll-6253 dashed grid lines and contour lines behind the content"
+  },
+  "compositions": {
+   "value": [
+    "scale-scatter",
+    "statement-band"
+   ],
+   "evidence": "scroll-2499 and scroll-3124: project photos at several sizes with small captions and empty cells; scroll-3751: one uppercase sentence across the column"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-3751 and scroll-5000: heavy uppercase statements about a third of the width high; captions small"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-3751, scroll-6253: heavy wide uppercase sans for statements and the contact line"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-1246 to scroll-3124 black; scroll-3751 grey; scroll-4371 to scroll-5629 white; scroll-6253 grey"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: black, grey and white grounds; colour only in the photographs"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video",
+    "3d"
+   ],
+   "evidence": "scroll-2499: athletes and landscapes; read.md 'videos: 30 (3 autoplay)'; scroll-6253: rendered rock above the contact line"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted",
+    "staggered",
+    "framed"
+   ],
+   "evidence": "scroll-1246: photos turned in 3D space; scroll-3124: tiles stepped at different heights; scroll-4371: a row of framed behind-the-scenes photos"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry",
+    "chapter-ground"
+   ],
+   "evidence": "read.md step 4 'faded in 13 (<div.relative>; <div.grid>...)' and step 5 'faded in 10'; frames scroll-3124 to scroll-3751 the ground turns from black to grey to white"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500: white screen with a dot and a counter 0% to 40%; phone: '34%'"
+  },
+  "brandDevice": "field photos scattered in 3D space through soft blob masks",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Work with us",
+   "visitorFacts": "no",
+   "proof": "people"
+  },
+  "takeaways": [
+   {
+    "pattern": "Project photos at mixed sizes with a short caption each",
+    "does": "shows range of work without a uniform card grid"
+   },
+   {
+    "pattern": "Client and athlete names listed in one boxed panel under a plain claim",
+    "does": "backs the claim with names instead of logos"
+   },
+   {
+    "pattern": "Closing screen with one object and a single invitation line",
+    "does": "ends the page on the action"
+   }
+  ],
+  "note": "proof: a list of brands and athletes worked with (scroll-5000, scroll-5629)."
+ },
  "scores": {
   "gallery": {
    "ui": 8.5,

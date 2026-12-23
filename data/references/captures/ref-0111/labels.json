@@ -41,7 +41,88 @@
    "about": "From 3D architectural visualization to cinematic commercials — films that market luxury real estate before it's built."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "facts gallery: 'films that market luxury real estate before it's built'; scroll-4373 'PRE-PRODUCTION / PRODUCTION / POST-PRODUCTION'"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll-2585 and scroll-3487: project list with thumbnails and 'Explore More Projects'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-801 cropped giant words at opposite corners over a dark photo; scroll-1680 'STUDIO BUILT.' right-aligned beside a text column"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "index-in-type"
+   ],
+   "evidence": "scroll-801: 'DIRECTO' in giant caps over a full-bleed dark architecture photo; scroll-4373: the three production stages as large type lines with a small note"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-801 'DIRECTO' and scroll-1680 'STUDIO BUILT.' at a third of the screen height"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "scroll-801, 1680, 4373, 5278: condensed caps for headings and numbers"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-400 to scroll-8877: black ground, a small red accent on '+' and buttons"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-5278: black field with grey numbers and one small red mark"
+  },
+  "imagery": {
+   "value": [
+    "video",
+    "photo-real"
+   ],
+   "evidence": "read.md 'videos: 4 (4 autoplay)'; scroll-7978 film stills of divers and desert figures"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-801 edge-to-edge photo; scroll-2585 framed project stills in a column of thumbnails; scroll-7978 tall framed panels side by side"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md steps 1-2: split letters 'D r e c' faded in and scaled ×0.91 as the section entered"
+  },
+  "avoid": {
+   "value": [
+    "low-contrast",
+    "loader"
+   ],
+   "evidence": "low-contrast: scroll-801 and scroll-1680 small grey body text on black; loader: load-2500, load-4500 and phone show only the centred logo"
+  },
+  "brandDevice": "giant condensed caps cut off at the screen edge on a black film-like ground",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Explore More Projects",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Services as three stacked large words, the current one bright and the others faded",
+    "does": "turns a service list into a readable sequence of steps"
+   },
+   {
+    "pattern": "A row of three big figures, each in its own column with a short caption",
+    "does": "gives proof at a glance before any project is opened"
+   }
+  ],
+  "note": "Gallery category is real estate; the site is a film studio whose clients are property developers. scroll-6195 shows awards and client logos."
+ },
  "scores": {
   "gallery": {
    "ui": 8.13,

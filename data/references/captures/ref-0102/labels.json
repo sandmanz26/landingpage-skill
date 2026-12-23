@@ -37,7 +37,85 @@
    "about": "Carnilove's website is a premium digital space that puts the product first, but brings the brand's raw, maverick spirit front."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "gallery category food/drink; scroll frames: packs named 'Active salmon & turkey', 'Lamb & wild boar pâté': pet food"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "frames after 'EXPLORE DOG FOOD': product grid of packs with filter bar; read.md sticky '<c-filters.product-filters-desktop.filters>'"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll frames: three equal columns of product cards in rows, filters on top"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "after 'EXPLORE DOG FOOD': a cut-out running dog crosses in front of the giant word 'DOGS' on a burgundy field"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-2500 and phone: 'TRUST THEIR INSTINCT' fills the width in two lines; 'DOGS' fills the burgundy band"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "load-2500, phone: heavy condensed caps for the headline and product names"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-4500 cream ground with burgundy type; after 'EXPLORE DOG FOOD' burgundy band, cream product grid; red only on packs and one action bar"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "after 'EXPLORE DOG FOOD': full burgundy band with cream 'DOGS'; heavy burgundy headline at load-2500"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "photo-real"
+   ],
+   "evidence": "scroll frames: pack photos in every card; load-4500 and phone: photo of a dog and a cat with packs, grass at the edges"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out"
+   ],
+   "evidence": "after 'EXPLORE DOG FOOD': the dog cut out over the word; load-4500: animals and packs cut out against cream with grass"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load-1200 empty cream → load-2500 headline → load-4500 header, grass, animals and packs; read.md 1200ms '9 animation(s) running'"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate"
+   ],
+   "evidence": "read.md 'Entrance: the page did not scroll until this was pressed: \"EXPLORE DOG FOOD\"'"
+  },
+  "brandDevice": "heavy condensed burgundy headlines with animals cut out over them",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Explore dog food",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Animal crossing in front of the category word",
+    "does": "names the section and shows who the product is for in one picture"
+   },
+   {
+    "pattern": "One big promise line before the catalogue",
+    "does": "sets the brand voice before the visitor meets a grid of near-identical packs"
+   }
+  ],
+  "note": "Pet food brand. The page only moved after pressing the entry button; the catalogue scrolls inside a container (scroll positions read 0px) so the scroll frames are all catalogue."
+ },
  "scores": {
   "gallery": {
    "ui": 8.22,

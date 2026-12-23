@@ -36,7 +36,82 @@
    "about": "A new horizon for Latin American enterprises, born from reinterpreting digital memory, the idea behind this site."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "load-4500 'Sovereign AI for the Latin American enterprise'; scroll-1664 'AI workflows in production'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-2606 to 5310 the four platform parts, scroll-6210 how they work, scroll-8010 funding and contact"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-6210 three equal cards; scroll-8910 four press cards; scroll-2606 index left, panel right"
+  },
+  "compositions": {
+   "value": [
+    "index-in-type"
+   ],
+   "evidence": "scroll-7110: industries 'Consumer Goods / Financial Services / Retail / Insurance / Manufacturing / Public Sector / Real Estate' set as a run of large type lines"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-4500 and scroll-809: centred headline at modest size over the landscape"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500, scroll-1664, scroll-6210: plain sans throughout"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-400 to scroll-8910: saturated blue and white, the green hill only inside pictures"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-400 and load-1200: the whole first screen in saturated blue"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "ui"
+   ],
+   "evidence": "load-4500 and phone: dithered hill-and-sky landscape (read.md 12 WebGL canvases); scroll-3508 dashboard figures '$14.3M', scroll-5310 app screen"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-4500 and scroll-809 landscape edge to edge; scroll-3508 to 5310 the landscape inside a rounded panel"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "build-on-scroll",
+    "reveal-on-entry"
+   ],
+   "evidence": "staged-entrance: read.md 'Running at load: transform 1100ms on h1.hero-frase | opacity 900ms on p.hero-lede | ... p.logos-k'; build-on-scroll: read.md steps 3-6 wd-side pinned while the active item changes 'Business Intelligence', 'Agents', 'Internal Apps' and the right panel changes; reveal-on-entry: steps 7-10 pw-step and pw-in-wait items faded in"
+  },
+  "brandDevice": "a dithered green hill under a saturated blue sky that frames every product panel",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact us",
+   "visitorFacts": "yes",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "A pinned index of the product's parts beside a panel that changes with each one",
+    "does": "explains a multi-part platform one part at a time without leaving the section"
+   },
+   {
+    "pattern": "One landscape reused inside every product panel",
+    "does": "ties abstract software screens to a single calm image"
+   }
+  ],
+  "note": "scroll-8010 shows a funding figure and backers; scroll-8910 press cards (Reuters, Forbes)."
+ },
  "scores": {
   "gallery": {
    "ui": 8.1,

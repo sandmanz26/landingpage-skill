@@ -38,7 +38,76 @@
    "about": "The Folio of Quynh Cao, a product & web designer from Vietnam."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery line: 'The Folio of Quynh Cao, a product & web designer from Vietnam'"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "after ACCEPT: one project picture at a time with its project labels; header 'WORK ABOUT PLAYGROUND'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "after ACCEPT: split screen, a clock dial of radial ticks on the left, one framed project picture on the right with thumbnails above and below"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "after ACCEPT: small mono labels and a mid-size '09:07' time; no large headline"
+  },
+  "typeStyle": {
+   "value": "mono",
+   "evidence": "after ACCEPT header: 'NAM DINH, VIETNAM', 'WORK ABOUT PLAYGROUND' and the email set in a monospaced face"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "after ACCEPT: off-white ground with black type; load-4500 full orange wipe and phone orange 'ZIZI FOLIO'"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll frames: off-white ground; the orange appears only in the load wipe and small marks"
+  },
+  "imagery": {
+   "value": [
+    "illustration",
+    "photo-product",
+    "ui"
+   ],
+   "evidence": "after ACCEPT: painted portrait; scroll frames: ring between two hands, a phone app in a hand, a car, a tote bag"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll frames: each project sits in one fixed rectangle on the right half with margins all round"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen",
+    "scroll-jacking"
+   ],
+   "evidence": "load-400 to load-4500: black screen with a small mascot then an orange wipe; read.md 'the page did not scroll until this was pressed: ACCEPT'; read.md page height 900px and 'did not scroll' at every step while the frames show the project picture changing"
+  },
+  "brandDevice": "a live clock dial of radial ticks beside one project at a time",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "email address in the header",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Fixed split screen: a constant instrument on one side, the work cycling on the other",
+    "does": "keeps a calm anchor while the projects change in one place"
+   },
+   {
+    "pattern": "Contact address in the header beside the navigation",
+    "does": "puts the one action of a freelancer's page on every screen"
+   }
+  ],
+  "note": "Wheel steps changed the project in place; the page itself did not scroll, so further sections were not seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.52,

@@ -39,7 +39,91 @@
    "about": "An immersive travel website combining cinematic imagery, editorial layouts and fluid interactions to inspire exploration."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "hospitality",
+   "evidence": "load-2500 'We organize tours, photo stops, and guided routes to scenic spots'; gallery: travel"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-1316 and scroll-1974: tour cards with tour type, meeting point, price and 'Explore Now'; scroll-5922 FAQ"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-1974 cards in two columns; scroll-3290 four equal destination cards; scroll-5922 picture beside an accordion"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "horizontal-track"
+   ],
+   "evidence": "load-2500: 'Explore The Best Natural Places' over a full landscape; load-2500 and phone: curved row of photos moving sideways under the hero (read.md autoRun 50000ms linear ∞ on <div.three-d_track>)"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-2500 and scroll-1316: centred headings about a third of the width, two lines"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-2500, scroll-658, scroll-5264: light neutral sans throughout"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll-658 white ground, scroll-1316 and scroll-6580 black panels; colour only from photos"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-658 to scroll-6580: white and black panels, warm desert photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "load-2500 desert hero; scroll-1974 coast and couple photos; scroll-3948 landscape with play button"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "tilted"
+   ],
+   "evidence": "scroll-1316 and scroll-3290 rounded photo cards; load-2500 photos curved on a 3D track; scroll-6580 footer photos rotated (read.md -14° and 18°)"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md steps 2-10: section subtitle, split heading lines, then cards fade in as each section enters"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee",
+    "sample-content"
+   ],
+   "evidence": "read.md autoRun 50000ms linear ∞ on the photo track; URL safeertemplate.webflow.io with 'Made in Webflow' badge on every frame: demo tours of a template"
+  },
+  "brandDevice": "a curved band of destination photos turning under the hero",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Start Your Trip",
+   "visitorFacts": "yes",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "Tour cards that list type, meeting point and price per person",
+    "does": "lets a visitor compare trips without opening each one"
+   },
+   {
+    "pattern": "FAQ accordion beside a 'Didn't see your question?' card",
+    "does": "answers practical doubts and offers a way out to contact in the same view"
+   },
+   {
+    "pattern": "Rating and satisfaction figures next to the about text",
+    "does": "places proof where the visitor first decides whether to trust the operator"
+   }
+  ],
+  "note": "A Webflow template, not a real operator: content is demo content."
+ },
  "scores": {
   "gallery": {
    "ui": 7.97,

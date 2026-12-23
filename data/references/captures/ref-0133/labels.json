@@ -36,7 +36,69 @@
    "about": "Voice-first AI video editor for mobile. End-to-end design: glass-blob persona, agentic UX, smart camera, context-aware store."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "gallery line: 'Voice-first AI video editor for mobile'; scroll-0: 'Meet Elva. A filmmaking crew in your phone. The first AI agent...'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "scroll-0: one app introduced on a phone screen with header button 'Try Yourself'; page height 2505px (read.md)"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-0: a phone frame centred over a full-width headline set behind it"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "scroll-0: the phone stands alone in the centre while the giant headline 'Meet Elva. A filmmaking crew in your phone' crosses behind it"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-0: background headline fills the full width in three lines, the phone's own title much smaller"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-0: condensed-tracking sans for both the background headline and the phone title"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-400 to load-4500 and scroll-0: near-black ground; colour comes only from the video in the phone"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-0: dark ground with warm skin tones, no saturated colour fields"
+  },
+  "imagery": {
+   "value": [
+    "ui",
+    "video"
+   ],
+   "evidence": "scroll-0: phone status bar and app controls around a face video; read.md 'videos: 11 (2 autoplay)'"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500: 'loading' with a percentage counter (100%, 030%, 070%) on a dark screen before the first screen"
+  },
+  "brandDevice": "the app's own phone screen as the hero, its promise repeated huge behind it",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Try Yourself",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Phone mock-up in front of the headline it repeats",
+    "does": "shows the product and states the promise in one first screen"
+   }
+  ],
+  "note": "read.md: scroll stopped at step 1, phone screen not captured; only the loader and the first screen were seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.55,

@@ -40,7 +40,85 @@
    "about": "Heirest removes the barrier between browsing, trying and buying jewellery online. 100k configurations, 3D models, all interactive."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "fashion",
+   "evidence": "gallery line: 'browsing, trying and buying jewellery online'; scroll-6300: 'Raised Bezel Pinky Ring - 9K Yellow Gold, FROM $813.00'"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll-5400 'Our most loved configurations' product cards; scroll-6300 'New In: Toi et Moi Ring' with product names and FROM prices"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-900: three equal photo columns under a centred line; scroll-3600: four equal category photos; scroll-5400/6300: equal product cards"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "load-2500/load-4500: 'Author what others inherit.' set on the lower edge of a full-bleed film of hands with a handwritten letter"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll-900 'Time-honoured finery, authored by you.' and scroll-6300 'New In: Toi et Moi Ring' only about twice the body size"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500 headline and scroll-2700 'Craft / Quality / Shipping / Warranty' in a light neo-grotesk; prices in a small mono"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-900 to scroll-8100: cream ground with burgundy (load-400 curtain, top announcement bar, phone side bands)"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-900, scroll-5400, scroll-8100: pale cream ground, muted photos, burgundy kept to small areas"
+  },
+  "imagery": {
+   "value": [
+    "video",
+    "photo-real",
+    "photo-product"
+   ],
+   "evidence": "load-2500 hero film (read.md 'videos: 5 (2 autoplay)'); scroll-900 and scroll-9000 model portraits; scroll-1800 and scroll-7200 jewellery on blue silk"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-2500 and scroll-1800: edge-to-edge film and silk photo; scroll-900 and scroll-3600: photos in a row of equal frames with margins"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "read.md 'Running at load: marquee-motion 25000ms linear ∞ [transform] on <div.marquee__wrapper>'"
+  },
+  "brandDevice": "a burgundy curtain with a circular wordmark that opens onto a film of a handwritten letter",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Design yours",
+   "visitorFacts": "no",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "Configuration list beside a live product drawing",
+    "does": "lets the visitor pick a piece type ('Generate your: Necklace') and see it drawn before any product page"
+   },
+   {
+    "pattern": "Press titles set as a stacked list of names",
+    "does": "turns coverage into a quiet typographic block instead of a logo strip"
+   },
+   {
+    "pattern": "Craft, quality, shipping, warranty as one short index",
+    "does": "answers buying doubts in one section next to a single product picture"
+   }
+  ],
+  "note": "Jewellery configurator brand; sector could also read as commerce. A small sign-up card sits at the top right from scroll-900 on. Load-400 shows a short burgundy curtain transition (entrance fact: none). Reviews with stars also at scroll-8100 ('The experience, as told by you')."
+ },
  "scores": {
   "gallery": {
    "ui": 8.07,

@@ -38,7 +38,86 @@
    "about": "An independent designer's portfolio exploring digital products, websites, and thoughtful interactions."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery line: 'An independent designer's portfolio'; scroll-1918 'Hi, I'm Khanh — a designer with 10+ years of experience'"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll-2890 'THE WORK'; scroll-5807 project list with 'View All Work'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-949 to scroll-9695: panels in chapters (CHAPTER I, II, III) with a dark side column, wide cream panels and a project collage"
+  },
+  "compositions": {
+   "value": [
+    "horizontal-track",
+    "index-in-type"
+   ],
+   "evidence": "read.md every step 'sideways 164-172 (<div.flex> ←873px ...)' with a pinned section; scroll-5807 and scroll-9695 projects and clients as large type lines"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-2500: year numerals '2013' large on the first screen; scroll-2890 'THE WORK' wide display; scroll-9695 'NEXT'"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "load-2500, scroll-2890, scroll-6779: display serif for years, titles and numbers; body and lists in a sans"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-400 to scroll-9695: dark brown and warm cream alternate as grounds"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: brown and cream; colour only inside project images"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "ui",
+    "video"
+   ],
+   "evidence": "scroll-1918 portrait; scroll-3862 app and dashboard screens; read.md 'videos: 2 (2 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "collage"
+   ],
+   "evidence": "scroll-1918 portrait in a small frame; scroll-3862 project tiles of mixed sizes packed edge to edge"
+  },
+  "motionRecipes": {
+   "value": [
+    "count-from-real"
+   ],
+   "evidence": "load-1200 to load-4500: the year counts from '2013' to '2026' under 'A journey through years of design'; phone '2018' mid-count"
+  },
+  "brandDevice": "a year counter from 2013 to now opening a journey told in chapters",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "More about me",
+   "visitorFacts": "no",
+   "proof": "people"
+  },
+  "takeaways": [
+   {
+    "pattern": "Career years counting up as the first screen",
+    "does": "states experience as a moving number instead of a claim"
+   },
+   {
+    "pattern": "Work listed as large type lines with the current one highlighted",
+    "does": "lets a visitor scan projects by name"
+   },
+   {
+    "pattern": "Pages split into numbered chapters with a constant side column",
+    "does": "keeps orientation on a long sideways track"
+   }
+  ],
+  "note": "proof: list of client names (scroll-8723, scroll-9695). The year counter plays for about 4.5s before the content."
+ },
  "scores": {
   "gallery": {
    "ui": 8.49,

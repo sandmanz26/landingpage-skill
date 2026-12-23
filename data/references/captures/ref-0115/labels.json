@@ -37,7 +37,74 @@
    "about": "Enter the stadium, feel the intensity. A golden trophy crafted for champions."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "beauty",
+   "evidence": "phone: 'NEW ELIXIR — THE PERFORMANCE-PROOF FRAGRANCE'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "phone: 'NEW ELIXIR' with 'ENTER THE STADIUM'; facts gallery 'Enter the stadium, feel the intensity'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-711 to scroll-6091: one full-screen scene per step; scroll-3212 short text block top left"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "phone: 'INVICTUS' in large serif caps over the full-bleed stadium arch"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "phone: 'INVICTUS' spans the screen width"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone: 'INVICTUS' serif caps, with condensed caps for the subtitle and scroll-3212 'CLAIM YOUR VICTORY'"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll-711 to scroll-6091: storm-grey and blue-black scenes"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "video",
+    "photo-real"
+   ],
+   "evidence": "scroll-711 rendered stadium, scroll-2880 rendered rocks; read.md 'video-layer' and canvases pinned; scroll-1433 and scroll-5368 the model"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll-711 to scroll-6091 and phone: every scene edge to edge"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "heavy-video",
+    "scroll-jacking"
+   ],
+   "evidence": "loader: facts entrance loader, load-400 to load-4500 black with 0 text; heavy-video: read.md video-layer and canvases pinned on every step; scroll-jacking: read.md step 6 'the page did not scroll' at 3212px on the 'CLAIM YOUR VICTORY' scene"
+  },
+  "brandDevice": "a scroll-driven film through a storm-lit stadium where the model claims the bottle as a trophy",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "ENTER THE STADIUM",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "The product name carved into the architecture of the first scene",
+    "does": "places the brand inside the world instead of over it"
+   }
+  ],
+  "note": "Phone first screen holds 173 characters (read.md); scroll-3212 shows a hotspot button beside the bottle."
+ },
  "scores": {
   "gallery": {
    "ui": 8.1,

@@ -36,7 +36,64 @@
    "about": "Hubtown is one of India's leading real estate developers. Shaping the city of Mumbai for over 40 years."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "property",
+   "evidence": "scroll frames: 'WE BUILD THE FUTURE OF REAL ESTATE ... Hubtown has created some of India's most innovative real estate developments'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll 0px frames: one hero with 'Explore our projects' and a side index; gallery line 'one of India's leading real estate developers'"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll 0px frames: 'WE BUILD THE FUTURE OF REAL ESTATE' in spaced caps about twice body size"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll 0px frames: wide letter-spaced grotesk caps for headline and button"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load and scroll 0px frames: navy-black ground with electric blue light"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll 0px frames: glowing saturated blue cube and light on dark water"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "scroll 0px frames: rendered blue cube over water between mountains; read.md 'canvases: 1 (WebGL), largest covers 100% of the first screen'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll 0px frames: the 3D scene fills the whole screen behind the text"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500: dotted progress bar, then logo only; phone: 'LOADING CONTENT 77%'"
+  },
+  "brandDevice": "a glowing glass cube floating over dark water as the hero scene",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Explore our projects",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "One abstract object as a stand-in for the buildings",
+    "does": "gives a developer a single memorable hero without picking one project"
+   }
+  ],
+  "note": "Only the first screen was seen: read.md 'the page did not scroll' and 'scroll stopped at step 5 of 10', page height 900px (it may move on wheel events only). Phone stayed on the loader. Proof is the '40 years' line."
+ },
  "scores": {
   "gallery": {
    "ui": 8.03,

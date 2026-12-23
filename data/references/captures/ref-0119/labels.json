@@ -42,7 +42,88 @@
    "about": "Get Blue decodes your body's data into clear daily actions. We designed their brand, website, and product to match its ambition."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "gallery line: 'decodes your body's data into clear daily actions'; phone: 'Powered by physician-developed, evidence-based intelligence'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-4500: 'Clarity today / Longevity tomorrow' with 'Start Today' and 'Login' in the header; scroll-1799 onward: what the product does"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-1799 to scroll-5399: centred statements over a faint column grid with UI cards in the columns; scroll-8099: picture panel beside a step list"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "load-4500: two-line title over a full-bleed film of a runner at sunset"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-4500 and phone: 'Clarity today Longevity tomorrow' several times the body size; section statements much smaller"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500, scroll-1799: light neo-grotesk for title and statements"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll-899 to scroll-8998: near-black ground with grey text and one muted blue for the button"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-1799 to scroll-7199: dark ground, grey type, no strong accent"
+  },
+  "imagery": {
+   "value": [
+    "video",
+    "ui",
+    "photo-real"
+   ],
+   "evidence": "load-4500 hero film (read.md 'videos: 3 (3 autoplay)'); scroll-2699 to scroll-5399: chat and plan cards; scroll-8998: expert portrait"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-4500: film edge to edge; scroll-8099/8998: motion-blurred film inside a panel"
+  },
+  "motionRecipes": {
+   "value": [
+    "build-on-scroll",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md sticky <div.sticky_cards_wrapper>, frames scroll-2699 → 3599 → 4499 → 5399: chat card, then plan, then graph added; read.md step 2/4/5 'faded in <span.gsap_split_word> \"Your\" ...'"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load-2500/4500: cookie dialog over the lower left of the hero; phone: cookie dialog covering the lower half"
+  },
+  "brandDevice": "an advisor chat that builds a daily plan card by card beside the statements",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Start Today",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Pinned product UI that gains one card per scroll step",
+    "does": "explains a service in stages while the headline changes above it"
+   },
+   {
+    "pattern": "Statement words light up as they scroll in",
+    "does": "paces a long promise so it is read word by word"
+   }
+  ],
+  "note": "Health and longevity app. The cookie dialog stays pinned through every scroll frame (read.md 'pinned ... osano-cm-dialog')."
+ },
  "scores": {
   "gallery": {
    "ui": 8.07,

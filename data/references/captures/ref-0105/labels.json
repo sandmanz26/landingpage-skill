@@ -36,7 +36,87 @@
    "about": "Painted Dog Press is a South African book independent publisher that publishes titles as an art form, not fuel for the algorithm."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery about: 'South African book independent publisher'; scroll frames: book spines with titles and authors"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "after 'Accept All': wordmark, one featured book, nav 'News, Newsletter, Log in, Menu'; footer columns 'For Readers', 'For Writers'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "after 'Accept All': wordmark over one centred book; scroll frames: books falling and stacking in the middle of a plain field"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "after 'Accept All': one book cover alone, centred on a tan field under the full-width 'painted dog' wordmark"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "after 'Accept All': 'painted dog' wordmark spans the full width of the first screen"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "after 'Accept All' and footer: the wordmark and headings in a heavy serif"
+  },
+  "colour": {
+   "value": "product-colours",
+   "evidence": "scroll frames: tan ground stays; colour comes from the book spines (brown, grey, pink 'BITTERKOMIX')"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "every frame: tan paper ground, black type; the only bright colour is one pink spine"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "illustration"
+   ],
+   "evidence": "read.md 'canvases: 1 (WebGL), largest covers 100%'; scroll frames: rendered books turning; load-1200 and phone: drawn painted-dog mascot"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted"
+   ],
+   "evidence": "scroll-0 second frame: the book turned on a diagonal as it falls"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "build-on-scroll"
+   ],
+   "evidence": "scroll frames 1-3: the featured book turns and drops while the visitor scrolls (read.md 'the page did not scroll', so the canvas takes the wheel); frames 3-4: each book lands on a growing stack"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen",
+    "scroll-jacking"
+   ],
+   "evidence": "load-2500 and phone: cookie panel on the first screen, read.md 'did not scroll until this was pressed: \"Accept All\"'; read.md all steps 'the page did not scroll' while the canvas changed"
+  },
+  "brandDevice": "the catalogue as a stack of rendered books that builds as you scroll",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Newsletter",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "The range as a growing stack",
+    "does": "shows how many titles there are and each spine name without a grid of covers"
+   },
+   {
+    "pattern": "Mascot as loader and footer mark",
+    "does": "gives the brand one drawn character that opens and closes the visit"
+   }
+  ],
+  "note": "Independent book publisher. Primary action uncertain: header shows News, Newsletter, Cart, Log in; no buy button was seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.18,

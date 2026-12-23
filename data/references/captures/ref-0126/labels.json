@@ -38,7 +38,90 @@
    "about": "Cinematic villa website for Mykonos: a scroll-driven film from sunrise to midnight, also on mobile, with 100/100 mobile PageSpeed."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "hospitality",
+   "evidence": "load-2500 'Private Villas in Mykonos'; scroll-6920 'a collection of private luxury villas for rent'"
+  },
+  "pageType": {
+   "value": "booking",
+   "evidence": "scroll-6220: search form (area, check-in, check-out, guests, bedrooms, Search); header 'Request a villa' on every frame"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-710 to scroll-5744: one full-screen scene per frame with the villa name set top right and a centred button below"
+  },
+  "compositions": {
+   "value": [
+    "chapter-cover",
+    "type-over-picture"
+   ],
+   "evidence": "scroll-710 'Villa Eirini', scroll-2147 'Villa Thalassa', scroll-4304 'Villa Aigli', scroll-5744 'Villa Zefyros': each villa a full-screen cover; load-2500 and phone: serif title over the aerial island scene"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-2500 and scroll-1417: centred serif lines about a third of the width; phone title over two lines"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "load-2500, scroll-1417, scroll-6220: classical serif for title, villa names and statements; spaced capitals for 'PRIVÉ'"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-1200 and scroll-6920: near-black ground; small gold buttons; scenes run from sunrise to night blues"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-1417 to scroll-5744: soft sea blues, sunset golds, night navy; no flat saturated fields"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-710 to scroll-5744: drone and interior footage of villas (read.md: 2 videos, WebGL canvas covering 100% of the first screen)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll-710 to scroll-6220 and phone: every scene edge to edge"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "read.md 'Running at load: pvPreOut 800ms ... pvPreIn 1200ms on <span> ... pvPreLine'; load-400 0 text, load-1200 'PRIVÉ' only, load-2500 title and button"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 blank, load-1200 only 'PRIVÉ' on black (read.md pvPreOut on <div.pv-pre>) before the first scene"
+  },
+  "brandDevice": "a day on the island told as one film, sunrise to night, with each villa a named scene",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Request a villa",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Each property as its own full-screen scene with its name in one corner",
+    "does": "lets the visitor compare places as moments instead of as listing cards"
+   },
+   {
+    "pattern": "The booking search arrives at the end of the story, over the last scene",
+    "does": "turns the mood into a concrete next step once the visitor has seen enough"
+   },
+   {
+    "pattern": "Time of day changes down the page",
+    "does": "gives a long scroll a storyline and a sense of progress"
+   }
+  ],
+  "note": "Consent dialog pinned throughout per read.md; visible in scroll-6920."
+ },
  "scores": {
   "gallery": {
    "ui": 8,

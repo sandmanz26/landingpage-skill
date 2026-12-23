@@ -1,0 +1,1008 @@
+{
+  "target": "https://sobha-privy-collection.com/",
+  "url": "https://sobha-privy-collection.com/",
+  "time": "2026-12-23T12:32:22.195Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30059,
+  "lcpMs": 2364,
+  "lcpElement": {
+    "time": 2364,
+    "size": 210560,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 2364,
+  "titleMs": 10167,
+  "hasH1": true,
+  "blockingMs": 445,
+  "firstLoad": {
+    "kb": 9010,
+    "requests": 65,
+    "byKind": {
+      "html": 40,
+      "css": 35,
+      "svg": 33,
+      "image": 2690,
+      "js": 173,
+      "font": 231,
+      "video": 5808
+    }
+  },
+  "afterScroll": {
+    "kb": 9035,
+    "requests": 68,
+    "byKind": {
+      "html": 40,
+      "css": 35,
+      "svg": 33,
+      "image": 2691,
+      "js": 173,
+      "font": 231,
+      "video": 5832
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/common/logo.svg?qqihq",
+      "natural": [
+        60,
+        31
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/1.intro/background-xs.webp",
+      "natural": [
+        608,
+        1080
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/button-3d/image-xs.webp",
+      "natural": [
+        320,
+        220
+      ],
+      "shown": [
+        175,
+        120
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/2.luxury-homes/top-small-1@xs.webp",
+      "natural": [
+        300,
+        409
+      ],
+      "shown": [
+        163,
+        222
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/2.luxury-homes/top-large@xs.webp",
+      "natural": [
+        720,
+        1032
+      ],
+      "shown": [
+        238,
+        516
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 66
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/2.luxury-homes/top-small-2@xs.webp",
+      "natural": [
+        300,
+        410
+      ],
+      "shown": [
+        163,
+        222
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/2.luxury-homes/bottom-right@xs.webp",
+      "natural": [
+        540,
+        675
+      ],
+      "shown": [
+        293,
+        366
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 53
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/2.luxury-homes/bottom-left@xs.webp",
+      "natural": [
+        540,
+        694
+      ],
+      "shown": [
+        293,
+        376
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/3.merit-a-place/background@xs.webp",
+      "natural": [
+        1280,
+        720
+      ],
+      "shown": [
+        390,
+        475
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 45
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/4.sensation/background@xs.webp",
+      "natural": [
+        1422,
+        770
+      ],
+      "shown": [
+        711,
+        385
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/4.sensation/image@xs.webp",
+      "natural": [
+        540,
+        675
+      ],
+      "shown": [
+        293,
+        366
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/5.sublime/background@xs.webp",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/6.three-worlds/background@xs.webp",
+      "natural": [
+        720,
+        1480
+      ],
+      "shown": [
+        390,
+        802
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/7.tenets/background@xs.webp",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 174
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/7.tenets/video@xs.webp",
+      "natural": [
+        640,
+        360
+      ],
+      "shown": [
+        350,
+        197
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/full-image-1@xs.webp",
+      "natural": [
+        720,
+        840
+      ],
+      "shown": [
+        390,
+        455
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 189
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/image-small-1@xs.webp",
+      "natural": [
+        640,
+        480
+      ],
+      "shown": [
+        350,
+        263
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 70
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/full-image-2@xs.webp",
+      "natural": [
+        720,
+        840
+      ],
+      "shown": [
+        390,
+        455
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 148
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/video-1-xs@xs.webp",
+      "natural": [
+        280,
+        400
+      ],
+      "shown": [
+        150,
+        205
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/video-2-xs@xs.webp",
+      "natural": [
+        280,
+        400
+      ],
+      "shown": [
+        150,
+        205
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/video-3-xs@xs.webp",
+      "natural": [
+        280,
+        400
+      ],
+      "shown": [
+        150,
+        205
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 44
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/full-image-3@xs.webp",
+      "natural": [
+        720,
+        840
+      ],
+      "shown": [
+        390,
+        455
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 176
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/image-small-2@xs.webp",
+      "natural": [
+        602,
+        440
+      ],
+      "shown": [
+        330,
+        241
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/image-small-3@xs.webp",
+      "natural": [
+        602,
+        440
+      ],
+      "shown": [
+        330,
+        241
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/full-image-4@xs.webp",
+      "natural": [
+        720,
+        840
+      ],
+      "shown": [
+        390,
+        455
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 164
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/image-small-5@xs.webp",
+      "natural": [
+        360,
+        500
+      ],
+      "shown": [
+        195,
+        271
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/image-small-4@xs.webp",
+      "natural": [
+        280,
+        280
+      ],
+      "shown": [
+        155,
+        155
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/image-small-6@xs.webp",
+      "natural": [
+        280,
+        280
+      ],
+      "shown": [
+        155,
+        155
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/full-image-5@xs.webp",
+      "natural": [
+        1080,
+        1920
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 88
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/image-carousel-1@xs.webp",
+      "natural": [
+        600,
+        480
+      ],
+      "shown": [
+        330,
+        264
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/image-carousel-2@xs.webp",
+      "natural": [
+        600,
+        480
+      ],
+      "shown": [
+        330,
+        264
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/image-carousel-3@xs.webp",
+      "natural": [
+        600,
+        480
+      ],
+      "shown": [
+        330,
+        264
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/8.expansive-spaces/full-image-6@xs.webp",
+      "natural": [
+        1080,
+        1920
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 127
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/10.location/map.webp?qqihq",
+      "natural": [
+        6305,
+        4293
+      ],
+      "shown": [
+        1558,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 237
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/10.location/logo-4-xs.svg",
+      "natural": [
+        140,
+        114
+      ],
+      "shown": [
+        80,
+        65
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/10.location/logo-3-xs.svg",
+      "natural": [
+        236,
+        76
+      ],
+      "shown": [
+        185,
+        60
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/10.location/logo-1-xs.svg",
+      "natural": [
+        260,
+        76
+      ],
+      "shown": [
+        185,
+        54
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/10.location/logo-2-xs.svg",
+      "natural": [
+        260,
+        128
+      ],
+      "shown": [
+        185,
+        91
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/11.journey/background@xs.webp",
+      "natural": [
+        720,
+        2154
+      ],
+      "shown": [
+        390,
+        1167
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/11.journey/author@xs.webp",
+      "natural": [
+        540,
+        648
+      ],
+      "shown": [
+        293,
+        351
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/12.register/background-xs.webp",
+      "natural": [
+        720,
+        1440
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 221
+    },
+    {
+      "src": "https://sobha-privy-collection.com/assets/images/media/landing/button-3d/image-menu.webp",
+      "natural": [
+        720,
+        140
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 13
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 231,
+    "formats": [
+      "woff2",
+      "application/font-woff2"
+    ],
+    "faces": [
+      {
+        "family": "altesse-std-64pt",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "TT Commons Pro",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "TT Commons Pro",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "TT Ramillas",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 980,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 10.2 s, 7.8 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 9010 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":40,\"css\":35,\"svg\":33,\"image\":2690,\"js\":173,\"font\":231,\"video\":5808}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "173 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "2 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "237 KB obha-privy-collection.com/assets/images/media/landing/10.location/map.webp?qqihq",
+        "221 KB -privy-collection.com/assets/images/media/landing/12.register/background-xs.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "6305px file shown at 1558px, 237 KB n.com/assets/images/media/landing/10.location/map.webp?qqihq"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "4 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "obha-privy-collection.com/assets/images/media/landing/1.intro/background-xs.webp",
+        "vy-collection.com/assets/images/media/landing/3.merit-a-place/background@xs.webp",
+        "://sobha-privy-collection.com/assets/images/media/landing/7.tenets/video@xs.webp",
+        "obha-privy-collection.com/assets/images/media/landing/10.location/map.webp?qqihq"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "20 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "rivy-collection.com/assets/images/media/landing/2.luxury-homes/top-large@xs.webp",
+        "y-collection.com/assets/images/media/landing/2.luxury-homes/bottom-right@xs.webp",
+        "vy-collection.com/assets/images/media/landing/2.luxury-homes/bottom-left@xs.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "231 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "altesse-std-64pt"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "4 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

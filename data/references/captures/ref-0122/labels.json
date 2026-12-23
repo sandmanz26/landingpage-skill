@@ -38,7 +38,94 @@
    "about": "Complete 360° branding & website for Mr. Black coffee chain. From custom packaging to a full digital ecosystem."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "gallery line: 'branding & website for Mr. Black coffee chain'; phone: 'Open a Mr.BLACK coffee shop in your city'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "phone: 'MR.BLACK FRANCHISE ... $12,000 a year and up, at a 31% margin' with 'Apply now'; scroll-8088/8988 franchise terms and fees"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-885: cup centred with figures at the corners; scroll-1784 to 3588: photo and colour panels offset; scroll-7187: tilted cup stack behind 'PARTNERSHIP'"
+  },
+  "compositions": {
+   "value": [
+    "pedestal",
+    "object-thread",
+    "horizontal-track"
+   ],
+   "evidence": "scroll-885: cup alone on a sage field; scroll-885, 4487, 5381, 6285, 7187: the same cup returns in each section; read.md step 8/9 '<div.key-terms__panel> ←273px ... ←434px' with frames scroll-8088/8988"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-1784 'TO GO', scroll-7187 'PARTNERSHIP': heavy headings several times the body size"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-885 'BUSINESS IN EXACT FIGURES', scroll-7187 'PARTNERSHIP' in a heavy extended grotesk; body and nav in typewriter mono"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-885 sage, scroll-1784 cream, scroll-7187 grey, phone charcoal, load frames orange: grounds change by section"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-885 to scroll-8988: muted sage, cream and grey; orange only in the loader and the cup"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real"
+   ],
+   "evidence": "scroll-885, 5381, phone: rendered cup (read.md WebGL canvas, 'hero-transition__model-sticky'); scroll-1784 to 3588: café interior photos"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "cut-out",
+    "tilted"
+   ],
+   "evidence": "scroll-1784 and 3588: interior photos in panels; scroll-885 and phone: cup without background; scroll-7187: cups at a slant across the screen"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel"
+   ],
+   "evidence": "read.md sticky <div.cup-section__sticky> and keyframes 'cup-float, hero-cup-float'; frames scroll-4487 → 5381 → 6285 → 7187: the cup moves and turns between sections"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 to load-4500: orange screen counting 0% → 100%; phone: cookie notice 'By using our site, you agree that we use cookies' over the first screen"
+  },
+  "brandDevice": "the bearded-face coffee cup as a mascot object that travels through every section",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Apply now",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Key figures placed around the hero object",
+    "does": "answers 'what will I earn' on the first screen ($683K, 12+, 6 months)"
+   },
+   {
+    "pattern": "One panel per shop format with its own figures",
+    "does": "lets a buyer compare options (To go, Lounge) by investment and payback"
+   },
+   {
+    "pattern": "Fee terms that slide in beside a pinned picture",
+    "does": "keeps money details short and one at a time"
+   }
+  ],
+  "note": "A franchise offer page for a coffee chain (studio case site). Fees and margins are shown openly."
+ },
  "scores": {
   "gallery": {
    "ui": 8.05,

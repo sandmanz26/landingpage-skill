@@ -34,7 +34,94 @@
    "about": "An immersive digital experience showcasing Plissé, a design lamp that blends sculptural aesthetics with functionality."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "gallery about: 'a design lamp'; scroll-900: 'Plissé è una lampada da tavolo ricaricabile' beside the lamp: one product of a lighting brand"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "scroll-900 to scroll-9000: the whole page presents one lamp (Plissé), chapter by chapter; gallery tag 'one page'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-900: lamp alone on black with text at the side; scroll-2700: line over a close-up; scroll-7200/8100: photo left, text panel right"
+  },
+  "compositions": {
+   "value": [
+    "pedestal",
+    "type-over-picture"
+   ],
+   "evidence": "scroll-900: the lamp stands alone on a black field with a short text beside it; scroll-2700: 'Per luoghi che diventano esperienze' set across a close-up of the lamp head; scroll-3600 and scroll-4500: lines over pleated surface close-ups"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll-2700 and scroll-6300: headlines in a light sans at modest size, centred, one or two lines"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-2700, scroll-6300: light neutral sans for every headline and caption"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-900 to scroll-5400 black and grey grounds; scroll-6300 white; scroll-8100/9000 warm tan gradient beside table photos"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: black, greys, white and soft tan, no saturated colour"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real",
+    "video"
+   ],
+   "evidence": "read.md 'canvases: 2 (WebGL), largest covers 98% of the first screen' and 'videos: 1 (1 autoplay)'; scroll-1800: restaurant table photo; scroll-8100/9000: top-down table photos"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll-1800, scroll-3600, scroll-5400: photos and lamp close-ups edge to edge"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "reveal-on-entry",
+    "chapter-ground"
+   ],
+   "evidence": "read.md step 1: '<canvas>' pinned with the lamp seen again at scroll-2700 and scroll-4500 from new angles; step 3 'faded in 6 (<div.words> \"Per\"; \"luoghi\" ...)' word by word; scroll-5400 → scroll-6300 ground turns black to white"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 to load-4500: only a circled logo mark with 'Loading' on black; load-4500 to scroll-9000 and phone: the cookie panel sits on the screen in every frame, the whole phone screen at first"
+  },
+  "brandDevice": "the pleated lamp itself, shown in turns and close-ups as the page changes ground from black to light",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Inizia da qui",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One object, many close-ups",
+    "does": "lets the material and the light of a single product carry a whole page without feature lists"
+   },
+   {
+    "pattern": "Ground shifts from dark to light with the use case",
+    "does": "moves the visitor from the object itself to the rooms and tables it lights"
+   },
+   {
+    "pattern": "Product photo beside a plain text column, top-down",
+    "does": "shows the product in use while keeping the words readable on a calm field"
+   }
+  ],
+  "note": "Italian lighting brand page for one lamp. Cookie panel covered part of every frame; the phone frame showed only the cookie panel over the loader."
+ },
  "scores": {
   "gallery": {
    "ui": 8.25,

@@ -36,7 +36,87 @@
    "about": "Concept-led design agency creating design & websites that help business make a clearer, stronger impression in competitive markets"
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "title 'concept-led brand & web design agency in barcelona'; scroll-7200 'A women-founded agency'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-2700 to scroll-5400: service cards 'Web & Digital', 'B+W Combo', 'Re-brands', 'Design Support'; scroll-6300 method text"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-900: 3D figures scattered around a centred statement; scroll-4500 and scroll-5400: service cards stacked at offsets"
+  },
+  "compositions": {
+   "value": [
+    "scale-scatter"
+   ],
+   "evidence": "scroll-900 and scroll-9000: 3D objects at several sizes spread across the screen with empty space between (read.md hover badges name projects, e.g. 'art studio rebranding')"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-900 and scroll-6300: centred statements at about 30px over several lines; small caps labels"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-900, scroll-1800, scroll-7200: neutral sans for statements; heavy uppercase sans on cards ('RE-BRANDS')"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll-900 to scroll-6300: black ground; scroll-2700 to scroll-5400 lime, pink and violet card fields"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-3600 pink card with lime edge; scroll-4500 violet and magenta cards"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real"
+   ],
+   "evidence": "scroll-900 and scroll-9000: rendered characters and objects; scroll-7200 portrait of the founders; scroll-2700 project photo"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out",
+    "tilted",
+    "framed"
+   ],
+   "evidence": "scroll-9000: 3D objects without background; scroll-2700 card turned at an angle; scroll-3600 photo inside a coloured card"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 8: <span.about-reveal-line-inner> lines and <figure.about-portrait> faded in when the about section enters"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 white, load-1200 black, load-2500 objects falling, load-4500 black (read.md preloader-curtain, preloader-object-fall); phone 390 frame is black"
+  },
+  "brandDevice": "a crowd of glossy 3D characters standing for past projects",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not readable in the frames",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Project objects scattered around one sentence, each naming its project on hover",
+    "does": "turns the client list into a playful field the visitor explores"
+   },
+   {
+    "pattern": "Service offers as stacked coloured cards that move as the page scrolls",
+    "does": "gives each package its own colour and keeps them in one pinned place"
+   }
+  ],
+  "note": "Phone frame shows only black: the phone first screen was not seen. Hover badges not seen in frames, only in read.md."
+ },
  "scores": {
   "gallery": {
    "ui": 8.57,

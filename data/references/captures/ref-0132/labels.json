@@ -36,7 +36,82 @@
    "about": "Mayowa 'Shutabug' Alabi, is a multidisciplinary Visual Artist, Graphic Designer, Photographer and Animator based in Lagos, Nigeria."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery line: visual artist, graphic designer, photographer; title 'Prints | Shutabug'"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "after 'ENTER THE COLLECTION': nav Index, Shop, Info, Auctions, Help with a cart icon; title 'Prints'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "after-enter to scroll frames: one row of prints hanging from a curved line across the full width, title centred above"
+  },
+  "compositions": {
+   "value": [
+    "horizontal-track"
+   ],
+   "evidence": "scroll frames at 0px: the row of prints shifts sideways from frame to frame (read.md: the page did not scroll; motion is sideways)"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "after-enter: 'STAR SIGNS' title small and centred; nav and captions tiny"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "after-enter: 'STAR SIGNS' and 'POSTCARDS FROM LAGOS' in a heavy condensed sans"
+  },
+  "colour": {
+   "value": "product-colours",
+   "evidence": "scroll frames: off-white ground, colour only from the prints (reds, blues, purples)"
+  },
+  "imagery": {
+   "value": [
+    "illustration"
+   ],
+   "evidence": "after-enter: illustrated figures on each print"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted"
+   ],
+   "evidence": "after-enter and scroll frames: prints hang at small angles from the line"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "read.md 'scene-rise 640ms on <div.scene__head>', 'arrive 600ms on <section.card>'; load-1200 8 text, load-2500 27 text"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate",
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "read.md 'did not scroll until this was pressed: ENTER THE COLLECTION →'; load-400 to load-2500 blank off-white; after-enter: newsletter card with email field over the bottom left"
+  },
+  "brandDevice": "prints pegged on a washing line drifting across the screen",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Enter the collection",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Artworks hung from a line that moves sideways",
+    "does": "shows a collection as a physical display instead of a product grid"
+   },
+   {
+    "pattern": "Load scene of frames in a curved gallery before the collection",
+    "does": "sets the visitor in an exhibition before showing anything for sale"
+   }
+  ],
+  "note": "Only one screen seen after the gate: the page did not scroll (read.md). Phone frame shows the curved gallery entrance only."
+ },
  "scores": {
   "gallery": {
    "ui": 8.55,

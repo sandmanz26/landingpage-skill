@@ -40,7 +40,93 @@
    "about": "Dirty Hands makes ceramics that rarely look like ceramics. Their site feels the same: tactile, cinematic and full of sound."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery line 'Dirty Hands makes ceramics'; scroll-1617 'Ceramic provocations' for restaurants and galleries"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll-4047 to scroll-6477: cases listed as names (Brera, Ava, The Greeks, Novikov) with restaurant photos; nav About, Cases, Order"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500: row of small object tiles above a full-width wordmark; scroll-4858 to scroll-6477 photo on the left with the case index on the right"
+  },
+  "compositions": {
+   "value": [
+    "index-in-type",
+    "offset-pair"
+   ],
+   "evidence": "scroll-4047: case names as large type lines, current one dark, others faded; scroll-5669: two photos of different sizes staggered with a caption in the gap"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500 and scroll-767: 'DIRTY HANDS' spans the full width; scroll-7287 'UNCONVENTIONAL ... CERAMIC FORMS' runs off the screen edge"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "load-4500, scroll-4047, scroll-7287: tall condensed high-contrast display face; small sans for body"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-400 to scroll-7287: white ground, black type, black-and-white portrait at scroll-2429"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-4500 to scroll-6477: white ground; colour only in the ceramics and restaurant photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "photo-real",
+    "video"
+   ],
+   "evidence": "load-4500 and phone: ceramic objects on grey tiles; scroll-2429 founders' portrait; scroll-8099 studio video (read.md: videos 1)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "load-4500 objects on separate tiles; scroll-4858 photos as loose rectangles; scroll-2429 portrait across the full width"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "type-as-image"
+   ],
+   "evidence": "read.md 'rise 600ms on <span.ch>' and load-1200 → load-4500: mark, then objects, then wordmark letters; read.md steps 9-10: letters of a display line move sideways ←1299px (scroll-7287)"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-2500: only a brush monogram on white before any content"
+  },
+  "brandDevice": "a brush-stroke monogram beside a full-width condensed wordmark",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Order",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Case list as large type with the active name dark and the rest faded",
+    "does": "makes the client list the navigation for the work photos beside it"
+   },
+   {
+    "pattern": "Small object tiles in a row above a giant name",
+    "does": "shows the range of products before any sentence, with the name as the anchor"
+   },
+   {
+    "pattern": "Founder cards laid over their portrait",
+    "does": "introduces the makers with role and line in place, without a separate team grid"
+   }
+  ],
+  "note": "Ceramics studio working for restaurants; sector could also read as commerce. Client cases shown (restaurant names) but no testimonials. read.md: 8 WebGL canvases."
+ },
  "scores": {
   "gallery": {
    "ui": 8.58,

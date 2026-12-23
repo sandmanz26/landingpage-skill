@@ -39,7 +39,86 @@
    "about": "The digital memory of Ferrari F40 Competizione's American race adventure — storytelling, heritage and passion in one scroll."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "sport",
+   "evidence": "gallery about: 'Ferrari F40 Competizione's American race adventure'; read.md title 'Michelotto Gruppo 4 Tributo - AC Motorsport'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "phone 390 'HISTORY. CELEBRATION. TRIBUTE.'; scroll-900 'UN TRIBUTO ALL'INGEGNERIA ITALIANA' then chapters of photos and text"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-2700 to scroll-6300: photos of different sizes placed on opposite sides with text in the empty dark between them"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair",
+    "type-over-picture"
+   ],
+   "evidence": "scroll-2700, scroll-4500, scroll-5400: a large and a small photo staggered with text in the gap; scroll-900: the tribute line set across the photo of the car"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-900: wide line across the screen but low in height; body text small"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "scroll-900: extended slanted capitals for the tribute line"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "all scroll frames: black and blue-black ground"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-0 to scroll-7200: saturated red car against black in every chapter"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "video"
+   ],
+   "evidence": "scroll-0, scroll-3600, scroll-7200: studio photos of the car; read.md 'videos: 4' and step 3 '<video.responsive-video__item>' faded in"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-0 and scroll-7200: edge to edge; scroll-2700/4500/6300: photos as blocks inside the dark layout"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 3: 'faded in 23 (<video...>; <div> \"U\"; <div> \"n\"; <div> \"t\")' (the tribute line by letter)"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 to load-4500: only the shield mark on black, phone 390 shows '88%'; scroll-0 to scroll-7200: cookie panel covers the lower right of every screen"
+  },
+  "brandDevice": "one red car shot in studio darkness, under a shield mark",
+  "business": {
+   "priceVisible": "no",
+   "visitorFacts": "no"
+  },
+  "takeaways": [
+   {
+    "pattern": "Large and small photo of one object on opposite sides, text between",
+    "does": "shows the whole and a detail together and keeps reading in the gap"
+   },
+   {
+    "pattern": "One saturated object colour on a black page",
+    "does": "lets the subject carry all the colour so every chapter reads as one set"
+   }
+  ],
+  "note": "Reader's first scroll steps did not move (read.md), then the page scrolled normally to 7200px. Body text small and grey in the frames; not flagged because it is not readable at sheet scale."
+ },
  "scores": {
   "gallery": {
    "ui": 8.25,

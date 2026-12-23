@@ -42,7 +42,88 @@
    "about": "Smart writing system combining a precision pen, intelligent paper, and real-time digital sync for modern thinking."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "gallery line: 'Smart writing system combining a precision pen, intelligent paper'; scroll-887 header 'Order Nota One • $300'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "scroll-887: 'Smart pen for real thinking' with the single 'Order Nota One • $300' button; scroll-2687 'Nota pen Specifications'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-887: pen across the screen with title lower left; scroll-3586/4483: pen standing between spec cards; scroll-6286: text blocks offset right"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "pedestal",
+    "object-thread"
+   ],
+   "evidence": "scroll-887 and phone: title on the lower edge of the full-bleed pen render; scroll-3586: pen alone on white under 'Nota pen Specifications'; scroll-887 → 1787 → 2687 → 3586: the same pen in each chapter"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-887 and scroll-8987 'Works with smart paper': headlines several times the body size; phone title fills the width"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "scroll-887, scroll-2687, scroll-8987: narrow condensed serif headlines; small grotesk for body"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load frames grey gradient, scroll-2687 white, scroll-5388 black, scroll-7186 grey: no hue anywhere"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-887 to scroll-8987: greys, white and black only"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "scroll-887, scroll-3586, scroll-7186: rendered metal pen close up"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-887: pen render edge to edge; scroll-7186/8086: pen picture inside a frame on white and black"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "chapter-ground"
+   ],
+   "evidence": "read.md sticky '<section.section.cover> 2430px, <div.cover__camera>' with frames scroll-887 → 1787 → 2687 → 3586: pen turns from horizontal to upright nib; scroll-1787 → 2687 → 5388 → 8987: ground grey → white → black → white"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500: grey screen with a counter 0% → 19% → 100%, read.md '0 text element(s) visible' at 400ms"
+  },
+  "brandDevice": "one silver fountain pen, rendered close, turned and reframed through every chapter",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Order Nota One",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Price inside the only button in the header",
+    "does": "answers cost and action in one place on the first screen"
+   },
+   {
+    "pattern": "The product turns upright to introduce the specifications",
+    "does": "moves from mood to facts while keeping the same object in view"
+   }
+  ],
+  "note": "Hardware writing product (pen, paper, app). Renders only; no people seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.05,

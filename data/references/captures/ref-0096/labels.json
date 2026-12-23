@@ -38,7 +38,62 @@
    "about": "AI-powered gifting journey for Dolce&Gabbana Beauty, produced by MONOGRID. Premium UX, product discovery and global scalability."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "beauty",
+   "evidence": "gallery about: 'AI-powered gifting journey for Dolce&Gabbana Beauty'; read.md title 'Dolce&Gabbana Beauty Tools'"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll-321: a guide asks what the gift is for and offers three choices (fragrance, make-up & skincare, gift set): product discovery"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-321/421: one chat column and a row of three tiles centred on a full-screen field"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll-321/421: small text in chat bubbles and tile captions, no display heading"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-321 to scroll-421: deep red field with pale pink-cream bubbles and tiles"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-321: saturated red covers the whole screen"
+  },
+  "imagery": {
+   "value": [
+    "ui"
+   ],
+   "evidence": "scroll-321: chat bubbles with an avatar and icon tiles; read.md canvas WebGL covers 100% (an abstract red field)"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate",
+    "popup-first-screen"
+   ],
+   "evidence": "read.md 'the page did not scroll until this was pressed: \"Start\"'; load-2500/4500 and phone 390: cookie dialog over a greyed screen"
+  },
+  "brandDevice": "a conversational gift guide on a glowing red field under the DG monogram",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Start",
+   "visitorFacts": "no"
+  },
+  "takeaways": [
+   {
+    "pattern": "Gift finder as a chat with three large choice tiles",
+    "does": "narrows a big range to one question at a time"
+   },
+   {
+    "pattern": "One saturated brand colour as the whole ground",
+    "does": "keeps a tool screen on-brand with almost no pictures"
+   }
+  ],
+  "note": "Reader passed the Start gate and saw the first question only; product results were not seen. Desktop text too small in the sheet to classify the typeface."
+ },
  "scores": {
   "gallery": {
    "ui": 8.28,

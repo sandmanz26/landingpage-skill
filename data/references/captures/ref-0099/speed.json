@@ -1,0 +1,63 @@
+{
+  "target": "https://format.obys.agency/",
+  "url": "https://format.obys.agency/",
+  "time": "2026-12-23T12:35:49.325Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 5127,
+  "lcpMs": 2564,
+  "lcpElement": {
+    "time": 2564,
+    "size": 11360,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "To continue, you must confirm that you are not a robot."
+  },
+  "fcpMs": 1904,
+  "titleMs": 2602,
+  "hasH1": true,
+  "blockingMs": 8,
+  "firstLoad": {
+    "kb": 0,
+    "requests": 0,
+    "byKind": {}
+  },
+  "afterScroll": {
+    "kb": 0,
+    "requests": 0,
+    "byKind": {}
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 0,
+    "kb": 0,
+    "formats": [],
+    "faces": []
+  },
+  "headScripts": [],
+  "domNodes": 49,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.6 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "p To continue, you must confirm that you are not a robot."
+      ]
+    }
+  ]
+}

@@ -38,7 +38,86 @@
    "about": "A 3D world on how Cula captures real-time operational data, automating MRV operations in carbon removal. Scroll to begin."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "load-1200 and phone: 'The MRV engine for carbon removal'; gallery about: 'automating MRV operations in carbon removal'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "header 'Home, Insights, About, Talk to us'; scroll frames: one product story from site to data"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-900 to scroll-6300: full-screen 3D scenes with a white caption card at the lower left; load-1200: text panels on a drafting grid"
+  },
+  "compositions": {
+   "value": [
+    "chapter-cover"
+   ],
+   "evidence": "scroll-900 to scroll-6300: each chapter is a full-screen scene with one titled card ('Any Technology', 'Any Scale', 'All your data collection')"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-1200, phone: 'The MRV engine for carbon removal' in a medium sans, two lines, small against the screen"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-1200, scroll-1800 captions, phone: neutral sans throughout"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-1200 white drafting grid with navy type; scroll-5400 to scroll-9000 black with electric blue data"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-1200 white grid; dark scenes lit only by thin blue lines"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "video"
+   ],
+   "evidence": "scroll-900 to scroll-4500: rendered aerial sites (truck, plant, tanks); scroll-5400 to scroll-9000: blue data renders; read.md 'videos: 5'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-900 to scroll-6300: scenes edge to edge; scroll-7200/8100: dark render inside a framed panel on the white grid"
+  },
+  "motionRecipes": {
+   "value": [
+    "build-on-scroll",
+    "chapter-ground"
+   ],
+   "evidence": "read.md sticky '<div.framer-ygh1zi-container> 7060px' with scenes changing at scroll-900 → scroll-4500 under the same caption card; scroll-4500 → scroll-5400: ground turns from the lit site to black data"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load-2500 to scroll-9000 and phone: cookie card on the lower part of every frame"
+  },
+  "brandDevice": "one camera path from a real carbon-removal site down into its data",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Talk to us",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Physical site first, data second",
+    "does": "grounds an abstract software product in the place where its numbers come from"
+   },
+   {
+    "pattern": "One small caption card over each full-screen scene",
+    "does": "keeps a long visual story readable with one idea per chapter"
+   }
+  ]
+ },
  "scores": {
   "gallery": {
    "ui": 8.17,

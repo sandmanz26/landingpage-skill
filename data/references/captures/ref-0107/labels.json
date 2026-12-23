@@ -38,7 +38,86 @@
    "about": "A high-end website where design, precision, and seamless navigation turn inspiration into real-world projects."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "gallery about: 'turn inspiration into real-world projects'; scroll-2553 'NOTRE OFFRE' cards of tiles, sinks, fixtures; header cart and wishlist icons"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-4500 'CONCRÉTISER VOS IDÉES' hero, then scroll-728 'NOS PROJETS', scroll-2188 'NOTRE OFFRE', scroll-3283 newsletter and footer"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-1093 to scroll-1823: projects in two equal columns; scroll-2553/2918: offer cards three across"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "load-4500 and scroll-363: 'CONCRÉTISER VOS IDÉES' set large over a full-bleed tiled bathroom photo"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500 and phone: hero headline fills the width in two lines"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500, scroll-728 'NOS PROJETS', scroll-2188 'NOTRE OFFRE': neutral sans caps"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll-728 to scroll-3645: light grey ground, black type; colour only inside photos"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-1093 to scroll-3645: grey and black interface around the photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product"
+   ],
+   "evidence": "scroll-1093 to scroll-1823: photos of finished buildings and a pool; scroll-2553: tile, sink and fixture product photos"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-4500: hero photo edge to edge; scroll-1093 onwards: photos in cards with captions under them"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 3 'faded in 2 (<div.b-project-card__wrapper-image>) · scaled 2 (×1.24)'; step 7 offer card images faded in and scaled"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load-4500 to scroll-3645 and phone: cookie modal 'Nous respectons votre vie privée' centred over the content in every frame"
+  },
+  "brandDevice": "finished projects named and dated, shown before the product range",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Voir tout",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Projects before products",
+    "does": "answers what the material looks like built before asking the visitor to browse a range"
+   },
+   {
+    "pattern": "Range as a few category cards with a real photo each",
+    "does": "turns a large catalogue into a handful of doors"
+   }
+  ],
+  "note": "Tile and building-material supplier (Quebec, French). Hero picture resolves from coarse tiles at load-1200 to load-2500 (canvas), not matched to a recipe. Named projects (e.g. 'Complexe aquatique de Laval') act as references; proof vocabulary has no exact value for that."
+ },
  "scores": {
   "gallery": {
    "ui": 8.17,

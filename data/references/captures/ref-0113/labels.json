@@ -36,7 +36,78 @@
    "about": "Vero crafts luxury custom sculptures from wedding dresses, blending advanced tech and artistry to immortalize each gown."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "fashion",
+   "evidence": "facts gallery: 'custom sculptures from wedding dresses'; load-4500 'WHERE your WEDDING DRESS BECOMES art.'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "header button 'Get your COMMISSION' in scroll-900 to scroll-9000; scroll-2700 'Vero is a luxury fine-art studio that transforms your wedding dress'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500 centred stacked title; scroll-8100 large picture left with small pictures and text right"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "horizontal-track",
+    "pedestal"
+   ],
+   "evidence": "type-over-picture: scroll-1800 'DESERVES TO LAST forever.' over the sculpture, scroll-5400 'From DRESS, to DATA, to SCULPTURE.' on a full-bleed photo's lower edge; horizontal-track: read.md steps 5-7 FullSizeScrollerStepper sideways ←300px; pedestal: scroll-5400 white sculpture on a plinth"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500 and phone: four-line title fills the screen height"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "load-4500: serif caps with italic lowercase 'your', 'art.'; scroll-3600 'where INNOVATION'"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-4500 to scroll-9000: off-white ground with burnt-orange photo backdrops"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-4500 bride on an orange set, scroll-5400 sculpture photo; read.md 'videos: 2 (2 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "collage"
+   ],
+   "evidence": "scroll-4500 to 6300 edge-to-edge; scroll-8100 and scroll-9000 pictures of mixed sizes packed together"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "phone '100%' with a progress line; load-1200 to load-4500 title fading in with a progress line at the bottom; read.md 'RootLayoutLoader'"
+  },
+  "brandDevice": "serif caps with italic lowercase words, the name cut as a window onto a dress photo",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Get your COMMISSION",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "The brand name cut as a window inside the headline",
+    "does": "puts the logo and the first picture in one mark"
+   },
+   {
+    "pattern": "A three-step phrase 'from A, to B, to C' across a pinned sideways chapter",
+    "does": "explains a process in one line while the pictures change"
+   }
+  ],
+  "note": "Product is a keepsake sculpture made from a wedding dress; sector could also read as culture or other."
+ },
  "scores": {
   "gallery": {
    "ui": 8.12,

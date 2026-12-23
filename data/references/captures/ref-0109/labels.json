@@ -38,7 +38,58 @@
    "about": "Brand site for /zeroz, a self-conditioning food born from Otsuka Pharmaceutical Co., Ltd.'s 'Active Inner Resource' concept."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "facts gallery food/drink: 'a self-conditioning food born from Otsuka Pharmaceutical'; load-2500: green sachet on a desk"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "facts gallery: 'Brand site for /zeroz'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-2500/load-4500: one small square photo centred above a full-width wordmark, logo top right"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500 and phone: the '/zeroz' wordmark spans the full width of the screen"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "load-4500: '/zeroz' drawn lettering with a slashed o"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-400 to load-4500 and phone: near-black ground, grey wordmark, green only on the sachet"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "load-2500: desk scene with the sachet; phone: hand placing the sachet on a side table"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "load-2500 and phone: photo as a small square inside the dark field"
+  },
+  "brandDevice": "a full-width /zeroz wordmark under one small framed photo of the sachet in daily use",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not seen",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Small framed photo set above a wordmark that fills the width",
+    "does": "lets the name carry the first screen while one picture shows the product in use"
+   }
+  ],
+  "note": "Reader could not scroll (read.md: 'the page does not scroll ... stopped at step 2'); scroll frames show only a WebGL light field in white and green. Labelled from the first screen and phone only; no motion recipe could be read."
+ },
  "scores": {
   "gallery": {
    "ui": 8.17,

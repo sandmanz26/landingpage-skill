@@ -1,0 +1,874 @@
+{
+  "target": "https://db-longbow.webflow.io/",
+  "url": "https://db-longbow.webflow.io/",
+  "time": "2026-12-23T12:34:10.448Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30059,
+  "lcpMs": 9328,
+  "lcpElement": {
+    "time": 9328,
+    "size": 153920,
+    "url": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b18a91eb96897d6b22cd33_longbow-hero-image.webp",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 2376,
+  "titleMs": 18203,
+  "hasH1": true,
+  "blockingMs": 1464,
+  "firstLoad": {
+    "kb": 20686,
+    "requests": 82,
+    "byKind": {
+      "html": 23,
+      "css": 25,
+      "js": 188,
+      "image": 1857,
+      "font": 673,
+      "video": 17916,
+      "svg": 5
+    }
+  },
+  "afterScroll": {
+    "kb": 49569,
+    "requests": 109,
+    "byKind": {
+      "html": 23,
+      "css": 25,
+      "js": 188,
+      "image": 3047,
+      "font": 673,
+      "video": 45609,
+      "svg": 5
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6bc1e9f70c63e870aa2e4_longbow-hover-poster.jpg",
+      "natural": [
+        389,
+        218
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/699453b389c0560958407f0a_HP-1.webp",
+      "natural": [
+        2560,
+        1440
+      ],
+      "shown": [
+        370,
+        480
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 229
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b54c73e45bf5c218603026_longbow-roadster.jpg",
+      "natural": [
+        4096,
+        2304
+      ],
+      "shown": [
+        370,
+        480
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 206
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/696f3ad6feb5e65c0e8e794d_AVCG_Longbow.webp",
+      "natural": [
+        950,
+        972
+      ],
+      "shown": [
+        370,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 191
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b43c4a00503ee3a44a52df_longbow-new-image-2.jpg",
+      "natural": [
+        4096,
+        2304
+      ],
+      "shown": [
+        370,
+        480
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 237
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/696f477faa5daae22a49d7ca_003c.webp",
+      "natural": [
+        948,
+        970
+      ],
+      "shown": [
+        370,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 95
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/696f44640e98f91aebeb645a_002c.webp",
+      "natural": [
+        2048,
+        1026
+      ],
+      "shown": [
+        370,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 158
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd827bb1a94982d745a_partner-logo-1.png",
+      "natural": [
+        66,
+        90
+      ],
+      "shown": [
+        80,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd8ceccbbf522a08381_partner-logo-2.png",
+      "natural": [
+        152,
+        90
+      ],
+      "shown": [
+        159,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd8d6b38a4035ad1e3a_partner-logo-3.png",
+      "natural": [
+        138,
+        90
+      ],
+      "shown": [
+        146,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd861a5e3783183ad84_partner-logo-4.png",
+      "natural": [
+        130,
+        90
+      ],
+      "shown": [
+        139,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd8a300cadb24d061bd_partner-logo-5.png",
+      "natural": [
+        116,
+        90
+      ],
+      "shown": [
+        126,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd8b4023932856b47ac_partner-logo-6.png",
+      "natural": [
+        164,
+        90
+      ],
+      "shown": [
+        170,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd86e8e2aa18cf24e23_partner-logo-7.png",
+      "natural": [
+        138,
+        90
+      ],
+      "shown": [
+        146,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd8aa28547d00f8044d_partner-logo-8.png",
+      "natural": [
+        84,
+        90
+      ],
+      "shown": [
+        97,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd8ed835efaedd596ea_partner-logo-9.png",
+      "natural": [
+        76,
+        90
+      ],
+      "shown": [
+        89,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd80a451b7e7aba7feb_partner-logo-10.png",
+      "natural": [
+        176,
+        90
+      ],
+      "shown": [
+        181,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd885a313e6cfc7d2b9_partner-logo-11.png",
+      "natural": [
+        200,
+        90
+      ],
+      "shown": [
+        202,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b6cdd8be1b36fdd3349c92_partner-logo-12.png",
+      "natural": [
+        136,
+        90
+      ],
+      "shown": [
+        144,
+        82
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b7f0937d45df00d581aa5e_longbow-gallery-image-1.jpg",
+      "natural": [
+        4096,
+        2304
+      ],
+      "shown": [
+        370,
+        249
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 362
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/699ec0449febdd02353efe44_LON-20250307-AVCG_LongbowV11.webp",
+      "natural": [
+        2997,
+        3000
+      ],
+      "shown": [
+        370,
+        249
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 245
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b7f09373087cdadb40a4be_longbow-gallery-image-3.jpg",
+      "natural": [
+        4096,
+        2313
+      ],
+      "shown": [
+        370,
+        249
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 277
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b7f092c8dc2f9d2136c1a2_longbow-team-image-1-p-500.jpg",
+      "natural": [
+        101,
+        101
+      ],
+      "shown": [
+        370,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b7f09c9c1146aa8f9604f2_longbow-team-image-2-p-500.jpg",
+      "natural": [
+        101,
+        101
+      ],
+      "shown": [
+        370,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b7f092332b049af5f9733a_longbow-team-image-3-p-500.jpg",
+      "natural": [
+        101,
+        101
+      ],
+      "shown": [
+        370,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg",
+      "natural": [
+        26,
+        16
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg",
+      "natural": [
+        118,
+        12
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    }
+  ],
+  "fonts": {
+    "files": 7,
+    "kb": 673,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Ebgaramond Variablefont Wght 0",
+        "weight": "400 800",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Ebgaramond Variablefont Wght 0",
+        "weight": "400 800",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono V4",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "BebasNeueBold",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Bebas Neue",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "EB Garamond",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "EB Garamond",
+        "weight": "500",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "EB Garamond",
+        "weight": "600",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "EB Garamond",
+        "weight": "700",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "300",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "500",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "600",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "700",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
+  ],
+  "domNodes": 1280,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 9.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://cdn.prod.website-files.com/689c67bcc7193a0725e2aecf/68b18a91eb96897d6b22cd33_longbow-hero-image.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 18.2 s, 8.9 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1464 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 20686 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":23,\"css\":25,\"js\":188,\"image\":1857,\"font\":673,\"video\":17916,\"svg\":5}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "188 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "6 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "229 KB od.website-files.com/689c67bcc7193a0725e2aecf/699453b389c0560958407f0a_HP-1.webp",
+        "206 KB files.com/689c67bcc7193a0725e2aecf/68b54c73e45bf5c218603026_longbow-roadster.jpg",
+        "237 KB es.com/689c67bcc7193a0725e2aecf/68b43c4a00503ee3a44a52df_longbow-new-image-2.jpg",
+        "362 KB om/689c67bcc7193a0725e2aecf/68b7f0937d45df00d581aa5e_longbow-gallery-image-1.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "7 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "2560px file shown at 370px, 229 KB /689c67bcc7193a0725e2aecf/699453b389c0560958407f0a_HP-1.webp",
+        "4096px file shown at 370px, 206 KB 193a0725e2aecf/68b54c73e45bf5c218603026_longbow-roadster.jpg",
+        "4096px file shown at 370px, 237 KB a0725e2aecf/68b43c4a00503ee3a44a52df_longbow-new-image-2.jpg",
+        "2048px file shown at 370px, 158 KB /689c67bcc7193a0725e2aecf/696f44640e98f91aebeb645a_002c.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "12 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "e-files.com/689c67bcc7193a0725e2aecf/68b6cdd827bb1a94982d745a_partner-logo-1.png",
+        "e-files.com/689c67bcc7193a0725e2aecf/68b6cdd8ceccbbf522a08381_partner-logo-2.png",
+        "e-files.com/689c67bcc7193a0725e2aecf/68b6cdd8d6b38a4035ad1e3a_partner-logo-3.png",
+        "e-files.com/689c67bcc7193a0725e2aecf/68b6cdd861a5e3783183ad84_partner-logo-4.png"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "3 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "od.website-files.com/689c67bcc7193a0725e2aecf/699453b389c0560958407f0a_HP-1.webp",
+        "files.com/689c67bcc7193a0725e2aecf/68b54c73e45bf5c218603026_longbow-roadster.jpg",
+        "es.com/689c67bcc7193a0725e2aecf/68b43c4a00503ee3a44a52df_longbow-new-image-2.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "4 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "206 KB 193a0725e2aecf/68b54c73e45bf5c218603026_longbow-roadster.jpg",
+        "237 KB a0725e2aecf/68b43c4a00503ee3a44a52df_longbow-new-image-2.jpg",
+        "362 KB 5e2aecf/68b7f0937d45df00d581aa5e_longbow-gallery-image-1.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "7 font files on first load (673 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "10 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Bebas Neue",
+        "EB Garamond",
+        "EB Garamond"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
+      ]
+    }
+  ]
+}

@@ -39,7 +39,85 @@
    "about": "We combined realistic 3D graphics with sophisticated photo shoots and conceptual images to make a strong impression on visitors."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "scroll-2413 'Thyroid Hero', scroll-3221 'nutritionist-formulated, full-spectrum supplement'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "phone: 'START YOUR BEST GOOD HABIT / RESTORE YOUR THYROID HEALTH' introducing one product"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-1603 to scroll-6463: the jar placed off-centre against short headings on a white field"
+  },
+  "compositions": {
+   "value": [
+    "object-thread",
+    "pedestal"
+   ],
+   "evidence": "object-thread: the same jar in scroll-1603, 2413, 3221, 4034, 6463; pedestal: load-2500 and phone, jar alone on white, scroll-2413 'Thyroid Hero®' set behind it"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-1603 two-line heading at mid size; phone '100%' counter large"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll-1603 'Your Endocrine System, Optimised' grotesk with italic serif 'Optimised'; scroll-4841 italic serif list"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-794 to scroll-8083: white ground with a sage-and-black product"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-1603 to scroll-8083: mostly white space, muted sage"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "scroll-794 rendered box, scroll-4034 jar with lid off, scroll-4841 rendered capsules"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out"
+   ],
+   "evidence": "load-2500, scroll-3221, phone: jar floats with no frame on the white ground"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel"
+   ],
+   "evidence": "read.md steps 3-10: canvas pinned while sections scroll; frames scroll-1603 to 6463: the jar turns, opens and spills capsules"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-2500 '1%' to load-4500 '100%' counter with the jar; read.md 'Preloader_jarWrapper'"
+  },
+  "brandDevice": "one black-and-sage jar that turns, opens and spills capsules as the page scrolls",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not readable in frames (small pill button, scroll-8083)",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One product render that changes pose in each section",
+    "does": "keeps a single-product page about the product without needing new pictures"
+   },
+   {
+    "pattern": "Benefits as stacked italic serif lines with small objects drifting around them",
+    "does": "lists what the product does as a calm typographic index instead of icon cards"
+   }
+  ],
+  "note": "A cookie 'Confirmation' panel covers the lower right from scroll-1603 on (not on the first screen)."
+ },
  "scores": {
   "gallery": {
    "ui": 8.17,

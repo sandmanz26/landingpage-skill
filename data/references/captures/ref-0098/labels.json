@@ -38,7 +38,78 @@
    "about": "A brand world and website for Autopilot, the platform where anyone can launch an investment fund."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "finance",
+   "evidence": "gallery about: 'the platform where anyone can launch an investment fund'; load-2500 'Instant access to the world's capital'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "load-4500: 'Autopilot' wordmark with a 'Launch' button; url launch.joinautopilot.com"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500: portrait off-centre right, floating chart cards around the head, wordmark lower left"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "load-4500: large 'Autopilot' on the lower edge of a full-bleed portrait"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500: wordmark about a third of the screen wide; scroll-900 'Pick your stocks.' smaller"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500 and scroll-900: neutral sans for wordmark and headings"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-1200 to scroll-900: near-black ground, dimly lit photos"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-4500/scroll-900: black and skin tones, colour only in small green and red chart marks"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "ui"
+   ],
+   "evidence": "load-4500: portrait with floating stock-chart cards; scroll-900: hand holding a phone with the app screen and floating ticker cards"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "load-4500 and scroll-900: photo covers the whole screen"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-1200/2500: steering-wheel mark centred on black with only the tagline and name before the hero appears"
+  },
+  "brandDevice": "interface cards floating in the air around a person, lit in the dark",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Launch",
+   "visitorFacts": "no"
+  },
+  "takeaways": [
+   {
+    "pattern": "Product screens floating around a real person",
+    "does": "puts the software into a human scene instead of a laptop mockup"
+   },
+   {
+    "pattern": "Wordmark set as the hero title on the lower edge of the photo",
+    "does": "makes the name the first thing read while the picture carries the mood"
+   }
+  ],
+  "note": "Reader hit its time budget after scroll-900; phone not captured. read.md also measured a stocks marquee (30000ms linear ∞) that was not seen in the frames."
+ },
  "scores": {
   "gallery": {
    "ui": 8.25,

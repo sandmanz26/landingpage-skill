@@ -36,7 +36,85 @@
    "about": "A hand-picked selection of Dubai's rarest luxury real estate at the city's most iconic addresses."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "property",
+   "evidence": "gallery about: 'Dubai's rarest luxury real estate'; read.md title 'Luxury Villas & Penthouses in Dubai'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "phone 390: collection name 'THE PRIVY COLLECTION' with menu and '3D Map' link, no listing or booking form on the first screen"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "after cookies / scroll frames: one centred title over a full-screen render, then a white panel rising with a centred small heading"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "chapter-cover"
+   ],
+   "evidence": "after cookies: 'The art / OF THE SUBLIME' set across a full-bleed black ribbon render; scroll frames 2-11: the cover stays while a white panel ('OF THE RAREST LUXURY HOMES') slides up over it"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "phone 390 and after cookies: title about a third of the width, two lines, no screen-wide type"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "after cookies / phone: script italic 'The art' over roman serif capitals 'OF THE SUBLIME'"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-4500 to scroll frames: black glossy render and white type, then a white panel with dark serif type; no hue"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: black, white and grey only"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "video"
+   ],
+   "evidence": "load-4500: rendered black glossy ribbon; read.md 'videos: 12 (12 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "after cookies / phone 390: render covers the whole first screen edge to edge"
+  },
+  "avoid": {
+   "value": [
+    "scroll-jacking",
+    "popup-first-screen",
+    "loader"
+   ],
+   "evidence": "read.md 'the page does not scroll: it may move on wheel or key events only' while scroll frames at 0px show the white panel moving; read.md 'the page did not scroll until this was pressed: Accept use of cookies'; load-400 to load-2500: blank, then a lone logo mark"
+  },
+  "brandDevice": "a black glossy ribbon render behind a script-plus-capitals serif title",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Open the map",
+   "visitorFacts": "no"
+  },
+  "takeaways": [
+   {
+    "pattern": "Script word stacked over a line of serif capitals",
+    "does": "gives a short promise a luxury voice without a logo or a photo"
+   },
+   {
+    "pattern": "A small map thumbnail in the corner of the cover",
+    "does": "offers the location as the first action for buyers who shop by address"
+   },
+   {
+    "pattern": "Light panel sliding over a dark cover",
+    "does": "marks the turn from mood to the actual collection"
+   }
+  ],
+  "note": "Reader could not scroll natively; the white panel moved on wheel events at 0px, so only the cover and the start of the next panel were seen. Listings and contact were not seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.7,

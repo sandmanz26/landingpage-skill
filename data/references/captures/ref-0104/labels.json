@@ -36,7 +36,73 @@
    "about": "A memorial wall of 32 women carved in plaster relief. Every element is carved, even the chat. Read her life, then talk to her."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery about: 'A memorial wall of 32 women carved in plaster relief. Read her life, then talk to her.'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "header controls 'CARVE HER NAME', 'ASK HER' (read.md hover list); frames: a wall of portraits, each with a name to open her life"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "load-4500, scroll frames and phone: portrait reliefs in a regular grid, four columns desktop, two on the phone"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "all frames: only a small spaced 'HALF THE SKY' and tiny names under portraits"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone: 'HALF THE SKY' in spaced serif capitals; names in small serif"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "every frame: off-white plaster ground and white reliefs, a faint red accent in the header"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "every frame: off-white on off-white, no saturated fields"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "load-2500 to phone: carved plaster portrait reliefs with soft shadows, rendered on one surface"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load-400 blank → load-1200 faint reliefs → load-2500 full; read.md 1200ms '42 animation(s) running', keyframe 'surface'"
+  },
+  "avoid": {
+   "value": [
+    "low-contrast",
+    "tiny-text"
+   ],
+   "evidence": "scroll frames: names under the portraits in small light grey on off-white; reliefs white on off-white"
+  },
+  "brandDevice": "every element carved into one plaster surface, portraits and controls alike",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Carve her name",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One material for the whole interface",
+    "does": "turns a list of people into a single memorial object the visitor moves across"
+   },
+   {
+    "pattern": "Soft light spot following the focus",
+    "does": "marks the portrait in focus without borders or cards"
+   }
+  ],
+  "note": "The wall moves in place: read.md 'the page did not scroll' at every step while the scroll frames show the grid shifted to new portraits (a panned wall, not a scrolling page). Gallery category education."
+ },
  "scores": {
   "gallery": {
    "ui": 8.18,

@@ -39,7 +39,94 @@
    "about": "A bold digital experience for 1367 Studio, combining expressive typography, fluid motion, and playful interactions"
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "load-400: 'Your product outgrew its website. We rebuild it on Next.js & Sanity.'; 'Official Sanity partner for SaaS founders'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "load-400: one service offer with 'BOOK A CALL'; scroll-8088 list of services"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-1200 to scroll-2687: one picture grows from a centred frame to full screen; scroll-3586 full colour band; scroll-8988 globe drawing"
+  },
+  "compositions": {
+   "value": [
+    "chapter-cover",
+    "statement-band",
+    "index-in-type"
+   ],
+   "evidence": "read.md sticky '<div#video-project-inner.sticky.top-0> 900px' with scroll-888 to scroll-2687 the figure held full screen; scroll-3586 and scroll-5387 one centred statement on orange and on black; scroll-8088 services as large type lines with small notes at the right"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "phone: headline about a fifth of the screen wide per line; scroll-5387 statement mid-size"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-400 headline and scroll-8088 list in a sans; small mono-like caps beside the button"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-888 cream; scroll-3586 orange; scroll-4181 black; scroll-7189 white"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-3586: the full screen turns saturated orange; orange 'BOOK A CALL' button at load-400"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-888 to scroll-2687: silhouetted figure with orange goggles; read.md 'videos: 3 (2 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "load-1200: the picture sits in a centred frame on white; load-2500: it fills the screen"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow",
+    "chapter-ground",
+    "reveal-on-entry"
+   ],
+   "evidence": "load-1200 to load-2500: centred frame grows to full bleed, then scroll-888 to scroll-2687 pushes in; scroll-3586 to scroll-7189 ground changes per chapter; read.md step 7 '<div.reveal-mask>', '<div.reveal-line> \"A site that still sells last year's\"'"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "phone: a cookie panel with DECLINE / ACCEPT covers the lower third, under the headline; load-1200 the same panel at bottom left on desktop"
+  },
+  "brandDevice": "a silhouetted figure in glowing orange goggles the camera pushes into",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "BOOK A CALL",
+   "visitorFacts": "no",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "Headline names the client's problem, the next line names the fix",
+    "does": "tells the visitor in two lines whether the service is for them"
+   },
+   {
+    "pattern": "Picture grows from a small centred frame to the full screen",
+    "does": "turns the first scroll into an entrance without a loader"
+   },
+   {
+    "pattern": "Services set as a list of large type lines with small notes",
+    "does": "reads as an index without icon cards"
+   }
+  ],
+  "note": "proof: a testimonial with a portrait and client logos (scroll-7189, scroll-3586)."
+ },
  "scores": {
   "gallery": {
    "ui": 8.49,

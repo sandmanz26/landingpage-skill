@@ -36,7 +36,93 @@
    "about": "A premium web experience for Longbow Motors, creators of British EV sports cars. Clean UI, smooth animations, and bold typography"
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "gallery about: 'Longbow Motors, creators of British EV sports cars'; read.md title 'British Hand-Built Featherweight Sports Cars'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "scroll-2628: 'A NEW SPECIES BORN'; scroll-833/1729: one new car model shown in studio"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-2628, scroll-5324: giant words placed on separate cells of a visible hairline grid with dots at the crossings"
+  },
+  "compositions": {
+   "value": [
+    "statement-band",
+    "pedestal"
+   ],
+   "evidence": "scroll-2628 'A NEW SPECIES BORN' and scroll-5324 'THE SPELL OF LIGHTNESS' as screen-wide lines; scroll-833/1729: the car alone on a plain grey studio field"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-2628, scroll-5324: condensed words spanning the full width"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "scroll-2628/5324: tall condensed capitals; small mono-like body text beside them"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "all frames: grey studio, black chapters, white type; only the green car in scroll-833 carries hue"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-3518/4424: flat grey fields, mostly empty"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "video"
+   ],
+   "evidence": "scroll-833/1729: car on a studio field; scroll-7127/8022: driving footage; read.md 'videos: 19 (18 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-833 and scroll-8022: edge to edge; scroll-7127: footage in a box on black; scroll-8927: photo in one grid cell"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow",
+    "type-as-image",
+    "reveal-on-entry"
+   ],
+   "evidence": "scroll-7127 → scroll-8022: the framed driving film grows to near full screen; read.md step 6 '<div.heading-marquee> \"Speed\" ←375px'; read.md steps 2-4: cards faded in and scaled ×1.12"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "heavy-video"
+   ],
+   "evidence": "load-2500/4500 and phone 390: archer mark with a '.LOADING' pill on a blue-grey field; read.md 'videos: 19 (18 autoplay)'"
+  },
+  "brandDevice": "an archer emblem and condensed screen-wide words on a visible hairline grid",
+  "business": {
+   "priceVisible": "no",
+   "visitorFacts": "no",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "Visible hairline grid with dots at the crossings",
+    "does": "makes the layout itself read as engineering drawing"
+   },
+   {
+    "pattern": "Driving film that starts boxed and grows to full screen",
+    "does": "turns a still product into motion at the moment the copy talks about speed"
+   },
+   {
+    "pattern": "Press logos in one thin row on black",
+    "does": "shows coverage without leaving the dark chapter"
+   }
+  ],
+  "note": "Automotive maker, labelled other. Press logos read from scroll-6218 (a row of publication marks). Primary action not readable in the frames."
+ },
  "scores": {
   "gallery": {
    "ui": 8.28,

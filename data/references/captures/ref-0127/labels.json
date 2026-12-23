@@ -41,7 +41,91 @@
    "about": "Editorial Webflow platform for Jonah Kest's lineage-based yoga teacher trainings. Cinematic photography and refined motion."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "education",
+   "evidence": "load-400 'Grounded yoga education for teachers and practitioners'; scroll-1725 '300hr Teacher Trainings 2027'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-557 to scroll-5821: approach, trainings, studio map, programmes, 'Dharma Conversations' podcast"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-2310 two training cards in a row; scroll-5235 three image cards in a row; scroll-3481 list beside a map"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "load-400 and phone: 'Become the practice. Create the path.' set over a full-bleed portrait"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "phone: headline over four lines at about a tenth of the width; desktop load-400 headline about a third of the width"
+  },
+  "typeStyle": {
+   "value": "mono",
+   "evidence": "load-400, scroll-557, scroll-4065: monospaced type for headline, statements and labels"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-557 and scroll-1725: warm off-white ground; scroll-2896 and scroll-3481: near-black ground; orange-brown photo tones"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-400 to scroll-5821: earthy browns, cream, black; saturation only inside photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "load-400 portrait, scroll-4651 yoga photos; scroll-557 video player (read.md: videos 1)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed",
+    "tilted"
+   ],
+   "evidence": "load-400 edge-to-edge portrait; scroll-2310 and scroll-5235 photos in cards; scroll-1140 photos fanned at angles around a central print"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 8: three <div.interior-collection-item> faded in, <img> scaled ×1.12; step 4 pills faded in"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load-2500, load-4500 and phone: privacy settings panel over the first screen"
+  },
+  "brandDevice": "monospaced type over warm, dim portraits of practice",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "View trainings",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Monospaced headline and labels over warm photography",
+    "does": "gives a wellness offer a sober, documentary voice instead of a soft one"
+   },
+   {
+    "pattern": "Studio list beside a map of locations",
+    "does": "answers 'where can I practise' directly on the home page"
+   },
+   {
+    "pattern": "Programme cards carry a status tag such as 'Available'",
+    "does": "shows at a glance which trainings can still be joined"
+   }
+  ],
+  "note": "Gallery category is sport; read as education because the offer is teacher training."
+ },
  "scores": {
   "gallery": {
    "ui": 7.98,

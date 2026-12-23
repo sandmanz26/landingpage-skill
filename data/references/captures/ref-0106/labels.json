@@ -36,7 +36,30 @@
    "about": "An immersive product story that brings DigiPHY's digital-physical vision to life through motion and interaction."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "gallery about: 'DigiPHY's digital-physical vision'; load-1200 'YOU ARE HOW YOU DESIGN', phone 'DIGIPHY 2.0 by GRAN STUDIO'"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-1200 'HOW YOU DESIGN' and load-2500 'TIMELESS' in wide heavy sans caps"
+  },
+  "imagery": {
+   "value": [
+    "illustration",
+    "3d"
+   ],
+   "evidence": "load-2500: flat red and orange illustration with radio and sign; after 'ENTER STUDIO': blurred 3D studio room behind instructions"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate"
+   ],
+   "evidence": "read.md 'Entrance: the page did not scroll until this was pressed: \"ENTER STUDIO\"'; phone: 'You'll need a desktop for this experience, sorry'"
+  },
+  "note": "Seen mostly as an intro and a gate: load frames are an intro sequence of statements; after 'ENTER STUDIO' every frame is the same instructions overlay ('This is an interactive experience') over a blurred 3D studio; the phone refuses. The studio itself was not seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.18,

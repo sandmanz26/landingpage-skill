@@ -40,7 +40,85 @@
    "about": "Building a digital experience for a next-gen Ukrainian interceptor drone."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "gallery line: 'a next-gen Ukrainian interceptor drone'; scroll-64 'Zirka is a Shahed interceptor with auto-guidance'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-64 header: 'THREAT FEATURES EFFECTIVENESS SYSTEM' and 'CONTACT US' for one product"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-64 to scroll-692: one full-screen render with the headline at the lower left and a thin instrument-like header bar"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "scroll-64: the headline sits on the lower left edge of the full-bleed hangar render"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-64: headline about a quarter of the width in four lines; header text tiny"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-64: sans headline; header 'KYIV, 11:09:44' and navigation set in mono"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-1200 to scroll-692: near-black ground and dark render; orange only in the loader square and header marks"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-64 to scroll-692: dark render lit by one white beam"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "video"
+   ],
+   "evidence": "scroll-64: rendered drone in a hangar; read.md 'canvases: 2, largest covers 100%', 'videos: 5 (1 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll-64 to scroll-692: the render fills the screen edge to edge"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "read.md 'Running at load: 49 animation(s); e.g. blink ... on <span.split-word> | text-fade-in 320ms ... on <span.split-char>'"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-1200 to load-4500: dark screen with a counter line and a growing orange square; phone: the same loader at '77%'"
+  },
+  "brandDevice": "the interceptor lit by one beam in a dark hangar, with a mono instrument bar",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "CONTACT US",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Navigation styled as an instrument readout with place and live time",
+    "does": "gives a technical product a control-room voice before any copy"
+   },
+   {
+    "pattern": "Headline fades while the hero render stays pinned",
+    "does": "hands the first screen from words to the object"
+   }
+  ],
+  "note": "Only the first 692px of a 35640px page were read (small scroll steps); sector is defence hardware. read.md steps 3-9: hero text moves at x0.5 and fades over a pinned render."
+ },
  "scores": {
   "gallery": {
    "ui": 8.49,

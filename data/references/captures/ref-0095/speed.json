@@ -1,0 +1,385 @@
+{
+  "target": "https://premotio.com/",
+  "url": "https://premotio.com/",
+  "time": "2026-12-23T12:32:57.007Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 13805,
+  "lcpMs": 1152,
+  "lcpElement": {
+    "time": 1152,
+    "size": 35424,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Now make it (\nmove\n)"
+  },
+  "fcpMs": 1108,
+  "titleMs": 10047,
+  "hasH1": true,
+  "blockingMs": 696,
+  "firstLoad": {
+    "kb": 1211,
+    "requests": 40,
+    "byKind": {
+      "html": 42,
+      "json": 0,
+      "js": 508,
+      "font": 75,
+      "svg": 38,
+      "css": 12,
+      "image": 535
+    }
+  },
+  "afterScroll": {
+    "kb": 1217,
+    "requests": 42,
+    "byKind": {
+      "html": 42,
+      "json": 0,
+      "js": 512,
+      "font": 75,
+      "svg": 38,
+      "css": 14,
+      "image": 535
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://premotio.com/_nuxt/mark.C6BgRHx3.svg",
+      "natural": [
+        22,
+        22
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://premotio.com/_nuxt/wordmark.BhESjaqX.svg",
+      "natural": [
+        71,
+        17
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://premotio.com/library/wall.webp",
+      "natural": [
+        816,
+        760
+      ],
+      "shown": [
+        390,
+        474
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 122
+    },
+    {
+      "src": "https://premotio.com/pictures/1.webp",
+      "natural": [
+        720,
+        1019
+      ],
+      "shown": [
+        56,
+        75
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 55
+    },
+    {
+      "src": "https://premotio.com/pictures/2.webp",
+      "natural": [
+        720,
+        1019
+      ],
+      "shown": [
+        88,
+        117
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://premotio.com/pictures/3.webp",
+      "natural": [
+        720,
+        1019
+      ],
+      "shown": [
+        44,
+        59
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 94
+    },
+    {
+      "src": "https://premotio.com/pictures/4.webp",
+      "natural": [
+        720,
+        1019
+      ],
+      "shown": [
+        76,
+        101
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 22
+    },
+    {
+      "src": "https://premotio.com/pictures/5.webp",
+      "natural": [
+        720,
+        1019
+      ],
+      "shown": [
+        56,
+        75
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://premotio.com/pictures/6.webp",
+      "natural": [
+        720,
+        1019
+      ],
+      "shown": [
+        66,
+        88
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 22
+    },
+    {
+      "src": "https://premotio.com/pictures/7.webp",
+      "natural": [
+        720,
+        1019
+      ],
+      "shown": [
+        50,
+        67
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://premotio.com/pictures/8.webp",
+      "natural": [
+        720,
+        1019
+      ],
+      "shown": [
+        82,
+        109
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://premotio.com/pictures/9.webp",
+      "natural": [
+        720,
+        1019
+      ],
+      "shown": [
+        44,
+        59
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 12
+    },
+    {
+      "src": "https://premotio.com/customization/panel-still.webp",
+      "natural": [
+        2016,
+        1864
+      ],
+      "shown": [
+        358,
+        331
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 89
+    },
+    {
+      "src": "https://premotio.com/_nuxt/mark-on-dark.CNBO27cc.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        81,
+        81
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://premotio.com/_nuxt/wordmark-on-dark.Bh-0pk6H.svg",
+      "natural": [
+        77,
+        18
+      ],
+      "shown": [
+        260,
+        62
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 75,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Loader Digits",
+        "weight": "500",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Inter Tight",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1532,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 10.0 s, 8.9 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 696 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "508 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Loader Digits"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1532 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

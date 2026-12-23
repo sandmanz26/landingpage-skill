@@ -42,7 +42,93 @@
    "about": "Jesko Jets provides global private jet charters, offering tailored, secure and seamless VIP air travel."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "gallery line: 'global private jet charters ... VIP air travel'; scroll-6289: 'Gulfstream 650ER Ultra-long-range Aircraft'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-896 onward: fixed 'Book the Flight' button; scroll-7187 service list '24/7 availability', 'Onboard services', 'Pets'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-4487: 'Fly in' and 'Luxury' split either side of a centred jet; scroll-8088/8985: giant 'Global' behind a globe with a tall card over it"
+  },
+  "compositions": {
+   "value": [
+    "pedestal",
+    "object-thread"
+   ],
+   "evidence": "scroll-4487: the jet alone on a beige field with 'Fly in Luxury' crossing behind it; scroll-4487 → 5384 → 6289: the same jet from nose, top and as a seat plan"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-8088/8985: 'Global' spans the full width; scroll-4487 'Fly in Luxury' across the screen"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-4487 'Fly in Luxury' and scroll-6289 '650ER' in a wide extended grotesk"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-896 sky blue, scroll-4487 beige, scroll-7187 cream, scroll-8088 dark brown: each chapter has its own ground"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-896 to scroll-8985: soft sky, beige and brown grounds, no saturated accents"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "3d"
+   ],
+   "evidence": "scroll-896/2688: cloud and sky photos; scroll-4487/5384: rendered jet; scroll-7187: cabin photo with a dog"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "cut-out",
+    "framed"
+   ],
+   "evidence": "scroll-896: sky edge to edge; scroll-4487: jet without background; scroll-7187: cabin photo in a frame beside an accordion"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md sticky <div.jet>/<div.jet-switcher> and step 6 '<img.img-jet> ×0.34' with frames scroll-4487 → 6289; read.md step 2 and step 4 'faded in 8 (<div.char> \"F\"; \"y\"; \"L\"; \"u\")'"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500: dark screen, read.md '0 text element(s) visible' at 4500ms; facts entrance loader; phone frame still on 'Private jet charter worldwide'"
+  },
+  "brandDevice": "one private jet seen from every side, from nose to seat plan, as the page scrolls",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Book the Flight",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "The product turned in stages across one pinned chapter",
+    "does": "shows the object, its scale and its interior plan without leaving the same picture"
+   },
+   {
+    "pattern": "Headline split in two with the object standing in the gap",
+    "does": "makes the object part of the sentence"
+   },
+   {
+    "pattern": "Booking button fixed at the bottom centre of every screen",
+    "does": "keeps the one action in reach through a long visual story"
+   }
+  ],
+  "note": "Private aviation (travel) has no sector in the vocabulary, so 'other'. Phone number and email are in the header (scroll-896). '5K+ flights' and 'over 5,000 missions' are the proof seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.07,

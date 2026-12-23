@@ -38,7 +38,84 @@
    "about": "As an expert WordPress Agency, we've worked with Price & Pierce since 2018. We supported them with a second website in 2026."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "gallery line and title 'Timber, Plywood & Panel Products | Leading Importer & Supplier': a trade importer, no matching sector"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-400 to scroll-7029: company story, stats, products, 'Can we help? Let's talk' contact close"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-3509 to scroll-5621: picture panel on the left two thirds, narrow text column on the right; scroll-1397 stats in a ruled table"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "load-400 to load-4500 and phone: 'PRICE & PIERCE' set across the centre of a full-bleed timber video"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-400: wordmark about a fifth of the width; scroll-2805 'Discover our Difference' and scroll-1397 stats as the large lines"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-695, scroll-2805, scroll-7029: light neutral sans for headings, stats and body"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-695 and scroll-6325: deep forest green ground; scroll-2101 and scroll-7029: off-white ground; small gold-tan buttons"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-695 to scroll-7029: muted green, off-white and wood tones, no saturated fields"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "load-4500 and phone: machinery and log video in the hero (read.md: videos 1, 1 autoplay); scroll-3509 aerial forest, scroll-4917 ship photos"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-400: edge-to-edge hero video; scroll-3509 to scroll-5621 photos held inside a panel beside white text cards; scroll-6325 two product photos in cells"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md steps 1, 3, 9, 10: words of each paragraph fade in one after another (<span> 'Pierce', 'have', 'been'); scroll-695 last words still grey"
+  },
+  "brandDevice": "timber shown as raw material in motion: logs, mills and ships in full-bleed film behind a plain wordmark",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "A stats table with three large figures and a small label each, on a dark ground",
+    "does": "states the scale of a trade business in one glance before any product copy"
+   },
+   {
+    "pattern": "Photo panel beside a narrow text card, repeated per topic",
+    "does": "gives each service its own scene while the reading column stays in one place"
+   },
+   {
+    "pattern": "Paragraph words fade in one after another",
+    "does": "slows the reader into the company story without hiding the text for long"
+   }
+  ],
+  "note": "B2B timber importer; sector 'other' (could also read as commerce). Cookie bar covers the bottom of every scroll frame."
+ },
  "scores": {
   "gallery": {
    "ui": 8.03,

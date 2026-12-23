@@ -1,0 +1,392 @@
+{
+  "target": "https://launch.joinautopilot.com/",
+  "url": "https://launch.joinautopilot.com/",
+  "time": "2026-12-23T12:35:42.515Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 31396,
+  "lcpMs": 2268,
+  "lcpElement": {
+    "time": 2268,
+    "size": 41652,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Autopilot"
+  },
+  "fcpMs": 2268,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 9612,
+  "firstLoad": {
+    "kb": 4716,
+    "requests": 51,
+    "byKind": {
+      "html": 37,
+      "css": 39,
+      "font": 35,
+      "js": 423,
+      "image": 373,
+      "other": 2782,
+      "video": 1025,
+      "json": 2
+    }
+  },
+  "afterScroll": {
+    "kb": 9096,
+    "requests": 72,
+    "byKind": {
+      "html": 37,
+      "css": 39,
+      "font": 35,
+      "js": 643,
+      "image": 497,
+      "other": 2788,
+      "video": 5056,
+      "json": 2
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/6a07168d6f6cfe1d38b6d627/6a2086d5a00986282a7ca089_shadow-p-800.webp",
+      "natural": [
+        390,
+        108
+      ],
+      "shown": [
+        390,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a07168d6f6cfe1d38b6d627/6acdd8b34b53c2dff5ac7fbb_p.webp",
+      "natural": [
+        351,
+        716
+      ],
+      "shown": [
+        197,
+        402
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a07168d6f6cfe1d38b6d627/6a0dbdb8ad8453c1d5f98e77_card-p-800.webp",
+      "natural": [
+        351,
+        188
+      ],
+      "shown": [
+        215,
+        115
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6ac4ace56b8df0510da1241f_image%201053.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        366,
+        352
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6ac4acf66b8df0510da14fa7_image%201058-p-800.webp",
+      "natural": [
+        366,
+        361
+      ],
+      "shown": [
+        366,
+        352
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6ac4ad0445f853dbf961b123_image%201054-p-800.webp",
+      "natural": [
+        366,
+        361
+      ],
+      "shown": [
+        366,
+        352
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6ac4ad8170af4c97eefd5590_image%201059-p-800.webp",
+      "natural": [
+        366,
+        361
+      ],
+      "shown": [
+        366,
+        352
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6ac4ad13c10d9dc994c2db86_image%201056.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        366,
+        352
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6a203e2b9ccc71274331838a_squircle-WarrenBuffet.webp",
+      "natural": [
+        344,
+        280
+      ],
+      "shown": [
+        140,
+        114
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6a203e3ca2a7f9a05ddab203_squircle-KenGriffin.webp",
+      "natural": [
+        344,
+        280
+      ],
+      "shown": [
+        140,
+        114
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6a203e46d5d3c443c9cff602_squircle-JimSimons.webp",
+      "natural": [
+        344,
+        280
+      ],
+      "shown": [
+        140,
+        114
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6a203e502e52e36a2c8d3730_squircle-BenjaminGraham.webp",
+      "natural": [
+        344,
+        280
+      ],
+      "shown": [
+        140,
+        114
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a0efaf7aa7c11173bccc22d/6a203e59d6a5778fa22a647a_squircle-JohnNeff.webp",
+      "natural": [
+        344,
+        280
+      ],
+      "shown": [
+        140,
+        114
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a07168d6f6cfe1d38b6d627/6aaab00e66f95968b7fb958b_ph_02.webp",
+      "natural": [
+        390,
+        845
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 42
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a07168d6f6cfe1d38b6d627/6aabebe691fde23fdceff3c3_footer_FG_Mobile_V3-p-800.webp",
+      "natural": [
+        390,
+        649
+      ],
+      "shown": [
+        390,
+        650
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 58
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 35,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Fkgrotesk",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1604,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 9612 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4716 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":37,\"css\":39,\"font\":35,\"js\":423,\"image\":373,\"other\":2782,\"video\":1025,\"json\":2}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "423 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "13 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "te-files.com/6a07168d6f6cfe1d38b6d627/6a2086d5a00986282a7ca089_shadow-p-800.webp",
+        ".prod.website-files.com/6a07168d6f6cfe1d38b6d627/6acdd8b34b53c2dff5ac7fbb_p.webp",
+        "site-files.com/6a07168d6f6cfe1d38b6d627/6a0dbdb8ad8453c1d5f98e77_card-p-800.webp",
+        "te-files.com/6a0efaf7aa7c11173bccc22d/6ac4ace56b8df0510da1241f_image%201053.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1604 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}
