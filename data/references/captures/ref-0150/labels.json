@@ -36,7 +36,83 @@
    "about": "Full redesign of Greenlock, independent oversight for family offices. 3D glass, animated product icons and illustrated insights."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "finance",
+   "evidence": "read.md title 'Independent Wealth Oversight for Family Offices'; load 2500: 'Your Wealth. Fully Accounted.'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll 2316-3474: 'Explore our products' list of oversight services (Fee Benchmarking & Reduction, Investment Performance Audit, Real Estate Assets Monitoring)"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll 2316-3474: product rows in fixed columns (name, icon, description); scroll 1544: two text columns"
+  },
+  "compositions": {
+   "value": [
+    "statement-band"
+   ],
+   "evidence": "scroll 772: centred line 'We provide independent oversight for more than $2 billion in assets' with press marks under it"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load 2500: small hero heading at the left over a large abstract picture; phone: 'Your Wealth. Fully Accounted.' at moderate size"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone and scroll 1158: headings in a serif ('Wealth owner defines investment strategy') with sans body text"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load 1200 and phone: lavender and deep green blades on a pale grey ground; scroll frames keep only these two accents"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll frames: pale grey and white grounds with soft glass objects"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "video"
+   ],
+   "evidence": "scroll 1158 and 2702: glass crystal and icon objects; read.md 'videos: 2 (2 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "load 1200 and phone: the blurred blade picture fills the first screen"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 6-9: 'faded in 3 (<h2.v2-h1> \"Explore our products\"; <a.v2-products-list-line>...)'"
+  },
+  "brandDevice": "lavender and green glass blades with small glass objects as product icons",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "View products",
+   "visitorFacts": "no",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "One audited figure as a centred sentence followed by press marks",
+    "does": "states scale and credibility in a single quiet band"
+   },
+   {
+    "pattern": "Service list as rows of name, small 3D icon and one-line description",
+    "does": "makes a long product range scannable and evenly weighted"
+   },
+   {
+    "pattern": "Two-colour abstract picture behind a small serif headline",
+    "does": "sets a calm, premium tone without photos of people or money"
+   }
+  ],
+  "note": "Bank logos (Julius Bär, Citibank, Morgan Stanley) appear as 'we keep tabs on all major private wealth managers', not as clients."
+ },
  "scores": {
   "gallery": {
    "ui": 7.6,

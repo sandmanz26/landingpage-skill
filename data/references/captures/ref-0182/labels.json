@@ -38,7 +38,91 @@
    "about": "The words the web took from print: fold, web, markup, leading, cut and paste. Hot off the press."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery: 'The words the web took from print ... Hot off the press' (entertainment); read.md title 'The Fold. Every story true.'"
+  },
+  "pageType": {
+   "value": "editorial",
+   "evidence": "load 1200 ms: a newspaper masthead 'The Fold' with edition, weather and date lines; scroll 2034-2848 px: columns of articles"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll 1628-2848 px: newspaper columns, rules and boxed panels on a strict column grid"
+  },
+  "compositions": {
+   "value": [
+    "statement-band",
+    "chapter-cover"
+   ],
+   "evidence": "load 1200 ms: 'to the top half' set in a full-width dark band under the headline; scroll 3255 px: 'Web' page opens with a giant word in a dark band as a new page cover"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load 1200 ms and phone 390: the headline 'Best stories move to the top half' fills the width in very large type"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "phone 390: condensed serif headline with an italic serif standfirst 'Papers go on sale folded, and editors notice what shows'"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load 1200 ms and scroll 1628 px: black ink on newsprint cream, yellow as the one accent, small press colour bars at the top"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 2034-2848 px: cream ground, black ink, small accent strips only"
+  },
+  "imagery": {
+   "value": [
+    "illustration",
+    "3d"
+   ],
+   "evidence": "scroll 406 and 3662 px: halftone illustrations of a press and a paper roll; scroll 813 px: the printed sheet tilted in 3D on black (read.md: 9 WebGL canvases)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "tilted"
+   ],
+   "evidence": "scroll 406 px: illustrations boxed inside the page columns; scroll 813-1219 px: the whole sheet tilted in perspective"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "reveal-on-entry"
+   ],
+   "evidence": "load 400 ms: blurred press-roll frame before the page lands at 1200 ms (read.md: press-cover, lead-in keyframes, 4 animations at 400 ms); read.md step 4: faded in 3 <section.band>"
+  },
+  "avoid": {
+   "value": [
+    "tiny-text"
+   ],
+   "evidence": "scroll 2441-2848 px: dense small body copy and captions in narrow columns"
+  },
+  "brandDevice": "a printed newspaper front page as the whole interface, down to press colour bars and page folds",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Press",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "A familiar print object as the page grammar",
+    "does": "masthead, columns and folio lines make the structure readable before any word is read"
+   },
+   {
+    "pattern": "Headline with its key phrase reversed out in a dark band",
+    "does": "puts the stress of the sentence on one line without changing the font"
+   },
+   {
+    "pattern": "A row of big figures with tiny captions between articles",
+    "does": "breaks long reading with four quick facts"
+   }
+  ]
+ },
  "scores": {
   "gallery": {
    "ui": 8.37,

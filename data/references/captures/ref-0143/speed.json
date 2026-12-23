@@ -1,0 +1,152 @@
+{
+  "target": "https://d3m0q7z5oju837.cloudfront.net/#/",
+  "url": "https://d3m0q7z5oju837.cloudfront.net/#/",
+  "time": "2026-12-23T16:16:55.675Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 18383,
+  "lcpMs": 7316,
+  "lcpElement": {
+    "time": 7316,
+    "size": 22659,
+    "url": "https://d3m0q7z5oju837.cloudfront.net/static/logo-full-CUpZsc97.svg",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 4804,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 649,
+  "firstLoad": {
+    "kb": 3415,
+    "requests": 38,
+    "byKind": {
+      "html": 3,
+      "js": 719,
+      "css": 14,
+      "font": 139,
+      "image": 105,
+      "svg": 23,
+      "json": 5,
+      "other": 2406
+    }
+  },
+  "afterScroll": {
+    "kb": 3415,
+    "requests": 38,
+    "byKind": {
+      "html": 3,
+      "js": 719,
+      "css": 14,
+      "font": 139,
+      "image": 105,
+      "svg": 23,
+      "json": 5,
+      "other": 2406
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://d3m0q7z5oju837.cloudfront.net/static/vignetting-fvAgR1-P.avif",
+      "natural": [
+        2000,
+        2000
+      ],
+      "shown": [
+        474,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 91
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 139,
+    "formats": [
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "GTEestiDisplay",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "GTEestiDisplay",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "GTEestiDisplay",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 72,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 7.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "div https://d3m0q7z5oju837.cloudfront.net/static/logo-full-CUpZsc97.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 649 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3415 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":3,\"js\":719,\"css\":14,\"font\":139,\"image\":105,\"svg\":23,\"json\":5,\"other\":2406}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "719 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://d3m0q7z5oju837.cloudfront.net/static/vignetting-fvAgR1-P.avif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    }
+  ]
+}

@@ -36,7 +36,93 @@
    "about": "An immersive digital experience for PREVENT, combining cinematic motion, interactive storytelling and modern security solutions."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "read.md title 'Empresa de Cámaras de Seguridad y Videovigilancia | PREVENT'; phone: 'Especialistas en seguridad para comunidades de vecinos'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll 2411-7840: chapters '01 · Cámaras de seguridad', '02 · Control de accesos', '03 · Alarmas'; scroll 659: '¿Quieres que te llamemos?' callback form"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 2411-7840: one product centred per screen over a giant background word, copy at the lower left"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "pedestal"
+   ],
+   "evidence": "load 1200 and phone: headline over a full-bleed Madrid skyline at dusk; scroll 2411-7840: camera, access reader and alarm each centred alone over a giant word 'VER', 'CONTROLAR', 'PROTEGER'"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll 2411-7840: background words 'VER', 'CONTROLAR', 'PROTEGER' run past the screen edges"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "phone: 'ESPECIALISTAS EN SEGURIDAD PARA COMUNIDADES DE VECINOS' in condensed bold capitals; mono HUD labels 'REC CAM 01'"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll frames: near-black green ground throughout with bright green accents"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll 5614: glowing green rings around the access reader; green headline words and buttons"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "3d"
+   ],
+   "evidence": "load 1200: Madrid towers at sunset photo; scroll 1595-7840: rendered dome camera, access reader with card, alarm units"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "cut-out"
+   ],
+   "evidence": "load 1200: skyline photo fills the screen inside a camera viewfinder frame; scroll 1595-7840: products without background on the dark ground"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "build-on-scroll",
+    "state-change"
+   ],
+   "evidence": "read.md 'vf-in 1400ms', 'fade-in 800ms on <div.hud>', 'hl-scan 1100ms' (load 400 green ground, then photo, viewfinder and HUD); scroll 2411-3997: the camera comes apart into labelled parts and closes again; scroll 4804-5614: a card reaches the reader and green rings light"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load 4500 and phone: a 'COOKIES' panel with Denegar/Configurar/Aceptar covers the lower first screen and remains in every scroll frame"
+  },
+  "brandDevice": "a security-camera viewfinder (REC, CAM 01, timestamp) framing the city and the products",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Más información",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One verb per product line set huge behind the product (see, control, protect)",
+    "does": "names what each product does for the customer before any copy is read"
+   },
+   {
+    "pattern": "The first screen framed as the brand's own camera view",
+    "does": "makes the service itself the frame of the page"
+   },
+   {
+    "pattern": "A product that opens into its parts as the visitor scrolls",
+    "does": "shows what is inside without a spec table"
+   }
+  ],
+  "note": "Sector is security installation for residential communities (no vocabulary value; could also read as property). Phone number in the header counted as visitor facts. Spanish-language site."
+ },
  "scores": {
   "gallery": {
    "ui": 7.35,

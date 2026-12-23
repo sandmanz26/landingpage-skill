@@ -36,7 +36,78 @@
    "about": "A walkable 3D gift town built with WebGL. Stroll Pine Street, step into gift shops, and find curated gift guides from Fine Goods."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "scroll-2286 to scroll-5334: product cards with heart and bag buttons, 'Shop by department'; phone 'Save it to your bag'"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll-4572/5334: browse by occasion and by department, card grids of gifts; phone bottom bar Home, Gift Finder, Bag"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-762 to scroll-6096: rows of equal cards in a regular column grid under a fixed header"
+  },
+  "compositions": {
+   "value": [
+    "window-open"
+   ],
+   "evidence": "load-400 and phone: one rounded window with a 3D street scene opening the page, the shop grid below"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll-762: 'Welcome to Fine Goods, a street of gift shops' about 3x body; card titles small"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "load-400, scroll-762, phone: headings and logo in a serif; body in sans"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-400 and scroll-6858/7620: royal blue bands and white, with a gold 'Walk into town' button"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-400 and scroll-7620: saturated blue header and footer fields"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-product"
+   ],
+   "evidence": "load-1200 and phone: rendered walkable street of shops; scroll-2286 to scroll-3810: product photos of mugs, ornaments, prints"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "phone and load-400: the 3D scene in a rounded frame; scroll-2286 to scroll-3810: product photos in bordered cards"
+  },
+  "avoid": {
+   "value": [
+    "tiny-text"
+   ],
+   "evidence": "scroll-1524 to scroll-6096: card descriptions and category labels set very small in dense grids"
+  },
+  "brandDevice": "a walkable 3D street of gift shops as the front door of the store",
+  "business": {
+   "primaryAction": "Walk into town",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "An explorable scene offered first, with a 'skip to the guides' link under it",
+    "does": "gives a playful entry without blocking visitors who just want to shop"
+   },
+   {
+    "pattern": "Browse by occasion, recipient and department as separate card rows",
+    "does": "lets a gift buyer start from the person or the date instead of a product type"
+   }
+  ],
+  "note": "No scroll motion measured (read.md: no fades, scales or sideways movement); only hover colour changes. Prices on cards are not legible in the frames."
+ },
  "scores": {
   "gallery": {
    "ui": 7.8,

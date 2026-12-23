@@ -1,0 +1,928 @@
+{
+  "target": "https://ottoobjects.com/",
+  "url": "https://ottoobjects.com/",
+  "time": "2026-12-23T16:17:32.619Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30031,
+  "lcpMs": 3224,
+  "lcpElement": {
+    "time": 3224,
+    "size": 5110,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "VASE U (III)"
+  },
+  "fcpMs": 2856,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 391,
+  "firstLoad": {
+    "kb": 9164,
+    "requests": 61,
+    "byKind": {
+      "html": 13,
+      "font": 21,
+      "image": 7567,
+      "js": 145,
+      "css": 14,
+      "svg": 5,
+      "json": 1399
+    }
+  },
+  "afterScroll": {
+    "kb": 9165,
+    "requests": 63,
+    "byKind": {
+      "html": 13,
+      "font": 21,
+      "image": 7567,
+      "js": 145,
+      "css": 14,
+      "svg": 6,
+      "json": 1399,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://ottoobjects.com/img/hero/vase-bare-1600.avif",
+      "natural": [
+        406,
+        406
+      ],
+      "shown": [
+        554,
+        554
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 358
+    },
+    {
+      "src": "https://ottoobjects.com/img/story/vase-34-480.avif",
+      "natural": [
+        43,
+        53
+      ],
+      "shown": [
+        150,
+        186
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://ottoobjects.com/img/story/vase-front-480.avif",
+      "natural": [
+        43,
+        53
+      ],
+      "shown": [
+        150,
+        186
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://ottoobjects.com/img/story/vase-above-480.avif",
+      "natural": [
+        43,
+        53
+      ],
+      "shown": [
+        150,
+        186
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://ottoobjects.com/img/story/vase-top-480.avif",
+      "natural": [
+        43,
+        53
+      ],
+      "shown": [
+        150,
+        186
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://ottoobjects.com/img/story/vase-top-empty-480.avif",
+      "natural": [
+        43,
+        53
+      ],
+      "shown": [
+        150,
+        186
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://ottoobjects.com/img/story/vase-top-cut.webp",
+      "natural": [
+        295,
+        1497
+      ],
+      "shown": [
+        56,
+        282
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 106
+    },
+    {
+      "src": "https://ottoobjects.com/img/after/spiral-kitchen.webp",
+      "natural": [
+        1600,
+        1073
+      ],
+      "shown": [
+        477,
+        320
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 449
+    },
+    {
+      "src": "https://ottoobjects.com/img/story/vase-above-960.webp",
+      "natural": [
+        960,
+        1192
+      ],
+      "shown": [
+        258,
+        320
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 65
+    },
+    {
+      "src": "https://ottoobjects.com/img/after/spiral-living.webp",
+      "natural": [
+        1600,
+        1073
+      ],
+      "shown": [
+        477,
+        320
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 411
+    },
+    {
+      "src": "https://ottoobjects.com/img/story/vase-34-960.webp",
+      "natural": [
+        960,
+        1192
+      ],
+      "shown": [
+        258,
+        320
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 208
+    },
+    {
+      "src": "https://ottoobjects.com/img/after/spiral-column.webp",
+      "natural": [
+        1600,
+        1986
+      ],
+      "shown": [
+        258,
+        320
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 658
+    },
+    {
+      "src": "https://ottoobjects.com/img/story/vase-front-960.webp",
+      "natural": [
+        960,
+        1192
+      ],
+      "shown": [
+        258,
+        320
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 210
+    },
+    {
+      "src": "https://ottoobjects.com/img/card/vase-u-I-front.svg",
+      "natural": [
+        492,
+        884
+      ],
+      "shown": [
+        32,
+        57
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://ottoobjects.com/img/card/vase-u-II-front.svg",
+      "natural": [
+        772,
+        884
+      ],
+      "shown": [
+        50,
+        57
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://ottoobjects.com/img/card/vase-u-III-front.svg",
+      "natural": [
+        1052,
+        884
+      ],
+      "shown": [
+        68,
+        57
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://ottoobjects.com/img/collection/vase-wide.webp",
+      "natural": [
+        1600,
+        1987
+      ],
+      "shown": [
+        358,
+        501
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 437
+    },
+    {
+      "src": "https://ottoobjects.com/img/collection/chair-wide.webp",
+      "natural": [
+        1600,
+        1987
+      ],
+      "shown": [
+        358,
+        501
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 478
+    },
+    {
+      "src": "https://ottoobjects.com/img/collection/table-wide.webp",
+      "natural": [
+        1600,
+        1987
+      ],
+      "shown": [
+        358,
+        501
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 495
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/plate-wide.webp",
+      "natural": [
+        4138,
+        3090
+      ],
+      "shown": [
+        645,
+        482
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1567
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/A-studio-v2.webp",
+      "natural": [
+        2752,
+        1536
+      ],
+      "shown": [
+        429,
+        239
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 335
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/f1-lying-shadow.webp",
+      "natural": [
+        626,
+        233
+      ],
+      "shown": [
+        98,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 10
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/f1-lying.webp",
+      "natural": [
+        665,
+        261
+      ],
+      "shown": [
+        104,
+        41
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 24
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/f2-lying-shadow.webp",
+      "natural": [
+        714,
+        292
+      ],
+      "shown": [
+        111,
+        46
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 13
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/f2-lying.webp",
+      "natural": [
+        776,
+        341
+      ],
+      "shown": [
+        121,
+        53
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/f3-lying-shadow.webp",
+      "natural": [
+        495,
+        288
+      ],
+      "shown": [
+        77,
+        45
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/f3-lying.webp",
+      "natural": [
+        722,
+        448
+      ],
+      "shown": [
+        113,
+        70
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 65
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/vase-cutout-v2.webp",
+      "natural": [
+        707,
+        601
+      ],
+      "shown": [
+        110,
+        94
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 70
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/f1-standing.webp",
+      "natural": [
+        232,
+        252
+      ],
+      "shown": [
+        36,
+        39
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/f2-standing.webp",
+      "natural": [
+        345,
+        967
+      ],
+      "shown": [
+        54,
+        151
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://ottoobjects.com/img/bouquet/h/f3-standing.webp",
+      "natural": [
+        396,
+        293
+      ],
+      "shown": [
+        62,
+        46
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/iii-column.webp",
+      "natural": [
+        1280,
+        1600
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 379
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/iii-2.webp",
+      "natural": [
+        1280,
+        1600
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 323
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/iii-1.webp",
+      "natural": [
+        1280,
+        1600
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 224
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/ii-1.webp",
+      "natural": [
+        1280,
+        1600
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 101
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/ii-2.webp",
+      "natural": [
+        1280,
+        1600
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 159
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/i-1.webp",
+      "natural": [
+        1280,
+        1600
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 110
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/iii-column-t.webp",
+      "natural": [
+        64,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/iii-2-t.webp",
+      "natural": [
+        64,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/iii-1-t.webp",
+      "natural": [
+        64,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/ii-1-t.webp",
+      "natural": [
+        64,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/ii-2-t.webp",
+      "natural": [
+        64,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://ottoobjects.com/img/pdp/i-1-t.webp",
+      "natural": [
+        64,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 21,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "OTF APR15",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 967,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.2 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "h1 VASE U (III)"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 9164 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":13,\"font\":21,\"image\":7567,\"js\":145,\"css\":14,\"svg\":5,\"json\":1399}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "14 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "358 KB https://ottoobjects.com/img/hero/vase-bare-1600.avif",
+        "449 KB https://ottoobjects.com/img/after/spiral-kitchen.webp",
+        "411 KB https://ottoobjects.com/img/after/spiral-living.webp",
+        "208 KB https://ottoobjects.com/img/story/vase-34-960.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "13 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1600px file shown at 477px, 449 KB https://ottoobjects.com/img/after/spiral-kitchen.webp",
+        "960px file shown at 258px, 65 KB https://ottoobjects.com/img/story/vase-above-960.webp",
+        "1600px file shown at 477px, 411 KB https://ottoobjects.com/img/after/spiral-living.webp",
+        "960px file shown at 258px, 208 KB https://ottoobjects.com/img/story/vase-34-960.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "9 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://ottoobjects.com/img/bouquet/h/plate-wide.webp",
+        "https://ottoobjects.com/img/bouquet/h/f1-lying-shadow.webp",
+        "https://ottoobjects.com/img/bouquet/h/f1-lying.webp",
+        "https://ottoobjects.com/img/bouquet/h/f2-lying-shadow.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "23 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://ottoobjects.com/img/story/vase-top-cut.webp",
+        "https://ottoobjects.com/img/after/spiral-kitchen.webp",
+        "https://ottoobjects.com/img/story/vase-above-960.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "OTF APR15"
+      ]
+    }
+  ]
+}

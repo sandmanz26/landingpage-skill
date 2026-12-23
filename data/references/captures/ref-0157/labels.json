@@ -38,7 +38,71 @@
    "about": "Las Vegas home appraiser. Every page draws its own blueprint, line by line, and the site turns day or night with the local sun."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "property",
+   "evidence": "gallery 'Las Vegas home appraiser'; load-400: 'Certified Residential Appraiser for Las Vegas & Clark County'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-1446: list of appraisal types (estate, divorce, tax appeal, litigation) each with 'Learn more'"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-1446, scroll-5086: aligned two-column text lists; drawings sit in their own column (scroll-2902, scroll-3630)"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-400: centred serif headline at modest size, small sans lede; section heads (scroll-719) similar scale"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "phone: 'Certified Residential Appraiser for' upright serif, 'Las Vegas & Clark County' in italic; mono coordinates line above"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-4500 to scroll-7265: navy blue lines and type on white/pale grey, navy footer band (scroll-6542)"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: white and pale grey grounds, thin navy line work"
+  },
+  "imagery": {
+   "value": [
+    "illustration"
+   ],
+   "evidence": "load-4500: blueprint line drawing of a house; scroll-2902 floor plan; scroll-4358, scroll-5814 line drawings; phone caption 'Illustration, not a specific property'"
+  },
+  "motionRecipes": {
+   "value": [
+    "draw-line",
+    "reveal-on-entry"
+   ],
+   "evidence": "load-400 to load-4500: house drawing builds from stray lines to full elevation; read.md keyframes tre-reveal, tre-rule, studio-reveal; each scroll step 'faded in' h2 and p.s-lede"
+  },
+  "brandDevice": "architectural line drawings that draw themselves, one per section, like a set of blueprints",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Get a Fee Quote",
+   "visitorFacts": "yes",
+   "proof": "certificates"
+  },
+  "takeaways": [
+   {
+    "pattern": "Line drawing of the subject that draws itself under the headline",
+    "does": "shows the service's precision as the page loads without needing a photo"
+   },
+   {
+    "pattern": "Credential strip directly below the first screen",
+    "does": "puts licences and standards where a cautious professional buyer looks first"
+   },
+   {
+    "pattern": "Three-step request-inspection-report line with a stated turnaround",
+    "does": "makes the process and response time concrete before the contact band"
+   }
+  ],
+  "note": "Credential labels (NV Licensed, FHA, USPAP-type chips) read from scroll-719 at small size; day/night switch from the gallery note was not seen in the frames."
+ },
  "scores": {
   "gallery": {
    "ui": 7.1,

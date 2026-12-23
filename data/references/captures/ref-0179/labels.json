@@ -38,7 +38,57 @@
    "about": "The website is a smooth visual experience designed to showcase his portfolio through rich imagery and fluid interactions."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "read.md title 'Giordano Betti - Independent Cinematographer'; phone 390: 'an independent cinematographer based in Tuscany but available worldwide'"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll frames: one project per screen, 'Documentary 60 YEARS OF FELSINA', 'Music video NOOB', 'JUPITER', 'AVAVAV X ADIDAS SS25' with role and year beside each"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll frames: one centred title with small category above and credits to its right, name top left, nav 'Works · About · Contact', a thin vertical indicator at left"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll frames: project titles about three times the small metadata, on a mostly empty screen"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "scroll frames: titles 'JUPITER', 'PARLAMI D'AMORE MARIU' in a narrow high-contrast serif in capitals; metadata in a small sans"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "every frame: near-black ground with off-white type"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "every frame: no accent colour"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking"
+   ],
+   "evidence": "load-2500, load-4500: 'Media loading' bar with a percent box, phone 390 'Media loading 007%'; read.md: the page does not scroll (900px) while scroll frames at 0px show a new project each step"
+  },
+  "brandDevice": "film titles set like opening credits, one per screen",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One project title at a time with genre above and credits beside it",
+    "does": "presents each film as a credit card that can be read in a second"
+   }
+  ],
+  "note": "No project pictures were visible in any frame although read.md counts 3 WebGL canvases, the largest covering 100%: imagery left out. Titles appear clipped mid-line in several scroll frames (a masked text swap); the recipe was not measured."
+ },
  "scores": {
   "gallery": {
    "ui": 8.38,

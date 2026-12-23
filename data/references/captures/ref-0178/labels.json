@@ -39,7 +39,79 @@
    "about": "A designer's life in one continuous line. An interactive portfolio and personal tribute to Osvaldo Cavandoli's La Linea."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "read.md title 'Gianluca Boccia — UI Designer & Design Systems'; nav 'Story · Work · CV · Contact' (phone 390)"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "scroll-1800 to scroll-9000: a career told in chapters ('I started with what I had', 'Posters, flyers. And plenty of favors.', 'I joined an agency. The work grew.') along one drawn line"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-4500 to scroll-9000: short heading top left, paragraph top right, one horizontal line across the lower third with a figure and shapes on it"
+  },
+  "compositions": {
+   "value": [
+    "object-thread"
+   ],
+   "evidence": "scroll-1800 to scroll-9000: the same line-drawn figure stands on one continuous line that runs through every chapter and turns into mountains, an envelope, a box"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll-1800 and scroll-4500: chapter headings in small regular type, about twice the body size"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-4500, phone 390: plain sans headings and paragraphs; scroll-900: hand-drawn signature as the only display mark"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-1800 white, scroll-3600 grey-blue, scroll-5400 deep blue, scroll-8100 muted maroon ground, the line always white or black"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-3600 to scroll-9000: muted, desaturated grounds with one thin line"
+  },
+  "imagery": {
+   "value": [
+    "illustration"
+   ],
+   "evidence": "scroll-1800 to scroll-9000: single-line drawings of a figure, a drawing hand with a pen, mountains, an envelope"
+  },
+  "motionRecipes": {
+   "value": [
+    "draw-line",
+    "chapter-ground"
+   ],
+   "evidence": "read.md steps 2-10: '<svg> <path>' moving sideways 455-2765px while a pen hand draws the line in scroll-1800 to scroll-9000; scroll-3600, scroll-5400, scroll-8100: ground colour changes per chapter"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load-1200 to load-4500: 'A little insight. Your choice.' analytics card at lower right; phone 390: the same card fills the lower part of an otherwise empty first screen"
+  },
+  "brandDevice": "one continuous drawn line that a pen extends as the visitor scrolls, carrying a small figure through each chapter",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "A single line drawn by a visible hand as the page scrolls",
+    "does": "turns a CV into a sequence the visitor follows step by step"
+   },
+   {
+    "pattern": "Ground colour changes with each period of the story",
+    "does": "marks a turn in the narrative without headings or dividers"
+   }
+  ],
+  "note": "load-400 to load-4500: the first screen is empty white except the nav and the analytics card; the signature appears only at scroll-900 (read.md 'signature-title' scaled ×0.72 then ×0.45). Read.md: page height 52222px, the stage is pinned; only the first 9000px were read."
+ },
  "scores": {
   "gallery": {
    "ui": 8.38,

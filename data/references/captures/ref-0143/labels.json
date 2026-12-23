@@ -36,7 +36,75 @@
    "about": "A watercolor-illustrated gifting journey by MONOGRID for Brunello Cucinelli, turning editorial storytelling into greeting cards."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "fashion",
+   "evidence": "gallery facts: 'gifting journey by MONOGRID for Brunello Cucinelli'; scroll-0 header 'Brunello Cucinelli'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "scroll-0: titled scene 'A Journey of Wonder' with 'Find the perfect gift' as the way in: a gift guide told as a journey"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-0: one illustrated landscape fills the screen with the title placed in the sky beside a moon"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "scroll-0: 'A Journey of Wonder' set directly into the painted sky over mountains, train and trees"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-0: title about 6x the button text, centred, two lines"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll-0: 'Journey' and 'Wonder' in a high-contrast serif with small italic 'A' and 'of'"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-0: cream paper ground with sepia and gold washes throughout"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-0: soft cream, beige and gold, no saturated colour"
+  },
+  "imagery": {
+   "value": [
+    "illustration"
+   ],
+   "evidence": "scroll-0: watercolour landscape with a steam train, pines, a castle and stars; gallery facts 'watercolor-illustrated'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll-0: the painted scene runs edge to edge; read.md 'canvases: 1 (WebGL), largest covers 100% of the first screen'"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-1200 to load-4500: only the brand logo on blank paper; read.md keyframes preloader-scale-in, preloader-logo-unblur, preloader-fade-out; phone frame still blank paper"
+  },
+  "brandDevice": "a hand-painted winter journey with a train crossing the scene",
+  "business": {
+   "primaryAction": "Find the perfect gift"
+  },
+  "takeaways": [
+   {
+    "pattern": "Gift guide opened as one painted scene with a single 'find a gift' button",
+    "does": "makes browsing presents feel like the start of a story"
+   },
+   {
+    "pattern": "Serif title with small italic connecting words",
+    "does": "gives a seasonal headline an engraved, card-like voice"
+   }
+  ],
+  "note": "Only the first scene was seen: the page did not scroll (read.md, every step at 0px); it may move on wheel or clicks. The train and a winged figure move across the scene between scroll-0 frames (live canvas, not scroll-linked). Phone stayed on the blank preloader paper."
+ },
  "scores": {
   "gallery": {
    "ui": 8.27,

@@ -38,7 +38,92 @@
    "about": "Equinox.com reimagined through a refined interplay of bold typography, cinematic imagery and disciplined motion."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "sport",
+   "evidence": "gallery category sport; scroll-693 'It's not fitness. It's life.'; scroll-1389 '118 clubs worldwide'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-2500: root page with full nav (Clubs, Membership, Classes, Personal Training, Spa) and seasonal offer hero"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-1389 text left with tall photo right; scroll-2085/2781 photos at different sizes and heights around a headline"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "offset-pair",
+    "statement-band"
+   ],
+   "evidence": "load-2500 and phone: 'Resolutions don't wait' set on the sauna photo; scroll-1389: headline block beside one tall photo; scroll-693: 'It's not fitness. It's life.' alone on black"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "phone: headline about 6x body; scroll-2781 'Unlimited signature classes' across most of the width"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-2500, scroll-2781, phone: uppercase neo-grotesk for all headlines"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll-693 to scroll-5566: black ground throughout, white type, warm photos"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-693 to scroll-4868: black with muted warm photography; red only inside photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-2085 to scroll-4868: photos of members training, sauna, spa; read.md 'videos: 1 (1 autoplay)' with a play/pause toggle"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "staggered",
+    "framed"
+   ],
+   "evidence": "load-2500: hero photo edge to edge; scroll-2085/3477: photos at different sizes and heights; scroll-4868: four equal framed cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 2-3 'faded in 5 (<h2.animations_will-animate>; <p...>; <a.Button...>)' and image fills scaled ×0.81 as each section enters"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load-2500/4500: cookie panel over the hero's lower right; phone: cookie sheet covers the lower half of the first screen"
+  },
+  "brandDevice": "black ground with uppercase statements and dark, warm club photography",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Find a club",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Nearby clubs as a map with photo, address and hours beside it",
+    "does": "answers where and when before the visitor asks"
+   },
+   {
+    "pattern": "Short visit form placed right after the map ('2 steps, and you're in')",
+    "does": "turns finding a club into booking a visit on the same screen"
+   },
+   {
+    "pattern": "One plain statement on black between photo sections",
+    "does": "resets the pace and states the brand line without imagery"
+   }
+  ]
+ },
  "scores": {
   "gallery": {
    "ui": 7.7,

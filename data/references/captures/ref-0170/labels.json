@@ -36,7 +36,52 @@
    "about": "Turn any track into a unique artwork that draws itself in sync with the music — entirely in your browser."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery: art, 'Turn any track into a unique artwork that draws itself in sync with the music'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "phone and load-2500: one shape centred above a short centred text column and a single link"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "phone: 'SPECTRAL FIELD' and instructions in small letter-spaced type"
+  },
+  "typeStyle": {
+   "value": "mono",
+   "evidence": "phone: letter-spaced monospace for title, instructions and links"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-2500 and phone: black ground, one purple shape, an orange accent link"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-400 to scroll frames: mostly black, one saturated shape"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "load-2500 and phone: a shaded magenta star shape; read.md 'canvases: 1, largest covers 100%'"
+  },
+  "brandDevice": "a generated spiky star that the music draws",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Use your own track",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One generated object above a three-line how-to and one action",
+    "does": "explains an experimental tool in the first screen before it starts"
+   }
+  ],
+  "note": "After pressing 'Skip to end — reveal the full artwork' (read.md Entrance) the screen is a black canvas with a player bar; the artwork did not draw in the headless frames. The start screen is content, not a gate."
+ },
  "scores": {
   "gallery": {
    "ui": 8.45,

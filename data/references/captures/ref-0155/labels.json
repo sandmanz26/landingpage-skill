@@ -36,7 +36,82 @@
    "about": "Find the hours that feel like you. Try days that work for others, keep what feels right and change how you see and feel time."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "phone: 'An iPhone app that lets you try other people's daily routines, rate how each hour felt'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "phone and every scroll frame: pinned 'Join the beta' button; scroll 7110: email field with 'Join the beta'"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll 790-7110: hairline rules across the page, vertical side labels, text blocks and phone outlines on fixed columns"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair"
+   ],
+   "evidence": "load 2500 and scroll 2370: headline block left with a phone outline right; scroll 5530: phone left with text right"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load 1200: 'Find the hours that feel like you.' at small headline size in a wide empty screen"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: 'Find the hours that feel like you.' and body in a neutral sans"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll 790-7110: warm grey paper ground with black type; scroll 7898: one sage-green footer"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: grey paper texture, black hairlines, no saturated colour until the footer"
+  },
+  "imagery": {
+   "value": [
+    "ui"
+   ],
+   "evidence": "phone and scroll 2370-5530: line-drawn iPhone outlines showing the app's day schedule screens"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "phone: app screens shown inside a thin-line phone outline with labelled callouts '(A) Their hours', '(B) Try it'"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md 'tdin 500ms linear [transform,opacity] on <li>' at load (load 400 empty, load 1200 text and phone); read.md steps 1-9: 'faded in 2 (<div.txt>; <div.dev>)'"
+  },
+  "brandDevice": "the page dressed as a product manual: edition number, side labels, lettered callouts and a barcode",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Join the beta",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Device screens drawn as outlines with lettered callout lines",
+    "does": "explains an app's features like a technical diagram rather than a glossy mockup"
+   },
+   {
+    "pattern": "Short two-line statements, each paired with one app screen",
+    "does": "walks through the product one idea per screen"
+   },
+   {
+    "pattern": "One pinned beta button through the whole scroll",
+    "does": "keeps the single action available at every step"
+   }
+  ]
+ },
  "scores": {
   "gallery": {
    "ui": 7.27,

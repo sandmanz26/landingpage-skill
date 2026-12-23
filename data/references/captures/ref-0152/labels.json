@@ -38,7 +38,19 @@
    "about": "Siglitos is an ice pop brand with a playful new identity, expressed through an interactive website."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "read.md title 'Siglitos | Polos flash que despiertan la imaginación'; gallery: 'an ice pop brand'"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load 1200-4500, scroll frames and phone: only the logo over a progress bar on a yellow screen; read.md 'the page does not scroll', page height 900px"
+  },
+  "note": "Seen only as a loading screen (logo and bar on yellow, cookie banner below); the reader never reached the content. Re-read by hand."
+ },
  "scores": {
   "gallery": {
    "ui": 7.5,

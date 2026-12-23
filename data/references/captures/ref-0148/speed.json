@@ -1,0 +1,818 @@
+{
+  "target": "https://www.equinox.com/",
+  "url": "https://www.equinox.com/",
+  "time": "2026-12-23T16:19:42.293Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30172,
+  "lcpMs": 4328,
+  "lcpElement": {
+    "time": 4328,
+    "size": 263223,
+    "url": "https://images.ctfassets.net/drib7o8rcbyf/62Fdc6AE3xL1H2mcVonhgG/f9f75eea88809ba25bc550ced3d9e750/Homepage_Image-01-Hudson_Yards-Sauna_Mobile_3167x2000_Modules-V2_Shade-50.jpg?fm=webp&fit=fill&w=640",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "high",
+    "text": "Barrel sauna with white towels on wood deck, bronze honeycom"
+  },
+  "fcpMs": 4328,
+  "titleMs": 12423,
+  "hasH1": true,
+  "blockingMs": 1457,
+  "firstLoad": {
+    "kb": 4680,
+    "requests": 193,
+    "byKind": {
+      "html": 55,
+      "image": 385,
+      "font": 187,
+      "js": 3704,
+      "css": 147,
+      "json": 44,
+      "video": 148,
+      "other-text": 1,
+      "other": 6,
+      "svg": 4
+    }
+  },
+  "afterScroll": {
+    "kb": 7649,
+    "requests": 341,
+    "byKind": {
+      "html": 55,
+      "image": 2612,
+      "font": 187,
+      "js": 3764,
+      "css": 161,
+      "json": 87,
+      "video": 148,
+      "other-text": 1,
+      "other": 629,
+      "svg": 4
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/62Fdc6AE3xL1H2mcVonhgG/f9f75eea88809ba25bc550ced3d9e750/Homepage_Image-01-Hudson_Yards-Sauna_Mobile_3167x2000_Modules-V2_Shade-50.jpg?fm=webp&fit=fill&w=640",
+      "natural": [
+        320,
+        566
+      ],
+      "shown": [
+        374,
+        662
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/31v8BId4d3hXQXMONCCF0t/1729db8ea146b578861148f11bea1cc3/Homepage_Module-02_Clubs_Image-Large_Mobile.jpg?fm=webp&w=1890&q=50",
+      "natural": [
+        945,
+        1000
+      ],
+      "shown": [
+        358,
+        379
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 81
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/3J9TjjQ5oNEyACLIgVXDnO/5ed8d56a5799531076e731f669863f32/Homepage_Module-02_Clubs_Image-Small_Mobile.jpg?fm=webp&w=704&q=50",
+      "natural": [
+        352,
+        446
+      ],
+      "shown": [
+        105,
+        133
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/1WfUdeCrlRDPE9k5ZlDBt7/2473fc56983077375e0b4d61d4737bcc/Homepage_Module-03_Membership_Image-Small_Mobile.jpg?fm=webp&w=880&q=50",
+      "natural": [
+        440,
+        332
+      ],
+      "shown": [
+        111,
+        145
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/25ajVzDhZ9QedxMW9BkdWx/c4e8b3bfc7e9fb5cacb3b050ef43dfe6/Homepage_Module-03_Membership_Image-02_Mobile.jpg?fm=webp&w=1800&q=50",
+      "natural": [
+        900,
+        1168
+      ],
+      "shown": [
+        235,
+        306
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 62
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/7iWFi8fXtqAVEAEVB8dfAg/5ae1c9ba1a7f44a7c67e07d83b763bd1/Homepage_Module-04_Classes_Image-Beats_Ride_Mobile.jpg?fm=webp&w=632&q=50",
+      "natural": [
+        316,
+        398
+      ],
+      "shown": [
+        216,
+        272
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/2zpm9cXoKJN3VBH5B8nzHS/4402616d95feac0487af27cad0d9cdea/Homepage_Module-04_Classes_Image-Power_Vinyasa_Mobile.jpg?fm=webp&w=632&q=50",
+      "natural": [
+        316,
+        413
+      ],
+      "shown": [
+        124,
+        162
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/5AhAV1KvvyVp1hZz3U4pbp/3f77bef19f682ed2ec42a2eb49242e47/Homepage_Module-04_Classes_Image-MetCon3_Mobile.jpg?fm=webp&w=632&q=50",
+      "natural": [
+        316,
+        389
+      ],
+      "shown": [
+        237,
+        292
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/15u2z3iTEeqizpGKrxRRM5/6438b7c9914a5f724b1bd700a147e996/Homepage_Module-04_Classes_Image-Pilates_Mat_Mobile.jpg?fm=webp&w=316&q=50",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        216,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/4pct9ZKPVG4RTYwa3YU5y2/3eccd6f16efa0747fe0c9a28888e6311/Homepage_Module-04_Classes_Image-Core6_Mobile.jpg?fm=webp&w=316&q=50",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        237,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/1ppLpcfrREJfQHHfWXvfJQ/45ccce3d7edcd23c511101da0e2fb27d/4x5_HumanNature_Bala.png?fm=webp&w=316&q=50",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        216,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/4UbnCbuiOcDUyKEyRQBc3j/2a99e7cc9dc838a4be93b9e36cba4520/Homepage_Module-04_Classes_Image-Precision_Run_Mobile.jpg?fm=webp&w=316&q=50",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        124,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/3h8yY5EuZNfbXZlheEGQpk/ba43c885a57cd3d678f746885ba1ffae/Homepage_Module-04_Classes_Image-Best_Butt_Ever_Mobile.jpg?fm=webp&w=316&q=50",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        237,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/1ftYCa8Q8lEAD9Pl1TX6L5/50627c07c45136fa89b637b8118ec875/Homepage_Module-04_Classes_Image-Stronger_Mobile.jpg?fm=webp&w=316&q=50",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        216,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/4nYeCxcHSjsuQcKHslbRS5/b4fea7275e7e58c9ed0bc0aa7bcb2a99/Homepage_Module-04_Classes_Image-Stacked_Mobile.jpg?fm=webp&w=316&q=50",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        237,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/4miCyWJVewWXTKYj2S6eVz/a962b5e0e16c5114a7e7bae2def22346/Modality-Boxing_Module-02-Exclusives_Image-03_Mobile.jpg?fm=webp&w=316&q=50",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        216,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/5yny4DvBzNGyyw4OBmCHHM/003f09ccea5b90b5b644ec878590075d/Homepage_Module-02_Clubs_Image-Large_Mobile.jpg?fm=webp&w=872&q=50",
+      "natural": [
+        436,
+        581
+      ],
+      "shown": [
+        252,
+        336
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/6skB0vPdrzjU6pnfS15hDS/71c5b62a3af52270edb91f7c6fc52034/Homepage_Module-05_Experiences_Image-Studio_Pilates_Mobile.jpg?fm=webp&w=872&q=50",
+      "natural": [
+        436,
+        581
+      ],
+      "shown": [
+        252,
+        336
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/1T6KF5LhrR6vHENpzyEhss/0de3d93a0bbe4a3a4a2e0bc2d3b02269/Homepage_Module-05_Experiences_Image-The_Spa_Mobile.jpg?fm=webp&w=872&q=50",
+      "natural": [
+        436,
+        581
+      ],
+      "shown": [
+        252,
+        336
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 36
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/vgidi0VRzP6paJWzeKVeI/4b2134b122519c16f939329f751df0c2/Homepage_Module-05_Experiences_Image-The_Shop_Mobile.jpg?fm=webp&w=872&q=50",
+      "natural": [
+        436,
+        581
+      ],
+      "shown": [
+        252,
+        336
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/8rC9AikfYTC9WeCUh6ZDV/4c59f0a49d253630dcee9e785327734c/Equinox_ClubPage_OtherLocations_Plano_2300x1533-min.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        223
+      ],
+      "shown": [
+        224,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/pt6d6yOOftuEeumMBhjiP/743c844f475cd0710a84ff10a42437fc/Equinox_ClubPage_OtherLocations_HighlandPark_2300x1533-min.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        223
+      ],
+      "shown": [
+        224,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/1Ie2hPyG8O1vcyp1GVVsek/c4fffd1e13886235788122b5c20159a5/Equinox_ClubPage_OtherLocations_Austin_2300x1533-min.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        223
+      ],
+      "shown": [
+        224,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/216kujZ9xKy1D9Isssdf1D/b44ebfc691b11f02468c9691f281a015/Equinox_ClubPage_OtherLocations_RiverOaks_2300x1533-min.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        223
+      ],
+      "shown": [
+        224,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/4HcHH8zQp6l8S5XoU28ZVg/0f8c9e5aeadf8dbe8036bfa3cbc14e13/West_Loop_01_Reception_High_Res.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        188
+      ],
+      "shown": [
+        224,
+        126
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/6Vg7wUTAFRmKyupragaVH3/27d30a7746af50bab9dc2720e47d0e41/Equinox_ClubPage_Locations_TheLoop_2300x1533.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        223
+      ],
+      "shown": [
+        224,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/5jWkzUJUuWerIr8NJR8Oo9/57448dfab3f5cf2b1a9ba2e7a65688e2/Equinox_ClubPage_OtherLocations_LincolnCommon_2300x1533.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        223
+      ],
+      "shown": [
+        224,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/6UYDWTHB0s1El9WvChlmQu/51ffafa9e9345f01324c480dca2119ef/Equinox_ClubPage_Locations_GoldCoast_2300x1533.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        223
+      ],
+      "shown": [
+        224,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/379B2AOe3GudMLCmd12a5q/961042d98fef9d73efdf40db50b5084f/E_63rd_GF_Studio__1_.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        251
+      ],
+      "shown": [
+        224,
+        168
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/6Mw4Spa6HsTLpyfRT0TO1s/d1996aec702809fd51c420db6f187f9c/SG_THUMBNAIL_WEB_2300x1533.png?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        223
+      ],
+      "shown": [
+        224,
+        150
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 36
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/6fUTzSHzkcskycUFQ1Akwv/1304fc60dd56087dcc45629694eaeb51/Equinox_ClubPage_OtherLocations_BloomfieldHills_2300x1533.jpg?fm=webp&w=670&q=50",
+      "natural": [
+        335,
+        223
+      ],
+      "shown": [
+        225,
+        150
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://images.ctfassets.net/drib7o8rcbyf/5eSUehmxwHG3zJFlPuG6PA/b398838126c52b9f0ee3eb86c4a1c832/Homepage_Image-01-Hudson_Yards-Sauna_Lead_Form_2000x2000__1_.png?fm=webp&fit=fill&w=640",
+      "natural": [
+        320,
+        320
+      ],
+      "shown": [
+        390,
+        294
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 485
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/6f90b041-61bb-4e79-a98b-cfc66d1a1983/019538e4-16b4-7df3-aabf-a4bacb24ff5f/ec8e7f36-1031-451b-8736-f470dd3441b1/Large_Logo.png",
+      "natural": [
+        3390,
+        852
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 150
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "natural": [
+        568,
+        53
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 187,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Equinox Sans",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Equinox Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Equinox Sans",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Messina Sans Mono",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/scripts/optanon-wrapper.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "https://cdn.optimizely.com/js/4533470681104384.js",
+    "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/places.js"
+  ],
+  "domNodes": 1039,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://images.ctfassets.net/drib7o8rcbyf/62Fdc6AE3xL1H2mcVonhgG/f9f75eea88809ba25bc550ced3d9e750/Homepage_Image-01-Hudson_Yards-Sauna_Mobile_3167x2000_Modules-V2_Shade-50.jpg?fm=webp&fit=fill&w=640"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 12.4 s, 8.1 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1457 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4680 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":55,\"image\":385,\"font\":187,\"js\":3704,\"css\":147,\"json\":44,\"video\":148,\"other-text\":1,\"other\":6,\"svg\":4}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "3704 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "485 KB e_Image-01-Hudson_Yards-Sauna_Lead_Form_2000x2000__1_.png?fm=webp&fit=fill&w=640"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "32 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "dson_Yards-Sauna_Mobile_3167x2000_Modules-V2_Shade-50.jpg?fm=webp&fit=fill&w=640",
+        "48f11bea1cc3/Homepage_Module-02_Clubs_Image-Large_Mobile.jpg?fm=webp&w=1890&q=50",
+        "731f669863f32/Homepage_Module-02_Clubs_Image-Small_Mobile.jpg?fm=webp&w=704&q=50",
+        "d4737bcc/Homepage_Module-03_Membership_Image-Small_Mobile.jpg?fm=webp&w=880&q=50"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "4 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "dson_Yards-Sauna_Mobile_3167x2000_Modules-V2_Shade-50.jpg?fm=webp&fit=fill&w=640",
+        "0dca2119ef/Equinox_ClubPage_Locations_GoldCoast_2300x1533.jpg?fm=webp&w=670&q=50",
+        "996aec702809fd51c420db6f187f9c/SG_THUMBNAIL_WEB_2300x1533.png?fm=webp&w=670&q=50"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "2 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "485 KB rds-Sauna_Lead_Form_2000x2000__1_.png?fm=webp&fit=fill&w=640",
+        "150 KB cb24ff5f/ec8e7f36-1031-451b-8736-f470dd3441b1/Large_Logo.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (187 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "4 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/scripts/optanon-wrapper.js",
+        "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+        "https://cdn.optimizely.com/js/4533470681104384.js"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

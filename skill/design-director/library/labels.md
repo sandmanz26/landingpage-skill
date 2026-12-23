@@ -55,7 +55,7 @@ the frame or the reading-notes line it was read from.
 | `motionRecipes` | any of `motion/recipes.json`'s ids: staged-entrance, reveal-on-entry, protagonist-travel, frame-grow, type-as-image, scatter-land, chapter-ground, state-change, count-from-real, draw-line, build-on-scroll, swap-reveal |
 | `brandDevice` | one short phrase: what carries the identity ("the can travels as protagonist", "film aspect ratios as the grid") |
 | `business` | `priceVisible` yes/no, `primaryAction` (its words), `visitorFacts` yes/no, `proof` none / reviews / press / numbers / people / certificates |
-| `avoid` | loader, entrance-gate, popup-first-screen, scroll-jacking, hover-only, tiny-text, low-contrast, heavy-video, endless-marquee, no-action, sample-content |
+| `avoid` | loader, entrance-gate, popup-first-screen, scroll-jacking, hover-only, tiny-text, low-contrast, heavy-video, endless-marquee, no-action, sample-content (`loader`: a screen that hides the content while it loads, a counter, logo or bar; an intro animation over visible content is not one, since batch-019) |
 | `takeaways` | 1-3 patterns worth keeping: `{ pattern, does }`, in our words, never their assets |
 
 ## 3. Evaluation (kept apart)
@@ -105,6 +105,7 @@ from another network or by hand; never work around the check.
   2.5 s): measured against the labellers' `avoid=loader` on 127 seen sites on 2026-12-23 it was right
   on 15 of its 16 flags but caught only 15 of their 69 (a counter or logo loader is visible text).
   Looser rules (text at 2.5 s ≤ 6, loader class names) reached at most 65% agreement with 9 false
-  flags, so the fact stays strict. The labellers' flag is broad and may include intro animations.
+  flags, so the fact stays strict. The labellers' flag was broad and may include intro animations
+  up to batch-018; from batch-019 the brief defines it (the `avoid` row above).
   Search with `--not avoid=loader` (the broad flag); the speed check's title time is the cost.
 - Gallery judges' scores measure their taste (UI, UX, innovation), not the owner's.

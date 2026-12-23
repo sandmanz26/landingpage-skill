@@ -39,7 +39,90 @@
    "about": "BURGEZ® is an Italian fast food brand serving bold flavours, uncompromising taste and irreverent attitude."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "gallery 'Italian fast food brand'; after-ACCEPT frame: 'Fresh Italian beef, potato bun made to our recipe in Italy, signature sauces'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "header Menu / Locations / About us / ORDER NOW; frames move from brand claim to burgers to locations"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll frames 4-8: burger cut-out with tilted red-bordered tags around it; red section of giant city names at angles with a tilted box over them"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "pedestal"
+   ],
+   "evidence": "after-ACCEPT: condensed caps headline over a full-bleed burger photo; scroll frames 4-5: one burger alone on white under the large 'Burgers' word"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500: wordmark fills the screen; scroll frames 7-10: city names set screen-wide in heavy caps"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "after-ACCEPT and scroll frames 7-10: heavy condensed uppercase for headline and city names; 'Burgers' in a contrasting serif"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "load frames black and tan; scroll frames 3-6 white ground; frames 7-10 full red ground with black type"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll frames 7-10: saturated red field; load-4500 black on tan"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "3d"
+   ],
+   "evidence": "scroll frames 1-6: burger photos; frames 8-10: rendered branded box over the red field; read.md 'canvases: 1 (WebGL), largest covers 95%'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "cut-out",
+    "tilted"
+   ],
+   "evidence": "after-ACCEPT: edge-to-edge burger photo; scroll frames 4-6: burger cut out on white; frames 7-9: tags and box set at angles"
+  },
+  "motionRecipes": {
+   "value": [
+    "type-as-image"
+   ],
+   "evidence": "scroll frames 7-10: wall of city names shifts and turns behind the box while the page stays at 0px"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 to load-4500: logo-only screens before content, phone frame shows only the logo; read.md 'the page does not scroll', every step 'at 0px' while frames change; read.md 'did not scroll until this was pressed: ACCEPT'"
+  },
+  "brandDevice": "heavy condensed caps and warning-label tags ('Addiction', 'Craving', 'Excess') around the burger",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "ORDER NOW",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Mock warning labels pinned around the product",
+    "does": "turns the brand's tone of voice into the layout of the product section"
+   },
+   {
+    "pattern": "Locations as a wall of giant city names",
+    "does": "makes the list of places itself the picture of the section"
+   }
+  ],
+  "note": "Page moves on wheel events only, so scroll frames are labelled by order, all at 0px. Locations show city names, no addresses or hours seen."
+ },
  "scores": {
   "gallery": {
    "ui": 7,

@@ -1,0 +1,998 @@
+{
+  "target": "https://numa.uprock.pro/",
+  "url": "https://numa.uprock.pro/",
+  "time": "2026-12-23T16:18:09.408Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30039,
+  "lcpMs": 4480,
+  "lcpElement": {
+    "time": 4480,
+    "size": 299638,
+    "url": "https://numa.uprock.pro/d/hero-video.webp",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 4248,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 67,
+  "firstLoad": {
+    "kb": 22404,
+    "requests": 123,
+    "byKind": {
+      "html": 62,
+      "css": 45,
+      "js": 551,
+      "image": 3187,
+      "svg": 22,
+      "font": 20,
+      "video": 3137,
+      "json": 15380
+    }
+  },
+  "afterScroll": {
+    "kb": 25180,
+    "requests": 125,
+    "byKind": {
+      "html": 62,
+      "css": 45,
+      "js": 551,
+      "image": 3187,
+      "svg": 23,
+      "font": 20,
+      "video": 5912,
+      "json": 15380
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://numa.uprock.pro/thumb/2/5MyksSGf9orvYi7tiBqtAA/2502r1396/d/img.webp",
+      "natural": [
+        2502,
+        1396
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 161
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/Is0VnvCYixb0JVAQMAm8Sg/1258r834/d/route_device.webp",
+      "natural": [
+        1258,
+        834
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/g5gCtosPQJpL0nbiuR7xng/2812r1860/d/pompa.webp",
+      "natural": [
+        2812,
+        1860
+      ],
+      "shown": [
+        244,
+        158
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 157
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/2BCojLBkBrsmV0_JbLYVsA/640r480/d/icon-metrics-2.svg",
+      "natural": [
+        18,
+        18
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/_pbcFQiDL6O8ybVTE5HxHw/640r480/d/icon-metrics-3.svg",
+      "natural": [
+        18,
+        18
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/Z3fso118zWq6fLSRYRtswg/640r480/d/icon-metrics-4.svg",
+      "natural": [
+        18,
+        18
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/NOLTNzjeuRFXP7Unq9g3Aw/640r480/d/icon-metrics-5.svg",
+      "natural": [
+        18,
+        18
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/akS7vRDRrceuWIgmZ9CO7w/640r480/d/icon-metrics-7.svg",
+      "natural": [
+        30,
+        30
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/1lPgXmIEWaAABNaw5TCMmg/640r480/d/icon-metrics-6.svg",
+      "natural": [
+        18,
+        18
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/aMTLELAGpY6DhGohWE3CDA/640r480/d/icon-metrics-8.svg",
+      "natural": [
+        18,
+        18
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/3zqwfZBlKdDxEmQCK-oANA/640r480/d/icon-metrics-10.svg",
+      "natural": [
+        30,
+        30
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/d_E_l54FQnnEtEsRPAksjA/640r480/d/icon-metrics-9.svg",
+      "natural": [
+        18,
+        18
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/k-5PmorcG04Z5NSBCmcouA/640r480/d/icon-metrics-11.svg",
+      "natural": [
+        18,
+        18
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/or4bl-W6GrF4DqFT0AS-6g/640r480/d/icon-metrics-13.svg",
+      "natural": [
+        30,
+        30
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/Lr9UFMF-ic1FqkZj4FfQrA/640r480/d/icon-metrics-12.svg",
+      "natural": [
+        18,
+        18
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/u1PEA9UNU_3LktJm0Ajzjw/1536r308/d/slide_01_768.webp",
+      "natural": [
+        1536,
+        308
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/E76fwWYyqE7Acyg5lfUNfQ/960r222/d/slide_01_480.webp",
+      "natural": [
+        960,
+        222
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/CvauAM1E_LqYLMgbYxy1CQ/640r186/d/slide_01_320.webp",
+      "natural": [
+        640,
+        186
+      ],
+      "shown": [
+        390,
+        113
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/8XSiqQTqGOu4nkNt6mjm0w/1536r322/d/slide_02_768.webp",
+      "natural": [
+        1536,
+        322
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/UmLNZFJ6hItk12Z7FW2Www/960r224/d/slide_02_480.webp",
+      "natural": [
+        960,
+        224
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/YwnDq-01QQ5uqeD54d7yaw/640r192/d/slide_02_320.webp",
+      "natural": [
+        640,
+        192
+      ],
+      "shown": [
+        390,
+        117
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/-B9SzUyZZxGqaI8CSKuJiw/1536r710/d/slide_03_768.webp",
+      "natural": [
+        1536,
+        710
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 33
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/bCmYlFSrK-LLq0arkMnJkg/960r448/d/slide_03_480.webp",
+      "natural": [
+        960,
+        448
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/ELVjbN9rJjqiQ9NgNnZ0sQ/640r362/d/slide_03_320.webp",
+      "natural": [
+        640,
+        362
+      ],
+      "shown": [
+        390,
+        221
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/VUy2zfS_uJ6Jl3Cd2JoBxA/1536r682/d/slide_04_768.webp",
+      "natural": [
+        1536,
+        682
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 33
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/NkdGkIR6wRlSg29y9B0Tvg/960r438/d/slide_04_480.webp",
+      "natural": [
+        960,
+        438
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/Xt5FMT7KcoZ4XokWEeDW_A/640r350/d/slide_04_320.webp",
+      "natural": [
+        640,
+        350
+      ],
+      "shown": [
+        390,
+        213
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/uo89fqIPgGKHY5wAe1nF7Q/526r1086/d/111.webp",
+      "natural": [
+        526,
+        1086
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/mPb4d7Ku0LwgzHNvs6F5nw/526r1086/d/112.webp",
+      "natural": [
+        526,
+        1086
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 56
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/7pIbpYSE3mtq5m2z_X7O_g/526r1086/d/113.webp",
+      "natural": [
+        526,
+        1086
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/z-C-UYOpQ7gEj-DqL9B04A/1186r1100/d/img_1.webp",
+      "natural": [
+        1186,
+        1100
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 68
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/cKwS3ndeDqdBH5hD0Ui93A/640r480/d/icons_circle.svg",
+      "natural": [
+        29,
+        29
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/ADWzcv5PQoGVQwXPghfuBg/1186r1100/d/steps-img2.webp",
+      "natural": [
+        1186,
+        1100
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 72
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/xQQYEHHlk502J--foO5e2A/1186r1100/d/img_2x.webp",
+      "natural": [
+        1186,
+        1100
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/M4qDLhV9U-k3Y_ARyc3DjA/3760r2080/d/scene-8_image-1.webp",
+      "natural": [
+        3760,
+        2080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 305
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/uQRAhopCjWdl_CtJ_spelg/3760r2080/d/scene-8_image-2.webp",
+      "natural": [
+        3760,
+        2080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 217
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/LZwHLFbHVgdEG_tP6koD6Q/3760r2080/d/scene-8_image-3.webp",
+      "natural": [
+        3760,
+        2080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 224
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/KcTh9lDPtVlkLsxKb73xqA/120r120/d/scene-8_avatar-1.webp",
+      "natural": [
+        120,
+        120
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/uncms8PX0FMzlm3Yz64h0Q/640r480/d/scene-8_icon.svg",
+      "natural": [
+        19,
+        19
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/ylMUBrbehVC-ONqLh07p6g/120r120/d/scene-8_avatar-2.webp",
+      "natural": [
+        120,
+        120
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/otczYeizoIoHX4r-SV5UuA/120r120/d/scene-8_avatar-3.webp",
+      "natural": [
+        120,
+        120
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/osNaWl5gqHqzKPHUJBImgA/640r480/d/logo.svg",
+      "natural": [
+        158,
+        29
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://numa.uprock.pro/thumb/2/jJu6ub9EhXMgEuh8GzP6iQ/453r300/d/img_3.webp",
+      "natural": [
+        453,
+        300
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 12
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 20,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Figtree",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Figtree",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/g/libs/jquery/1.10.2/jquery.min.js",
+    "/g/s3/mosaic/js/lib/webfont.js",
+    "/g/s3/mosaic/js/do/redesign/do.js?rnd=1798042654",
+    "/assets/site/s3/js/lang/ru.js",
+    "/assets/site/s3/js/common.min.js"
+  ],
+  "domNodes": 1597,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.5 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://numa.uprock.pro/d/hero-video.webp"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 22404 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":62,\"css\":45,\"js\":551,\"image\":3187,\"svg\":22,\"font\":20,\"video\":3137,\"json\":15380}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "551 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "3 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "305 KB /numa.uprock.pro/thumb/2/M4qDLhV9U-k3Y_ARyc3DjA/3760r2080/d/scene-8_image-1.webp",
+        "217 KB /numa.uprock.pro/thumb/2/uQRAhopCjWdl_CtJ_spelg/3760r2080/d/scene-8_image-2.webp",
+        "224 KB /numa.uprock.pro/thumb/2/LZwHLFbHVgdEG_tP6koD6Q/3760r2080/d/scene-8_image-3.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "2812px file shown at 244px, 157 KB ck.pro/thumb/2/g5gCtosPQJpL0nbiuR7xng/2812r1860/d/pompa.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "5 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://numa.uprock.pro/thumb/2/g5gCtosPQJpL0nbiuR7xng/2812r1860/d/pompa.webp",
+        "tps://numa.uprock.pro/thumb/2/CvauAM1E_LqYLMgbYxy1CQ/640r186/d/slide_01_320.webp",
+        "tps://numa.uprock.pro/thumb/2/YwnDq-01QQ5uqeD54d7yaw/640r192/d/slide_02_320.webp",
+        "tps://numa.uprock.pro/thumb/2/ELVjbN9rJjqiQ9NgNnZ0sQ/640r362/d/slide_03_320.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "14 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://numa.uprock.pro/thumb/2/5MyksSGf9orvYi7tiBqtAA/2502r1396/d/img.webp",
+        "ps://numa.uprock.pro/thumb/2/Is0VnvCYixb0JVAQMAm8Sg/1258r834/d/route_device.webp",
+        "https://numa.uprock.pro/thumb/2/g5gCtosPQJpL0nbiuR7xng/2812r1860/d/pompa.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "5 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/g/libs/jquery/1.10.2/jquery.min.js",
+        "/g/s3/mosaic/js/lib/webfont.js",
+        "/g/s3/mosaic/js/do/redesign/do.js?rnd=1798042654"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1597 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

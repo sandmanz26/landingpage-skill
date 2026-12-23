@@ -36,7 +36,85 @@
    "about": "Private, tailor-made luxury holidays in Sri Lanka, crafted by local experts. Unhurried routes, secluded hideaways, deep culture."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "hospitality",
+   "evidence": "gallery 'Private, tailor-made luxury holidays in Sri Lanka'; load-2500 headline 'Luxury Sri Lanka journeys at your own pace'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-1800: 'Every tailor-made journey should feel like yours' with one consult button; read.md hover 'BEGIN A CONVERSATION'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-900 even card grid and scroll-2700 review row, broken by scroll-3600 tall photo strip and scroll-5400 to 9000 sideways track beside a pinned title"
+  },
+  "compositions": {
+   "value": [
+    "horizontal-track"
+   ],
+   "evidence": "read.md steps 7-10: explore-journeys__track moves ←549 to ←898px while explore-journeys__sticky holds 'Remarkable experiences'; scroll-6300 to scroll-8100 cards pass the fixed title"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-2500: condensed caps headline across the middle; section heads (scroll-900, scroll-4500) mid-size"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "phone: 'LUXURY SRI LANKA JOURNEYS' condensed caps with 'AT YOUR OWN PACE' in condensed italic; same in scroll-900 'Ceylon Christmas' in gold italic"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-900 to scroll-4500 cream ground; scroll-5400 to scroll-9000 dark brown ground; gold accent throughout"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "cream and dark brown grounds with muted gold accents in every frame"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "load-2500/4500: moving landscape hero (read.md 'videos: 1 (1 autoplay)'); scroll-3600, scroll-4500: travel photos of people and places"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-2500 and phone: hero picture edge to edge; scroll-900, scroll-4500, scroll-6300: photos in cards and panels"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 and load-1200: only 'Rediscover Journeys' and a spinner on a blank cream screen (read.md rj-preloader); load-2500 and phone: cookie dialog over the hero"
+  },
+  "brandDevice": "condensed caps with a gold italic second line, over dark photographic landscapes",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Begin a conversation",
+   "visitorFacts": "no",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "Pinned chapter title while journey cards slide past sideways",
+    "does": "lets a visitor browse many itineraries without a long vertical list"
+   },
+   {
+    "pattern": "Traveller-type strip (family, couples, private groups, honeymoon) as tall photo panels",
+    "does": "lets visitors pick themselves before reading any itinerary"
+   },
+   {
+    "pattern": "Star-rated review row early in the page",
+    "does": "answers trust for a high-price, remote purchase before the offer details"
+   }
+  ],
+  "note": "Seasonal Christmas ornaments and 'Twelve days of a Ceylon Christmas' banner were on the page when read; they are a campaign layer, not the base design."
+ },
  "scores": {
   "gallery": {
    "ui": 6.97,

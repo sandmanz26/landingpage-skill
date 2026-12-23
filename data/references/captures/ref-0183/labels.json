@@ -38,7 +38,89 @@
    "about": "An independent design studio brought to life through playful interactions, analog textures and an infinite portfolio."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery: 'An independent design studio ... an infinite portfolio'"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll 0 px frames 9-11: project photos and mock-ups floating as the studio's work, 'WE DESIGN for THAT MOMENT'"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll 0 px frames 10-12: dozens of photos scattered at angles and depths in 3D space"
+  },
+  "compositions": {
+   "value": [
+    "scale-scatter",
+    "type-over-picture"
+   ],
+   "evidence": "scroll 0 px frames 10-12: photos at many sizes scattered around a small central line; load 4500 ms: 'garcy*studio' wordmark set over the full photo"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load 4500 ms: the wordmark runs across the full width of the first screen"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load 4500 ms: 'garcy*studio' in a heavy sans with a light sans second word"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "after 'Enter studio' and scroll frames: dim photos and a black ground, one small yellow button"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load 1200-2500 ms and scroll frames: muted, darkened photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "load 1200 ms and scroll 0 px frames 6-8: lifestyle photos of people at tables; read.md: videos 4, a sticky story-viewport"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "tilted",
+    "collage"
+   ],
+   "evidence": "scroll 0 px frames 6-8: photo fills the screen; frames 10-12: tilted cards overlapping in a collage"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "scatter-land"
+   ],
+   "evidence": "read.md keyframes logo-rise, entry-copy-in; load 4500 ms: wordmark rises over the photo; scroll 0 px frames 10-12: cards fly in from depth and settle around the line"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate",
+    "scroll-jacking"
+   ],
+   "evidence": "read.md: 'the page did not scroll until this was pressed: Enter studio COOKIES ON SOUND ON'; all scroll frames at 0 px while the story changes (moves on wheel only)"
+  },
+  "brandDevice": "chat-style notification bubbles popping over a photo story",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Enter studio",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Messages arriving as phone notifications over full photos",
+    "does": "tells the studio story as if a friend were texting it"
+   },
+   {
+    "pattern": "Work as a cloud of tilted cards around one short line",
+    "does": "shows the volume of projects at a glance while the line stays the anchor"
+   }
+  ]
+ },
  "scores": {
   "gallery": {
    "ui": 8.37,

@@ -36,7 +36,13 @@
    "about": "Spotify's first multiplayer Wrapped experience, letting up to 10 friends compare 2025 listening in a real-time party."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery: entertainment, 'Spotify's first multiplayer Wrapped experience' (music listening party)"
+  },
+  "note": "Seen as a blank screen only: every load, scroll and phone frame is an empty cream field (read.md: 0 text elements at every load step, page did not scroll). Likely a loader or an app that needs interaction; nothing to describe. Sector could also read as software."
+ },
  "scores": {
   "gallery": {
    "ui": 8.47,

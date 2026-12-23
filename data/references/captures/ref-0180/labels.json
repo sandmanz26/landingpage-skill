@@ -39,7 +39,75 @@
    "about": "Paris augmented-creative studio. Branding, editorial, art direction & AI for fashion and luxury brands that refuse the generic."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "read.md title 'Nothin' | Creative studio in Paris: branding, campaigns, events'; scroll-1796 'WORKS'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-0 (last) to scroll-4486: wordmark, statement 'Most brands produce content. We prefer ideas.', works with 'View all'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-895: statement top left over a wide framed picture; scroll-2687: work pictures of different sizes placed apart on black"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-0 (last two): 'NOTHIN'' wordmark across the full width of the screen"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-0: heavy geometric sans wordmark; scroll-895: statement in a regular sans"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-400 to scroll-4486: black and white only; colour comes from the work pictures (scroll-1796 purple, scroll-2687 green)"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-0: black wordmark filling a white screen after a black intro; hard black/white wipe in the scroll-0 frame between"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-product",
+    "video"
+   ],
+   "evidence": "load-4500, scroll-895: chrome heart, star and blue crystal renders; scroll-2687 to scroll-4486: printed matter and laptop mockups; read.md: 4 videos (2 autoplay), 'video-showreel-full-w'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll-895, scroll-2687, scroll-4486: pictures in rectangles with captions below, on black"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 to scroll-0 (frames 1-2): only the N' logo with a turning 3D shape on black, read.md steps 1-5 'the page did not scroll'; load-1200 and phone 390: cookie banner 'Decline / Accept' across the lower first screen"
+  },
+  "brandDevice": "the apostrophe-cut name with a 3D object taking the place of the missing letters",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "View all",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Wordmark set edge to edge as the whole first screen",
+    "does": "makes the name the hero before any claim is read"
+   },
+   {
+    "pattern": "A two-line contrast statement ('they do X, we do Y') above the first picture",
+    "does": "states the position of the studio in one breath"
+   }
+  ],
+  "note": "The intro (logo with a morphing 3D object, then a black-to-white wipe) holds the page for the first five scroll steps; read.md steps 6-10 then scroll normally. 'View all' is the only action read in the frames; the small button under the wordmark was not legible."
+ },
  "scores": {
   "gallery": {
    "ui": 8.38,

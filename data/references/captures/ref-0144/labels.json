@@ -38,7 +38,94 @@
    "about": "OTTO Objects. Vase U (III) is the brand's first steel and glass creation."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "scroll-8980: product sheet 'Vase U (III)' with three variants I, II, III to choose; gallery category products"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "scroll-1781: 'The first collectible object by OTTO: Vase U (III)'; gallery 'the brand's first steel and glass creation'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-2681 to scroll-6281: one object centred on an empty grey field per screen, words set small at the edges"
+  },
+  "compositions": {
+   "value": [
+    "object-thread",
+    "pedestal",
+    "scale-scatter"
+   ],
+   "evidence": "scroll-1781 to scroll-3581: a column of four black circles carries down the page and becomes outlines; scroll-4481/5381: the vase alone in the centre ('Four', 'Three' tubes); scroll-8081: photos at many sizes scattered around a central card"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-882: 'VASE U (III) MADE...' large across the screen; elsewhere small captions"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "scroll-882 and scroll-1781: headline and statement in a narrow serif caps"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load frames dark brown-black, scroll-1781 to scroll-8980 pale grey with black and white"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-2681 to scroll-6281: pale grey ground, black marks only"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real"
+   ],
+   "evidence": "scroll-4481 to scroll-6281: rendered glass tubes; scroll-7181/8081: interior photos of the vase in rooms; read.md 'canvases: 15 (WebGL)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted",
+    "collage"
+   ],
+   "evidence": "scroll-6281: render plate laid at an angle; scroll-7181/8081: photos tilted and scattered as a loose collage"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "draw-line",
+    "scatter-land",
+    "type-as-image"
+   ],
+   "evidence": "scroll-1781 to scroll-6281: the four circles travel down and turn into the four tubes; read.md step 4 'faded in 11 (<svg>; <path>...)' outlines drawn at scroll-3581; step 8-10 gallery tiles fade in, slow ×0.46 and drift sideways ←36px; steps 5-7 split letters 'Four', 'Three' move per character (×0.11-0.19)"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-1200 to load-4500: dark screen with only a logo mark; phone: 'OTTO' and a counter '71%' with the mark, nothing else; read.md keyframes preloader-rise, preloader-square"
+  },
+  "brandDevice": "the vase's four circular openings as a mark that travels and becomes the object",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "choose a variant (I, II, III)",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "The product's cross-section used as a dot mark that becomes the product",
+    "does": "lets one simple shape carry the visitor from logo to object"
+   },
+   {
+    "pattern": "Counting the parts down screen by screen ('Four', 'Three') with the object alone in the middle",
+    "does": "explains the configurations as a sequence instead of a table"
+   },
+   {
+    "pattern": "Room photos scattered and tilted around one product card",
+    "does": "shows the object in use and ends on the choice"
+   }
+  ],
+  "note": "Primary action words on scroll-8980 are too small to read; the variant picker is what the frame shows."
+ },
  "scores": {
   "gallery": {
    "ui": 8.22,

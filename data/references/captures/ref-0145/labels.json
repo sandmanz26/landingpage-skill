@@ -40,7 +40,94 @@
    "about": "A smart insulin pump that helps people with diabetes control glucose more easily in their daily lives."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "gallery facts: 'smart insulin pump that helps people with diabetes'; phone 'A new level of comfort when living with diabetes'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "phone: 'Pre-order Numa' button under the hero"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-1786/2686: capsule-shaped photos packed in offset rows; scroll-4486: the device beside one giant word"
+  },
+  "compositions": {
+   "value": [
+    "horizontal-track",
+    "type-over-picture",
+    "offset-pair"
+   ],
+   "evidence": "read.md step 3 'sideways 49 (<section.section> ←1023px)' with pinned sections; phone: headline and button set on the lower part of a full photo; scroll-6286 to scroll-8088: small headline left, large photo right"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-4486: 'Designed' runs across half the screen; phone headline about 6x body"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-4486, scroll-8988, phone: rounded-cornered geometric sans for headings and body"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-4486 to scroll-8988: off-white ground with one electric blue for headings and stat cards"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-887 to scroll-3586: white space around soft photos; blue only in type and one card row (scroll-5386)"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product",
+    "video"
+   ],
+   "evidence": "scroll-1786/2686: lifestyle photos of people of all ages; scroll-3586/4486: the white pump alone; read.md 'videos: 8'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "scroll-887 to scroll-2686: photos cropped into pill-shaped frames; scroll-7185/8088 large rounded frames; phone: photo fills the screen"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow",
+    "protagonist-travel",
+    "state-change"
+   ],
+   "evidence": "load-4500 small capsule, scroll-887 larger capsule with a photo (read.md step 1 'scaled 1 (<video.video> ×0.64)'); scroll-2686 to 4486 the capsule shape becomes the device and travels with it (step 5-6 'rotated 1 (<div.image> -32°/-40°)'); scroll-6286 to 8088 one pinned headline while the side list and photo change"
+  },
+  "avoid": {
+   "value": [
+    "low-contrast"
+   ],
+   "evidence": "scroll-6286 to scroll-8088: side list and captions in pale grey small text beside the photo"
+  },
+  "brandDevice": "the pump's capsule outline used as the frame for every photo",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Pre-order Numa",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Crop every photo to the product's own outline",
+    "does": "repeats the object's silhouette until the visitor recognises it before seeing it"
+   },
+   {
+    "pattern": "Three stat cards in one row ('72 hours', '100', '50%')",
+    "does": "states the product's benefits as numbers in one glance"
+   },
+   {
+    "pattern": "Pinned short claim with photos changing beside it",
+    "does": "keeps one promise on screen while showing who it is for"
+   }
+  ]
+ },
  "scores": {
   "gallery": {
    "ui": 8,

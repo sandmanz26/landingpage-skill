@@ -36,7 +36,74 @@
    "about": "Press play to hear 18 graduates tell their high school stories. Flip the cassette for the songs that take them back."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "education",
+   "evidence": "gallery education, 'hear 18 graduates tell their high school stories'; load-2500 'What does a decade of reimagining high school look like?'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "load-2500 and phone: 'Just listen to the graduates who experienced it firsthand' with Play all; scroll-600 to 2400: one card per graduate story"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-600 to scroll-2400: even four-column grid of equal story cards"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-2500: 'youth notes' wordmark large at top left beside the cassette; card titles small"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "phone: 'youth notes' in a heavy custom green display face, cassette label hand-lettered 'High School The Remix', mono labels 'VOL. 01 · SIDE A'"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-2500 and phone: bright green on near-black; scroll-600 onward cream ground with the same green on cards"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-1200 and phone: saturated green cassette filling the frame on black"
+  },
+  "imagery": {
+   "value": [
+    "illustration",
+    "photo-real"
+   ],
+   "evidence": "load-1200, phone: drawn cassette tape; scroll-600 onward: small photos of each graduate on the cards"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "tilted"
+   ],
+   "evidence": "scroll-600: photos framed inside cassette-shaped cards; load-1200 and phone: cassette set at an angle"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load-1200: cassette fills the screen tilted, load-2500 it has settled at right with headline and buttons; read.md text 0 → 5 → 10, keyframes cs-enter, cs-start"
+  },
+  "brandDevice": "a cassette tape: each story is a track, the second side holds songs ('Flip side')",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Play all",
+   "visitorFacts": "no",
+   "proof": "people"
+  },
+  "takeaways": [
+   {
+    "pattern": "Collection presented as one physical object with sides and tracks",
+    "does": "gives a set of testimonies an order and a reason to press play"
+   },
+   {
+    "pattern": "Flip-side switch next to the play button",
+    "does": "offers a second layer of content without a second page"
+   }
+  ],
+  "note": "Cassette intro at load-1200 covers the screen briefly but content follows by 2500 ms; treated as an intro animation, not a loader."
+ },
  "scores": {
   "gallery": {
    "ui": 6.83,

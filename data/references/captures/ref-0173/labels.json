@@ -38,7 +38,13 @@
    "about": "Fully immersive WebGPU experience with scroll-driven navigation, and a lite version for mobile devices."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "every frame: 'AENGEL DESIGN ENGINEER' wordmark; phone 390: card reading '085 PORTFOLIO'; gallery: web design/dev, a personal portfolio"
+  },
+  "note": "Seen only as a loader and an entrance gate: load-400 to load-4500 show a counter running 0 → 95 beside a small 'variant / portfolio' card on a near-black ground, every scroll frame shows the counter at 100 and a small 'enter the experience' line; phone 390 shows the same card with 'READY' and '85'. Read.md: the page does not scroll (page height 900px, one WebGL canvas covering 100%). Nothing of the portfolio itself was seen; not described further."
+ },
  "scores": {
   "gallery": {
    "ui": 8.42,

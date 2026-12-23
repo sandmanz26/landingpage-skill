@@ -36,7 +36,75 @@
    "about": "The striking Grade A business center website"
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "property",
+   "evidence": "gallery facts: real estate, 'Grade A business center'; scroll-0 subline 'Class A premium business center'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "after-cookies frame: root page with header line 'The architecture of new success' and one hero"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "after-cookies frame: three letters A, I, R spaced across the full width with a sculpture standing between them"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "after-cookies and scroll-0 frames: the giant letters A I R sit on the same plane as the white twisted 3D form, which passes behind the 'I'"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-2500 and phone: the three wordmark letters are the largest element, spread edge to edge"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-2500, phone: A I R set in a plain geometric sans; header and subline in small sans caps"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll-0 frames: white ground, white-grey sculpture, black type; only a thin pale-blue strip at the bottom edge"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-0 frames: almost all white and soft grey"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "load-4500 to scroll-0: a rendered white ribbed spiral form fills the first screen; read.md 'spinner ... js-carousel-webgl-spinner'"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load-1200 blank, load-2500 letters only, load-4500 sculpture fading in behind them, then header and subline: the first screen assembles in steps"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "read.md: 'the page did not scroll until this was pressed: \"Accept all cookies ACCEPT\"'"
+  },
+  "brandDevice": "the name's three letters spaced across the screen with an architectural form between them",
+  "business": {
+   "primaryAction": "Choose an office"
+  },
+  "takeaways": [
+   {
+    "pattern": "A short name set as three letters spread to the screen edges",
+    "does": "turns the wordmark into the layout grid of the first screen"
+   },
+   {
+    "pattern": "One white sculptural render on a white ground",
+    "does": "suggests architecture and quality without showing a single room"
+   }
+  ],
+  "note": "Only the first screen was seen: after the cookie button the page did not scroll (read.md, every step at 0px). The header button reads like 'Choose an office' but is small in the frame; not verified."
+ },
  "scores": {
   "gallery": {
    "ui": 8.45,

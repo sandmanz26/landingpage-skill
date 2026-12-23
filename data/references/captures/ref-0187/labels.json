@@ -36,7 +36,34 @@
    "about": "A short exploration game set in a forest drained of colour. Find your companions and bring its colour back. PC only."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery: 'A short exploration game set in a forest drained of colour'"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone 390: 'Unhued' and 'This game can be played in a desktop browser.' in serif"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load 400-4500 ms: black; scroll 0 px frames: dark desaturated forest"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "scroll 0 px frames and phone 390: rendered forest; read.md: 5 WebGL canvases, largest 100%"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "entrance-gate"
+   ],
+   "evidence": "load 1200-4500 ms: black screen with only a tiny counter; scroll 0 px frames: 'Choose quality High / Low' over the forest, the page did not scroll"
+  },
+  "note": "Seen only as a loader and a quality-choice gate (desktop) and a 'desktop only' notice (phone); the game itself was not reached."
+ },
  "scores": {
   "gallery": {
    "ui": 8.35,

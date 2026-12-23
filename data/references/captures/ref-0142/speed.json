@@ -1,0 +1,528 @@
+{
+  "target": "https://aircenter.space/",
+  "url": "https://aircenter.space/",
+  "time": "2026-12-23T16:16:34.321Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30078,
+  "lcpMs": 3020,
+  "lcpElement": {
+    "time": 3020,
+    "size": 187145,
+    "url": "https://aircenter.space/assets/images/media/landing/1.intro/placeholder@xs.webp?v=1781014343",
+    "tag": "img",
+    "lazy": true,
+    "fetchpriority": "high",
+    "text": ""
+  },
+  "fcpMs": 2224,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 479,
+  "firstLoad": {
+    "kb": 1326,
+    "requests": 37,
+    "byKind": {
+      "html": 24,
+      "font": 126,
+      "css": 36,
+      "js": 214,
+      "svg": 11,
+      "image": 914,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 1326,
+    "requests": 37,
+    "byKind": {
+      "html": 24,
+      "font": 126,
+      "css": 36,
+      "js": 214,
+      "svg": 11,
+      "image": 914,
+      "other-text": 1
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://aircenter.space/assets/images/media/landing/1.intro/placeholder@xs.webp?v=1781014343",
+      "natural": [
+        780,
+        960
+      ],
+      "shown": [
+        390,
+        480
+      ],
+      "loading": "lazy",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_impulse_bg_xs/assets/images/media/landing/2.impulse/background%40xs.webp",
+      "natural": [
+        780,
+        780
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 77
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_impulse_slider_img_xs/assets/images/media/landing/2.impulse/image-1%40xxxl.webp",
+      "natural": [
+        700,
+        700
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 55
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_impulse_slider_img_xs/assets/images/media/landing/2.impulse/image-2%40xxxl.webp",
+      "natural": [
+        700,
+        700
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 42
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_format_bg_xs/assets/images/media/landing/3.format/background%40xs.webp",
+      "natural": [
+        700,
+        700
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 47
+    },
+    {
+      "src": "https://aircenter.space/assets/images/media/landing/3.format/placeholder@xs.webp?v=1781014343",
+      "natural": [
+        780,
+        960
+      ],
+      "shown": [
+        491,
+        604
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_harmony_bg_xs/assets/images/media/landing/4.harmony/background%40xs.webp",
+      "natural": [
+        780,
+        854
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 81
+    },
+    {
+      "src": "https://aircenter.space/assets/images/media/landing/4.harmony/card-image@xs.webp?v=1781014343",
+      "natural": [
+        700,
+        700
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 56
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_life_img_xs/assets/images/media/landing/5.life/image%40xs.webp",
+      "natural": [
+        700,
+        700
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://aircenter.space/assets/images/media/landing/5.life/placeholder@xs.webp?v=1781014343",
+      "natural": [
+        780,
+        1280
+      ],
+      "shown": [
+        390,
+        640
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_people_bg_xs/assets/images/media/landing/6.people/background%40xs.webp",
+      "natural": [
+        780,
+        780
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 88
+    },
+    {
+      "src": "https://aircenter.space/assets/images/media/landing/6.people/deco@xs.webp?v=1781014343",
+      "natural": [
+        780,
+        950
+      ],
+      "shown": [
+        390,
+        475
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_people_slider_img_xs/assets/images/media/landing/6.people/image-1%40xs.webp",
+      "natural": [
+        520,
+        520
+      ],
+      "shown": [
+        260,
+        260
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 42
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_people_slider_img_xs/assets/images/media/landing/6.people/image-2%40xs.webp",
+      "natural": [
+        520,
+        520
+      ],
+      "shown": [
+        260,
+        260
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_people_slider_img_xs/assets/images/media/landing/6.people/image-3%40xs.webp",
+      "natural": [
+        520,
+        520
+      ],
+      "shown": [
+        260,
+        260
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 60
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_people_slider_img_xs/assets/images/media/landing/6.people/image-4%40xs.webp",
+      "natural": [
+        520,
+        520
+      ],
+      "shown": [
+        260,
+        260
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 40
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_people_slider_img_xs/assets/images/media/landing/6.people/image-5%40xs.webp",
+      "natural": [
+        520,
+        520
+      ],
+      "shown": [
+        260,
+        260
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 47
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_status_bg_xs/assets/images/media/landing/7.status/background%40xs.webp",
+      "natural": [
+        780,
+        780
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 50
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_status_slider_img_xs/assets/images/media/landing/7.status/image-1%40xs.webp",
+      "natural": [
+        700,
+        480
+      ],
+      "shown": [
+        350,
+        240
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://aircenter.space/media/cache/homepage_status_slider_img_xs/assets/images/media/landing/7.status/image-2%40xs.webp",
+      "natural": [
+        700,
+        480
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://aircenter.space/assets/images/media/landing/7.status/background-bottom@xs.webp?v=1781014343",
+      "natural": [
+        780,
+        940
+      ],
+      "shown": [
+        390,
+        470
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://aircenter.space/assets/images/common/logo-footer-xs.svg?v=1781014343",
+      "natural": [
+        351,
+        80
+      ],
+      "shown": [
+        350,
+        80
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 126,
+    "formats": [
+      "ttf"
+    ],
+    "faces": [
+      {
+        "family": "Onest",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Onest",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 756,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.0 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "img https://aircenter.space/assets/images/media/landing/1.intro/placeholder@xs.webp?v=1781014343"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "214 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp-lazy",
+      "message": "The largest picture of the first screen has loading=\"lazy\": the browser waits to fetch the one picture that matters most; remove it and add fetchpriority=\"high\"",
+      "sample": [
+        "https://aircenter.space/assets/images/media/landing/1.intro/placeholder@xs.webp?v=1781014343"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "2 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "nter.space/assets/images/media/landing/3.format/placeholder@xs.webp?v=1781014343",
+        "center.space/assets/images/media/landing/5.life/placeholder@xs.webp?v=1781014343"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "11 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "omepage_harmony_bg_xs/assets/images/media/landing/4.harmony/background%40xs.webp",
+        "nter.space/assets/images/media/landing/4.harmony/card-image@xs.webp?v=1781014343",
+        "ia/cache/homepage_life_img_xs/assets/images/media/landing/5.life/image%40xs.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf: serve WOFF2"
+    }
+  ]
+}

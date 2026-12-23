@@ -38,7 +38,84 @@
    "about": "Breaking the school uniform. A circular atrium becomes the heart of a school's visual identity and digital experience."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "education",
+   "evidence": "read.md title 'Vordingborg Privatskole | Fra 0. til 9. klasse'; phone badge 'Klassetrin 0-9'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "header Om skolen / Hverdagen / Til forældre / Kontakt; frames run values, school day, admission steps, contact"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500 and phone: circular photos of three sizes overlapping beside the headline; scroll-1310 large photo with a small round one on its corner; scroll-655 and scroll-4585 regular columns"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair"
+   ],
+   "evidence": "scroll-1310: tall photo with a small circular photo overlapping its lower corner, text block in the gap at right"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "phone: 'Her vokser fællesskabet' large over the lede; desktop section heads mid-size (scroll-1965, scroll-3930)"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "phone: 'Her vokser' upright dark serif, 'fællesskabet' italic burgundy; same in scroll-3275 'Skoledagen indefra'"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "all frames: burgundy on warm cream; scroll-5240 to scroll-6550 burgundy panels and footer"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "muted cream ground and dark burgundy accents throughout"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "load-4500, scroll-1310, scroll-3275: photos of pupils in classrooms and halls"
+  },
+  "pictureTreatment": {
+   "value": [
+    "collage",
+    "framed"
+   ],
+   "evidence": "load-4500 and phone: round photo crops overlapping one another and a badge; scroll-3275, scroll-3930: rounded-corner photo frames"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "state-change"
+   ],
+   "evidence": "load-1200 text without photos, load-4500 round photos in place (read.md vps-finish-photo-drift running); scroll-1965 to scroll-2620: value circles grow and shift (read.md 'scaled ×1.11 / ×0.88', 'Nærvær' →60px) as one is selected"
+  },
+  "brandDevice": "circles taken from the school's round atrium: round photos, round value badges, a faint ring at the page edge",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Bliv elev",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Building's signature shape reused as the crop for every picture and badge",
+    "does": "ties the identity to a real place the families know"
+   },
+   {
+    "pattern": "Numbered four-step admission path with the action under it",
+    "does": "shows parents exactly what happens after they apply"
+   },
+   {
+    "pattern": "Two actions side by side: enrol and book a tour",
+    "does": "gives an undecided visitor a smaller first step"
+   }
+  ],
+  "note": "Page in Danish. Contact panel at scroll-5240 shows phone and email; footer shows address."
+ },
  "scores": {
   "gallery": {
    "ui": 6.74,

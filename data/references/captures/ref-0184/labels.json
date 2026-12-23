@@ -41,7 +41,87 @@
    "about": "Revelatio Studio is a Branding, Product & Code consultancy. Three disciplines, one team, one process. Recife-based, shipping every"
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "read.md title 'Revelatio | Branding, Product Design & Code'; gallery: consultancy"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll 2637-4470 px: intro line, project cards, capability lists of a studio home"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 2637-4470 px: a lead paragraph, a large project card next to a smaller one, three service columns"
+  },
+  "compositions": {
+   "value": [
+    "index-in-type",
+    "offset-pair"
+   ],
+   "evidence": "scroll 5347-7816 px: a paragraph of city names in grey with one city lit at a time; scroll 2637 px: a large project picture beside a smaller one"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll 5347-7158 px: the city paragraph in large sans across the screen; elsewhere small labels"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll 2637 and 5347 px: neutral sans throughout"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll 813-8598 px: black and white sections; colour only inside project pictures"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 4470-7816 px: white and black grounds, grey and white type"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll 813-1733 px: team photo on a curved screen; read.md: 1 autoplay video, a WebGL 'revelatio-tv' canvas"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll 813 px: the team photo inside a curved TV-screen frame; scroll 2637-3558 px: project pictures as cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry",
+    "state-change",
+    "count-from-real",
+    "chapter-ground"
+   ],
+   "evidence": "read.md steps 4-5: services lines faded in; steps 6-9: pinned city paragraph lights one word per step; scroll 8598 px: rolling digits '0+'; scroll 4470 to 5347 px: white ground turns black"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load 400-4500 ms and phone 390: black screen with only a small logo and two short lines before any content"
+  },
+  "brandDevice": "a list of cities where one name lights up at a time",
+  "business": {
+   "priceVisible": "no",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "A paragraph of place names with one lit per scroll step",
+    "does": "turns a client-locations list into a paced, readable claim of reach"
+   },
+   {
+    "pattern": "Team photo shown on a curved old-screen frame",
+    "does": "makes a plain group picture feel like a broadcast"
+   }
+  ]
+ },
  "scores": {
   "gallery": {
    "ui": 8.37,

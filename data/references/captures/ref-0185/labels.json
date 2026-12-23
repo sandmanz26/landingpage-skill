@@ -38,7 +38,85 @@
    "about": "Born from a restriction, Classic Bootleg transforms exclusion into perspective."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery: photography, 'Classic Bootleg transforms exclusion into perspective'; phone 390: 'A photographic tale at Le Mans Classic 2025'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "phone 390: 'A photographic tale ... A Classic Bootleg by Hereme Chronicles'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 400 px frames: one centred title over one photo, small corner labels"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "scroll 400 px frames: 'BELOW THE LINE' in yellow across a black-and-white race photo"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll 400 px frames: the title fills most of the screen height and width"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "scroll 400 px frames: tall condensed capitals 'BELOW THE LINE'"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll 400 px frames: black-and-white photo with one yellow for the title and the action"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll 400 px frames: saturated yellow on grey-black"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "load 4500 ms and phone 390: black-and-white race photographs"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "load 2500-4500 ms and phone 390: small centred photo; scroll 400 px frames: photo fills the screen"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow"
+   ],
+   "evidence": "load 2500 to 4500 ms: a small centred photo grows, then the photo fills the screen under the title in the scroll frames"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate"
+   ],
+   "evidence": "scroll 400 px frames: the page stays on the title with 'Start the experience'; read.md: the page did not scroll"
+  },
+  "brandDevice": "a giant yellow condensed title over black-and-white race photography",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Start the experience",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Small framed photo that grows to fill the screen",
+    "does": "opens a photo story like a print being pulled up close"
+   },
+   {
+    "pattern": "One saturated colour on monochrome photography",
+    "does": "makes the title and the single action the only things that pop"
+   }
+  ],
+  "note": "The story behind 'Start the experience' was not reached; only the cover was seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.37,

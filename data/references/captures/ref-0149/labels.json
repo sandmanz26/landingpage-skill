@@ -36,7 +36,91 @@
    "about": "A horse ride told by scrolling, from first light to stars. One toggle turns Egypt into Türkiye. A self-initiated WebGL concept."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "sport",
+   "evidence": "gallery category sport; phone: 'RAHWAN · HORSE RIDING IN EGYPT', 'Private horseback rides from the pyramid plateau to the Red Sea'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "scroll 563: 'Chapter one · The land'; scroll 1689: 'Chapter two · The horses'; scroll 2252: 'Chapter three · The places'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 2815-4504: one framed photo beside a place title and list, switching sides from section to section"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "offset-pair",
+    "statement-band"
+   ],
+   "evidence": "scroll 563 and 1689: paper text cards laid over full-bleed riding photos; scroll 2815/3378: photo left with text right, then text left with photo right; scroll 5067: one centred line 'The desert will take whatever time you can give it.'"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load 1200: hero line 'Every ride is a tale.' at modest size over the photo; scroll frames: small serif headings"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "phone: italic serif 'Every ride is a tale.' over spaced sans capitals 'BEGIN YOUR TALE'; scroll 2815: italic serif 'The Pyramid Desert'"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll 2252-5630: sand ground with dark brown ink throughout; load frames: dark photo hero"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll frames: sand, cream and dusk tones"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "load 1200: horse silhouette at dawn; scroll 1126: riders on a beach; scroll 3378: dunes at sunset"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load 1200 and scroll 1126: photos fill the width; scroll 2815-4504: photos with a pale border and shadow like prints on paper"
+  },
+  "motionRecipes": {
+   "value": [
+    "draw-line"
+   ],
+   "evidence": "read.md 'tl-rule-draw 700ms linear [strokeDashoffset] on <path>'"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "read.md 'tl-marquee 48000ms linear ∞ [transform]'; scroll 4504/5067: a row of quotes sliding sideways"
+  },
+  "brandDevice": "chapters of a ride laid out as photo prints and paper notes on sand",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Begin your tale",
+   "visitorFacts": "no",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "Text set on small paper cards placed over full-bleed photos",
+    "does": "keeps copy readable on busy pictures while feeling like a travel journal"
+   },
+   {
+    "pattern": "Each place as one framed print beside a title, a line and a short list",
+    "does": "gives every stop of a tour the same readable unit, alternating sides"
+   },
+   {
+    "pattern": "Spaced capital chapter labels above italic serif headings",
+    "does": "marks the story's chapters without large type"
+   }
+  ],
+  "note": "Sector could also read as hospitality (a horseback tour offer). The Egypt/Türkiye toggle from the gallery description was not seen in the frames."
+ },
  "scores": {
   "gallery": {
    "ui": 7.67,

@@ -38,7 +38,34 @@
    "about": "Founded in Tokyo in 2010 as BEES&HONEY, the studio has evolved into Patmos—a new identity rooted in the philosophy of Gestalting™."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery: 'Founded in Tokyo in 2010 as BEES&HONEY, the studio has evolved into Patmos'"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone 390: 'Behold, all things new.' in a book serif"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load 2500 ms to scroll frames: white ground, black text"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "load 2500-4500 ms and phone 390: landscape photographs"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "tiny-text"
+   ],
+   "evidence": "load 2500-4500 ms and phone 390: small photos cycling with a '(58%)' counter before content; scroll 0 px frames: three tiny lines on an empty white screen"
+  },
+  "note": "Seen only as a loader (cycling landscape photos with a percent counter) and then a white screen with three small lines; the page did not scroll, so layout and content are not labelled."
+ },
  "scores": {
   "gallery": {
    "ui": 8.35,

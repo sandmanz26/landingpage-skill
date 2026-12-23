@@ -38,7 +38,75 @@
    "about": "We start with brand, and craft digital solutions where design, technology and commercial thinking work as one."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery: agency, 'We start with brand, and craft digital solutions'; scroll-692 to scroll-3380: client case cards (pale ale, a grammar school, berries)"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-4500: nav 'Dobre · Work · Approach · Agency · Contact'; scroll-692 to scroll-3380: case studies one per screen"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-692 to scroll-3380: one full-bleed client photo per screen with a case card centred over its lower half and the client name at lower left"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-2500 and phone 390: 'Curated Technology' in small type; scroll-692: only small labels in the corners"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone 390: 'Dobre' and 'Curated Technology' in a plain sans; scroll-2290 client names in a serif belong to the case pictures"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-4500 and phone 390: warm grey ground with a black particle figure; colour comes only from the client photos in scroll-692 to scroll-3380"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-4500, phone 390: grey and black only"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "ui",
+    "3d"
+   ],
+   "evidence": "scroll-692, scroll-2290, scroll-3380: blurred full-screen client photos with a site screenshot card on top; load-4500 and phone 390: particle-cloud figures (scales) drawn in WebGL (read.md: 6 canvases, largest 100%)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-692 to scroll-3380: edge-to-edge photo behind a rounded case card holding the client's own site"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 and load-1200: empty dark screen; load-2500: only 'Curated Technology' in tiny type (read.md 'c-opening-splash'); content appears at load-4500"
+  },
+  "brandDevice": "particle clouds that form objects such as a pair of scales",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Each case as the client's own photo full-screen with their site in a card on top",
+    "does": "shows the work in the client's world rather than as a thumbnail grid"
+   },
+   {
+    "pattern": "A drawn figure made of particles behind a two-word line",
+    "does": "gives the brand a symbol without a photo or logo"
+   }
+  ],
+  "note": "Read.md: scroll stopped at step 3 of 10, so only the first three cases were seen. Named client cases act as proof but no reviews or numbers were seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.42,

@@ -40,7 +40,93 @@
    "about": "A personal travel journal through Transylvania: cities, recipes and stories from Romania, told slowly in sepia, serif and motion."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery: 'A personal travel journal through Transylvania: cities, recipes and stories'; scroll 2688-4491: chapters 'Gastfreundschaft', 'Essen', 'Landschaft'"
+  },
+  "pageType": {
+   "value": "editorial",
+   "evidence": "scroll 894: first-person journal paragraph 'Seit Jahren reise ich immer wieder hierher'; scroll 5390-8993: a village story 'Das kleine Dorf Lokod' told picture by picture"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 2688-4491: one huge word per screen with small photos placed at its edges; scroll 5390-8993: pinned text left, picture right"
+  },
+  "compositions": {
+   "value": [
+    "statement-band",
+    "offset-pair"
+   ],
+   "evidence": "scroll 894: a large serif paragraph filling the screen; scroll 5390-8993: title and short copy left beside a large photo right"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll 2688: 'Gastfreundschaft' runs across the full width; scroll 4491: 'Landschaft' at display size"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "load 4500 and phone: narrow high-contrast serif 'Travel Transylvania'; scroll 894: serif body paragraph"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll 894 cream, scroll 1792 dusty rose, scroll 2688-4491 oxblood, scroll 5390 pale mauve, scroll 6290 cream again"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll frames: muted cream, rose and oxblood grounds with sepia-toned photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll 3590: a plate of food; scroll 5390-8993: village fields, houses and a painted interior"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "staggered"
+   ],
+   "evidence": "scroll 5390-8993: photo in a fixed box on the right; scroll 3590/4491: small photos placed off-axis at different corners around the big word"
+  },
+  "motionRecipes": {
+   "value": [
+    "type-as-image",
+    "chapter-ground",
+    "swap-reveal",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 3-5: '<h3.why__word> →113px', chars '×1.22' (big words slide and scale); scroll 1792-6290 ground colour changes per chapter; read.md step 7-10: 'pinned 43 (<div.veil__stage>)', 'faded in 2 (<p.veil__copy>; <img.veil__img>)' new picture and copy swap in place; read.md step 1: 'faded in 22 (<div.word> \"Siebenbürgen\"...)'"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load 400-4500 and phone: dark screen with only the title and a counter '27%', '97%', '100%' before any content"
+  },
+  "brandDevice": "one oversized serif word per chapter on a changing earth-toned ground",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not seen",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Each chapter named by one oversized word that slides in, with two or three small photos around it",
+    "does": "gives every theme a clear title and a picture hint in one screen"
+   },
+   {
+    "pattern": "Pinned text column while the picture beside it swaps step by step",
+    "does": "tells a place as a sequence without leaving the reader's line of text"
+   },
+   {
+    "pattern": "Ground colour changes per chapter in muted earth tones",
+    "does": "marks where one theme ends and the next begins"
+   }
+  ],
+  "note": "Sector could also read as hospitality (travel). German-language site. A cookie notice sits bottom-left in every scroll frame."
+ },
  "scores": {
   "gallery": {
    "ui": 7.57,

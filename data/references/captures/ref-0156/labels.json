@@ -36,7 +36,86 @@
    "about": "Live site of a working telecom design firm. Real engineering meets AI: Rhino CAD models, Blender and AI in one 3D scroll story."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "read.md title 'Karnery – SAED Telecom Services'; scroll 2700: 'SAED Telecommunication Services', 'Managed from start to close.'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll 2700: 'Karnery · since 2020', a paragraph on site inspection, design and handover; nav About, Projects, Services, Clients, Contact us"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 2700-9000: one pinned stage with copy left, the model centred and a second text or chart column right"
+  },
+  "compositions": {
+   "value": [
+    "object-thread",
+    "pedestal"
+   ],
+   "evidence": "load 1200 to scroll 9000: the same antenna headframe goes from a plan on a desk to a line drawing to a turning 3D tower; scroll 6300-9000: the tower stands alone in the centre between year figures and a bar list"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll 2700: bold 'SAED' heading; scroll 6300-9000: large year figures '2020', '2021', '2023', '2024'"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll 2700: sans headings and body; mono caption box 'EL 35m HEADFRAME · PLAN VIEW'"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll 2700-9000: white ground, black type, grey model; only the load frames show a wooden desk"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 2700-9000: white page with black line drawings and grey 3D"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "illustration"
+   ],
+   "evidence": "load 1200: rendered desk with meter, tape and tablet; scroll 3600-4500: black line drawing of the headframe; scroll 5400-9000: 3D antenna tower"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out"
+   ],
+   "evidence": "scroll 2700-9000: the drawing and the tower stand on the white ground without a frame"
+  },
+  "motionRecipes": {
+   "value": [
+    "build-on-scroll",
+    "count-from-real",
+    "protagonist-travel"
+   ],
+   "evidence": "scroll 2700-5400 caption 'PLAN VIEW' to 'PLAN TO 3D': the flat plan gains depth and becomes the tower; scroll 6300-9000: '15 projects', '153', '120', '159' with totals 15, 168, 408, 567 per year; read.md step 7-10 tower and beams move sideways while the caption reads '12° AROUND', '117° AROUND', '207° AROUND'"
+  },
+  "brandDevice": "one antenna headframe that turns from a desk plan into a rotating 3D tower",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact us",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "The firm's real deliverable drawn first as a plan, then built up into a model as the visitor scrolls",
+    "does": "shows the work process from drawing to result in one continuous object"
+   },
+   {
+    "pattern": "Year-by-year project counts beside a running total bar list",
+    "does": "turns track record into figures the visitor can read at a glance"
+   },
+   {
+    "pattern": "A small mono caption box naming the current view and angle",
+    "does": "gives an engineering tone and tells the visitor what they are looking at"
+   }
+  ],
+  "note": "Sector is telecom engineering design (no vocabulary value; could read as agency). The reader hit its time budget (read.md 'NOT DONE: time budget reached'); no phone frame was captured."
+ },
  "scores": {
   "gallery": {
    "ui": 7.2,

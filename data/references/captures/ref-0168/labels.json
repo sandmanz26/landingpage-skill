@@ -36,7 +36,26 @@
    "about": "Browser racing game — drift mechanics meets vehicular combat in the world of design. Built with three.js + Bullet physics."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "gallery: web design/dev, 'Browser racing game ... Built with three.js + Bullet physics'"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "load-4500 and phone: rendered characters and a turbine wheel behind the title; scroll frames: rendered character holding the credits panel"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate"
+   ],
+   "evidence": "after-SKIP frame: full-screen 'Health warning / Disclaimer' sign; read.md 'Entrance: the page did not scroll until this was pressed: SKIP'"
+  },
+  "brandDevice": "a cartoon 3D character holding the credits board",
+  "note": "Seen only as the game's intro sequence: black screen to 2500ms, title card, health-warning gate, credits screen, then 'Welcome Drifter-77'. The game itself was not played or seen; layout, type and colour of the game are not labelled."
+ },
  "scores": {
   "gallery": {
    "ui": 8.46,

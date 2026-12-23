@@ -39,7 +39,86 @@
    "about": "A digital reinterpretation of Oskar Schlemmer's Triadic Ballet, blending AI imagery, motion and experimental web design."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery: art, 'A digital reinterpretation of Oskar Schlemmer's Triadic Ballet'; scroll-0: 'The Triadic Ballet' title"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "scroll-900: 'Three acts. Three stage colours. Each act is marking another shift'; scroll-3600 'Act 1' chapter with concept table"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-0: title over a dancer between giant black letter shapes; scroll-3600/4500: thin-ruled table left, large photo right"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "statement-band"
+   ],
+   "evidence": "scroll-0: 'THE TRIADIC BALLET' runs full width over the dancer photo, 'THREE' and 'ACTS' on its lower edge; scroll-900 and scroll-5400: uppercase statement set across the full column"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-0: title spans the full screen width; scroll-900 statement lines at about 4x body size"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-0, scroll-900, scroll-5400: heavy uppercase sans for title and statements"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-2700: full orange field; scroll-6300: full pink field; black and white between, one colour per act (scroll-900 text)"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-2700 saturated orange ground, scroll-6300 saturated pink ground"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll-1800, scroll-3600, scroll-4500: black-and-white archive-style photos of costumed dancers"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out",
+    "framed"
+   ],
+   "evidence": "scroll-0: dancer figure cut out against black letter shapes; scroll-2700: three small framed cards on the orange field; scroll-1800 small framed photo"
+  },
+  "motionRecipes": {
+   "value": [
+    "chapter-ground"
+   ],
+   "evidence": "scroll-1800 orange band rises under the text then scroll-2700 fills the screen; scroll-5400 pink band, scroll-6300 full pink; read.md step 6 '<div.curtain-overlay> ×0.70'"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-1200 to load-4500 and phone: a single small picture on black with a running year (1922, 2010, 1958) and an image counter '(035)' before the title screen"
+  },
+  "brandDevice": "one stage colour per act, laid over black-and-white archive photography",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "none seen",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "A ground colour assigned to each chapter of the story",
+    "does": "tells the visitor which part they are in without a heading"
+   },
+   {
+    "pattern": "Thin-ruled fact table beside one large photo",
+    "does": "gives each chapter a short, scannable summary next to its picture"
+   }
+  ],
+  "note": "Reader could not scroll by wheel at first (read.md 'the page does not scroll' on steps 1-3); frames from 900px on were captured. Layout under the phone loader not seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.47,

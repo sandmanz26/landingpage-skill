@@ -1,0 +1,74 @@
+{
+  "target": "https://heronaiapp.com/",
+  "url": "https://heronaiapp.com/",
+  "time": "2026-12-23T16:18:27.555Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 16544,
+  "lcpMs": 4150,
+  "lcpElement": {
+    "time": 4150,
+    "size": 27720,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "heronaiapp.com"
+  },
+  "fcpMs": 4150,
+  "titleMs": 4155,
+  "hasH1": true,
+  "blockingMs": 414,
+  "firstLoad": {
+    "kb": 446,
+    "requests": 3,
+    "byKind": {
+      "js": 314,
+      "other-text": 131
+    }
+  },
+  "afterScroll": {
+    "kb": 446,
+    "requests": 3,
+    "byKind": {
+      "js": 314,
+      "other-text": 131
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 0,
+    "kb": 0,
+    "formats": [],
+    "faces": []
+  },
+  "headScripts": [],
+  "domNodes": 33,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.2 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "h1 heronaiapp.com"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "314 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

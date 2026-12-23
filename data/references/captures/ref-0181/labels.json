@@ -38,7 +38,23 @@
    "about": "Lucerrá is an immersive brand experience studio, crafting digital spaces through storytelling, motion and technology."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery: 'an immersive brand experience studio'; read.md title 'Immersive Web Design & 3D Studio'"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load 400-4500 ms and phone 390: white mark and thin ring on black"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load 1200-4500 ms and phone 390: logo inside a ring with a percent counter (33%) and nothing else; read.md: preloader-ring-in 3000ms, the page did not scroll"
+  },
+  "note": "Seen only as a loader: a logo, a ring and a percent counter, then a near-black screen with a small sound toggle; the WebGL site behind it was never reached, so layout, type and pictures are not labelled."
+ },
  "scores": {
   "gallery": {
    "ui": 8.38,

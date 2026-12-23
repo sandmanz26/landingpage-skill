@@ -40,7 +40,92 @@
    "about": "A three-day gathering of Vietnam's design community — a return to nature, and a space to understand one another"
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "event",
+   "evidence": "gallery 'A three-day gathering of Vietnam's design community'; scroll-887 'An event for all designers to connect, listen & share'"
+  },
+  "pageType": {
+   "value": "event",
+   "evidence": "scroll-4488: '03 days' and 'Workjam, chill & fun' on a programme card over the event photo"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll-4488 to scroll-6288: tickets, stamps and stickers laid over a full-bleed photo; scroll-7188 rings of three colours beside giant statement type"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "statement-band"
+   ],
+   "evidence": "scroll-887 and scroll-4488: condensed caps and stickers over photos; scroll-6288 and scroll-7188: one sentence set across the full width ('Design is not merely a profession, it is a way of life')"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-887, scroll-6288, scroll-7188: heavy caps lines spanning most of the screen width"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "scroll-887 'An event for all designers to connect' and scroll-6288 statement in heavy condensed caps; mono for small labels (scroll-1788)"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-887 to scroll-2688 near-black ground; scroll-6288 to scroll-8988 cream ground; lime green accent in every frame"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-1788, scroll-7188: saturated lime blocks and rings against black and cream"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-1788 path in the hills, scroll-3588 people at a workshop table; read.md 'videos: 1 (1 autoplay)', 'canvases: 10 (WebGL)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "collage",
+    "tilted"
+   ],
+   "evidence": "scroll-3588 and scroll-4488: edge-to-edge photo; scroll-5388, scroll-6288: tickets, stamps and stickers layered over it at angles"
+  },
+  "motionRecipes": {
+   "value": [
+    "scatter-land"
+   ],
+   "evidence": "read.md steps 5-7: one div.abs per step 'faded in', 'scaled ×0.81', 'rotated 5° / -6° / 5°'; scroll-4488 → scroll-6288 stickers added one at a time"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "endless-marquee"
+   ],
+   "evidence": "load-400 to load-4500: dark screen with only a growing lime bar, phone 'Loading 75%'; read.md 'hs-pills 2920ms linear ∞ on div.pillrun__track' looping pill row at the top (scroll-887, scroll-3588)"
+  },
+  "brandDevice": "lime pill row and event-paper stickers (tickets, stamps, badges) over documentary photos",
+  "business": {
+   "priceVisible": "no",
+   "visitorFacts": "yes",
+   "proof": "people"
+  },
+  "takeaways": [
+   {
+    "pattern": "Programme printed as stickers and tickets that land on the event photo",
+    "does": "tells the schedule as souvenirs of the day instead of a table"
+   },
+   {
+    "pattern": "Full-width manifesto sentence with some words dimmed",
+    "does": "gives the gathering's reason in one read with the key words carried forward"
+   },
+   {
+    "pattern": "Speaker roles listed as large stacked lines",
+    "does": "shows who attends by craft rather than by logo"
+   }
+  ],
+  "note": "Primary action buttons in scroll-8087 too small to read. visitorFacts from '03 days' and dates in the header strip; place not legible."
+ },
  "scores": {
   "gallery": {
    "ui": 8.47,

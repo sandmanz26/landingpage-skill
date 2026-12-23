@@ -35,7 +35,13 @@
    "about": "Heron is an AI agent that works inside your design tools, reviewing your model, identifies issues, and proposes solutions."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "gallery facts: 'Heron is an AI agent that works inside your design tools'"
+  },
+  "note": "Not seen. Every frame (load-1200 to phone) shows a Cloudflare 'Performing security verification' page for heronaiapp.com; read.md title 'Just a moment...'. Re-read from another network or by hand."
+ },
  "scores": {
   "gallery": {
    "ui": 7.97,

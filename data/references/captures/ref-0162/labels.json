@@ -36,7 +36,79 @@
    "about": "An immersive corporate website uniting ERN Holding's diverse industries, bold visual storytelling and sustainability vision."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "gallery 'corporate website uniting ERN Holding's diverse industries'; scroll-730: Contracting, Energy, Real Estate Development, Agriculture"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "header Our Activities / Sustainability / Human Resources / Media Center / Contact; scroll-3650 'About ERN Holding'"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-730 four equal cards, scroll-1460 two rows of equal tiles, scroll-4380 four stat boxes, scroll-7300 three news cards"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-4500 and scroll-730: two-line centred or left heads at modest size, second line in lime"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: 'For a Sustainable World / We're Building Valuable Assets' in a geometric sans, all frames same family"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "all frames: near-black ground with a dark green glow, lime for second headline lines and buttons"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-4500, scroll-3650, phone: saturated lime headline lines and lime buttons on black"
+  },
+  "imagery": {
+   "value": [
+    "video"
+   ],
+   "evidence": "read.md 'videos: 1 (1 autoplay)'; load-4500 and phone: hero area with a framed project card; most picture slots read dark in the frames"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "phone and load-4500: project card with a lime outline; scroll-7300 news pictures in rounded cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "read.md 'Running at load: Animation 600ms ease-out [opacity] on h2.heading-section, p.text-base, div.mt-8' as the first screen arrives (load-2500 → load-4500: text 1 → 19)"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 to load-2500: placeholder bars and 'ERN Holding' only, read.md text 1 element until 4500 ms; load-4500 and phone: cookie notice band across the bottom of the first screen"
+  },
+  "brandDevice": "lime second lines and a green glow on black across every section",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Discover ERN Holding",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Two-line headline with the second line in the accent colour",
+    "does": "pairs a mission with a concrete claim in one glance, repeated per section"
+   },
+   {
+    "pattern": "Sustainability targets as a grid of stat cards",
+    "does": "turns a vision statement into checkable figures"
+   }
+  ],
+  "note": "Picture slots in many frames were dark or empty when read, so imagery is taken mostly from read.md. Primary action read from the scroll-3650 button at small size."
+ },
  "scores": {
   "gallery": {
    "ui": 6.66,

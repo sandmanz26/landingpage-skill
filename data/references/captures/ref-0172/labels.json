@@ -38,7 +38,86 @@
    "about": "Building change-making web and brand experiences for founder-led brands who refuse to be underestimated."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "phone: 'Websites and identities that reflect your ambition'; scroll-8100 services 'Brand Strategy ... Website Development'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "phone: 'Schedule an intro call'; scroll-1800: 'Great B2B founders deserve a presence...'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-2500: small intro left, large headline right, client-win cards over a photo; scroll-2700: a small photo between two halves of a headline"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "index-in-type"
+   ],
+   "evidence": "scroll-3600: 'WE CLOSE THAT GAP' crosses a photo of a person; scroll-5400 'OUR WORK' over pictures; scroll-8100: services as large type lines, the active one bright"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-2700: 'WE CLOSE THAT GAP' across the full width; scroll-8100 'PROJECT JOURNEY' full width"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-2500 and phone: heavy sans headline 'Websites and identities'; condensed display for scroll-2700 and scroll-8100 statements"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-2500 off-white ground, scroll-1800 to scroll-3600 near-black ground, colour only inside photos"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-2500 to scroll-9000: off-white and near-black alternating, no colour fields"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-4500 to scroll-9000: photos of clients and the team; read.md 'videos: 10', '<video.g_visual_video>' in the reel"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "collage"
+   ],
+   "evidence": "scroll-4500: case photos in dark frames with stats beside them; scroll-5400: 'OUR WORK' over overlapping pictures"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow",
+    "reveal-on-entry"
+   ],
+   "evidence": "scroll-2700 to scroll-3600: the small photo between the headline halves grows behind them while read.md step 3-4 '<h2.gap_home_inner_heading> →258px' then '→164px'; step 3 'faded in 15 (... <div> \"W\"; <div> \"e\")' letter by letter"
+  },
+  "brandDevice": "a giant faint wordmark behind the hero and client-win cards",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Schedule an intro call",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Client results as small cards laid on the hero photo",
+    "does": "puts a measured outcome in the first screen beside the promise"
+   },
+   {
+    "pattern": "A headline split in two by a picture that grows",
+    "does": "turns one statement into a chapter opening as the visitor scrolls"
+   },
+   {
+    "pattern": "Services listed as large type lines",
+    "does": "reads as a list and as a display at once, without icon cards"
+   }
+  ],
+  "note": "Proof also includes client logos (scroll-900) and a quote (scroll-1800). Header action reads 'Start a project'."
+ },
  "scores": {
   "gallery": {
    "ui": 8.43,

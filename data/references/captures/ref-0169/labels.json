@@ -38,7 +38,66 @@
    "about": "Adrien Quéchon, a French freelance creative developer, presents his 2026 website. Co-founder of Okey Studio."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery: 'a French freelance creative developer, presents his 2026 website'"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "load-4500: 'Creative web developer' header; scroll-714: 'I'm Adrien, a freelance creative developer'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-714 to scroll-1427: centred text block on a full-screen canvas, small mono labels pinned to the corners"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-4500: 'CREATIVE WEB DEVELOPER' about 6x the body size at the top; scroll frames body in small caps"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "load-4500, scroll-714: condensed high-contrast serif in caps for heading and body, mono for corner labels"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-4500 black ground; scroll-357 to scroll-1427 grey gradient with white and dark type, no hue"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-714 to scroll-1427: soft grey gradient ground"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "scroll-357: a dark rendered blob object drifting across the grey field; read.md 'canvases: 1 (WebGL), largest covers 100%'"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 and load-1200: 'LOADING' on black, read.md '0 text element(s) visible' until 2500ms; phone: 'LOADING' screen"
+  },
+  "brandDevice": "a fixed full-screen WebGL field with HUD-style mono labels in the corners",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Pinned full-screen canvas while text blocks pass over it",
+    "does": "keeps one atmosphere for the whole page while the copy changes"
+   },
+   {
+    "pattern": "Small mono labels fixed in the four corners",
+    "does": "frames the screen like an instrument panel and keeps navigation in reach"
+   }
+  ],
+  "note": "read.md steps 1-4: '<canvas>' pinned at every step. Scroll stopped at step 4 of 10, the work section was not seen."
+ },
  "scores": {
   "gallery": {
    "ui": 8.45,

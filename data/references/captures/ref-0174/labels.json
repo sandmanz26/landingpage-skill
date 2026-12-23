@@ -40,7 +40,85 @@
    "about": "Building digital ecosystems that grow and deliver results."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "load-400: 'Building digital ecosystems that grow and deliver results'; scroll-4454: services list 'Web Design, Web Development, Branding Identity, 3D Design, Art Direction'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-1200 to scroll-8955: studio home running from promise to industries, featured work, services, team, testimonial and approach"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-2500: headline top left, 3D rock centred, small text blocks in the corners; scroll-1755: industry pills scattered around the rock; scroll-5320: portraits placed at the edges of a red field"
+  },
+  "compositions": {
+   "value": [
+    "object-thread",
+    "index-in-type"
+   ],
+   "evidence": "scroll-859 and scroll-1755: the same red-veined rock sits in a new place in each section (read.md step 1-2 'pinned <div.statue>'); scroll-4454: services set as large type lines, the active one in full ink, the rest faded"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-1200: headline across about half the width; scroll-859: numbers '10' and '86' set large; scroll-5320 'Our Lineup' at full width in faded red"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-1200, phone 390: neutral sans headline 'Building digital ecosystems'; scroll-8955 small mono captions"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-1200: light grey ground with red marks; scroll-2654 to scroll-6252: full red sections with black-and-white pictures; scroll-7179 back to light grey"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-2654, scroll-4454, scroll-8955: whole screens of saturated red"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real"
+   ],
+   "evidence": "load-2500 and phone 390: rendered rock with red veins; scroll-5320 and scroll-6252: black-and-white team portraits; scroll-2654: pixelated work pictures"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll-2654 and scroll-3551: work pictures in rectangular tiles on red; scroll-5320: portraits in square frames"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 1-3: '<div.statue>' pinned then 'slower ×0.17' as the rock moves between sections; read.md step 1 and scroll-859: 'faded in <div.split-char>' with the paragraph appearing letter by letter"
+  },
+  "brandDevice": "a red-veined 3D rock that stays on screen and moves between sections",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact us",
+   "visitorFacts": "no",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "One sculptural object pinned through the opening sections",
+    "does": "ties the promise, the numbers and the industries together as one thread"
+   },
+   {
+    "pattern": "Services as a stack of large type lines with only the current one in full ink",
+    "does": "lists the offer as a single readable column and marks where the visitor is"
+   },
+   {
+    "pattern": "Industries served as pills around the central object",
+    "does": "lets a visitor find their own field at a glance"
+   }
+  ],
+  "note": "Entrance fact says loader, but load-400 already shows the headline; no blocking loader seen. Pixelated pictures in scroll-2654 to scroll-3551 may resolve on scroll; not measured. Proof also includes numbers (scroll-859 '10', '86')."
+ },
  "scores": {
   "gallery": {
    "ui": 8.42,

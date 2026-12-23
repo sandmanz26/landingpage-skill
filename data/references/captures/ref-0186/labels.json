@@ -41,7 +41,87 @@
    "about": "An independent art director and designer's portfolio featuring selected websites, motion experiments, and 3D visuals."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery: 'An independent art director and designer's portfolio'"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "phone 390: 'Selected work' list of projects with sector and year"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load 1200 ms: a white info card top-left, a project list in columns, film filling the rest"
+  },
+  "compositions": {
+   "value": [
+    "index-in-type",
+    "type-over-picture"
+   ],
+   "evidence": "phone 390 and load 1200 ms: project names, sectors and years as a typed index set over the playing film"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load 1200 ms and phone 390: small mono labels only, no large type"
+  },
+  "typeStyle": {
+   "value": "mono",
+   "evidence": "phone 390: 'ARTEMII LEBEDEV ART DIRECTOR & DESIGNER' and the list in monospace capitals"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load 1200-4500 ms and scroll frames: dark film and grey grounds with one white card"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 0 px frames: grainy, muted footage"
+  },
+  "imagery": {
+   "value": [
+    "video",
+    "photo-real"
+   ],
+   "evidence": "read.md: 16 videos, 14 autoplay; load 1200-4500 ms: live-action footage behind the list"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load 1200-4500 ms: film fills the screen; scroll 0 px frames 9-12: the film shrinks into a dark screen frame on a grey wall"
+  },
+  "motionRecipes": {
+   "value": [
+    "swap-reveal"
+   ],
+   "evidence": "scroll 0 px frames 5-8: the film changes with the highlighted project line; read.md: cms-line-loader 20000ms progress on each list line"
+  },
+  "avoid": {
+   "value": [
+    "heavy-video",
+    "tiny-text"
+   ],
+   "evidence": "read.md: 16 videos, 14 autoplay; load 1200 ms: list and labels in very small mono"
+  },
+  "brandDevice": "a project index whose highlighted line plays that project's film behind it",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "hello@artemiilebedev.com",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Project list that auto-advances with a progress bar per line",
+    "does": "walks the visitor through the work without a click while the index stays readable"
+   },
+   {
+    "pattern": "Contact card pinned in a corner from the first frame",
+    "does": "keeps the commission address visible over the whole show"
+   }
+  ]
+ },
  "scores": {
   "gallery": {
    "ui": 8.36,

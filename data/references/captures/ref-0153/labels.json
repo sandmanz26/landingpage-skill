@@ -38,7 +38,83 @@
    "about": "Find the right accounts, reach buyers, keep deals moving, and know where to focus next, all in one platform."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "read.md title 'AI-Amplified GTM Platform for B2B Sales Teams | Optik AI'; phone: 'One Platform, AI-Amplified, Built for Running GTM'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load 2500: nav Platform, About, Pricing, GTM Guide with 'Get Started'; scroll frames walk through the product's parts"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll 7244-10349: features in even columns of cards and short text blocks"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "load 2500: a glass 3D logo shape centred with the headline split either side; scroll 1033: the shape shrinks with metric cards floating around it"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load 2500: headline small at both sides of the 3D shape; scroll 2069: 'Your Day in One Place' at modest size"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: 'One Platform, AI-Amplified, Built for Running GTM' in a sans; mono label 'ALL IN ONE'"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "all frames: shades of periwinkle lavender with white cards and one blue button colour"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: soft pale lavender ground and blurred glass"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "ui"
+   ],
+   "evidence": "load 2500: glass 3D logo; scroll 3104-6209: product screen cards (outreach, deals, focus)"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "build-on-scroll"
+   ],
+   "evidence": "load 400-4500: blurred shape, then 'One Platform,', then full headline and nav (read.md 'hero-intro-in'); read.md step 4-5: 'pinned 44 (<div.amplify_cards_dots_wrap>; <div.card-stack__item>...)' cards stack in place as the visitor scrolls"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load 4500 and phone: 'Your privacy choices' panel covers the lower part of the first screen and stays in every scroll frame"
+  },
+  "brandDevice": "a glass version of the logo mark that the first screen is built around",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Get Started",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Headline split around a central 3D mark",
+    "does": "puts the brand symbol at the centre of the first screen and reads around it"
+   },
+   {
+    "pattern": "Pinned stack of product cards, one task per card (do the outreach, keep deals moving, know where to focus)",
+    "does": "explains a multi-part product as a day's sequence of jobs"
+   },
+   {
+    "pattern": "One-hue palette with glass surfaces",
+    "does": "keeps a feature-heavy page visually unified"
+   }
+  ]
+ },
  "scores": {
   "gallery": {
    "ui": 7.38,

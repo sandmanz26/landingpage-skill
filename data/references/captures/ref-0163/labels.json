@@ -36,7 +36,70 @@
    "about": "Designed with students, Bulles turns their imaginations into a vivid, sensitive digital experience that feels like them."
   }
  },
- "description": null,
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "gallery art, 'Designed with students, Bulles turns their imaginations into a vivid, sensitive digital experience'; read.md title 'Découvrez les univers créatifs d'élèves autistes'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "after 'Découvrir les bulles': narrated lines 'Dans ma tête,' then 'Et dans chacune de ces bulles' over moving bubbles, then a world of bubbles holding drawings (scroll frames 5-9)"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll frames 5-9: one full-screen 3D scene with a tree on a floating island and drawing-filled bubbles around it; no columns"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "after-'Découvrir les bulles' and scroll frames 2-3: single short lines of small centred text in the middle of the screen"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: 'Chargement de l'expérience' and the narration lines in a plain sans"
+  },
+  "colour": {
+   "value": "full-palette",
+   "evidence": "load-400 to load-4500: shifting violet, pink and orange gradient; scroll frames 5-8 add yellow-green island and pink tree"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load frames and phone: soft blurred pastel gradient ground"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "illustration"
+   ],
+   "evidence": "scroll frames 5-8: rendered tree and island (read.md 'canvases: 2 (WebGL), largest covers 100%'); bubbles hold children's drawings"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "entrance-gate",
+    "popup-first-screen",
+    "scroll-jacking"
+   ],
+   "evidence": "load-1200 to load-4500 and phone: only a logo and 'Chargement de l'expérience'; read.md 'did not scroll until this was pressed: Découvrir les bulles'; cookie dialog at lower right in load-1200 to scroll frames; read.md 'the page does not scroll', every step at 0px while frames change"
+  },
+  "brandDevice": "soap bubbles that each hold one student's drawings, floating around a dream tree",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Découvrir les bulles",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Short first-person lines appear one at a time before the world opens",
+    "does": "sets the voice of the young authors before showing their work"
+   },
+   {
+    "pattern": "Each body of work held inside its own floating container",
+    "does": "gives every contributor a separate, equal place in one scene"
+   }
+  ],
+  "note": "Experience moves on wheel or click only; frames are in order but all at 0px. Final frames show a blank card opening over the scene, content not read."
+ },
  "scores": {
   "gallery": {
    "ui": 8.68,
