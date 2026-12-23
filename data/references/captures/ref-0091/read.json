@@ -1,0 +1,577 @@
+{
+  "url": "https://cristinagottardi.com/paparazza/",
+  "readAt": "2026-12-23T04:20:22.383Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 45,
+      "visibleText": 9
+    },
+    {
+      "atMs": 2500,
+      "running": 36,
+      "visibleText": 9
+    },
+    {
+      "atMs": 4500,
+      "running": 30,
+      "visibleText": 9
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "ltIn",
+        "durationMs": 350,
+        "delayMs": 200,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.lt>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ltIn",
+        "durationMs": 350,
+        "delayMs": 350,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.lt>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ltIn",
+        "durationMs": 350,
+        "delayMs": 500,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.lt>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "cIn",
+        "durationMs": 450,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "clipPath"
+        ],
+        "on": "<mark.cp>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocus",
+        "durationMs": 1500,
+        "delayMs": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "fontVariationSettings",
+          "filter",
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "inkT",
+        "durationMs": 1500,
+        "delayMs": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "webkitTextStrokeColor"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocus",
+        "durationMs": 1500,
+        "delayMs": 780,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "fontVariationSettings",
+          "filter",
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "inkT",
+        "durationMs": 1500,
+        "delayMs": 780,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "webkitTextStrokeColor"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocus",
+        "durationMs": 1500,
+        "delayMs": 240,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "fontVariationSettings",
+          "filter",
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "inkT",
+        "durationMs": 1500,
+        "delayMs": 240,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "webkitTextStrokeColor"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocus",
+        "durationMs": 1500,
+        "delayMs": 600,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "fontVariationSettings",
+          "filter",
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "inkT",
+        "durationMs": 1500,
+        "delayMs": 600,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "webkitTextStrokeColor"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocus",
+        "durationMs": 1500,
+        "delayMs": 150,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "fontVariationSettings",
+          "filter",
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "inkT",
+        "durationMs": 1500,
+        "delayMs": 150,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "webkitTextStrokeColor"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocus",
+        "durationMs": 1500,
+        "delayMs": 870,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "fontVariationSettings",
+          "filter",
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "inkT",
+        "durationMs": 1500,
+        "delayMs": 870,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "webkitTextStrokeColor"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocus",
+        "durationMs": 1500,
+        "delayMs": 330,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "fontVariationSettings",
+          "filter",
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "inkT",
+        "durationMs": 1500,
+        "delayMs": 330,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "webkitTextStrokeColor"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocus",
+        "durationMs": 1500,
+        "delayMs": 690,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "fontVariationSettings",
+          "filter",
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "inkT",
+        "durationMs": 1500,
+        "delayMs": 690,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "webkitTextStrokeColor"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocus",
+        "durationMs": 1500,
+        "delayMs": 510,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "fontVariationSettings",
+          "filter",
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "inkT",
+        "durationMs": 1500,
+        "delayMs": 510,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "webkitTextStrokeColor"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ldFocusC",
+        "durationMs": 900,
+        "delayMs": 1750,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "filter",
+          "opacity"
+        ],
+        "on": "<sup.ldc>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "chipIn",
+        "durationMs": 600,
+        "delayMs": 2750,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "clipPath"
+        ],
+        "on": "<span.ldsc>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "chipOut",
+        "durationMs": 600,
+        "delayMs": 4500,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "clipPath"
+        ],
+        "on": "<span.ldsc>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vIn",
+        "durationMs": 450,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "clipPath"
+        ],
+        "on": "<a.on>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ltIn",
+        "durationMs": 350,
+        "delayMs": 350,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.lt>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "ltIn",
+        "durationMs": 350,
+        "delayMs": 500,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.lt>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "vIn",
+        "durationMs": 450,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "clipPath"
+        ],
+        "on": "<span.swi>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "cIn",
+        "durationMs": 450,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "clipPath"
+        ],
+        "on": "<mark.cp>"
+      }
+    ],
+    "keyframes": [
+      "inkB",
+      "widenB",
+      "wgtB",
+      "romB",
+      "blink",
+      "flash",
+      "develop",
+      "grain",
+      "widen",
+      "cue",
+      "rvBar",
+      "rvTxt",
+      "up",
+      "ltIn",
+      "rvKeep",
+      "morphIn",
+      "morphOut",
+      "wgt",
+      "barGrow",
+      "clipUp",
+      "settle",
+      "ldFocus",
+      "ldRing",
+      "rvBarR",
+      "rvTxtOut",
+      "blkIn",
+      "phUp",
+      "phDown",
+      "phOutUp",
+      "phOutDown",
+      "afOn",
+      "detIn",
+      "thIn",
+      "vfIn",
+      "scTxt",
+      "scBar",
+      "romIn",
+      "lineIn",
+      "afPulse",
+      "tkT"
+    ],
+    "cssScrollDriven": 2,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.25s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.4s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "background, color · 0.25s, 0.25s · ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 2
+      },
+      {
+        "rule": "color · 0.35s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, -webkit-backdrop-filter, backdrop-filter · 0.2s, 0.7s, 0.7s · ease, cubic-bezier(0.65, 0, 0.35, 1), cubic-bezier(0.65, 0, 0.35, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "clip-path · 0.55s · cubic-bezier(0.65, 0, 0.35, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.7s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.35s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.5s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.55s · cubic-bezier(0.77, 0, 0.18, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Paparazza©︎ — Gli ultimi romantici"
+  },
+  "hover": [],
+  "phone": {
+    "note": "195 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 24
+}

@@ -1,0 +1,145 @@
+{
+  "target": "https://why.zero.university/",
+  "url": "https://why.zero.university/",
+  "time": "2026-12-23T04:22:56.220Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30545,
+  "lcpMs": 1968,
+  "lcpElement": {
+    "time": 1968,
+    "size": 10400,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "99"
+  },
+  "fcpMs": 1968,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 14961,
+  "firstLoad": {
+    "kb": 5629,
+    "requests": 48,
+    "byKind": {
+      "html": 3,
+      "js": 538,
+      "css": 8,
+      "font": 42,
+      "other-text": 1,
+      "image": 2211,
+      "other": 1716,
+      "video": 1080,
+      "svg": 30
+    }
+  },
+  "afterScroll": {
+    "kb": 6111,
+    "requests": 56,
+    "byKind": {
+      "html": 3,
+      "js": 538,
+      "css": 8,
+      "font": 42,
+      "other-text": 1,
+      "image": 2659,
+      "other": 1752,
+      "video": 1080,
+      "svg": 30
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://why.zero.university/assets/ui/xp.webp",
+      "natural": [
+        128,
+        128
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 42,
+    "formats": [
+      "otf"
+    ],
+    "faces": [
+      {
+        "family": "Supply Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "PP Supply Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 117,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 14961 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 5629 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":3,\"js\":538,\"css\":8,\"font\":42,\"other-text\":1,\"image\":2211,\"other\":1716,\"video\":1080,\"svg\":30}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "538 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as otf: serve WOFF2"
+    }
+  ]
+}

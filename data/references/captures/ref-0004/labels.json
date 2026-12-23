@@ -1,0 +1,114 @@
+{
+ "id": "ref-0004",
+ "url": "https://maximatherapy.com/",
+ "measured": "2026-12-23T04:04:28.562Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 4
+  },
+  "entrance": "loader",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 22.8,
+   "titleS": null,
+   "firstLoadKB": 3130,
+   "jsKB": 883
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "scroll-01 to scroll-04: program cards 'Early Intervention', 'Speech', 'Physical Therapy', 'Occupational Therapy'; phone 'We support differences, from birth to golden age'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-01: root page, nav Programs/About/Service Areas and a 'Donate' button"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll-02/scroll-03: program cards rotated and overlapping on a yellow field; scroll-07 headline with a butterfly crossing it; scroll-09 shapes stacked into a scene"
+  },
+  "compositions": {
+   "value": [
+    "statement-band"
+   ],
+   "evidence": "scroll-07: 'THE FIRST YEARS MATTER MOST' in orange at the full height of the column beside a short paragraph; load-4500 hero statement"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500 and phone: 'SEE LIFE FROM A DIFFERENT ANGLE' fills the first screen; scroll-10 'ADAPTIVE SKILLS' as large"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "load-4500, scroll-07: heavy condensed capitals for headlines"
+  },
+  "colour": {
+   "value": "full-palette",
+   "evidence": "scroll-02: orange, blue and yellow cards; scroll-09 red, green, blue, yellow shapes; scroll-10 green band"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-01 saturated orange card on yellow; scroll-10 saturated green band"
+  },
+  "imagery": {
+   "value": [
+    "illustration",
+    "photo-real"
+   ],
+   "evidence": "scroll-09: flat-shape characters; scroll-06: full photo of a child playing; scroll-08: photo of a baby"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "tilted"
+   ],
+   "evidence": "scroll-06: photo edge to edge; scroll-08: photo set at an angle; scroll-02 rotated cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load-400 blank → load-1200 clouds → load-2500 headline → load-4500 logo and subline"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 and load-1200: empty first screen, no text; read.md '1200ms: 0 text element(s) visible' (facts: entrance loader)"
+  },
+  "brandDevice": "flat toy-like shapes and drifting clouds around heavy condensed orange headlines",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Donate",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One card per service, tilting in while the section stays pinned",
+    "does": "gives each program its own moment without a long list of equal boxes"
+   },
+   {
+    "pattern": "Hand-made shapes and clouds for a care service",
+    "does": "speaks to children and parents at once and avoids clinical stock photos"
+   },
+   {
+    "pattern": "One real photo between illustrated sections",
+    "does": "grounds the playful identity in the actual children served"
+   }
+  ],
+  "note": "read.md: 6 canvases, clouds move slower than scroll (×0.76) and drift sideways; cards rotate while pinned (steps 2-4). Parallax has no recipe id. Headline text is not counted as text by the reader (0 elements at every load step), so the first screen is drawn, not typed."
+ },
+ "scores": {}
+}

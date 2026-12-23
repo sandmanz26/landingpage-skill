@@ -1,0 +1,230 @@
+{
+  "target": "https://pivotmaritime.com/",
+  "url": "https://pivotmaritime.com/",
+  "time": "2026-12-23T04:26:34.282Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30454,
+  "lcpMs": 3052,
+  "lcpElement": {
+    "time": 3052,
+    "size": 31605,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Advanced mathematical modelling replicates real vessels, rea"
+  },
+  "fcpMs": 3052,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 15459,
+  "firstLoad": {
+    "kb": 9176,
+    "requests": 70,
+    "byKind": {
+      "html": 23,
+      "font": 97,
+      "js": 884,
+      "css": 11,
+      "svg": 31,
+      "image": 279,
+      "other": 7849,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 19585,
+    "requests": 103,
+    "byKind": {
+      "html": 23,
+      "font": 97,
+      "js": 943,
+      "css": 11,
+      "svg": 31,
+      "image": 482,
+      "other": 17994,
+      "other-text": 5
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://pivotmaritime.com/wp-content/uploads/2026/09/canberra.svg",
+      "natural": [
+        1743,
+        415
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://pivotmaritime.com/wp-content/uploads/2026/09/spirit.svg",
+      "natural": [
+        1718,
+        378
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://pivotmaritime.com/wp-content/uploads/2026/09/toll.svg",
+      "natural": [
+        1567,
+        294
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://pivotmaritime.com/wp-content/uploads/2026/12/juliet.webp",
+      "natural": [
+        600,
+        163
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://pivotmaritime.com/wp-content/uploads/2026/12/newstead.webp",
+      "natural": [
+        600,
+        267
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 9
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 97,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Magnetik",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Montreal",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Supply",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://pivotmaritime.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "https://pivotmaritime.com/wp-content/litespeed/js/cab83d0dfa90128cf16ecd7681b30524.js?ver=45a4e"
+  ],
+  "domNodes": 1349,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.1 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "p Advanced mathematical modelling replicates real vessels, rea"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 15459 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 9176 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":23,\"font\":97,\"js\":884,\"css\":11,\"svg\":31,\"image\":279,\"other\":7849,\"other-text\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "884 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://pivotmaritime.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://pivotmaritime.com/wp-content/litespeed/js/cab83d0dfa90128cf16ecd7681b30524.js?ver=45a4e"
+      ]
+    }
+  ]
+}

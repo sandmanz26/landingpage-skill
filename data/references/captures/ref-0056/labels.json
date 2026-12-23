@@ -1,0 +1,133 @@
+{
+ "id": "ref-0056",
+ "url": "https://www.polpharmabiologics.com/",
+ "measured": "2026-12-23T04:53:53.373Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis",
+    "swiper",
+    "barba"
+   ],
+   "webgl": true,
+   "canvasCover": 99,
+   "videos": 5,
+   "autoplay": 1,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "very-long",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 7.2,
+   "titleS": 8.2,
+   "firstLoadKB": 8762,
+   "jsKB": 305
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 NOV 3",
+   "category": "services",
+   "tags": [
+    "animated",
+    "fullscreen",
+    "parallax"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.63,
+    "ux": 8.45,
+    "innovation": 8.47
+   },
+   "about": "Polpharma Biologics is a pure-play biosimilar company with an international track record."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "scroll 1053: 'A pure-play biosimilar company with an international track record'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-2500: nav (company, pipeline, partnerships, insights, careers, contact) and a brand statement"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-2500 and scroll 1053: centred serif headline over a full-screen rendered glass form"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "load-2500: headline 'Biosimilarity isn't discovered. It's engineered.' set over the glass bubble render"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-2500 and phone: headline about 5-6 times the body size"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "load-2500, scroll 1053, phone: light serif headlines with sans body"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-2500 to scroll 2122: deep teal and pale blue-white, a coral button as the only accent"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-2500 to scroll 2122: soft teal gradients"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "load-2500, scroll 2122: rendered glass bubbles; read.md 'canvases: 3 (WebGL), largest covers 99%'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "load-2500 and phone: the render fills the screen behind the type"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "read.md 'While loading: 400ms 0 text, 1200ms 11 text'; load-400 logo mark only, load-2500 headline in place"
+  },
+  "brandDevice": "glass bubbles as a molecular metaphor on deep teal",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Get in touch",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400/1200: white screen with the logo mark only"
+  },
+  "takeaways": [
+   {
+    "pattern": "One abstract render as the science metaphor behind a short serif claim",
+    "does": "gives a technical company a calm, premium first screen without stock lab photos"
+   }
+  ],
+  "note": "read.md: scroll stopped at step 2 of 10, so only the first two sections were seen."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.63,
+   "ux": 8.45,
+   "innovation": 8.47,
+   "judges": 6
+  }
+ }
+}

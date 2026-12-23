@@ -1,0 +1,105 @@
+{
+ "id": "ref-0036",
+ "url": "https://www.agrumeafarm.it/en",
+ "measured": "2026-12-23T04:04:28.585Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 11,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "loader",
+  "length": "short",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 9.3,
+   "titleS": null,
+   "firstLoadKB": 1888,
+   "jsKB": 535
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "read.md title: 'Agrumea Farm | Jams, pestos and flavours of Sicily'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll 0 frames: a slider of the jar range with a menu button; read.md hover: product names as links"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll 0 frames: tilted jars at different angles over a large dark-red octagon with curved lettering"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "scroll 0 frames: jars stand above a dark-red shape with 'WE GROW · WE SERVE' crossing behind them"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load 4500: curved lettering larger than the jars around the shape"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "load 4500: 'WE GROW' in a high-contrast serif set on a curve"
+  },
+  "colour": {
+   "value": "full-palette",
+   "evidence": "load 2500 and phone 390: orange, red, yellow, purple, green and navy fruit shapes"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load 2500: saturated fruit colours filling the screen"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "illustration"
+   ],
+   "evidence": "scroll 0 frames: jars of pesto and jam; load 2500: flat cut-paper fruit shapes"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out",
+    "tilted"
+   ],
+   "evidence": "scroll 0 frames: jars cut out from any background and tilted at different angles"
+  },
+  "brandDevice": "flat cut-paper fruit shapes and a dark-red octagon with curved lettering",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Menu",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking"
+   ],
+   "evidence": "load 1200: '48%' counter, load 2500: fruit-shape loader; read.md: page did not scroll while scroll 0 frames show different jars, so the wheel drives the slider"
+  },
+  "takeaways": [
+   {
+    "pattern": "Range on a tilted slider",
+    "does": "Each jar takes the centre in turn at a slight angle, so the whole range is shown on one screen."
+   },
+   {
+    "pattern": "Fruit shapes as the brand's palette",
+    "does": "Flat paper-cut fruit in the products' colours gives the identity without photos."
+   }
+  ],
+  "note": "Only the first screen was seen: the page did not scroll (900px tall); the phone frame shows the loader only."
+ },
+ "scores": {}
+}

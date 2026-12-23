@@ -1,0 +1,140 @@
+{
+ "id": "ref-0054",
+ "url": "https://henrietta.wearetattoodigital.com/",
+ "measured": "2026-12-23T04:53:53.370Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 1,
+   "autoplay": 1,
+   "pinned": true,
+   "sideways": true,
+   "parallax": true,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 7.1,
+   "titleS": null,
+   "firstLoadKB": 1591,
+   "jsKB": 199
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 NOV 13",
+   "category": "products",
+   "tags": [
+    "animated",
+    "parallax",
+    "scroll"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.67,
+    "ux": 8.38,
+    "innovation": 8.51
+   },
+   "about": "It's hard to contain this kind of spiciness. That's why we're bringing our scandalously spicy selves to the mainstream."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "scroll 6289: nutrition label and 'Peanuts' ingredient copy; gallery about: spicy snack brand"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "header nav (home, seasonal picks, our story, press, contact) and an 'our products' button in scroll 891"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 891-4490: product bag centred over a giant flavour word on a full colour field, flavour tabs as a strip above"
+  },
+  "compositions": {
+   "value": [
+    "chapter-cover",
+    "pedestal",
+    "object-thread"
+   ],
+   "evidence": "scroll 891, 1790, 3590, 4490: one full-screen cover per flavour (KIMCHI, CHICKEN, BUFFALO, PEPPER) with the bag standing in front of the word; the bag stays centred across chapters"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll 891-4490: flavour names span the full width of the screen"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "scroll 891 'KIMCHI', scroll 3590 'BUFFALO': heavy condensed capitals"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll 891 red, 1790 dark red, 3590 orange, 4490 yellow: each flavour has its own ground"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll 891-4490: saturated red, orange and yellow fields edge to edge"
+  },
+  "imagery": {
+   "value": [
+    "photo-product"
+   ],
+   "evidence": "scroll 891-4490: packshots of the bags; flavour tabs show peanut mascots with sunglasses"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out"
+   ],
+   "evidence": "load-2500 and scroll 891-4490: bags and mascots cut out with no frame"
+  },
+  "motionRecipes": {
+   "value": [
+    "chapter-ground",
+    "type-as-image"
+   ],
+   "evidence": "scroll 891 → 4490 ground colour changes per flavour; read.md step 5 'sideways 36 (<div.section-2-heading-item>' and split letters moving slower"
+  },
+  "brandDevice": "peanut mascots in sunglasses and one colour per flavour",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Our products",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "endless-marquee",
+    "tiny-text"
+   ],
+   "evidence": "load-400 to load-2500: percentage counter (100%, 17%, 63%); phone frame shows only the loader; read.md 'scroll 14000ms linear ∞ [transform] on <div.marquee-track.scroll>' ×4; scroll 891 body line under the flavour word is very small"
+  },
+  "takeaways": [
+   {
+    "pattern": "One chapter per flavour with its own ground colour and giant name",
+    "does": "walks a range one product at a time without a grid of cards"
+   },
+   {
+    "pattern": "Sticky flavour tabs above the chapters",
+    "does": "shows the whole range and where the visitor is in it at every step"
+   }
+  ],
+  "note": "Mascots may be 3D renders; read as product photography."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.67,
+   "ux": 8.38,
+   "innovation": 8.51,
+   "judges": 6
+  }
+ }
+}

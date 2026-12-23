@@ -2,7 +2,10 @@
 // The team library the skill reads while designing (modes/create.md, direction step).
 //
 //   node library.mjs build [--data <repo>/data/references]   judged batches + style cards → library/index.json
-//   node library.mjs find <words...> [--tags flat,pill-shapes] [--n 3]   closest references for a brief
+//   node library.mjs find <words...> [--tags flat,pill-shapes] [--label layout=composed,sector=food]
+//        [--not avoid=loader,entrance=gate] [--n 3]   closest references for a brief; --label and --not
+//        filter on the labels of library/labels.md (description values and measured facts); sites the
+//        reader never saw (a gate, a security check: labels.seen false) are left out unless --all
 //   node library.mjs groups                                       the references grouped by sector and by style
 //
 // build runs in the repository after a batch is judged; the index ships inside the skill folder,
@@ -12,10 +15,12 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from './lib/browser.mjs';
 import { recipesForRef } from './motion.mjs';
+import { readLabels, compactLabels, labelMatches } from './lib/labels.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const indexPath = path.join(here, '..', 'library', 'index.json');
 const args = parseArgs(process.argv.slice(2));
+// --index points build and find at another index file (the selftest uses it).
+const indexPath = args.index ? path.resolve(args.index) : path.join(here, '..', 'library', 'index.json');
 
 // Sector from the business line, unless the entry names one. Indonesian and English words.
 const SECTORS = [
@@ -92,6 +97,7 @@ if (cmd === 'build') {
   for (const b of batches) {
     const batch = JSON.parse(fs.readFileSync(path.join(data, b), 'utf8'));
     for (const e of batch.entries || []) {
+      const labels = compactLabels(readLabels(path.join(data, 'captures', e.id, 'labels.json')));
       const stylePath = path.join(data, 'captures', e.id, 'style.json');
       const style = fs.existsSync(stylePath) ? JSON.parse(fs.readFileSync(stylePath, 'utf8')) : null;
       const owner = e.owner || {};
@@ -115,7 +121,8 @@ if (cmd === 'build') {
         patternOnly: !!e.pattern_only,
         patterns: e.library_candidates || [],
         avoid: e.avoid || [],
-        sector: e.sector || null,
+        sector: e.sector || (labels && labels.sector) || null,
+        labels,
         // How it moves, kept so it can be used again: the tested recipes this reference showed
         // (motion/recipes.json → seen_in) and the notes of whoever read it (batch entry → motion_notes).
         motion: { recipes: recipesForRef(e.id), notes: e.motion_notes || [] },
@@ -162,8 +169,11 @@ if (cmd === 'build') {
   const want = words.join(' ').toLowerCase().split(/[^\p{L}\p{N}-]+/u).filter((w) => w.length > 2);
   const wantTags = String(args.tags || '').split(',').filter(Boolean);
   const scored = entries
+    .filter((e) => args.all || !e.labels || e.labels.seen !== false)
+    .filter((e) => labelMatches(e.labels, args.label) && (!args.not || String(args.not).split(',').every((kv) => !labelMatches(e.labels, kv))))
     .map((e) => {
-      const hay = `${e.sector} ${e.business} ${e.patterns.join(' ')} ${(e.style ? e.style.tags : []).join(' ')} ${e.motion ? `${e.motion.recipes.join(' ')} ${e.motion.notes.join(' ')}` : ''}`.toLowerCase();
+      const lab = e.labels ? `${e.labels.brandDevice || ''} ${(e.labels.takeaways || []).map((t) => `${t.pattern} ${t.does}`).join(' ')} ${Object.values(e.labels).filter((v) => typeof v === 'string' || Array.isArray(v)).flat().join(' ')}` : '';
+      const hay = `${lab} ${e.sector} ${e.business} ${e.patterns.join(' ')} ${(e.style ? e.style.tags : []).join(' ')} ${e.motion ? `${e.motion.recipes.join(' ')} ${e.motion.notes.join(' ')}` : ''}`.toLowerCase();
       const words = want.filter((w) => hay.includes(w)).length;
       const tags = e.style ? wantTags.filter((t) => e.style.tags.includes(t)).length : 0;
       return { e, score: words + tags * 2 + (e.scores.final || e.scores.ai || 0) / 10 };
@@ -173,6 +183,13 @@ if (cmd === 'build') {
   for (const { e } of scored) {
     console.log(`${e.id} ${e.site} · final ${e.scores.final ?? '-'} (AI ${e.scores.ai ?? '-'}) · ${e.business.slice(0, 90)}`);
     if (e.style) console.log(`  style: ${e.style.tags.join(', ')} · type ${e.style.type.families.join(' + ')} ${e.style.type.display}/${e.style.type.body}px · ${e.style.palette.chromatic} colours`);
+    if (e.labels) {
+      const L = e.labels;
+      console.log(`  labels: ${[L.layout && `layout ${L.layout}`, L.typeExpression && `type ${L.typeExpression}/${L.typeStyle || '?'}`, L.colour && `colour ${L.colour}${L.colourEnergy ? ` ${L.colourEnergy}` : ''}`, L.imagery && `imagery ${[].concat(L.imagery).join('+')}`, L.compositions && L.compositions.length && `compositions ${L.compositions.join(', ')}`, L.weight && `weight ${L.weight}`, L.entrance && L.entrance !== 'none' && `entrance ${L.entrance}`].filter(Boolean).join(' · ')}`);
+      if (L.brandDevice) console.log(`  brand device: ${L.brandDevice}`);
+      for (const t of (L.takeaways || []).slice(0, 2)) console.log(`  takeaway: ${t.pattern}: ${t.does}`);
+      if (L.avoid && L.avoid.length) console.log(`  avoid: ${L.avoid.join(', ')}`);
+    }
     for (const p of e.patterns.slice(0, 4)) console.log(`  pattern: ${p}`);
     if (e.motion && (e.motion.recipes.length || e.motion.notes.length)) console.log(`  motion: ${e.motion.recipes.length ? `recipes ${e.motion.recipes.join(', ')} (node motion.mjs get <id>)` : 'no recipe yet'}${e.motion.notes.length ? ` · ${e.motion.notes.slice(0, 2).join(' · ')}` : ''}`);
     if (e.veto) console.log(`  VETO: ${e.veto.slice(0, 160)}`);

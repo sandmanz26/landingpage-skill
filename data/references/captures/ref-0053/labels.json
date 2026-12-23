@@ -1,0 +1,131 @@
+{
+ "id": "ref-0053",
+ "url": "https://artemartemartem.com/",
+ "measured": "2026-12-23T04:53:53.368Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 29.6,
+   "titleS": null,
+   "firstLoadKB": 31748,
+   "jsKB": 1065
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUN 17",
+   "category": "services",
+   "tags": [
+    "animated",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.68,
+    "ux": 8.5,
+    "innovation": 8.77
+   },
+   "about": "Interactive portfolio for CGI and VFX director Artem Shcherbakov, featuring custom WebGL effects and dynamic animated typography"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "gallery about: portfolio for a CGI and VFX director; scroll frames list client work ('yandex search', 't-mobile', '33+ cases')"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll frames 4-8: stacked list of project names over the footage of each project"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll frame 1: rounded footage card centred between an 'I'm Artem' line at left and a short bio at right, on white"
+  },
+  "compositions": {
+   "value": [
+    "window-open",
+    "type-over-picture",
+    "index-in-type"
+   ],
+   "evidence": "scroll frames 1-3: centred footage card widens until it fills the screen; frames 4-8: project names set large over the full-bleed footage as the index"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll frames 4-8: project names stacked in lines about a sixth of the screen high"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll frames 4-8: heavy lowercase sans for the project list"
+  },
+  "imagery": {
+   "value": [
+    "video"
+   ],
+   "evidence": "read.md 'canvases: 1 (WebGL), largest covers 100%'; scroll frames: moving film footage (robot, street, taxi) rendered with scan lines"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "scroll frame 1 and last two frames: footage in a rounded card on white; frames 3-8: footage edge to edge"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow"
+   ],
+   "evidence": "scroll frames 1 → 3: the rounded card grows to full screen while 'I'm Artem' and the bio slide out"
+  },
+  "brandDevice": "hand-scrawled marker scribbles over a cinematic footage reel",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "contact",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking"
+   ],
+   "evidence": "load-1200 to load-4500: white screen with only a tiny counter; read.md 'the page does not scroll: it may move on wheel or key events only' while the frames change at 0px"
+  },
+  "takeaways": [
+   {
+    "pattern": "A small framed reel that opens to full screen on the first scroll",
+    "does": "lets the intro and the work share one screen, then hands the stage to the work"
+   },
+   {
+    "pattern": "Client list set as the large type over the reel",
+    "does": "turns the index of projects into the main visual and the navigation at once"
+   },
+   {
+    "pattern": "Handwritten scribble marking the active item",
+    "does": "adds a personal hand to an otherwise strict list"
+   }
+  ],
+  "note": "Phone frame shows only a 'swipe' hint on white. The project list appears to swap the footage per item; the trigger (wheel or hover) was not measured."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.68,
+   "ux": 8.5,
+   "innovation": 8.77,
+   "judges": 6
+  }
+ }
+}

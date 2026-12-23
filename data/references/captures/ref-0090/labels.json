@@ -1,0 +1,137 @@
+{
+ "id": "ref-0090",
+ "url": "https://orchestrated.nl/",
+ "measured": "2026-12-23T04:53:53.402Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 99,
+   "videos": 6,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 7.4,
+   "titleS": 25.2,
+   "firstLoadKB": 3211,
+   "jsKB": 560
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 NOV 26",
+   "category": "web design/dev",
+   "tags": [
+    "animated",
+    "one page",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.68,
+    "ux": 8.33,
+    "innovation": 8.78
+   },
+   "about": "A WebGL world that lights up, dims and responds. With blissful micro interactions and generative sound."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "scroll-670: \"I'm Joris, a motion director based in the Netherlands\""
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll-2010: \"Selected work.\" heading; scroll-2680 case cards"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-05: glowing logo object centred; scroll-670 text block lower left; scroll-2680 two case cards at different sizes"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair"
+   ],
+   "evidence": "scroll-2680: a large case card top left and a smaller one lower right, staggered"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-2010: \"Selected work.\" heading clearly larger than body; scroll-670 intro paragraph mid size"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-670 and scroll-2010: plain grotesk throughout"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-2500 to scroll-2680: near-black ground, white type, warm glow"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-05 to scroll-2010: dark field with one soft warm light"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "ui",
+    "video"
+   ],
+   "evidence": "scroll-05 and phone: glowing 3D logo object; scroll-2680: case cards showing interface screens; read.md \"videos: 6\" in CasesGallery"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "tilted"
+   ],
+   "evidence": "scroll-2680: case shown in a card; the right card bends and tilts in space"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 6 \"faded in 7 (div.splitLine …)\" and scroll-670 intro lines arriving"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "tiny-text"
+   ],
+   "evidence": "load-2500 to scroll-04: logo with \"LOADING\" at left and a counting number at right; scroll-1335 and nav labels set very small"
+  },
+  "brandDevice": "the logo as a glowing 3D object lighting a dark particle field",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Available for freelance",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "The logo as the only light source in a dark scene",
+    "does": "makes the first screen a single focal point with mood"
+   },
+   {
+    "pattern": "Availability pill pinned in the header",
+    "does": "keeps the commercial message visible during an immersive page"
+   }
+  ],
+  "note": "Has generative sound with an UNMUTE control (phone); read.md \"scroll stopped at step 9 of 10\"."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.68,
+   "ux": 8.33,
+   "innovation": 8.78,
+   "judges": 6
+  }
+ }
+}

@@ -1,0 +1,280 @@
+{
+  "url": "https://orchestrated.nl/",
+  "readAt": "2026-12-23T04:19:41.774Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass",
+    "scroll stopped at step 9 of 10"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 2
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 4
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 4
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 4
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 670,
+      "scrolledPx": 670,
+      "pinned": {
+        "count": 29,
+        "examples": [
+          "<canvas>",
+          "<button.snd-power>",
+          "<span.snd-copy>",
+          "<div.CursorTickerFollower_stack__HqdiL>"
+        ]
+      },
+      "slower": {
+        "count": 1,
+        "examples": [
+          "<div.Hero_description__eqjJW> ×0.40"
+        ]
+      },
+      "fadedIn": {
+        "count": 7,
+        "examples": [
+          "<div.splitLine>",
+          "<div.splitLine>",
+          "<div.splitLine>",
+          "<div.splitLine>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.Header_bar__06oKw>"
+        ]
+      }
+    },
+    {
+      "at": 1335,
+      "scrolledPx": 665,
+      "pinned": {
+        "count": 36,
+        "examples": [
+          "<canvas>",
+          "<div.Header_bar__06oKw>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 3,
+        "examples": [
+          "<div.Hero_description__eqjJW> ×0.79",
+          "<header.CasesGallery_header__DzhFn> ×0.84",
+          "<h3.CasesGallery_title__zHYFF> ×0.84"
+        ]
+      }
+    },
+    {
+      "at": 2010,
+      "scrolledPx": 670,
+      "pinned": {
+        "count": 36,
+        "examples": [
+          "<canvas>",
+          "<div.Header_bar__06oKw>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 20,
+        "examples": [
+          "<header.CasesGallery_header__DzhFn> ×0.78",
+          "<h3.CasesGallery_title__zHYFF> ×0.78",
+          "<div.splitLine> ×0.78",
+          "<div.splitWord> \"Selected\" ×0.78"
+        ]
+      },
+      "fadedOut": {
+        "count": 2,
+        "examples": [
+          "<div.splitLine>",
+          "<div.splitLine>"
+        ]
+      }
+    },
+    {
+      "at": 2680,
+      "scrolledPx": 670,
+      "pinned": {
+        "count": 36,
+        "examples": [
+          "<canvas>",
+          "<div.Header_bar__06oKw>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
+        "count": 16,
+        "examples": [
+          "<header.CasesGallery_header__DzhFn> ×0.78",
+          "<p.CasesGallery_description__pmOqD> ×0.78",
+          "<div.splitLine> ×0.78",
+          "<div.splitWord> ×0.78"
+        ]
+      },
+      "faster": {
+        "count": 8,
+        "examples": [
+          "<div.CasesGallery_inner__Omrab> ×1.23",
+          "<video> ×1.23",
+          "<img.CasesGallery_videoPoster__rBgWr> ×1.23",
+          "<button.CasesGallery_videoToggle__cPlZi> ×1.23"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 99,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 99,
+        "webgl": true
+      },
+      {
+        "share": 99,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": false
+      }
+    ],
+    "running": [],
+    "keyframes": [
+      "flash",
+      "snd-wait"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.35s · ease-out",
+        "uses": 7
+      },
+      {
+        "rule": "background, box-shadow · 0.15s, 0.15s · ease-out, ease-out",
+        "uses": 6
+      },
+      {
+        "rule": "scale · 0.35s · cubic-bezier(0.22, 1, 0.36, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.2s · ease-out",
+        "uses": 3
+      },
+      {
+        "rule": "background · 0.15s · ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "transform, visibility · 0.38s, 0s · cubic-bezier(0.2, 0.8, 0.2, 1), ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.3s · ease-out",
+        "uses": 2
+      },
+      {
+        "rule": "overflow · 1ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "inline-size, opacity · 0.5s, 0.25s · cubic-bezier(0.22, 1, 0.36, 1), ease-out",
+        "uses": 1
+      },
+      {
+        "rule": "inline-size, opacity · 0.5s, 0.8s · cubic-bezier(0.22, 1, 0.36, 1), ease-in-out",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.3s · cubic-bezier(0.22, 1, 0.36, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, transform · 0.25s, 0.4s · ease-out, cubic-bezier(0.22, 1, 0.36, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 6,
+    "autoplayVideos": 0,
+    "pageHeight": 8339,
+    "title": "Orchestrated — Immersive Motion Design"
+  },
+  "hover": [],
+  "phone": {
+    "note": "3368 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 83
+}

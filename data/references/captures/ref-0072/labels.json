@@ -1,0 +1,137 @@
+{
+ "id": "ref-0072",
+ "url": "https://forgeautomotive.co.uk/",
+ "measured": "2026-12-23T04:53:53.389Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "light",
+   "lcpS": 6.2,
+   "titleS": null,
+   "firstLoadKB": 654,
+   "jsKB": 380
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 SEP 22",
+   "category": "services",
+   "tags": [
+    "animated",
+    "parallax",
+    "scroll"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.35,
+    "ux": 8.09,
+    "innovation": 8.17
+   },
+   "about": "A performance atelier creating bespoke vehicles through bodywork, interiors, wheels, lighting, exhaust and PPF"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "facts: 'performance atelier creating bespoke vehicles through bodywork, interiors, wheels, lighting, exhaust and PPF'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll frames: 'We Don't Modify Vehicles We Build Them For You', 'Our Approach To Every Build', 'Identity' with a 'Start your project' button"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll frames 6-11: centred statements, then a picture panel with steps along a row, then a small square picture centred on a blurred field"
+  },
+  "compositions": {
+   "value": [
+    "chapter-cover"
+   ],
+   "evidence": "scroll frames 1, 4, 7, 10: full-screen chapters, each one statement ('For Those Who Refuse Ordinary', 'Our Approach…', 'Identity')"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "after 'Accept analytics cookies': centred headline about a fifth of the screen wide, body text tiny"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "scroll frames: 'For Those Who Refuse Ordinary', 'Identity' in a narrow serif"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "all frames: black textured ground, grey-brown pictures, white type"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: black, greys and muted browns only"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll frames 6-11: blurred photographic panels of vehicles and a workshop"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "scroll frames 6-8: picture panel grows from a box to the full screen; frames 10-11: small square picture on a full-bleed blurred backdrop"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow"
+   ],
+   "evidence": "scroll frames 5-8: a small picture box opens over 'We Don't Modify…' and grows until it fills the screen"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "entrance-gate",
+    "scroll-jacking",
+    "tiny-text"
+   ],
+   "evidence": "load-400 to load-4500: progress bar on black; read.md 'did not scroll until this was pressed: ACCEPT & ENTER'; read.md every step 'the page did not scroll' while frames change; scroll frames: body text a few px high"
+  },
+  "brandDevice": "headlines that blur in and out of focus between full-screen chapters",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Start your project",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One short statement per full screen, then the picture opens out of it",
+    "does": "paces a service pitch like chapters of a film"
+   },
+   {
+    "pattern": "Numbered steps along the bottom of the approach picture",
+    "does": "shows the process without leaving the cinematic frame"
+   }
+  ],
+  "note": "Frames are mostly blurred mid-transition. The page moves on wheel events only (page height 900px), so all scroll frames sit at 0px. Phone frame shows the loading line only."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.35,
+   "ux": 8.09,
+   "innovation": 8.17,
+   "judges": 6
+  }
+ }
+}

@@ -1,0 +1,186 @@
+{
+  "url": "https://latentelight.com/",
+  "readAt": "2026-12-23T04:13:04.918Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "scroll stopped at step 1 of 10",
+    "phone screen"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 25
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 25
+    },
+    {
+      "atMs": 4500,
+      "running": 2,
+      "visibleText": 25
+    }
+  ],
+  "scroll": [
+    {
+      "at": 900,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 152,
+        "examples": [
+          "<div.header-slide>",
+          "<div.header-fade>",
+          "<div.relative>",
+          "<ul.lang-menu-list>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 99,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSTransition",
+        "name": "translate",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.625, 0.05, 0, 1)",
+        "iterations": 1,
+        "properties": [
+          "translate"
+        ],
+        "on": "<span.block.pb-6>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "transform",
+        "durationMs": 360,
+        "delayMs": 230,
+        "easing": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<span.relative.block>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "translate",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.625, 0.05, 0, 1)",
+        "iterations": 1,
+        "properties": [
+          "translate"
+        ],
+        "on": "<span.block.pt-6>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "makers-mark-spin",
+        "durationMs": 48000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<img.makers-mark-ring.absolute>"
+      }
+    ],
+    "keyframes": [
+      "cart-row-in",
+      "makers-mark-spin",
+      "download-row-drop",
+      "download-row-sink",
+      "download-row-rise",
+      "hotspot-pulse",
+      "hotspot-pulse-late"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "background-color · 100000s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.32s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.42s · var(--ease-out-quint)",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, transform, visibility · 0.12s, 0.12s, 0s · ease-out, ease-out, linear",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, visibility · 0.16s, 0s · linear, linear",
+        "uses": 2
+      },
+      {
+        "rule": "opacity, translate · 0.16s, 0.16s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, visibility · 0.25s, 0s · ease, linear",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, visibility · 0.2s, 0s · ease, linear",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, border-color · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.15s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform, stroke-dasharray, stroke-dashoffset · 0.45s · var(--menu-ease)",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.sticky.top-0>",
+        "height": 900
+      },
+      {
+        "el": "<div.catalog-frame.sticky>",
+        "height": 810
+      }
+    ],
+    "videos": 2,
+    "autoplayVideos": 0,
+    "pageHeight": 15510,
+    "title": "Latente. Light objects. Porto."
+  },
+  "hover": [],
+  "phone": null,
+  "entered": [],
+  "seconds": 95
+}

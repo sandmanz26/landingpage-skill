@@ -1,0 +1,128 @@
+{
+ "id": "ref-0080",
+ "url": "https://nofootballcolors.com/",
+ "measured": "2026-12-23T04:53:53.396Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 3.4,
+   "titleS": 3.4,
+   "firstLoadKB": 1264,
+   "jsKB": 706
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUN 6",
+   "category": "sport",
+   "tags": [
+    "animated",
+    "colorful",
+    "eCommerce"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.27,
+    "ux": 8.27,
+    "innovation": 8.02
+   },
+   "about": "Media & e-commerce celebrating football as aesthetic culture. Design, stands, reportages: decoding and documenting the game"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "sport",
+   "evidence": "load-1200: fan holding a club scarf under 'AMATEUR SPIRIT'; scroll-3048: 'No games, just football through the eyes of design'"
+  },
+  "pageType": {
+   "value": "editorial",
+   "evidence": "phone 390: 'Issue N°20', 'In conversation with…', 'Read article'; scroll-2540: two article cards with titles and standfirsts"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-1200 full-bleed cover; scroll-2032/2540 two-up article pictures; scroll-3048 centred statement; scroll-5078 giant footer words"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "statement-band"
+   ],
+   "evidence": "load-1200 and phone 390: heavy title set over the middle of a full-bleed photo; scroll-5078: 'No Clubs. No Colors. No Games.' as large as the column, closing the page"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "phone 390: 'AMATEUR SPIRIT' fills the width; scroll-5078: footer words at several hundred pixels, cut by the edge"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "load-1200, scroll-1524, scroll-3048: heavy condensed capitals for every title"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll-3048, scroll-4572, scroll-5078: black type and boxed buttons on off-white; colour only comes from the photos"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-2032 and scroll-3556: saturated red shirts and flags in the photos against black and white type"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "load-1200, scroll-1524, scroll-3556: documentary photos of fans, bars and players"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-1200 and scroll-1524: edge-to-edge covers; scroll-2540: two article photos in columns with captions under"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee",
+    "popup-first-screen"
+   ],
+   "evidence": "read.md 'Running at load: 10 animation(s); e.g. scroll 5655ms linear ∞ on <div.rfm-marquee>' and scroll-4064 slogan strip; load-4500 and phone 390: cookie box over the first screen"
+  },
+  "brandDevice": "heavy condensed capitals over fan photography, with a boxed issue-number tag",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Read article",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Each cover carries an issue-number tag in two small boxes above the title",
+    "does": "makes a web page read like a magazine issue and invites the next one"
+   },
+   {
+    "pattern": "The brand's three-part slogan repeated as the closing footer, cut by the page edge",
+    "does": "ends the page on the manifesto instead of a link list"
+   }
+  ],
+  "note": "Read.md step 2: the hero block moved slower (×0.54) while the next section rose over it (scroll-1016). Shop link sits in the small header menu (load-2500); no product grid seen in the frames."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.27,
+   "ux": 8.27,
+   "innovation": 8.02,
+   "judges": 6
+  }
+ }
+}

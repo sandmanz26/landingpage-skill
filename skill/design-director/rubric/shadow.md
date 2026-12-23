@@ -34,8 +34,10 @@ database tools, saves the rows to a file and runs `shadow.mjs votes <file>`.
 
 1. `shadow.mjs pairs` → `shadow.mjs page` → the owner votes (60-80 pairs; 1-2 hours, an estimate).
 2. `shadow.mjs votes <export>` imports them.
-3. `shadow.mjs brief` and `shadow.mjs brief --swap`; run the juror (a subagent with the brief below)
-   once on each; each writes its verdicts file.
+3. `shadow.mjs brief --anchors 3` and `shadow.mjs brief --swap --anchors 3`; run the juror (a
+   subagent with the brief below) once on each; each writes its verdicts file. The anchors are the
+   owner's scores of the 3 most similar other references by label (`scripts/lib/labels.mjs`), never
+   of the two sites being judged.
 4. `shadow.mjs merge` → `verdicts-merged.json` (disagreeing orders become abstentions: position bias
    or a close call, either way not the juror's to decide).
 5. `shadow.mjs score data/references/shadow/verdicts-merged.json` → `report.json` and its status.
@@ -58,12 +60,38 @@ facts (rules/floor.md, their five reasons). They score the look and the feel mor
 business case; do not import the general rubric's weights.
 
 For each pair: open the pictures of both sides (first screen, two scroll frames, the phone) and
-skim the reading notes for motion. Decide which the owner prefers and how strongly (−2..2,
+skim the reading notes for motion. Read each side's labels (library/labels.md: what the page is,
+measured and described) and, where given, the owner's scores for the most similar OTHER sites:
+they show where this person's scale sits for pages like these. Use them as anchors, not as votes:
+a site that resembles a 9.5 is not a 9.5 by resemblance. Decide which the owner prefers and how strongly (−2..2,
 positive = A). Give a confidence 0..1 and one line in the owner's terms. Choose 0 only when you
 would genuinely not know. Do not let the order shown, the site's fame, its sector or its speed
 decide. At most 3 tool calls per pair. Write the JSON file the input names; reply in three lines:
 pairs judged, how many 0, the pair you were least sure of.
 ```
+
+## Testing it without new votes
+
+`shadow.mjs history` turns the owner's earlier scores into pairs (two scored references whose
+scores differ by 1 or more; the higher one is the owner's side, a gap of 2+ a strong choice), all
+held out. It also writes the old jurors' verdicts on the same pairs (the library's AI score) as the
+baseline. Run the juror on them as above (`--dir data/references/shadow/history --all`). It is a
+weaker test than new votes: the owner's taste rules in `team/taste.md` were partly written from these
+same references, so the result is an upper bound; the owner's new votes are the real test.
+
+### Measured on 2026-12-23 (30 pairs from the owner's earlier scores, 20 references)
+
+| Juror | Agreement with the owner | 90% range | Note |
+| --- | --- | --- | --- |
+| The old jurors (the library's AI score) | 57% (16 of 28) | 42-71% | the general rubric |
+| Nearest neighbours by label (`shadow.mjs knn`, k = 3, no tokens) | 63% (15 of 24; 6 too close) | 46-77% | k = 1 gave 64%, k = 5 52%: a thin signal from 20 sites |
+| **Shadow juror v1** (this brief, frame sheets, both orders merged) | **73% (22 of 30)** | 59-84% | both orders agreed on all 30: no position bias seen |
+| Shadow juror v2 (with anchors) | discarded | | the anchors leaked other pairs' answers (the jurors reported it); fixed in `shadow.mjs brief`, not rerun |
+
+Read with care: an upper bound (`team/taste.md` names some of these scores, Maxima 9 and Future 8,
+and this brief names the owner's favourites), one run, 30 pairs. It is the case for running the
+owner's new votes, not a calibration: `report.json` stays unset until those votes are scored.
+Cost: about 140k tokens a run of 30 pairs with sheets.
 
 ## When it may decide
 

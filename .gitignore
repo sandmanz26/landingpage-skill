@@ -16,3 +16,6 @@ examples/**/design/**/*-page-[0-9]*.png
 examples/**/design/**/motion-frames/
 # A run that installs Playwright locally leaves a lockfile; the skill relies on the preinstalled one.
 skill/design-director/package-lock.json
+# Reader frames of references scanned from 2026-12-23 on stay local (about 1.5 MB a site; re-made by
+# read.mjs). Each reference keeps read.md, read.json, speed.json, labels.json and first.webp in git.
+data/references/captures/**/read-frames/

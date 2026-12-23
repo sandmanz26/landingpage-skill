@@ -1,0 +1,133 @@
+{
+ "id": "ref-0051",
+ "url": "https://pivotmaritime.com/",
+ "measured": "2026-12-23T04:53:53.366Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 1,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "very-long",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 3.1,
+   "titleS": null,
+   "firstLoadKB": 9176,
+   "jsKB": 884
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": null,
+   "date": null,
+   "category": "products",
+   "tags": [
+    "animated",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 5,
+    "ui": 8.74,
+    "ux": 8.94,
+    "innovation": 8.94
+   },
+   "about": "Maritime simulation made tangible: spin a 3D globe, dive into real port sims and explore VR ship simulators in real-time 3D."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "read.md title 'Maritime Simulators Built to Go Anywhere'; scroll-899: 'portable, flexible and cost-effective simulation systems for the maritime and defence industries'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-899 to scroll-6238: company chapters 'Distinct Advantage', 'Decades of Expertise', 'Global Providers'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-899 to scroll-5397: one ship in a dark 3D scene with a headline in a corner and small stats at the foot"
+  },
+  "compositions": {
+   "value": [
+    "object-thread"
+   ],
+   "evidence": "scroll-899 → scroll-1790 → scroll-2690 → scroll-3575: the same ship turns and moves through every section"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-899 and scroll-3575: two-line corner headlines a few times body size; scroll-6238 'Global Providers' larger but not full width"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-899, scroll-3575: neo-grotesk headlines with the second line in grey"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll-899 to scroll-6238: near-black ground, white wireframe terrain, small acid-yellow accents"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll frames: black and grey with only small yellow arcs and logo accent"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "read.md 'canvases: 1 (WebGL), largest covers 100% of the first screen'; scroll-899: rendered ship and wireframe terrain; scroll-6238: rendered globe"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "read.md canvas covers 100% of the first screen; scroll frames edge to edge"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel"
+   ],
+   "evidence": "scroll-899 to scroll-5397: the ship stays on screen, turns from side view to top view and travels; read.md 'Sticky elements: 4 ... 900px', pinned 74-112 per step"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500 and phone 390: black screen with only a ship silhouette and a progress count ('82' on phone)"
+  },
+  "brandDevice": "one ship as protagonist sailing through a wireframe sea",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not visible in the frames",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "The product as one object that turns and travels through every chapter",
+    "does": "keeps a long company page tied to the thing it sells"
+   },
+   {
+    "pattern": "Two small stats at the foot of a chapter",
+    "does": "backs a 'decades of expertise' claim with years and a founding date instead of adjectives"
+   }
+  ],
+  "note": "Read stopped at step 7 of 10 (6238px of 27744px). Proof: '35+' and '1996' at the foot of scroll-3575. Sector is simulation hardware and software; could also read as other."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.74,
+   "ux": 8.94,
+   "innovation": 8.94,
+   "judges": 5
+  }
+ }
+}

@@ -1,0 +1,368 @@
+{
+  "target": "https://axisgroup.xyz/",
+  "url": "https://axisgroup.xyz/",
+  "time": "2026-12-23T03:59:01.334Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 26946,
+  "lcpMs": 14480,
+  "lcpElement": {
+    "time": 14480,
+    "size": 240021,
+    "url": "https://axisgroup.xyz/images/art/gate-hero.webp",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 3636,
+  "titleMs": 3813,
+  "hasH1": true,
+  "blockingMs": 566,
+  "firstLoad": {
+    "kb": 3829,
+    "requests": 41,
+    "byKind": {
+      "html": 40,
+      "font": 761,
+      "image": 1436,
+      "css": 16,
+      "js": 325,
+      "svg": 3,
+      "other": 1248
+    }
+  },
+  "afterScroll": {
+    "kb": 6524,
+    "requests": 68,
+    "byKind": {
+      "html": 40,
+      "font": 761,
+      "image": 3951,
+      "css": 16,
+      "js": 421,
+      "svg": 3,
+      "other": 1248,
+      "other-text": 84
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://axisgroup.xyz/images/clients/codex.webp",
+      "natural": [
+        303,
+        96
+      ],
+      "shown": [
+        63,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://axisgroup.xyz/images/clients/zksync.webp",
+      "natural": [
+        399,
+        80
+      ],
+      "shown": [
+        100,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://axisgroup.xyz/images/clients/sky.webp",
+      "natural": [
+        252,
+        88
+      ],
+      "shown": [
+        57,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://axisgroup.xyz/images/clients/rhino-fi.webp",
+      "natural": [
+        558,
+        80
+      ],
+      "shown": [
+        112,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://axisgroup.xyz/images/clients/ifx-payments.webp",
+      "natural": [
+        110,
+        128
+      ],
+      "shown": [
+        31,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://axisgroup.xyz/images/clients/wazirx.webp",
+      "natural": [
+        128,
+        128
+      ],
+      "shown": [
+        36,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://axisgroup.xyz/images/team/photo_joseph_4x.webp",
+      "natural": [
+        880,
+        1035
+      ],
+      "shown": [
+        230,
+        300
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 52
+    },
+    {
+      "src": "https://axisgroup.xyz/images/team/photo_patrick_4x.webp",
+      "natural": [
+        880,
+        1035
+      ],
+      "shown": [
+        230,
+        300
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 52
+    },
+    {
+      "src": "https://axisgroup.xyz/images/team/photo_kylynn.webp",
+      "natural": [
+        642,
+        755
+      ],
+      "shown": [
+        230,
+        300
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://axisgroup.xyz/images/team/martin_azpiroz_4x.webp",
+      "natural": [
+        880,
+        960
+      ],
+      "shown": [
+        253,
+        330
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://axisgroup.xyz/images/team/photo_matthias.webp",
+      "natural": [
+        706,
+        830
+      ],
+      "shown": [
+        230,
+        300
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 41
+    }
+  ],
+  "fonts": {
+    "files": 7,
+    "kb": 761,
+    "formats": [
+      "otf"
+    ],
+    "faces": [
+      {
+        "family": "ivyPrestoDisplay",
+        "weight": "300",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "ivyPrestoHeadline",
+        "weight": "300",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/a6dad97d9634a72d.js"
+  ],
+  "domNodes": 1180,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 14.5 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "div https://axisgroup.xyz/images/art/gate-hero.webp"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3829 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":40,\"font\":761,\"image\":1436,\"css\":16,\"js\":325,\"svg\":3,\"other\":1248}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "325 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "4 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "880px file shown at 230px, 52 KB https://axisgroup.xyz/images/team/photo_joseph_4x.webp",
+        "880px file shown at 230px, 52 KB https://axisgroup.xyz/images/team/photo_patrick_4x.webp",
+        "880px file shown at 253px, 45 KB https://axisgroup.xyz/images/team/martin_azpiroz_4x.webp",
+        "706px file shown at 230px, 41 KB https://axisgroup.xyz/images/team/photo_matthias.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "9 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://axisgroup.xyz/images/clients/codex.webp",
+        "https://axisgroup.xyz/images/clients/zksync.webp",
+        "https://axisgroup.xyz/images/clients/sky.webp",
+        "https://axisgroup.xyz/images/clients/rhino-fi.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "5 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://axisgroup.xyz/images/team/photo_joseph_4x.webp",
+        "https://axisgroup.xyz/images/team/photo_patrick_4x.webp",
+        "https://axisgroup.xyz/images/team/photo_kylynn.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "7 font files on first load (761 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as otf: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "2 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "ivyPrestoDisplay",
+        "ivyPrestoHeadline"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/a6dad97d9634a72d.js"
+      ]
+    }
+  ]
+}

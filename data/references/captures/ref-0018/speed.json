@@ -1,0 +1,807 @@
+{
+  "target": "https://www.squadeasy.com/en/",
+  "url": "https://www.squadeasy.com/en/",
+  "time": "2026-12-23T03:59:32.355Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 10639,
+  "lcpMs": 3088,
+  "lcpElement": {
+    "time": 3088,
+    "size": 22320,
+    "url": "https://www.squadeasy.com/hs-fs/hubfs/Vector%20570%20(1)-compressed.webp?width=522&height=652&name=Vector%20570%20(1)-compressed.webp",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Vector 570 (1)-compressed"
+  },
+  "fcpMs": 2024,
+  "titleMs": 2118,
+  "hasH1": true,
+  "blockingMs": 189,
+  "firstLoad": {
+    "kb": 747,
+    "requests": 74,
+    "byKind": {
+      "html": 27,
+      "js": 224,
+      "css": 33,
+      "svg": 3,
+      "image": 136,
+      "font": 319,
+      "other-text": 1,
+      "json": 4,
+      "other": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 2094,
+    "requests": 101,
+    "byKind": {
+      "html": 27,
+      "js": 224,
+      "css": 33,
+      "svg": 39,
+      "image": 1446,
+      "font": 319,
+      "other-text": 1,
+      "json": 4,
+      "other": 1
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://www.squadeasy.com/hubfs/Ideagency/Assets/arrow-yellow.svg",
+      "natural": [
+        17,
+        16
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.squadeasy.com/hs-fs/hubfs/shape=shape7-compressed.webp?width=392&height=530&name=shape=shape7-compressed.webp",
+      "natural": [
+        98,
+        132
+      ],
+      "shown": [
+        171,
+        212
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://www.squadeasy.com/hs-fs/hubfs/vector-3%201-compressed.webp?width=244&height=498&name=vector-3%201-compressed.webp",
+      "natural": [
+        61,
+        124
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://www.squadeasy.com/hs-fs/hubfs/Mask-group%20(2)-1-compressed.webp?width=588&height=720&name=Mask-group%20(2)-1-compressed.webp",
+      "natural": [
+        147,
+        180
+      ],
+      "shown": [
+        142,
+        166
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://www.squadeasy.com/hs-fs/hubfs/Vector%20570%20(1)-compressed.webp?width=522&height=652&name=Vector%20570%20(1)-compressed.webp",
+      "natural": [
+        130,
+        163
+      ],
+      "shown": [
+        173,
+        202
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://www.squadeasy.com/hs-fs/hubfs/vector-4%2010-compressed.webp?width=198&height=462&name=vector-4%2010-compressed.webp",
+      "natural": [
+        49,
+        115
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://www.squadeasy.com/hs-fs/hubfs/image%202-compressed.webp?width=394&height=532&name=image%202-compressed.webp",
+      "natural": [
+        98,
+        133
+      ],
+      "shown": [
+        163,
+        200
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/THEME_SQUADEASY/widget.png",
+      "natural": [
+        116,
+        128
+      ],
+      "shown": [
+        98,
+        108
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/THEME_SQUADEASY/mockup-1.png",
+      "natural": [
+        384,
+        662
+      ],
+      "shown": [
+        331,
+        570
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Images/vector-19.png",
+      "natural": [
+        300,
+        414
+      ],
+      "shown": [
+        300,
+        414
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Images/logo-2.png",
+      "natural": [
+        145,
+        38
+      ],
+      "shown": [
+        100,
+        26
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/image%2095.png",
+      "natural": [
+        228,
+        57
+      ],
+      "shown": [
+        100,
+        25
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Images/logo-4.png",
+      "natural": [
+        125,
+        76
+      ],
+      "shown": [
+        100,
+        61
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Images/masks.png",
+      "natural": [
+        302,
+        430
+      ],
+      "shown": [
+        300,
+        414
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Vector%20600.png",
+      "natural": [
+        298,
+        372
+      ],
+      "shown": [
+        300,
+        414
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/gif7.gif",
+      "natural": [
+        202,
+        244
+      ],
+      "shown": [
+        46,
+        62
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.squadeasy.com/hubfs/Ideagency/Assets/arrow-pink.svg",
+      "natural": [
+        17,
+        16
+      ],
+      "shown": [
+        16,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/iPhone-14-Pro-Max-_7_.webp",
+      "natural": [
+        575,
+        1034
+      ],
+      "shown": [
+        350,
+        629
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Images/mockup.png",
+      "natural": [
+        403,
+        723
+      ],
+      "shown": [
+        350,
+        628
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/iPhone%2014%20Pro%20Max.png",
+      "natural": [
+        575,
+        1034
+      ],
+      "shown": [
+        350,
+        629
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Socialwall.png",
+      "natural": [
+        575,
+        1034
+      ],
+      "shown": [
+        350,
+        629
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/THEME_SQUADEASY/mockup.png",
+      "natural": [
+        403,
+        723
+      ],
+      "shown": [
+        350,
+        628
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Assets/apple.svg",
+      "natural": [
+        26,
+        26
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Assets/google-play.svg",
+      "natural": [
+        27,
+        25
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Assets/v.svg",
+      "natural": [
+        22,
+        22
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Assets/heart-1.svg",
+      "natural": [
+        13,
+        14
+      ],
+      "shown": [
+        12,
+        12
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Vector-1.png",
+      "natural": [
+        17,
+        22
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Award%20Trophy%20Star%201.png",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/image%20106.png",
+      "natural": [
+        64,
+        43
+      ],
+      "shown": [
+        12,
+        12
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Images/boostez-moi.png",
+      "natural": [
+        339,
+        429
+      ],
+      "shown": [
+        243,
+        281
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Images/runner.png",
+      "natural": [
+        620,
+        572
+      ],
+      "shown": [
+        390,
+        543
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/background-footer.webp",
+      "natural": [
+        4961,
+        2940
+      ],
+      "shown": [
+        358,
+        1222
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Assets/arrow-yellow.svg",
+      "natural": [
+        17,
+        16
+      ],
+      "shown": [
+        16,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Assets/google-play.png",
+      "natural": [
+        2560,
+        755
+      ],
+      "shown": [
+        155,
+        46
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://2832477.fs1.hubspotusercontent-na1.net/hubfs/2832477/Ideagency/Assets/apple-store.png",
+      "natural": [
+        530,
+        180
+      ],
+      "shown": [
+        155,
+        46
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.squadeasy.com/hubfs/api_logo_cptblWith_strava_horiz_gray.svg",
+      "natural": [
+        300,
+        49
+      ],
+      "shown": [
+        150,
+        24
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    }
+  ],
+  "fonts": {
+    "files": 6,
+    "kb": 319,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Body",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Medium",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Regular",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Black",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Sharpie",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Epilogue",
+        "weight": "900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_hcms/cookie-banner/auto-blocking.js?portalId=2832477&domain=www.squadeasy.com"
+  ],
+  "domNodes": 876,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.1 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "img https://www.squadeasy.com/hs-fs/hubfs/Vector%20570%20(1)-compressed.webp?width=522&height=652&name=Vector%20570%20(1)-compressed.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "224 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://www.squadeasy.com/hs-fs/hubfs/Vector%20570%20(1)-compressed.webp?width=522&height=652&name=Vector%20570%20(1)-compressed.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://www.squadeasy.com/hubfs/api_logo_cptblWith_strava_horiz_gray.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "6 font files on first load (319 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_hcms/cookie-banner/auto-blocking.js?portalId=2832477&domain=www.squadeasy.com"
+      ]
+    }
+  ]
+}

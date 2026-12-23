@@ -1,0 +1,60 @@
+{
+ "id": "ref-0065",
+ "url": "https://sunty.ae/",
+ "measured": "2026-12-23T04:53:53.383Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "light",
+   "lcpS": null,
+   "titleS": null,
+   "firstLoadKB": 64,
+   "jsKB": 0
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 MAY 21",
+   "category": "food/drink",
+   "tags": [
+    "animated",
+    "colorful",
+    "scroll"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.43,
+    "ux": 8.32,
+    "innovation": 8.4
+   },
+   "about": "Juicy Philippine mango, delicate coconut, sweet pineapple — dried to preserve every drop of pleasure."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "facts.gallery: category food/drink, 'Juicy Philippine mango, delicate coconut, sweet pineapple — dried' (only the gallery line was readable)"
+  },
+  "note": "Not seen: every frame (load 400 ms to scroll, and phone 390) shows the browser error 'This site can't provide a secure connection — sunty.ae uses an unsupported protocol, ERR_SSL_VERSION_OR_CIPHER_MISMATCH'. Read.md: the page does not scroll. No design was visible; nothing else is labelled. Re-read from another network or browser before use."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.43,
+   "ux": 8.32,
+   "innovation": 8.4,
+   "judges": 6
+  }
+ }
+}

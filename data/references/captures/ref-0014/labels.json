@@ -1,0 +1,101 @@
+{
+ "id": "ref-0014",
+ "url": "https://www.quilt.com/",
+ "measured": "2026-12-23T04:04:28.569Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 5,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 14.5,
+   "titleS": null,
+   "firstLoadKB": 3463,
+   "jsKB": 1984
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "load-1200: \"The smartest way to heat and cool your home\"; a home heat pump sold through installers"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll frames: product, how it works, why homeowners love it, installation, tech specs, get started"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-3208: row of cards; scroll-5614: bento of picture and colour tiles on one grid"
+  },
+  "compositions": {
+   "value": [
+    "checker-fields"
+   ],
+   "evidence": "scroll-5614: picture tiles alternate with coral and cyan colour tiles holding small labels \"Intelligence\", \"Warranty\", \"25+\""
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-1200: hero title medium size over the photo; scroll-802 centred small serif heading"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "load-1200 and phone: serif \"The smartest way to heat and cool your home\"; scroll-1604 serif headings"
+  },
+  "colour": {
+   "value": "full-palette",
+   "evidence": "scroll-1604/5614: coral, cyan, dark teal and black accents on white"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-802/6416: mostly white ground with small coral and cyan accents"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "illustration",
+    "video"
+   ],
+   "evidence": "load-1200 room photo; scroll-1604/2406 isometric room illustrations; scroll-3208 cards with play icons, read.md videos 5"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-1200: hero photo full width; scroll-3208: rounded card frames; scroll-2406: photo with a coral border"
+  },
+  "brandDevice": "isometric room drawings in coral and cyan",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Find an installer",
+   "visitorFacts": "no",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "press quote as announcement bar",
+    "does": "a Wirecutter/NYT quote runs in the top bar above the navigation (phone), proof before the first headline"
+   },
+   {
+    "pattern": "two audiences, two buttons",
+    "does": "\"Find an installer\" and \"Become a partner\" sit side by side in the hero and the close (load-1200, scroll-7218)"
+   },
+   {
+    "pattern": "specs in a checker bento",
+    "does": "product facts sit in colour tiles between photo tiles (scroll-5614), short labels instead of a spec table"
+   }
+  ],
+  "note": "read.md step 5: one picture scales ×1.10 as it enters (zoom inside its frame); not confirmed as frame-grow."
+ },
+ "scores": {}
+}

@@ -1,0 +1,118 @@
+{
+ "id": "ref-0029",
+ "url": "https://goldustspa.com/",
+ "measured": "2026-12-23T04:04:28.580Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 3,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": true,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "gate",
+  "length": "long",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 14.2,
+   "titleS": null,
+   "firstLoadKB": 16195,
+   "jsKB": 271
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "beauty",
+   "evidence": "read.md title: 'Luxury Spa in Canggu, Bali'; scroll 2515-3235: treatment bed in a spa room"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll 3595: list of all treatments (Facials, Spa Packages, Couple's Retreat) as an overview of the house"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 1075/1435: rounded pictures placed freely around a centred headline, not on an even grid"
+  },
+  "compositions": {
+   "value": [
+    "scale-scatter",
+    "statement-band"
+   ],
+   "evidence": "scroll 1435: four pictures at three sizes with empty cream space between; scroll 715: one centred sentence 'Welcome to Goldust, where Serenity awaits you...'"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll 715: thin light serif headline at moderate size, no very large display lines"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll 715: 'Serenity awaits you...' with 'you' in italic; scroll 1795: 'slow down the pace of life' set in italic within upright serif"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll 1075-3595: cream ground with a blush/terracotta header band and pink-brown text"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all scroll frames: soft cream and blush tones, no saturated accents"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "after 'Enter with music': interior photo of the spa lounge; read.md: videos 3; load 1200-4500: blurred moving footage behind the gate"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed",
+    "staggered"
+   ],
+   "evidence": "scroll 2875: edge-to-edge room photo; scroll 1435: pictures in rounded frames at staggered heights"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 5/6: faded in 9 and 14 word divs ('to', 'self-care', 'and', 'gratitude,') as the section enters"
+  },
+  "brandDevice": "rounded-corner photo frames scattered around a thin serif welcome line on cream",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Book now (top-left pill; label small in frames)",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate",
+    "heavy-video",
+    "low-contrast"
+   ],
+   "evidence": "read.md: 'the page did not scroll until this was pressed: Enter with music'; facts: weight very-heavy, 16 MB, LCP 14.2 s with 3 videos; scroll 1795/2155: pale pink text on cream"
+  },
+  "takeaways": [
+   {
+    "pattern": "Scattered rounded frames around one line",
+    "does": "Photos of different sizes and corner shapes float around a short welcome sentence, so the first section reads as a mood board rather than a grid."
+   },
+   {
+    "pattern": "Word-by-word fade of the brand promise",
+    "does": "The philosophy paragraph appears word by word as it enters, slowing the reader to the pace the spa sells."
+   },
+   {
+    "pattern": "Treatment list as italic running line",
+    "does": "All services set as one italic serif line separated by dots, giving a full overview in a single band."
+   }
+  ],
+  "note": "Desktop frames seen after the reader pressed 'Enter with music'; the phone frame shows only the gate."
+ },
+ "scores": {}
+}

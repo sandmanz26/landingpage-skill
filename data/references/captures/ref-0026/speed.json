@@ -1,0 +1,1822 @@
+{
+  "target": "https://www.collabcapitolium.fr/",
+  "url": "https://www.collabcapitolium.fr/",
+  "time": "2026-12-23T04:03:27.931Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30062,
+  "lcpMs": null,
+  "lcpElement": null,
+  "fcpMs": 2756,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 586,
+  "firstLoad": {
+    "kb": 16192,
+    "requests": 183,
+    "byKind": {
+      "html": 418,
+      "js": 659,
+      "css": 43,
+      "font": 536,
+      "json": 0,
+      "svg": 126,
+      "video": 12190,
+      "image": 2221
+    }
+  },
+  "afterScroll": {
+    "kb": 23779,
+    "requests": 197,
+    "byKind": {
+      "html": 418,
+      "js": 779,
+      "css": 43,
+      "font": 536,
+      "json": 7,
+      "svg": 126,
+      "video": 19630,
+      "image": 2241,
+      "other-text": 0,
+      "other": 0
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://axeptio.imgix.net/2021/09/c9fe58fb-5e88-4530-b7f3-c9d01bcf180e.jpeg?auto=format&fit=crop&w=170&h=auto&dpr=2",
+      "natural": [
+        170,
+        71
+      ],
+      "shown": [
+        140,
+        59
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/marble-opt.svg",
+      "natural": [
+        728,
+        546
+      ],
+      "shown": [
+        374,
+        450
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 126
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/column.mobile.webp",
+      "natural": [
+        490,
+        914
+      ],
+      "shown": [
+        150,
+        280
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/bts_st_tfc_4th-29-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        971
+      ],
+      "shown": [
+        358,
+        543
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/bts_st_tfc_4th-204-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        358,
+        537
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 36
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/beauties_fourth_15-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        800
+      ],
+      "shown": [
+        358,
+        447
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/stxtfc_capitolium_emmerson_0081-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        358,
+        537
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/bts_st_tfc_4th-28-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        427
+      ],
+      "shown": [
+        358,
+        239
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/salle-du-conseil-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        478
+      ],
+      "shown": [
+        358,
+        268
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/ntamack_bts_capitolium_salle_du_conseil-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        1003
+      ],
+      "shown": [
+        358,
+        561
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/stxtfc_capitolium_nicolaisen_ramos_0021-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        358,
+        537
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 55
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/bts_st_tfc-cours-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        436
+      ],
+      "shown": [
+        358,
+        244
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/bts_st_tfc_4th-11-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        1048
+      ],
+      "shown": [
+        358,
+        586
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 69
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/celebration-capitole1-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        358,
+        537
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 69
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/celebration-capitole-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        358,
+        239
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/celebration-capitole-3-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        358,
+        239
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 44
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/nicolaisen-capitole-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        358,
+        537
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 53
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/stxtfc_capitolium_lebel-sidibe_0016-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        358,
+        537
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 45
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/stxtfc_capitolium_meafou_gboho_flament-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        358,
+        537
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 52
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/bts_st_tfc_4th-151-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        358,
+        238
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_groupe-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 47
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/stxtfc_capitolium_lebel_0083-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        377,
+        566
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 38
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_d-sidibe-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_l-dedy-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/donnum_lifestyle_2-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_groupe_2-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_filles-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_lifestyle-rugby-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_detail-1-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_detail-2-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_sidibe-lebel-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 38
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/collection_palladia_tolosa_r-ntamack-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        956
+      ],
+      "shown": [
+        120,
+        180
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/detail_maillot_st_tefece_capitolium-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        958
+      ],
+      "shown": [
+        183,
+        274
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/bigflo-oli-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260414_stxtfc_opening-concept-store-154-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        427
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/olivier-cloarec-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/didier-lacroix-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        959
+      ],
+      "shown": [
+        183,
+        274
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260423_village_capitolium-mascottes-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        958
+      ],
+      "shown": [
+        183,
+        274
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 58
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/thomas_ramos_maillot_capitolium-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        829
+      ],
+      "shown": [
+        183,
+        237
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260414_stxtfc_opening-concept-store-89-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260414_stxtfc_reveal-maillot-149-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        424
+      ],
+      "shown": [
+        183,
+        121
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/5e2a8639-1-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/k18a9085-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 88
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/pierre-wann-only_wann-avr.-25-2026wiv06965pierre-faitot-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 29
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_stasm_match-dupont-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        917
+      ],
+      "shown": [
+        183,
+        262
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_stasm_entree_joueurs-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_stasm_animation-ovalion-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        427
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/pierre-wann-only_wann-avr.-25-2026wiv06981pierre-faitot-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/pierre-wann-only_wann-avr.-25-2026wa405453-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/pierre-wann-only_wann-avr.-25-2026wiv07060pierre-faitot-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 36
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_stasm_match_touche-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/pierre-wann-only_wann-avr.-25-2026wiv07073pierre-faitot-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/5e2a1483-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        427
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/k18a1444-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_stasm_match-ntamack-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_stasm_match_thomas-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        1038
+      ],
+      "shown": [
+        183,
+        297
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/pierre-wann-only_wann-avr.-25-2026wa406364-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        960
+      ],
+      "shown": [
+        183,
+        275
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 44
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_stasm_pre-match_ramos-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_stasm_arrivee_des_joueurs-graou-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        427
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_stasm_match-gourgues-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        427
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/260426_st_asm_plan-large-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        426
+      ],
+      "shown": [
+        183,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/kv-capitolium-groupe-opt-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        391
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/stxtfc_capitolium_sidibe-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        798
+      ],
+      "shown": [
+        374,
+        828
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 58
+    },
+    {
+      "src": "https://www.collabcapitolium.fr/images/kirby/stxtfc_capitolium_ntamack-a3ae1c42-640.webp",
+      "natural": [
+        640,
+        798
+      ],
+      "shown": [
+        374,
+        828
+      ],
+      "loading": "eager",
+      "fetchpriority": "auto",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 536,
+    "formats": [
+      "woff2",
+      "application/font-woff2"
+    ],
+    "faces": [
+      {
+        "family": "gin",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "gin",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Edwardian Script",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 2755,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 16192 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":418,\"js\":659,\"css\":43,\"font\":536,\"json\":0,\"svg\":126,\"video\":12190,\"image\":2221}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "659 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "18 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "9fe58fb-5e88-4530-b7f3-c9d01bcf180e.jpeg?auto=format&fit=crop&w=170&h=auto&dpr=2",
+        "https://www.collabcapitolium.fr/images/marble-opt.svg",
+        "https://www.collabcapitolium.fr/images/kirby/bts_st_tfc_4th-28-a3ae1c42-640.webp",
+        "https://www.collabcapitolium.fr/images/kirby/bts_st_tfc-cours-a3ae1c42-640.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "34 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://www.collabcapitolium.fr/images/column.mobile.webp",
+        "ttps://www.collabcapitolium.fr/images/kirby/bts_st_tfc_4th-204-a3ae1c42-640.webp",
+        "llabcapitolium.fr/images/kirby/stxtfc_capitolium_emmerson_0081-a3ae1c42-640.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "536 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "2 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "gin",
+        "gin"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2755 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "2 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

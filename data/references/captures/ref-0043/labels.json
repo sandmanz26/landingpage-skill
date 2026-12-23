@@ -1,0 +1,110 @@
+{
+ "id": "ref-0043",
+ "url": "https://www.crispmtl.com/",
+ "measured": "2026-12-23T04:04:28.588Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 7,
+   "titleS": null,
+   "firstLoadKB": 7767,
+   "jsKB": 1291
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "beauty",
+   "evidence": "title 'CRISP Barbershop | Premium Haircuts & Grooming in Montreal'; load-2500: barber cutting hair"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll frames 10-11: 'See our price list.' table by stylist level; frames 7-9: 'Locations, Services, Portfolio, Collabs, Academy'"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll frames 6-11: thin column rules, left-aligned headings, price table in three equal columns"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "index-in-type"
+   ],
+   "evidence": "load-2500 and phone: 'MORE THAN A BARBER SHOP' on the lower part of a full-bleed photo; scroll frames 6-7: 'LOCATIONS SERVICES PORTFOLIO COLLABS ACADEMY' as large type lines beside a shop photo"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll frame 3: '7 YEARS OF CRISP.' large heavy caps, body text very small beside it"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "every frame: wide heavy sans caps for headings and the 'CRISP' wordmark"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll frames 5-11: off-white ground, black type and rules, black buttons"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll frame 10: black and off-white only; colour comes from the photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "load-2500: barber and client; scroll frame 3: blurred photo of three men in black; scroll frame 6: shop window at night"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "phone: hero photo fills the screen; scroll frames 3-7: photos in plain rectangles on the off-white ground"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "read.md 'Running at load': heroFadeIn 1200ms on the background, revealUp 700ms per word, heroBtnReveal; load-1200 dark, load-2500 headline and button in place"
+  },
+  "avoid": {
+   "value": [
+    "scroll-jacking"
+   ],
+   "evidence": "read.md: 'the page does not scroll', every scroll frame reads 0 px while the content moves: the wheel drives the page, not native scroll"
+  },
+  "brandDevice": "wide black caps on off-white with fine rules",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Book now",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Price list as a plain table by staff level",
+    "does": "stylist, junior stylist and junior barber columns with prices make the cost clear before booking (scroll frames 10-11)"
+   },
+   {
+    "pattern": "Locations as an accordion under a short claim",
+    "does": "'2 locations, same great cuts.' with one row per branch keeps addresses compact until opened"
+   }
+  ],
+  "note": "read.md says NOT DONE (window did not scroll) but the scroll frames show the page moving, so it was read from those frames; frames are numbered in sheet order because all are labelled 'scroll 0 px'. Proof is the '7 years of CRISP' claim."
+ },
+ "scores": {}
+}

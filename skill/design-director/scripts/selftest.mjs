@@ -142,6 +142,65 @@ const check = (name, ok, detail = '') => {
     sa.humans === 0 && (sa.shadowAdvice || []).includes('shadow') && sa.weighted === 6 && sm.humans === 1 && sm.final > 6, adv.stdout.slice(0, 300) + may.stdout.slice(0, 300) + adv.stderr + may.stderr);
 }
 
+// labels (library/labels.md): gallery facts parsed, facts measured from the reader, descriptions held to the vocabulary
+{
+  const { parseCssdaText } = await import(path.join(here, 'gallery.mjs'));
+  const g = parseCssdaText('SUBMIT\nWEBSITE OF THE DAY 2026 DEC 8\nDirty Hands — interior ceramics\nSkip Design ARMENIA\nABOUT: Ceramics that rarely look like ceramics.\nTAGS: animated, one page, scroll\nCATEGORY: art\nUI DESIGN\n8.50 20/20V\nUX DESIGN\n8.19 20/20V\nINNOVATION\n8.46 20/20V\nFINAL JUDGE\'S SCORE\n8.67\nFred\nUI\n9\nUX\n8\nINN\n9\nDaria\nUI\n8\nUX\n7\nINN\n8\n');
+  check('gallery parses a CSS Design Awards page: award, date, name, tags, category, public and judges\' scores',
+    g.award === 'website of the day' && g.date === '2026 DEC 8' && g.name === 'Dirty Hands — interior ceramics' && g.tags.length === 3 && g.category === 'art' && g.public.ux === 8.19 && g.judgesScore === 8.67 && g.judges.n === 2 && g.judges.ui === 8.5 && g.judges.ux === 7.5,
+    JSON.stringify(g));
+  check('gallery skips a month award written after the date when reading the name', parseCssdaText('WEBSITE OF THE DAY 2026 AUG 3\n/ WOTM AUG\nSantioni Spirits\nABOUT: x\n').name === 'Santioni Spirits');
+  const { measureFacts, checkDescription, VOCAB } = await import(path.join(here, 'label.mjs'));
+  const read = { load: [{ atMs: 400, visibleText: 0 }, { atMs: 2500, visibleText: 1 }], entered: [], motion: { libraries: ['gsap'], canvases: [{ share: 100, webgl: true }], videos: 1, autoplayVideos: 1, pageHeight: 14000, sticky: [{ el: '<header>', height: 64 }, { el: '<section>', height: 900 }] },
+    scroll: [{ pinned: { count: 6 }, sideways: { count: 3 } }, { pinned: { count: 6 }, sideways: { count: 5 }, slower: { count: 2 } }, { pinned: { count: 7 }, sideways: { count: 4 }, faster: { count: 1 } }] };
+  const f = measureFacts(read, { lcpMs: 3200, firstLoad: { kb: 5000, byKind: { js: 700 } } }, null);
+  check('label facts: loader, length, weight, WebGL, pinned, sideways and parallax measured from the reader',
+    f.entrance === 'loader' && f.length === 'long' && f.speed.weight === 'heavy' && f.speed.lcpS === 3.2 && f.motion.webgl && f.motion.pinned && f.motion.sideways && f.motion.parallax && f.motion.libraries[0] === 'gsap',
+    JSON.stringify(f));
+  const marquee = measureFacts({ ...read, motion: { ...read.motion, sticky: [{ height: 64 }] }, scroll: [1, 2, 3, 4].map(() => ({ pinned: { count: 95 }, sideways: { count: 41 } })) });
+  check('label facts: a fixed header and an always-running marquee are not pinned chapters or sideways scrolling', !marquee.motion.pinned && !marquee.motion.sideways, JSON.stringify(marquee.motion));
+  check('label facts: an entrance button is a gate, a cookie button alone is not', measureFacts({ ...read, load: [], entered: ['Accept cookies', 'Enter with music'] }).entrance === 'gate' && measureFacts({ ...read, load: [], entered: ['Accept all'] }).entrance === 'none');
+  const good = { sector: { value: 'food', evidence: 'read.md title: raw local honey' }, compositions: { value: ['offset-pair'], evidence: 'scroll-03: two photos staggered' }, brandDevice: 'the hive as chapters', takeaways: [{ pattern: 'numbered chapters', does: 'orders the story' }] };
+  const bad = { sector: { value: 'bakery', evidence: 'x' }, layout: 'wild', mood: { value: 'warm', evidence: 'frame 1 is warm' } };
+  const pb = checkDescription(bad);
+  check('label check accepts a description in the vocabulary with evidence, refuses unknown values, keys and missing evidence',
+    checkDescription(good).length === 0 && pb.some((x) => /bakery/.test(x)) && pb.some((x) => /mood/.test(x)) && pb.some((x) => /layout.*evidence/.test(x)) && VOCAB.motionRecipes.includes('chapter-ground'),
+    JSON.stringify(pb));
+}
+
+// library labels: build copies labels.json into the index; find filters with --label and --not
+{
+  const data = path.join(tmp, 'lib-data');
+  fs.mkdirSync(path.join(data, 'captures', 'ref-9001'), { recursive: true });
+  fs.mkdirSync(path.join(data, 'captures', 'ref-9002'), { recursive: true });
+  fs.writeFileSync(path.join(data, 'batch-900.json'), JSON.stringify({ batch: 'batch-900', entries: [{ id: 'ref-9001', url: 'https://a.example', site: 'honey', sector: 'food', business: 'honey shop', jury_scores: { weighted: 7 } }, { id: 'ref-9002', url: 'https://b.example', site: 'jam', sector: 'food', business: 'jam shop', jury_scores: { weighted: 8 } }] }));
+  fs.writeFileSync(path.join(data, 'captures/ref-9001/labels.json'), JSON.stringify({ facts: { entrance: 'none', speed: { weight: 'light' } }, description: { layout: { value: 'composed', evidence: 'scroll-03 staggered' }, avoid: { value: [], evidence: 'none seen in any frame' }, brandDevice: 'the hive as chapters' } }));
+  fs.writeFileSync(path.join(data, 'captures/ref-9002/labels.json'), JSON.stringify({ facts: { entrance: 'loader', speed: { weight: 'heavy' } }, description: { layout: { value: 'composed', evidence: 'scroll-02 overlap' }, avoid: { value: ['loader'], evidence: 'load-2500 shows a counter' } } }));
+  const idx = path.join(tmp, 'lib-index.json');
+  const b = run('library.mjs', ['build', '--data', data, '--index', idx]);
+  const f1 = run('library.mjs', ['find', 'shop', '--label', 'layout=composed', '--index', idx, '--n', '5']);
+  const f2 = run('library.mjs', ['find', 'shop', '--label', 'layout=composed', '--not', 'avoid=loader', '--index', idx, '--n', '5']);
+  check('library build carries labels, find filters by a label and leaves out what --not names',
+    b.status === 0 && /ref-9001/.test(f1.stdout) && /ref-9002/.test(f1.stdout) && /ref-9001/.test(f2.stdout) && !/ref-9002/.test(f2.stdout) && /brand device: the hive as chapters/.test(f2.stdout),
+    b.stderr + f1.stdout + f2.stdout);
+}
+
+// shadow brief: anchors never name a site that is judged anywhere in the same brief (no leaked answers)
+{
+  const lib = JSON.parse(fs.readFileSync(path.join(skill, 'library/index.json'), 'utf8')).entries.filter((e) => e.scores && (e.scores.ownerVisual ?? e.scores.ownerOverall) != null);
+  if (lib.length >= 6) {
+    const d = path.join(tmp, 'shadow-anchor');
+    fs.mkdirSync(d, { recursive: true });
+    const [a, b, c, e2] = lib;
+    fs.writeFileSync(path.join(d, 'pairs.json'), JSON.stringify({ pairs: [{ id: 'x1', a: a.id, b: b.id, heldOut: true }, { id: 'x2', a: c.id, b: e2.id, heldOut: true }] }));
+    const r = run('shadow.mjs', ['brief', '--all', '--anchors', '5', '--dir', d]);
+    const brief = fs.existsSync(path.join(d, 'brief.md')) ? fs.readFileSync(path.join(d, 'brief.md'), 'utf8') : '';
+    const anchorLines = brief.split('\n').filter((l) => /most similar other sites/.test(l)).join(' ');
+    const judged = [a, b, c, e2].map((x) => x.site);
+    check('shadow brief anchors leave out every site judged in the brief', r.status === 0 && anchorLines.length > 0 && judged.every((n) => !anchorLines.includes(`${n} `)), r.stderr + anchorLines.slice(0, 300));
+  }
+}
+
 // photos.mjs fit: pictures resized to the widths they are shown at, as WebP, with the srcset to paste
 {
   const d = path.join(tmp, 'fit');

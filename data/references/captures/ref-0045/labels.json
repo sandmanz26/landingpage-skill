@@ -1,0 +1,60 @@
+{
+ "id": "ref-0045",
+ "url": "https://santionispirits.com/",
+ "measured": "2026-12-23T04:53:53.350Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "loader",
+  "length": "short",
+  "speed": {
+   "weight": "light",
+   "lcpS": 1.3,
+   "titleS": 1.3,
+   "firstLoadKB": 641,
+   "jsKB": 550
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 AUG 26",
+   "category": "food/drink",
+   "tags": [
+    "illustrated",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 9.33,
+    "ux": 9.25,
+    "innovation": 9.42
+   },
+   "about": "'The Notturno Experience' invites visitors into the immersive, comic book-inspired universe of Santioni Spirits."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "labels.json gallery: food/drink; load-1200 and phone: 'Santioni Spirits' wordmark, a spirits brand"
+  },
+  "note": "Not seen: every desktop frame (load-1200 to scroll) and phone 390 show only the logo and 'YOUR BROWSER IS NOT SUPPORTED' on a near-black ground; read.md: the page does not scroll, 0 canvases, page height 900px. The site refused the reader's browser, so no design beyond the logo was visible and nothing else is labelled. Re-read with a supported desktop browser before use."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 9.33,
+   "ux": 9.25,
+   "innovation": 9.42,
+   "judges": 6
+  }
+ }
+}

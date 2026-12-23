@@ -1,0 +1,116 @@
+{
+ "id": "ref-0022",
+ "url": "https://theothersideoftruth.com/",
+ "measured": "2026-12-23T04:04:28.575Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "swiper"
+   ],
+   "webgl": true,
+   "canvasCover": 0,
+   "videos": 4,
+   "autoplay": 4,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 1
+  },
+  "entrance": "loader",
+  "length": "short",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 1.7,
+   "titleS": null,
+   "firstLoadKB": 2617,
+   "jsKB": 801
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "nonprofit",
+   "evidence": "read.md title '#standwithukraine'; scroll 900 px: 'A moment of truth, Russia-Ukraine war'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "scroll 3600-9000 px: a dated narrative ('On February 24, 2022, Russia invaded Ukraine...') told in sequence"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll 2700 px: torn message labels piled at angles over a headline; scroll 6300 px: photos scattered over giant type"
+  },
+  "compositions": {
+   "value": [
+    "scale-scatter",
+    "type-over-picture",
+    "statement-band"
+   ],
+   "evidence": "scroll 5400-8100 px: photos of different sizes scattered over the giant date '24 FEB 2022'; scroll 4500 px: the date set as one oversized band across the screen"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll 4500 px: '24 FEB' fills the screen height; load 4500 ms: giant tilted letters 'UKR'"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll 4500 px and scroll 2700 px: heavy grotesk capitals"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load 2500 ms to scroll 8100 px: yellow ground with blue type, the Ukrainian flag colours"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll 4500 px: saturated yellow field with large blue letters"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll 6300-9000 px: documentary photos of destroyed buildings; read.md: videos 4 (4 autoplay)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "collage",
+    "tilted",
+    "staggered"
+   ],
+   "evidence": "scroll 6300-8100 px: photos tilted and overlapping, accumulating into a collage"
+  },
+  "motionRecipes": {
+   "value": [
+    "type-as-image",
+    "build-on-scroll",
+    "scatter-land"
+   ],
+   "evidence": "load 2500-4500 ms: letters 'UKR' slide in as shapes; scroll 5400-8100 px: photos add up one by one over the date (read.md step 7-8: faded in start-war__image-wrapper)"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "tiny-text"
+   ],
+   "evidence": "load 400 ms and phone 390: a plain yellow screen before content (fact: entrance loader); scroll 900 px: nav and captions in very small text"
+  },
+  "brandDevice": "the flag's yellow and blue as page and type",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Support",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "A date as the stage: giant numerals behind accumulating photos",
+    "does": "anchors a timeline in one moment and lets evidence pile up over it"
+   },
+   {
+    "pattern": "Quotes as torn labels thrown over a headline",
+    "does": "turns many voices into one dense image"
+   }
+  ],
+  "note": "Phone frame shows only the yellow loading screen. primaryAction read from a small nav label at scroll 900 px ('Support'), uncertain."
+ },
+ "scores": {}
+}

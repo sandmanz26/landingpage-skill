@@ -1,0 +1,126 @@
+{
+  "target": "https://www.gionatannese.com/",
+  "url": "https://www.gionatannese.com/",
+  "time": "2026-12-23T04:47:52.154Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 20786,
+  "lcpMs": 2020,
+  "lcpElement": {
+    "time": 2020,
+    "size": 24,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "001"
+  },
+  "fcpMs": 2020,
+  "titleMs": 1124,
+  "hasH1": false,
+  "blockingMs": 6043,
+  "firstLoad": {
+    "kb": 14624,
+    "requests": 85,
+    "byKind": {
+      "html": 11,
+      "css": 5,
+      "js": 437,
+      "font": 282,
+      "other": 451,
+      "image": 1818,
+      "other-text": 48,
+      "video": 11572
+    }
+  },
+  "afterScroll": {
+    "kb": 14624,
+    "requests": 85,
+    "byKind": {
+      "html": 11,
+      "css": 5,
+      "js": 437,
+      "font": 282,
+      "other": 451,
+      "image": 1818,
+      "other-text": 48,
+      "video": 11572
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 4,
+    "kb": 282,
+    "formats": [
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "LayGrotesk",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Teodor",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/0cz1d0mv5g_q7.js?dpl=dpl_8u1Ki4CZqZcjwJM51kacEwSLxjqX"
+  ],
+  "domNodes": 113,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 6043 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 14624 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":11,\"css\":5,\"js\":437,\"font\":282,\"other\":451,\"image\":1818,\"other-text\":48,\"video\":11572}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "437 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "282 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/0cz1d0mv5g_q7.js?dpl=dpl_8u1Ki4CZqZcjwJM51kacEwSLxjqX"
+      ]
+    }
+  ]
+}

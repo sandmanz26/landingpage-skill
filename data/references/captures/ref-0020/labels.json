@@ -1,0 +1,117 @@
+{
+ "id": "ref-0020",
+ "url": "https://coveomusic.com/",
+ "measured": "2026-12-23T04:04:28.574Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis",
+    "locomotive",
+    "swiper"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 6.3,
+   "titleS": 6.3,
+   "firstLoadKB": 4818,
+   "jsKB": 606
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "phone 390: 'COVEO, an audio/visual project', 'Tap artwork to preview a song'"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll 1944-2916 px: 'The complete works' list of releases with preview buttons"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load 2500 ms: release artworks set on an arc around a central portrait; scroll 648 px: photos placed left and right of a text column"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair",
+    "index-in-type"
+   ],
+   "evidence": "scroll 648-972 px: two studio photos offset left and right of the text column; scroll 2268-2592 px: releases as a typed list with thumbnails and preview buttons"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load 4500 ms: small italic serif 'Storytelling' and tiny body text over a pale ground"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll 1296 px: italic serif heading 'The complete works' over small sans and script lettering"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll 1620-2592 px: pale grey ground, dark text, colour only in artworks; one orange accent in the portrait"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load 2500 ms and scroll 2268 px: pale grey page, muted thumbnails"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product"
+   ],
+   "evidence": "scroll 648-972 px: photos of a musician at the desk and a studio speaker cut out"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted",
+    "cut-out",
+    "framed"
+   ],
+   "evidence": "load 2500 ms: tilted rounded artwork tiles on an arc; scroll 972 px: speaker cut out; scroll 648 px: framed photos"
+  },
+  "motionRecipes": {
+   "value": [
+    "draw-line",
+    "scatter-land",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md: script-write strokeDashoffset 800-1400ms at load; load 1200 to 2500 ms tiles arrive on the arc; steps 5-8 faded in release__container rows"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen",
+    "tiny-text"
+   ],
+   "evidence": "scroll 324-3240 px: a 'Credits' modal sits over the content on every frame (read.md: pinned div.modal__title in every step); body and list text very small"
+  },
+  "brandDevice": "album artworks orbiting a single orange portrait",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Tap artwork to preview a song",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Catalogue as an arc of tilted tiles around one figure",
+    "does": "shows the whole body of work in the first screen and invites a tap to play"
+   },
+   {
+    "pattern": "Discography as a typed index with inline preview",
+    "does": "turns a long list of releases into a scannable table with one action per row"
+   }
+  ],
+  "note": "A credits modal stays on screen through every scroll frame; it may be a capture artefact of a dismissable popup."
+ },
+ "scores": {}
+}

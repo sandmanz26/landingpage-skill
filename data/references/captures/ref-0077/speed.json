@@ -1,0 +1,450 @@
+{
+  "target": "https://larevoltosa.es/",
+  "url": "https://larevoltosa.es/",
+  "time": "2026-12-23T04:42:36.489Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30229,
+  "lcpMs": 2156,
+  "lcpElement": {
+    "time": 2156,
+    "size": 44278,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "LA BURBUJA"
+  },
+  "fcpMs": 2156,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 1374,
+  "firstLoad": {
+    "kb": 3640,
+    "requests": 46,
+    "byKind": {
+      "html": 57,
+      "css": 22,
+      "svg": 60,
+      "js": 699,
+      "font": 513,
+      "image": 2014,
+      "json": 135,
+      "other": 141
+    }
+  },
+  "afterScroll": {
+    "kb": 3640,
+    "requests": 46,
+    "byKind": {
+      "html": 57,
+      "css": 22,
+      "svg": 60,
+      "js": 699,
+      "font": 513,
+      "image": 2014,
+      "json": 135,
+      "other": 141
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/instagram-avatar.svg",
+      "natural": [
+        480,
+        480
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/04/RevoltosaAlta_ANA_1653-597_ampliada.webp",
+      "natural": [
+        390,
+        546
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 227
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/04/RevoltosaAlta_ANA_0921-153.webp",
+      "natural": [
+        390,
+        586
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 293
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/04/RevoltosaAlta_ANA_1388-424.webp",
+      "natural": [
+        390,
+        586
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 309
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/04/RevoltosaAlta_ANA_0956-177-vertical.webp",
+      "natural": [
+        390,
+        668
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 300
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/S_FONDO-768x768.webp",
+      "natural": [
+        350,
+        350
+      ],
+      "shown": [
+        350,
+        467
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/ilustraciones-sifon-v2-03.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        280,
+        280
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/S_BOTELLASUELO-768x768.webp",
+      "natural": [
+        350,
+        350
+      ],
+      "shown": [
+        350,
+        467
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/L_FONDO.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        350,
+        467
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/ilustraciones-limon-v2-02.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        280,
+        280
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/L_BOTELLASUELO.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        350,
+        467
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/C_FONDO-1.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        350,
+        467
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/ilustraciones-cola-v2-02.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        280,
+        280
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/03/C_BOTELLASUELO.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        350,
+        467
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/02/dragon-rojo-borde-10.svg",
+      "natural": [
+        144,
+        150
+      ],
+      "shown": [
+        113,
+        118
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 53
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/02/la-reolvotosa-logotipo-responsive-white.svg",
+      "natural": [
+        480,
+        480
+      ],
+      "shown": [
+        468,
+        468
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://larevoltosa.es/wp-content/uploads/2026/02/la-reolvotosa-logotipo-full-white.svg",
+      "natural": [
+        1944,
+        701
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 513,
+    "formats": [
+      "ttf",
+      "otf"
+    ],
+    "faces": [
+      {
+        "family": "Teko",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Vulf Mono",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "GT America",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1041,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1374 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3640 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":57,\"css\":22,\"svg\":60,\"js\":699,\"font\":513,\"image\":2014,\"json\":135,\"other\":141}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "699 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "4 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "227 KB revoltosa.es/wp-content/uploads/2026/04/RevoltosaAlta_ANA_1653-597_ampliada.webp",
+        "293 KB ttps://larevoltosa.es/wp-content/uploads/2026/04/RevoltosaAlta_ANA_0921-153.webp",
+        "309 KB ttps://larevoltosa.es/wp-content/uploads/2026/04/RevoltosaAlta_ANA_1388-424.webp",
+        "300 KB revoltosa.es/wp-content/uploads/2026/04/RevoltosaAlta_ANA_0956-177-vertical.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "2 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://larevoltosa.es/wp-content/uploads/2026/02/dragon-rojo-borde-10.svg",
+        "oltosa.es/wp-content/uploads/2026/02/la-reolvotosa-logotipo-responsive-white.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "513 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf, otf: serve WOFF2"
+    }
+  ]
+}

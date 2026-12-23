@@ -1,0 +1,139 @@
+{
+ "id": "ref-0075",
+ "url": "https://sstr.tech/",
+ "measured": "2026-12-23T04:53:53.392Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis",
+    "barba"
+   ],
+   "webgl": true,
+   "canvasCover": 0,
+   "videos": 3,
+   "autoplay": 3,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "loader",
+  "length": "long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 4.5,
+   "titleS": 19.1,
+   "firstLoadKB": 3905,
+   "jsKB": 321
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUL 10",
+   "category": "services",
+   "tags": [
+    "animated",
+    "grid",
+    "minimal"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.33,
+    "ux": 8.37,
+    "innovation": 8.42
+   },
+   "about": "Brand, site and 3D for a friction-reduction company in oil drilling. Editorial minimalism that speaks the engineer's language."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "facts: 'friction-reduction company in oil drilling'; scroll-0 'Pushing the limits of drilling'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-890 to scroll-3787: services (equipment, engineering & modelling, field support), results, product detail"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-890: three equal columns with line icons; load frames and phone: visible cell grid with crosses"
+  },
+  "compositions": {
+   "value": [
+    "statement-band"
+   ],
+   "evidence": "scroll-1788 and scroll-2681: one large figure ('-48%', '-23T') with a small label and an orange button beside a chart"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-0 'Pushing the limits of drilling' and scroll-890 uppercase headings at moderate size; '-48%' larger"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-0 to scroll-3787: uppercase neutral sans throughout"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll-0 and scroll-1788 to scroll-3787: charcoal ground, orange accents; scroll-890 one pale section"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-1788 to scroll-3787: charcoal with small orange buttons and markers"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "video"
+   ],
+   "evidence": "scroll-0: rendered tool close-up; scroll-3594 to scroll-3787: rendered drill pipe; read.md 'videos: 3 (3 autoplay)', step 3 div.hero_bg-video"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll-0: render fills the first screen; scroll-3787: pipe crosses the full height"
+  },
+  "motionRecipes": {
+   "value": [
+    "count-from-real",
+    "draw-line"
+   ],
+   "evidence": "read.md steps 4-5: digit spans moving faster (rolling counters) for '-48%' and '-23T'; scroll-1788/2681: dotted curve plotted across the chart"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking"
+   ],
+   "evidence": "load-400 to load-4500: orange 'SSTR' panel with a 0%→50% counter; phone: '49%' only; read.md steps 8-10 'the page did not scroll' at 3787px while scroll-3787 frames change"
+  },
+  "brandDevice": "engineering-sheet grid with orange markers and big signed result figures",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "orange button (label not legible)",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Result figure beside the data curve it comes from",
+    "does": "shows proof as measured field data, not as a claim"
+   },
+   {
+    "pattern": "Three service columns with line drawings of the hardware",
+    "does": "explains a technical offer quickly in a familiar sheet format"
+   }
+  ],
+  "note": "Header reads 'CCTP' after load while the loader reads 'SSTR'. Phone seen only as the loader."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.33,
+   "ux": 8.37,
+   "innovation": 8.42,
+   "judges": 6
+  }
+ }
+}

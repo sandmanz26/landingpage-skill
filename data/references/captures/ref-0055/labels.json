@@ -1,0 +1,106 @@
+{
+ "id": "ref-0055",
+ "url": "https://chawanset.com/",
+ "measured": "2026-12-23T04:53:53.372Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "light",
+   "lcpS": 1.8,
+   "titleS": 1.3,
+   "firstLoadKB": 875,
+   "jsKB": 544
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": null,
+   "date": null,
+   "category": "products",
+   "tags": [
+    "eCommerce",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 3,
+    "ui": 8.67,
+    "ux": 8.67,
+    "innovation": 8.33
+   },
+   "about": "A matcha set of five pieces that close into one stoneware column. One page, told by scroll as a 3D film."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "phone frame: '$240' beside 'Pre-order'; 'A bowl, whisk, holder, sieve and spoon...' a product sold direct"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "phone frame and load-4500: 'Pre-order' button in the header, '©2026' and 'first edition' line"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500: wordmark across the top, one short paragraph at bottom left, small spec lines at right, empty dark field between"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500 and phone: 'CHAWAN' spans the full width"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500: heavy wide sans wordmark and sans body"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-4500 to scroll frames: dark olive ground with off-white type"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-4500: one dark ground, one light type colour, muted button"
+  },
+  "brandDevice": "a single full-width wordmark over a dark tea-green field",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Pre-order",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking"
+   ],
+   "evidence": "load-400/1200: centred mark on dark with progress text, read.md 'app-loader-round 2200ms linear ∞'; read.md 'the page does not scroll: it may move on wheel or key events only', scroll frames stay at 0px and go blank"
+  },
+  "takeaways": [
+   {
+    "pattern": "Price and pre-order in the header from the first screen",
+    "does": "answers 'what does it cost and can I have it' before any story"
+   }
+  ],
+  "note": "Seen as loader plus first screen only: the 3D film the gallery describes did not render in the scroll frames."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.67,
+   "ux": 8.67,
+   "innovation": 8.33,
+   "judges": 3
+  }
+ }
+}

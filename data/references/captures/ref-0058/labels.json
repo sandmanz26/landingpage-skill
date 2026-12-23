@@ -1,0 +1,139 @@
+{
+ "id": "ref-0058",
+ "url": "https://yaas-energy.com/",
+ "measured": "2026-12-23T04:53:53.375Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 5.1,
+   "titleS": null,
+   "firstLoadKB": 1326,
+   "jsKB": 370
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 NOV 11",
+   "category": "food/drink",
+   "tags": [
+    "animated",
+    "colorful",
+    "responsive"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.6,
+    "ux": 8.61,
+    "innovation": 8.39
+   },
+   "about": "Zero-sugar energy drink in 5 bold flavors — a vibrant, interactive website that charges you up from the first click."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "gallery about: zero-sugar energy drink; scroll 892 '5 flavors. 1 energy.'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "phone frame: nav (Flavors, About us, FAQ, Contacts) and 'See the Flavors'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500: cans flying across the giant wordmark; scroll 2691: photo cards on a curved arc"
+  },
+  "compositions": {
+   "value": [
+    "pedestal",
+    "horizontal-track"
+   ],
+   "evidence": "scroll 892: one can centred and larger among the five flavours; scroll 2691 → 4489: pinned arc of photo cards moving sideways (read.md steps 4-6 pinned <div.screen2-arc-inner>)"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-2500 and phone: 'YAAS' fills the width"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "load-400 'LOADING ENERGY' and scroll 2691 headings: swollen retro display face"
+  },
+  "colour": {
+   "value": "product-colours",
+   "evidence": "scroll 892: red, blue, orange, green, yellow cans; load-2500 pink-to-orange gradient"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-2500 and scroll 892: hot pink and orange fields"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "photo-real"
+   ],
+   "evidence": "scroll 892-1785: can packshots; scroll 5389-8988: lifestyle photos of people holding cans"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out",
+    "tilted",
+    "framed"
+   ],
+   "evidence": "load-4500 and scroll 1785: tilted cut-out cans; scroll 5389-8988: photos in rounded cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "protagonist-travel",
+    "frame-grow"
+   ],
+   "evidence": "read.md 'While loading: 1200ms 0 text, 2500ms 11 text' and keyframes flavor-name-in; scroll 892 → 1785 the strawberry can grows and travels; scroll 4489 → 5389 an arc card grows into a large card"
+  },
+  "brandDevice": "each flavour as a cartoon fruit character in sunglasses on the can",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "See the Flavors",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400/1200: 'LOADING ENERGY' screen with a percentage"
+  },
+  "takeaways": [
+   {
+    "pattern": "Arc of moment photos, then one moment enlarged per scroll",
+    "does": "places the product in several daily situations without a long copy list"
+   },
+   {
+    "pattern": "Range row with the chosen flavour larger in the centre",
+    "does": "shows the whole range and invites picking one"
+   }
+  ],
+  "note": "A small cookie card appears in the corner of load-2500 and over the lower phone screen."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.6,
+   "ux": 8.61,
+   "innovation": 8.39,
+   "judges": 6
+  }
+ }
+}

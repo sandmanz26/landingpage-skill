@@ -1,0 +1,380 @@
+{
+  "target": "https://www.k95.it/",
+  "url": "https://www.k95.it/",
+  "time": "2026-12-23T04:47:28.413Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30313,
+  "lcpMs": 8220,
+  "lcpElement": {
+    "time": 8220,
+    "size": 2324,
+    "url": "https://cdn.k95.it/Logo_286f9ecac6.svg",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "K95"
+  },
+  "fcpMs": 8220,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 3476,
+  "firstLoad": {
+    "kb": 2209,
+    "requests": 52,
+    "byKind": {
+      "html": 9,
+      "css": 19,
+      "json": 9,
+      "js": 536,
+      "svg": 1,
+      "font": 78,
+      "image": 484,
+      "other-text": 1,
+      "other": 1073
+    }
+  },
+  "afterScroll": {
+    "kb": 2209,
+    "requests": 52,
+    "byKind": {
+      "html": 9,
+      "css": 19,
+      "json": 9,
+      "js": 536,
+      "svg": 1,
+      "font": 78,
+      "image": 484,
+      "other-text": 1,
+      "other": 1073
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cdn.k95.it/Logo_286f9ecac6.svg",
+      "natural": [
+        95,
+        32
+      ],
+      "shown": [
+        83,
+        28
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.k95.it/small_cover_9f63b925ac.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 10
+    },
+    {
+      "src": "https://cdn.k95.it/small_coveramts_0ed2147794.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://cdn.k95.it/small_Frame_47_b43c8446df.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://cdn.k95.it/small_Frame_55_d1b9c06478.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 26
+    },
+    {
+      "src": "https://cdn.k95.it/small_Frame_54_result_cb2c59b7b4.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.k95.it/small_Frame_67_cf6bf1ed7b.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 25
+    },
+    {
+      "src": "https://cdn.k95.it/small_Frame_62_fd64a2478f.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 47
+    },
+    {
+      "src": "https://cdn.k95.it/small_Frame_71_result_40d0807ab3.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://cdn.k95.it/small_cover_d4ed900b57.jpg",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 25
+    },
+    {
+      "src": "https://cdn.k95.it/small_OD_result_e11bf9e2e6.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://cdn.k95.it/small_cover_6cc5e46bed.jpg",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://cdn.k95.it/small_Marocco_18112fcea6.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cdn.k95.it/small_cover_result_844388a4d0.webp",
+      "natural": [
+        368,
+        500
+      ],
+      "shown": [
+        1,
+        1
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 15
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 78,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "adaptive",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 208,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 8.2 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://cdn.k95.it/Logo_286f9ecac6.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 3476 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 2209 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":9,\"css\":19,\"json\":9,\"js\":536,\"svg\":1,\"font\":78,\"image\":484,\"other-text\":1,\"other\":1073}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "536 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://cdn.k95.it/Logo_286f9ecac6.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "2 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "368px file shown at 1px, 47 KB https://cdn.k95.it/small_Frame_62_fd64a2478f.webp",
+        "368px file shown at 1px, 49 KB https://cdn.k95.it/small_cover_6cc5e46bed.jpg"
+      ]
+    }
+  ]
+}

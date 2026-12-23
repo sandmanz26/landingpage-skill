@@ -1,0 +1,440 @@
+{
+  "target": "https://www.wembi.ai/",
+  "url": "https://www.wembi.ai/",
+  "time": "2026-12-23T04:23:35.991Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30041,
+  "lcpMs": 3292,
+  "lcpElement": {
+    "time": 3292,
+    "size": 304880,
+    "url": "https://www.wembi.ai/cms/uploads/1_HEADER_WEMBI_42e842a611.jpg",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 3148,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 787,
+  "firstLoad": {
+    "kb": 23149,
+    "requests": 37,
+    "byKind": {
+      "html": 25,
+      "js": 370,
+      "css": 11,
+      "json": 1,
+      "image": 953,
+      "font": 36,
+      "other-text": 1,
+      "video": 21753
+    }
+  },
+  "afterScroll": {
+    "kb": 26086,
+    "requests": 46,
+    "byKind": {
+      "html": 25,
+      "js": 370,
+      "css": 11,
+      "json": 1,
+      "image": 955,
+      "font": 36,
+      "other-text": 1,
+      "video": 24687
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.wembi.ai/cms/uploads/1_HEADER_WEMBI_42e842a611.jpg",
+      "natural": [
+        1080,
+        1373
+      ],
+      "shown": [
+        172,
+        143
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 42
+    },
+    {
+      "src": "https://www.wembi.ai/cms/uploads/2_HOW_WEMBI_32815ecf42.jpg",
+      "natural": [
+        1080,
+        1154
+      ],
+      "shown": [
+        172,
+        143
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://www.wembi.ai/cms/uploads/5_WHY_WEMBI_704253f0b4.jpg",
+      "natural": [
+        1080,
+        1155
+      ],
+      "shown": [
+        172,
+        143
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 23
+    },
+    {
+      "src": "https://www.wembi.ai/cms/uploads/3_A_Digital_Twin_08a265d77f.jpg",
+      "natural": [
+        1870,
+        2000
+      ],
+      "shown": [
+        180,
+        213
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 192
+    },
+    {
+      "src": "https://www.wembi.ai/cms/uploads/3_B_Digital_Twin_56b0bea44e.jpg",
+      "natural": [
+        1870,
+        2000
+      ],
+      "shown": [
+        216,
+        255
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 88
+    },
+    {
+      "src": "https://www.wembi.ai/cms/uploads/3_C_Application_4b8a514fd1.jpg",
+      "natural": [
+        1870,
+        2000
+      ],
+      "shown": [
+        180,
+        213
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 53
+    },
+    {
+      "src": "https://www.wembi.ai/cms/uploads/4_A_Functioning_Acquisizione_6a2a16989e.jpg",
+      "natural": [
+        1870,
+        2000
+      ],
+      "shown": [
+        180,
+        213
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 256
+    },
+    {
+      "src": "https://www.wembi.ai/cms/uploads/4_B_Functioning_Controllo_d73a25880c.jpg",
+      "natural": [
+        1870,
+        2000
+      ],
+      "shown": [
+        216,
+        255
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 128
+    },
+    {
+      "src": "https://www.wembi.ai/cms/uploads/4_C_Functioning_Prediction_51a31c4019.jpg",
+      "natural": [
+        1870,
+        2000
+      ],
+      "shown": [
+        180,
+        213
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 143
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 36,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "HaasUnicaSH-Medium",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "HaasUnicaSH-Regular",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "ductile",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://embeds.iubenda.com/widgets/2484e8e3-8d11-4b22-a541-28b103ae407d.js"
+  ],
+  "domNodes": 1271,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.3 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "img https://www.wembi.ai/cms/uploads/1_HEADER_WEMBI_42e842a611.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 787 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 23149 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":25,\"js\":370,\"css\":11,\"json\":1,\"image\":953,\"font\":36,\"other-text\":1,\"video\":21753}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "370 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://www.wembi.ai/cms/uploads/1_HEADER_WEMBI_42e842a611.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "256 KB https://www.wembi.ai/cms/uploads/4_A_Functioning_Acquisizione_6a2a16989e.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "6 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1870px file shown at 180px, 192 KB s://www.wembi.ai/cms/uploads/3_A_Digital_Twin_08a265d77f.jpg",
+        "1870px file shown at 216px, 88 KB s://www.wembi.ai/cms/uploads/3_B_Digital_Twin_56b0bea44e.jpg",
+        "1870px file shown at 180px, 53 KB ps://www.wembi.ai/cms/uploads/3_C_Application_4b8a514fd1.jpg",
+        "1870px file shown at 180px, 256 KB i.ai/cms/uploads/4_A_Functioning_Acquisizione_6a2a16989e.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "6 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://www.wembi.ai/cms/uploads/3_A_Digital_Twin_08a265d77f.jpg",
+        "https://www.wembi.ai/cms/uploads/3_B_Digital_Twin_56b0bea44e.jpg",
+        "https://www.wembi.ai/cms/uploads/3_C_Application_4b8a514fd1.jpg",
+        "https://www.wembi.ai/cms/uploads/4_A_Functioning_Acquisizione_6a2a16989e.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "7 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://www.wembi.ai/cms/uploads/1_HEADER_WEMBI_42e842a611.jpg",
+        "https://www.wembi.ai/cms/uploads/3_A_Digital_Twin_08a265d77f.jpg",
+        "https://www.wembi.ai/cms/uploads/3_B_Digital_Twin_56b0bea44e.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "4 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "192 KB s://www.wembi.ai/cms/uploads/3_A_Digital_Twin_08a265d77f.jpg",
+        "256 KB i.ai/cms/uploads/4_A_Functioning_Acquisizione_6a2a16989e.jpg",
+        "128 KB embi.ai/cms/uploads/4_B_Functioning_Controllo_d73a25880c.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://embeds.iubenda.com/widgets/2484e8e3-8d11-4b22-a541-28b103ae407d.js"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "13 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "ref-0017",
+ "url": "https://bipsync.com/",
+ "measured": "2026-12-23T04:04:28.571Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 92,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 6
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 1.9,
+   "titleS": 2.1,
+   "firstLoadKB": 1128,
+   "jsKB": 341
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "phone: \"Investment research and knowledge management platform\"; scroll-1884 product UI"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll frames: challenge, platform, audiences, proof, security, news, demo call to action"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-628: challenge cards in a 2x2 grid; scroll-4396 figures in a row of four"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-1200 and phone: five-line hero title about 3x the body"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: grotesk \"Turn fragmented investment knowledge into an institutional advantage\""
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load frames and phone: near-black green ground with mint accents; scroll-5652 dark closing card"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-1200: dark ground, white type, one mint accent colour"
+  },
+  "imagery": {
+   "value": [
+    "ui"
+   ],
+   "evidence": "scroll-1884/2512: product interface panels; scroll-1256 UI cards"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll-2512: interface screenshot in a rounded floating panel"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md: s01-up 900ms on h1, p, buttons at load; steps 5, 6, 8, 9 h2.reveal and stats fade in on entry"
+  },
+  "brandDevice": "a dark hexagon field lit in mint green",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Get a demo",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "one proof block, three kinds",
+    "does": "four figures, a client logo wall and a quote card share one section (scroll-4396)"
+   },
+   {
+    "pattern": "the key word in the accent colour",
+    "does": "each heading ends with its point coloured mint (\"Faster.\", \"Leverage.\", \"Proven at scale.\") (scroll-1256/2512/3768)"
+   }
+  ],
+  "note": "Hero background is a 2D canvas covering 92% of the first screen (facts: canvasCover 92, webgl false), drawn as a hexagon field. Digest \"$4\" is part of a figure, not a price."
+ },
+ "scores": {}
+}

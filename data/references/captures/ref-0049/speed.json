@@ -1,0 +1,1371 @@
+{
+  "target": "https://zorge9.estate/",
+  "url": "https://zorge9.estate/",
+  "time": "2026-12-23T04:24:27.902Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30205,
+  "lcpMs": 2668,
+  "lcpElement": {
+    "time": 2668,
+    "size": 202800,
+    "url": "https://zorge9.estate/media/cache/homepage_intro_bg_xs/uploads/39/6_final_4_1777386791.webp",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 2260,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 605,
+  "firstLoad": {
+    "kb": 3091,
+    "requests": 81,
+    "byKind": {
+      "html": 38,
+      "css": 44,
+      "image": 2787,
+      "js": 172,
+      "svg": 6,
+      "font": 44,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 3091,
+    "requests": 81,
+    "byKind": {
+      "html": 38,
+      "css": 44,
+      "image": 2787,
+      "js": 172,
+      "svg": 6,
+      "font": 44,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_intro_bg_xs/uploads/39/6_final_4_1777386791.webp",
+      "natural": [
+        720,
+        960
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 72
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_intro_bg_xs/uploads/39/6_final_5_1777386791.webp",
+      "natural": [
+        720,
+        960
+      ],
+      "shown": [
+        390,
+        520
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 71
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/1.intro/decor-xs.webp?v=1787557849",
+      "natural": [
+        720,
+        800
+      ],
+      "shown": [
+        390,
+        433
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/2.about/background@xs.webp",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/3.location/hero-xs.webp",
+      "natural": [
+        720,
+        720
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 38
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_location_cards_img_xs/uploads/39/image_8_1777287547.webp",
+      "natural": [
+        640,
+        480
+      ],
+      "shown": [
+        420,
+        315
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_location_cards_img_xs/uploads/39/image_9_1777287547.webp",
+      "natural": [
+        640,
+        480
+      ],
+      "shown": [
+        420,
+        315
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_location_cards_img_xs/uploads/39/image_10_1777287548.webp",
+      "natural": [
+        640,
+        480
+      ],
+      "shown": [
+        420,
+        315
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_location_cards_img_xs/uploads/39/image_11_1777287548.webp",
+      "natural": [
+        640,
+        480
+      ],
+      "shown": [
+        420,
+        315
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 50
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_location_cards_img_xs/uploads/39/image_12_1777287546.webp",
+      "natural": [
+        640,
+        480
+      ],
+      "shown": [
+        420,
+        315
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_panorama_bg_xs/uploads/39/page_7_1_11_1_1_1777564634.webp",
+      "natural": [
+        720,
+        1580
+      ],
+      "shown": [
+        390,
+        1027
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/image-1-xs.webp?v=1787557849",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        390,
+        347
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/image-2@xs.webp?v=1787557849",
+      "natural": [
+        640,
+        760
+      ],
+      "shown": [
+        350,
+        416
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 78
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/image-3-xs.webp?v=1787557849",
+      "natural": [
+        640,
+        760
+      ],
+      "shown": [
+        350,
+        416
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 75
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/decor-xs/1.webp?v=1787557849",
+      "natural": [
+        640,
+        528
+      ],
+      "shown": [
+        350,
+        289
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/decor-xs/2.webp?v=1787557849",
+      "natural": [
+        640,
+        528
+      ],
+      "shown": [
+        350,
+        289
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/decor-xs/3.webp?v=1787557849",
+      "natural": [
+        640,
+        528
+      ],
+      "shown": [
+        350,
+        289
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/decor-xs/4.webp?v=1787557849",
+      "natural": [
+        640,
+        528
+      ],
+      "shown": [
+        350,
+        289
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/decor-xs/5.webp?v=1787557849",
+      "natural": [
+        640,
+        528
+      ],
+      "shown": [
+        350,
+        289
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/decor-xs/6.webp?v=1787557849",
+      "natural": [
+        640,
+        528
+      ],
+      "shown": [
+        350,
+        289
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/decor-xs/7.webp?v=1787557849",
+      "natural": [
+        640,
+        528
+      ],
+      "shown": [
+        350,
+        289
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/decor-xs/4-mirror.webp?v=1787557849",
+      "natural": [
+        640,
+        528
+      ],
+      "shown": [
+        350,
+        289
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/image-4-xs@xs.webp?v=1787557849",
+      "natural": [
+        640,
+        586
+      ],
+      "shown": [
+        350,
+        320
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 56
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/6.style/image-5-xs@xs.webp?v=1787557849",
+      "natural": [
+        640,
+        586
+      ],
+      "shown": [
+        350,
+        320
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_gallery_img_1_xs/uploads/39/image_1777288096.webp",
+      "natural": [
+        360,
+        480
+      ],
+      "shown": [
+        195,
+        260
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_gallery_img_2_xs/uploads/39/11_1777288096.webp",
+      "natural": [
+        540,
+        360
+      ],
+      "shown": [
+        293,
+        195
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_gallery_img_4_xs/uploads/39/img_0231_1777288095.webp",
+      "natural": [
+        360,
+        360
+      ],
+      "shown": [
+        195,
+        195
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_gallery_img_5_xs/uploads/39/0k0a8352_1777288094.webp",
+      "natural": [
+        540,
+        450
+      ],
+      "shown": [
+        293,
+        244
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_gallery_img_6_xs/uploads/39/%D0%97%D0%BE%D1%80%D0%B3%D0%B520821_1777288096.webp",
+      "natural": [
+        360,
+        480
+      ],
+      "shown": [
+        195,
+        260
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_time_slider_img_xs/uploads/39/image_13_1777289990.webp",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        390,
+        389
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_time_slider_img_xs/uploads/39/image_14_1777289992.webp",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_time_slider_img_xs/uploads/39/image_15_1777289992.webp",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_time_slider_img_xs/uploads/39/13_1777289990.webp",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_time_slider_img_xs/uploads/39/13_1_1777289986.webp",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_lobby_bg_xs/uploads/39/zorge90843_1777290628.webp",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        390,
+        928
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 46
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_advantages_slider_img_xs/uploads/39/5_final_01_final_1777290624.webp",
+      "natural": [
+        720,
+        600
+      ],
+      "shown": [
+        390,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_advantages_slider_img_xs/uploads/39/5_final_01_final_1_1777290624.webp",
+      "natural": [
+        720,
+        600
+      ],
+      "shown": [
+        390,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_advantages_slider_img_xs/uploads/39/5_final_01_final_2_1777290624.webp",
+      "natural": [
+        720,
+        600
+      ],
+      "shown": [
+        390,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_advantages_slider_img_xs/uploads/39/5_final_01_final_1777290625.webp",
+      "natural": [
+        720,
+        600
+      ],
+      "shown": [
+        390,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_advantages_slider_img_xs/uploads/39/5_final_01_final_3_1777290626.webp",
+      "natural": [
+        720,
+        600
+      ],
+      "shown": [
+        390,
+        367
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/11.fitness/image-1@xs.webp?v=1787557849",
+      "natural": [
+        640,
+        684
+      ],
+      "shown": [
+        350,
+        374
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 44
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/11.fitness/mobile/image-3.webp?v=1787557849",
+      "natural": [
+        500,
+        684
+      ],
+      "shown": [
+        273,
+        373
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/11.fitness/mobile/image-2.webp?v=1787557849",
+      "natural": [
+        500,
+        684
+      ],
+      "shown": [
+        273,
+        373
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 36
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/11.fitness/image-4@xs.webp?v=1787557849",
+      "natural": [
+        640,
+        684
+      ],
+      "shown": [
+        350,
+        374
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/11.fitness/image-5@xs.webp?v=1787557849",
+      "natural": [
+        500,
+        684
+      ],
+      "shown": [
+        273,
+        373
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/11.fitness/image-7@xs.webp?v=1787557849",
+      "natural": [
+        640,
+        684
+      ],
+      "shown": [
+        350,
+        374
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/11.fitness/image-6@xs.webp?v=1787557849",
+      "natural": [
+        500,
+        684
+      ],
+      "shown": [
+        273,
+        373
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_infrastructure_bg_xs/uploads/39/image_2_1777295254.webp",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        390,
+        928
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_infrastructure_slider_img_xs/uploads/39/img_4055_1_1777295251.webp",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        390,
+        389
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_infrastructure_slider_img_xs/uploads/39/img_4055_2_1777295279.webp",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 53
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_infrastructure_slider_img_xs/uploads/39/img_4055_1777295252.webp",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_improvement_img_2_xs/uploads/39/image_19_1777295653.webp",
+      "natural": [
+        640,
+        866
+      ],
+      "shown": [
+        350,
+        474
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/14.improvement/bottom@xs.webp?v=1787557849",
+      "natural": [
+        720,
+        640
+      ],
+      "shown": [
+        350,
+        311
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 97
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/15.apartments-hero/background-xs.webp",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        390,
+        929
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://zorge9.estate/uploads/1/studio_1755094133.png?v=1787557849",
+      "natural": [
+        999,
+        1680
+      ],
+      "shown": [
+        350,
+        350
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 147
+    },
+    {
+      "src": "https://zorge9.estate/uploads/1/1%D0%9A_1_1755097564.png?v=1787557849",
+      "natural": [
+        1000,
+        1261
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://zorge9.estate/uploads/1/2%D0%9A_1_1755097563.png?v=1787557849",
+      "natural": [
+        1209,
+        1000
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://zorge9.estate/uploads/1/3%D0%9A_1_1755097563.png?v=1787557849",
+      "natural": [
+        1217,
+        1000
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 62
+    },
+    {
+      "src": "https://zorge9.estate/uploads/1/%D0%9F%D0%B5%D0%BD%D1%82%D1%85%D0%B0%D1%83%D1%81_1_1755097563.png?v=1787557849",
+      "natural": [
+        1679,
+        999
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 223
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_services_slider_img_xs/uploads/32/image2x_10_1755265771.webp",
+      "natural": [
+        720,
+        820
+      ],
+      "shown": [
+        390,
+        432
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_services_slider_img_xs/uploads/39/image_23_1777295803.webp",
+      "natural": [
+        720,
+        820
+      ],
+      "shown": [
+        390,
+        432
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_services_slider_img_xs/uploads/39/image_22_1777295806.webp",
+      "natural": [
+        720,
+        820
+      ],
+      "shown": [
+        390,
+        432
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_penthouse_bg_xs/uploads/39/rectangle_733_1777295807.webp",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        390,
+        928
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_penthouse_img_1_xs/uploads/39/zorge90368_1777295805.webp",
+      "natural": [
+        720,
+        720
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_penthouse_img_2_xs/uploads/39/image_25_1777295804.webp",
+      "natural": [
+        640,
+        866
+      ],
+      "shown": [
+        350,
+        474
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/landing/18.penthouses/image-2@xs.webp",
+      "natural": [
+        640,
+        866
+      ],
+      "shown": [
+        350,
+        474
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 71
+    },
+    {
+      "src": "https://zorge9.estate/media/cache/homepage_penthouse_img_4_xs/assets/images/media/landing/18.penthouses/image-4%40xs.webp",
+      "natural": [
+        640,
+        548
+      ],
+      "shown": [
+        350,
+        300
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://zorge9.estate/assets/images/media/menu/decor@xs.webp?v=1787557849",
+      "natural": [
+        720,
+        783
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 44
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 44,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Gilroy",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1761,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.7 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "img https://zorge9.estate/media/cache/homepage_intro_bg_xs/uploads/39/6_final_4_1777386791.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 605 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3091 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":38,\"css\":44,\"image\":2787,\"js\":172,\"svg\":6,\"font\":44,\"other-text\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "172 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://zorge9.estate/media/cache/homepage_intro_bg_xs/uploads/39/6_final_4_1777386791.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "223 KB 1/%D0%9F%D0%B5%D0%BD%D1%82%D1%85%D0%B0%D1%83%D1%81_1_1755097563.png?v=1787557849"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "40 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "ge9.estate/media/cache/homepage_intro_bg_xs/uploads/39/6_final_4_1777386791.webp",
+        "https://zorge9.estate/assets/images/media/landing/3.location/hero-xs.webp",
+        "e/media/cache/homepage_location_cards_img_xs/uploads/39/image_11_1777287548.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "2 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "147 KB //zorge9.estate/uploads/1/studio_1755094133.png?v=1787557849",
+        "223 KB %D1%82%D1%85%D0%B0%D1%83%D1%81_1_1755097563.png?v=1787557849"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1761 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

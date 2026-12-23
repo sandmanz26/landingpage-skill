@@ -1,17 +1,17 @@
 # Read: Nomadic Tribe — makemepulse
-https://2019.makemepulse.com/ · read in 21s of 90s
+https://2019.makemepulse.com/ · read in 22s of 90s · NOT DONE: the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass
 
 ## How it moves (measured)
 - Libraries: none found · canvases: 3 (WebGL), largest covers 100% of the first screen · videos: 0 (0 autoplay)
-- Running at load: 2 animation(s); e.g. transform 500ms ease [transform] on <div.loader__bar__foreground> | transform 500ms ease [transform] on <svg>
+- Running at load: 0 animation(s)
 - CSS keyframes: 0 · CSS scroll-driven rules: 0
 - Transitions most used: opacity · 0.5s · ease ×8 | transform, -webkit-transform · 0.5s, 0.5s · ease, ease ×5 | opacity · 0.25s · ease ×2 | opacity · 0.15s · ease ×1 | opacity · 0.4s · ease ×1 | opacity · 0.9s · ease ×1
 - Sticky elements: 0 · page height 900px
 
 ## While loading (first screen)
 - 400ms: 0 text element(s) visible, 0 animation(s) running
-- 1200ms: 0 text element(s) visible, 0 animation(s) running
-- 2500ms: 0 text element(s) visible, 1 animation(s) running
+- 1200ms: 0 text element(s) visible, 1 animation(s) running
+- 2500ms: 0 text element(s) visible, 2 animation(s) running
 - 4500ms: 0 text element(s) visible, 0 animation(s) running
 
 ## While scrolling (desktop, what each step did)

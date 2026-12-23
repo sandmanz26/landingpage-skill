@@ -1,0 +1,142 @@
+{
+ "id": "ref-0067",
+ "url": "https://unitedcarriers.com/",
+ "measured": "2026-12-23T04:53:53.385Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 7,
+   "videos": 1,
+   "autoplay": 1,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 19.3,
+   "titleS": 17.8,
+   "firstLoadKB": 2946,
+   "jsKB": 1177
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 AUG 14",
+   "category": "services",
+   "tags": [
+    "responsive",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.42,
+    "ux": 8.37,
+    "innovation": 8.7
+   },
+   "about": "Trusted by global brands, United Carriers works alongside clients to create clarity, control, and scalable supply chain solution."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "phone 390: Air freight, Ocean freight, Customs brokerage, Warehousing & 3PL listed; scroll-2689 'We move freight. We own the outcome.': freight logistics"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-8988 'Everything your freight needs under one group'; phone 390 list of freight services and countries served"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-3588 to scroll-8089: one vehicle scene on a white field over a black floor band, text placed around it; scroll-2689 figures stacked at the right"
+  },
+  "compositions": {
+   "value": [
+    "object-thread",
+    "statement-band"
+   ],
+   "evidence": "scroll-3588 → scroll-5388 → scroll-6288 → scroll-7188 → scroll-8089: one container is lifted by the reach stacker, set on a truck and driven off across the sections; scroll-2689 'WE MOVE FREIGHT. WE OWN THE OUTCOME.' as one large statement"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-2689 and scroll-8988: headlines in caps at several times body size, figures '2,131+' and '8+' larger still, not full width"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "phone 390 'UNITEDCARRIERS', scroll-8988 'EVERYTHING YOUR FREIGHT NEEDS': squared, extended display lettering; mono for country and service lists"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-2500, scroll-892: black ground with electric blue glow and blue map dots; scroll-1792 to scroll-7188 white with black; blue tab at the right edge"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-892: saturated blue light on black; hard switches between black and white sections"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real"
+   ],
+   "evidence": "read.md: 6 WebGL canvases; scroll-3588 to scroll-7188: rendered reach stacker, container and truck; scroll-1792 and scroll-2689: small aerial road photos"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out"
+   ],
+   "evidence": "scroll-3588 to scroll-8089: vehicles and containers with no background on the white field"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "count-from-real",
+    "staged-entrance"
+   ],
+   "evidence": "read.md step 4-8: crane →275px, truck ←1012px, truck wheels rotated -58° then 68° while the service scene is pinned; scroll-1792 '2,131+', scroll-2689 '95.1%' and '8+' (read.md step 2-3 stats items faded in); read.md load 0 text at 400ms → 27 at 1200ms → 40 at 2500ms"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "endless-marquee"
+   ],
+   "evidence": "load-400 white, load-1200 black, phone 390: dotted map with a '37' progress counter; read.md 'marquee 8000ms linear ∞' on the header list"
+  },
+  "brandDevice": "a single shipping container carried from crane to truck as the page scrolls",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not legible in frames",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "The service shown as one object moving through its steps while the section is held",
+    "does": "explains a logistics chain without a diagram"
+   },
+   {
+    "pattern": "Large outcome figures beside a short claim",
+    "does": "backs the promise with measured results in one look"
+   },
+   {
+    "pattern": "Countries and services as plain mono lists on the opening screen",
+    "does": "tells a buyer where and what before any story"
+   }
+  ],
+  "note": "A cookie consent card sits at the lower right of every frame (read.md cky-consent-bar pinned) but does not cover the first screen. Button labels too small to read in the frames."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.42,
+   "ux": 8.37,
+   "innovation": 8.7,
+   "judges": 6
+  }
+ }
+}

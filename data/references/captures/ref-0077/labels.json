@@ -1,0 +1,82 @@
+{
+ "id": "ref-0077",
+ "url": "https://larevoltosa.es/",
+ "measured": "2026-12-23T04:53:53.394Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.2,
+   "titleS": null,
+   "firstLoadKB": 3640,
+   "jsKB": 699
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 OCT 3",
+   "category": "food/drink",
+   "tags": [
+    "illustrated",
+    "parallax",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.3,
+    "ux": 8.3,
+    "innovation": 7.97
+   },
+   "about": "Interactive scrollytelling web experience reviving a 1953 Spanish soda brand via Three.js 3D renders and GSA. Built on WordPress."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "facts.gallery.about: 'reviving a 1953 Spanish soda brand' (category food/drink); no product visible in any frame"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-400 to scroll frames and phone: one flat red field fills every frame, nothing else rendered"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-400 to phone 390: saturated red covers the whole screen"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load-1200 to load-4500: cookie bar over the first screen; phone 390: cookie sheet with Aceptar / Rechazar covers the lower third"
+  },
+  "takeaways": [
+   {
+    "pattern": "One saturated brand colour as the entire first screen before any content",
+    "does": "announces the brand by colour alone while the 3D scene starts"
+   }
+  ],
+  "note": "Seen only as a red field plus a cookie banner: the WebGL canvas (100% cover per read.md) never drew and read.md says 'the page does not scroll: it may move on wheel or key events only'. Gallery says 3D scrollytelling with Three.js renders; imagery, type and motion could not be read."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.3,
+   "ux": 8.3,
+   "innovation": 7.97,
+   "judges": 6
+  }
+ }
+}

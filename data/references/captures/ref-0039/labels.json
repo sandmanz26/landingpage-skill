@@ -1,0 +1,71 @@
+{
+ "id": "ref-0039",
+ "url": "https://www.tandjungsarihotel.com/",
+ "measured": "2026-12-23T04:04:28.586Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 1,
+   "autoplay": 1,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 7,
+   "titleS": null,
+   "firstLoadKB": 11733,
+   "jsKB": 749
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "hospitality",
+   "evidence": "title 'Tandjung Sari Hotel'; scroll-01: 'Book room' and 'Book table' buttons"
+  },
+  "pageType": {
+   "value": "booking",
+   "evidence": "scroll-01: the only actions visible are 'Book room' and 'Book table', top right"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll-01: photograph of a carved Balinese pavilion interior"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll-01: the pavilion photo fills the screen to the right of a narrow side bar"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 to load-4500: plain beige screen, then a small logo only (phone the same); scroll-01 to scroll-10: cookie modal centred over the hero and the page did not scroll (read.md)"
+  },
+  "brandDevice": "a red circular flower mark on beige",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Book room",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Two booking actions, nothing else, on the first screen",
+    "does": "a hotel with a restaurant puts 'Book room' and 'Book table' side by side, top right, over one photograph"
+   }
+  ],
+  "note": "Seen only as a loader and a cookie gate: the page did not scroll (read.md 'NOT DONE'), the phone frame is the loader. Layout, type and colour left out for lack of evidence."
+ },
+ "scores": {}
+}

@@ -1,0 +1,117 @@
+{
+  "target": "https://www.100lostspecies.com/",
+  "url": "https://www.100lostspecies.com/",
+  "time": "2026-12-23T04:23:56.012Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 18293,
+  "lcpMs": 5152,
+  "lcpElement": {
+    "time": 5152,
+    "size": 31800,
+    "url": "",
+    "tag": "",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 3932,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 383,
+  "firstLoad": {
+    "kb": 3868,
+    "requests": 27,
+    "byKind": {
+      "html": 1,
+      "js": 562,
+      "json": 50,
+      "font": 77,
+      "other-text": 1,
+      "image": 3177
+    }
+  },
+  "afterScroll": {
+    "kb": 3885,
+    "requests": 28,
+    "byKind": {
+      "html": 1,
+      "js": 562,
+      "json": 50,
+      "font": 77,
+      "other-text": 1,
+      "image": 3194
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 4,
+    "kb": 77,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Reckless Neue",
+        "weight": "100",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Reckless Neue",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Enduro",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Enduro",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 6,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 5.2 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        " "
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3868 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":1,\"js\":562,\"json\":50,\"font\":77,\"other-text\":1,\"image\":3177}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "562 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

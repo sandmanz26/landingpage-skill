@@ -1,0 +1,141 @@
+{
+ "id": "ref-0068",
+ "url": "https://www.farmminerals.com/",
+ "measured": "2026-12-23T04:53:53.386Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 3,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 2
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.4,
+   "titleS": null,
+   "firstLoadKB": 8074,
+   "jsKB": 346
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 SEP 16",
+   "category": "products",
+   "tags": [
+    "animated",
+    "illustrated",
+    "scroll"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.4,
+    "ux": 8.33,
+    "innovation": 8.31
+   },
+   "about": "A vibrant, animated website for an agricultural minerals brand, showcasing soil health, mineral solutions, and sustainable farming"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "phone 390: 'Fertilizer, Reinvented. For your crops. For the planet. Carbon-capsule technology that delivers nutrients'; agricultural inputs"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "phone 390 'Explore products'; scroll-7188 product range (CropTab NPK, NutriPeak, ElevateFeed); scroll-8088 field trials, scroll-8988 community news"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500: tablet floating over a plinth with title top left and claim bottom right; scroll-2688 tablet above three staggered cards; scroll-5389 photo and text halves"
+  },
+  "compositions": {
+   "value": [
+    "pedestal",
+    "object-thread",
+    "type-over-picture"
+   ],
+   "evidence": "load-2500 and phone 390: the tablet alone above a cylinder plinth in a green light shaft; load-4500 → scroll-1787 → scroll-2688 → scroll-3587: the same tablet floats from section to section and drops into water; scroll-3587/4488: 'Meet CropTab™' set on the lower edge of the water picture"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-4488: 'Meet CropTab™' spans the full width; phone 390 'Fertilizer, Reinvented.' fills the width"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-400, scroll-5389, scroll-7188: light neo-grotesk for every heading and body; small mono-style caps for labels"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-400 to scroll-8988: olive and sage greens with a cream ground (scroll-888, scroll-5389), dark tablet as the only other tone"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-1787, scroll-4488: soft sage fields, low contrast greens; scroll-888 yellow corn is the one bright note"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real",
+    "photo-product",
+    "video"
+   ],
+   "evidence": "load-2500: rendered tablet and plinth; scroll-5389 farmer in a field, scroll-6288 hands with potatoes; scroll-7188 product packs; read.md: 3 videos"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-400 and scroll-8988: edge-to-edge scenes; scroll-7188: products inside green cards; scroll-888 corn photo in a half-width block"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "staged-entrance",
+    "reveal-on-entry"
+   ],
+   "evidence": "load-4500 → scroll-3587: the tablet travels and drops into water (read.md step 1 tablet-img ×0.38); read.md 'fm-tablet-drop' keyframes and load-400 → load-1200: tablet appears over the plinth, text 0 → 2 → 4; read.md steps 1-10: headline words '67% of nitrogen applied', 'Field-Tested.', 'Cleaner for the Planet' faded in word by word"
+  },
+  "brandDevice": "one dark leaf-stamped tablet carried through the page as the product hero",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Explore products",
+   "visitorFacts": "yes",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "The product as a small object on a plinth in a shaft of light",
+    "does": "makes a commodity input look like a designed, precious object"
+   },
+   {
+    "pattern": "The same object reappearing in each chapter and dropped into water",
+    "does": "shows how the product works while keeping one hero through the story"
+   },
+   {
+    "pattern": "One striking figure about the problem before the product",
+    "does": "frames why the product is needed in a single line"
+   }
+  ],
+  "note": "Press logos (TechCrunch, AgTech, IFA, Thrive) on the phone first screen and scroll-888. Sector could also read as commerce."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.4,
+   "ux": 8.33,
+   "innovation": 8.31,
+   "judges": 6
+  }
+ }
+}

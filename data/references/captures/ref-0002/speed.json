@@ -1,0 +1,1113 @@
+{
+  "target": "https://www.replay.ai/",
+  "url": "https://www.replay.ai/",
+  "time": "2026-12-23T03:52:21.162Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30430,
+  "lcpMs": 3028,
+  "lcpElement": {
+    "time": 3028,
+    "size": 44156,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Fund growth by licensing the data you already have."
+  },
+  "fcpMs": 3028,
+  "titleMs": 3037,
+  "hasH1": true,
+  "blockingMs": 280,
+  "firstLoad": {
+    "kb": 3555,
+    "requests": 155,
+    "byKind": {
+      "html": 29,
+      "font": 97,
+      "svg": 872,
+      "css": 23,
+      "js": 211,
+      "image": 2306,
+      "other-text": 17
+    }
+  },
+  "afterScroll": {
+    "kb": 13419,
+    "requests": 217,
+    "byKind": {
+      "html": 29,
+      "font": 97,
+      "svg": 6531,
+      "css": 23,
+      "js": 246,
+      "image": 4409,
+      "other-text": 106,
+      "video": 1978
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.replay.ai/images/grain-light-texture-optimized.svg",
+      "natural": [
+        678,
+        424
+      ],
+      "shown": [
+        390,
+        64
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 515
+    },
+    {
+      "src": "https://www.replay.ai/images/sunset-logo.svg",
+      "natural": [
+        56,
+        18
+      ],
+      "shown": [
+        111,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://www.replay.ai/images/menu-line.svg",
+      "natural": [
+        10,
+        10
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/menu-close-line.svg",
+      "natural": [
+        10,
+        10
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/color-strip-left.svg",
+      "natural": [
+        2,
+        28
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/color-strip-right.svg",
+      "natural": [
+        2,
+        28
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/hero/btn-pattern-optimized.svg",
+      "natural": [
+        141,
+        28
+      ],
+      "shown": [
+        342,
+        53
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 342
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/fad2d9eebaf2c5aa-692.webp",
+      "natural": [
+        346,
+        32
+      ],
+      "shown": [
+        346,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/ebbc6b1b562c178d-80.webp",
+      "natural": [
+        40,
+        378
+      ],
+      "shown": [
+        40,
+        378
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://www.replay.ai/images/revenue-stream/floor-band-image-2.svg",
+      "natural": [
+        937,
+        102
+      ],
+      "shown": [
+        482,
+        59
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 840
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/02520684f60ceb53-828.webp",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        266,
+        314
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.replay.ai/images/ai-buyers/catalog/logos/github.svg",
+      "natural": [
+        28,
+        27
+      ],
+      "shown": [
+        18,
+        17
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/aa76f71e810fb310-58.webp",
+      "natural": [
+        29,
+        29
+      ],
+      "shown": [
+        18,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/revenue-stream/logos/slack.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        18,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/9123bfe12e1157cb-226.webp",
+      "natural": [
+        113,
+        113
+      ],
+      "shown": [
+        18,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/650c3a3a0520bdbf-177.webp",
+      "natural": [
+        88,
+        75
+      ],
+      "shown": [
+        18,
+        15
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/efed9e9c2a8951d1-158.webp",
+      "natural": [
+        79,
+        78
+      ],
+      "shown": [
+        18,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/ai-buyers/catalog/logos/intercom.svg",
+      "natural": [
+        23,
+        23
+      ],
+      "shown": [
+        18,
+        19
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/bb4358a0f2919c2d-682.webp",
+      "natural": [
+        341,
+        276
+      ],
+      "shown": [
+        18,
+        15
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/d9fe797d4b19877f-116.webp",
+      "natural": [
+        58,
+        58
+      ],
+      "shown": [
+        18,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/ai-buyers/catalog/logos/linear.svg",
+      "natural": [
+        29,
+        29
+      ],
+      "shown": [
+        18,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/aecbb063f2a35e19-286.webp",
+      "natural": [
+        143,
+        214
+      ],
+      "shown": [
+        12,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/d0e851e8c3f02ffe-395.webp",
+      "natural": [
+        197,
+        197
+      ],
+      "shown": [
+        18,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/4a38a7f0f9a772bf-272.webp",
+      "natural": [
+        136,
+        95
+      ],
+      "shown": [
+        18,
+        13
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/87f4aafa409a72c9-183.webp",
+      "natural": [
+        91,
+        75
+      ],
+      "shown": [
+        18,
+        15
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/97346e9d986b7857-107.webp",
+      "natural": [
+        53,
+        56
+      ],
+      "shown": [
+        18,
+        19
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/43440512fc3d05ca-139.webp",
+      "natural": [
+        69,
+        75
+      ],
+      "shown": [
+        18,
+        19
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://www.replay.ai/images/revenue-stream/revenue-bottom-panel.svg",
+      "natural": [
+        678,
+        47
+      ],
+      "shown": [
+        390,
+        100
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 840
+    },
+    {
+      "src": "https://www.replay.ai/images/pricing/deal-icon.svg",
+      "natural": [
+        12,
+        12
+      ],
+      "shown": [
+        18,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/pricing/recurs-icon.svg",
+      "natural": [
+        12,
+        12
+      ],
+      "shown": [
+        18,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/valuation/how-it-works/arrow-up-s-line.svg",
+      "natural": [
+        12,
+        12
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/valuation/how-it-works/progress-loader.svg",
+      "natural": [
+        211,
+        4
+      ],
+      "shown": [
+        342,
+        4
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/medium-grey-texture-bg.svg",
+      "natural": [
+        591,
+        246
+      ],
+      "shown": [
+        364,
+        310
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 839
+    },
+    {
+      "src": "https://www.replay.ai/images/medium-grey-texture-btn-bg.svg",
+      "natural": [
+        197,
+        33
+      ],
+      "shown": [
+        120,
+        38
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 839
+    },
+    {
+      "src": "https://www.replay.ai/images/hover-card-grey-bg-optimized.svg",
+      "natural": [
+        191,
+        203
+      ],
+      "shown": [
+        340,
+        226
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 515
+    },
+    {
+      "src": "https://www.replay.ai/images/industries/grid-lines.svg",
+      "natural": [
+        313,
+        316
+      ],
+      "shown": [
+        340,
+        343
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/who-its-for-pattern.svg",
+      "natural": [
+        198,
+        202
+      ],
+      "shown": [
+        213,
+        217
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 936
+    },
+    {
+      "src": "https://www.replay.ai/images/who-its-for-blue-bg.svg",
+      "natural": [
+        90,
+        90
+      ],
+      "shown": [
+        98,
+        98
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 839
+    },
+    {
+      "src": "https://www.replay.ai/images/industries/icon-healthcare.svg",
+      "natural": [
+        16,
+        16
+      ],
+      "shown": [
+        8,
+        8
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/industries/icon-media.svg",
+      "natural": [
+        16,
+        16
+      ],
+      "shown": [
+        8,
+        8
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/industries/icon-insurance.svg",
+      "natural": [
+        16,
+        16
+      ],
+      "shown": [
+        8,
+        8
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/industries/icon-service.svg",
+      "natural": [
+        16,
+        16
+      ],
+      "shown": [
+        8,
+        8
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/industries/icon-legal.svg",
+      "natural": [
+        16,
+        16
+      ],
+      "shown": [
+        8,
+        8
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/industries/icon-energy.svg",
+      "natural": [
+        16,
+        16
+      ],
+      "shown": [
+        8,
+        8
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/industries/icon-cpg.svg",
+      "natural": [
+        16,
+        16
+      ],
+      "shown": [
+        8,
+        8
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/industries/icon-finance.svg",
+      "natural": [
+        16,
+        16
+      ],
+      "shown": [
+        8,
+        8
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/1522a08628e54e52-640.webp",
+      "natural": [
+        234,
+        204
+      ],
+      "shown": [
+        226,
+        197
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/c93d462385039aa0-513.webp",
+      "natural": [
+        187,
+        225
+      ],
+      "shown": [
+        171,
+        205
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/b8241cf420340cc7-513.webp",
+      "natural": [
+        187,
+        225
+      ],
+      "shown": [
+        171,
+        205
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/7104a6c2c6956d1b-520.webp",
+      "natural": [
+        190,
+        228
+      ],
+      "shown": [
+        173,
+        208
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 99
+    },
+    {
+      "src": "https://www.replay.ai/generated-images/ab4e818847cafbb4-1080.webp",
+      "natural": [
+        522,
+        105
+      ],
+      "shown": [
+        458,
+        92
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 42
+    },
+    {
+      "src": "https://www.replay.ai/images/social-x.svg",
+      "natural": [
+        11,
+        10
+      ],
+      "shown": [
+        21,
+        19
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://www.replay.ai/images/social-linkedin.svg",
+      "natural": [
+        11,
+        11
+      ],
+      "shown": [
+        21,
+        22
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 97,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Geist",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "stkBureauSerif",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/0cz1d0mv5g_q7.js"
+  ],
+  "domNodes": 1422,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.0 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "h1 Fund growth by licensing the data you already have."
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3555 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":29,\"font\":97,\"svg\":872,\"css\":23,\"js\":211,\"image\":2306,\"other-text\":17}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "211 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "9 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "515 KB https://www.replay.ai/images/grain-light-texture-optimized.svg",
+        "342 KB https://www.replay.ai/images/hero/btn-pattern-optimized.svg",
+        "840 KB https://www.replay.ai/images/revenue-stream/floor-band-image-2.svg",
+        "840 KB https://www.replay.ai/images/revenue-stream/revenue-bottom-panel.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "16 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://www.replay.ai/images/grain-light-texture-optimized.svg",
+        "https://www.replay.ai/images/hero/btn-pattern-optimized.svg",
+        "https://www.replay.ai/generated-images/02520684f60ceb53-828.webp",
+        "https://www.replay.ai/images/revenue-stream/revenue-bottom-panel.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1422 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

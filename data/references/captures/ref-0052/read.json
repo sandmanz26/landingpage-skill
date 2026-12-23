@@ -1,0 +1,242 @@
+{
+  "url": "https://sondaven.com/en",
+  "readAt": "2026-12-23T04:07:11.230Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass",
+    "scroll stopped at step 7 of 10",
+    "phone screen"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 11
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 11
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 11
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 767,
+      "scrolledPx": 767,
+      "pinned": {
+        "count": 33,
+        "examples": [
+          "<div.hero-w>",
+          "<div.hero-s>",
+          "<div.hero-s_b>",
+          "<div.grid>"
+        ]
+      }
+    },
+    {
+      "at": 1800,
+      "scrolledPx": 900,
+      "pinned": {
+        "count": 53,
+        "examples": [
+          "<div.container>",
+          "<div.header_c>",
+          "<div.header_left>",
+          "<div.menu-btn>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "scrollTrigger",
+      "lenis",
+      "swiper",
+      "barba"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [],
+    "keyframes": [
+      "spin"
+    ],
+    "cssScrollDriven": 2,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "unset · unset · unset",
+        "uses": 2
+      },
+      {
+        "rule": "inherit · inherit · inherit",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.1s, 0.1s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.hero-w>",
+        "height": 900
+      },
+      {
+        "el": "<div.benefits-s_title-w>",
+        "height": 900
+      },
+      {
+        "el": "<div.benefits-s_scene-intro>",
+        "height": 900
+      },
+      {
+        "el": "<div.benefits-cms.test>",
+        "height": 900
+      },
+      {
+        "el": "<div.benefit-card_info_grad-over>",
+        "height": 72
+      },
+      {
+        "el": "<div.benefit-card_info_grad-over>",
+        "height": 72
+      },
+      {
+        "el": "<div.benefit-card_info_grad-over>",
+        "height": 72
+      },
+      {
+        "el": "<div.benefit-card_info_grad-over>",
+        "height": 72
+      },
+      {
+        "el": "<div.benefit-card_info_grad-over>",
+        "height": 72
+      },
+      {
+        "el": "<div.benefit-card_info_grad-over>",
+        "height": 72
+      },
+      {
+        "el": "<div.benefit-card_info_grad-over>",
+        "height": 72
+      },
+      {
+        "el": "<div.benefit-card_info_grad-over>",
+        "height": 72
+      }
+    ],
+    "videos": 3,
+    "autoplayVideos": 1,
+    "pageHeight": 33203,
+    "title": "Son Daven — Design Resort Hotel in Yaremche"
+  },
+  "hover": [],
+  "phone": null,
+  "entered": [],
+  "seconds": 90
+}

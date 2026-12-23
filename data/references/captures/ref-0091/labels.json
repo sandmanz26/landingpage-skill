@@ -1,0 +1,120 @@
+{
+ "id": "ref-0091",
+ "url": "https://cristinagottardi.com/paparazza/",
+ "measured": "2026-12-23T04:53:53.402Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": true,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 2
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 3.7,
+   "titleS": null,
+   "firstLoadKB": 16707,
+   "jsKB": 76
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": null,
+   "date": null,
+   "category": "photography",
+   "tags": [
+    "animated",
+    "photographic",
+    "typographic"
+   ],
+   "judges": {
+    "n": 3,
+    "ui": 8.6,
+    "ux": 8.1,
+    "innovation": 8.1
+   },
+   "about": "Not a wedding photographer. A designer playing paparazza to friends of friends, from the edge of the room."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "facts gallery category photography: \"A designer playing paparazza to friends of friends\" (wedding photography)"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll-01 to scroll-10: a wall of photographs; phone \"TRASCINA · TOCCA UNA FOTO\" (drag, tap a photo)"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-01 to scroll-10: photos in an even dense grid edge to edge"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-2500 and phone: the title \"Paparazza\" small in the centre of an empty screen"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone: \"Paparazza©\" in a book serif; small UI labels in a mono"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-400 to load-4500 and phone: off-white ground with black type"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-2500 and phone: off-white field, black type only"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll-01 to scroll-10: candid wedding photographs, colour and black and white"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "read.md \"ltIn 350ms [opacity] on span.lt\" letters and \"ldFocus 1500ms [fontVariationSettings, filter, opacity]\"; load-1200 blur → load-2500 title → load-4500 title with mark"
+  },
+  "avoid": {
+   "value": [
+    "scroll-jacking",
+    "tiny-text"
+   ],
+   "evidence": "read.md \"the page does not scroll\" while the photo wall shifts between scroll-01 and scroll-10; top and bottom UI labels a few pixels high"
+  },
+  "brandDevice": "a contact-sheet wall of candid photos the visitor drags around",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Trascina · tocca una foto",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Title alone on a blank page, then a wall of every photo",
+    "does": "contrasts a quiet name with the volume of the work"
+   },
+   {
+    "pattern": "Small filter switches (A/B/C, Mare/Montagna) over the wall",
+    "does": "lets the visitor sort a large archive without leaving the page"
+   }
+  ],
+  "note": "Photo wall is a drag canvas; no picture treatment from the list fits (tight contact-sheet grid)."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.6,
+   "ux": 8.1,
+   "innovation": 8.1,
+   "judges": 3
+  }
+ }
+}

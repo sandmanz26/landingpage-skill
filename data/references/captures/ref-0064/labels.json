@@ -1,0 +1,122 @@
+{
+ "id": "ref-0064",
+ "url": "https://gucci-la-famiglia-2026-master.monogrid.io/",
+ "measured": "2026-12-23T04:53:53.381Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 1,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 1
+  },
+  "entrance": "gate",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 13.3,
+   "titleS": 14.4,
+   "firstLoadKB": 6185,
+   "jsKB": 331
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUN 5",
+   "category": "fashion",
+   "tags": [
+    "animated",
+    "illustrated",
+    "responsive"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.45,
+    "ux": 8.62,
+    "innovation": 8.67
+   },
+   "about": "Gucci transforms La Famiglia into an AI-powered mystery game driven by Google Gemini conversations and interactive storytelling."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "fashion",
+   "evidence": "after 'ENTER THE VILLA' and phone 390: 'GUCCI' wordmark above 'La Famiglia'; gallery about: a fashion house's interactive mystery game"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "phone 390: 'La Famiglia — Mystery unfolds', 'Enter the villa', consent note for Google Gemini terms: an interactive story experience, not a shop"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "after 'ENTER THE VILLA': one centred title block and button over a single full-screen picture"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "after 'ENTER THE VILLA': 'LA FAMIGLIA' set over the lower half of the full-bleed villa picture"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "phone 390: 'FAMIGLIA' runs the full width of the screen"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone 390: classical wide serif capitals for 'FAMIGLIA' and spaced 'GUCCI'"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-400 to scroll frames: black ground, night scene lit only by warm windows"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "after 'ENTER THE VILLA': dark greens and blacks with small warm highlights, no saturated fields"
+  },
+  "imagery": {
+   "value": [
+    "illustration"
+   ],
+   "evidence": "after 'ENTER THE VILLA' and phone 390: painted night illustration of a villa behind iron gates"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "after 'ENTER THE VILLA': the villa picture fills the whole screen"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "entrance-gate"
+   ],
+   "evidence": "load-400 to load-4500: black screen with a small spinner (read.md preloader-rotate keyframes); read.md 'the page did not scroll until this was pressed: ENTER THE VILLA', all scroll steps at 0px"
+  },
+  "brandDevice": "a lit villa at night behind gates as the door into a mystery",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Enter the villa",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One full-screen night scene with the title and a single verb button",
+    "does": "sets the mood of a story experience before any interaction"
+   }
+  ],
+  "note": "Seen only as a loader and the entrance gate: the page did not scroll past the 'Enter the villa' screen, so the experience itself was not read. Page height 900px."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.45,
+   "ux": 8.62,
+   "innovation": 8.67,
+   "judges": 6
+  }
+ }
+}

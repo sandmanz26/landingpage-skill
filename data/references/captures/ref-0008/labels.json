@@ -1,0 +1,98 @@
+{
+ "id": "ref-0008",
+ "url": "https://www.theresolute.ai/",
+ "measured": "2026-12-23T04:04:28.565Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "framerMotion"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 6.3,
+   "titleS": null,
+   "firstLoadKB": 3737,
+   "jsKB": 3608
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "phone: 'Personalized, proactive health journeys, guided by doctors and powered by AI'; scroll-07 'Welcome to What Your Health Can Be'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-4500: root page, nav Journeys/Stacks/About Us/Our Approach/Resources and header button"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-08: short text blocks at left and right of a central 3D head on the orange field; scroll-04 one centred line over thin arcs"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-4500 and phone: thin headline about 4x body; scroll-04 statement at body-plus size"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone: 'More Healthy Years. Built With You.' in a thin high-contrast serif; scroll-07 'Welcome to What Your Health Can Be' in a decorative serif"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "load-4500 blue mountain photo, scroll-04 cream, scroll-07/scroll-08 terracotta orange field"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-04: cream ground with grey arcs; load-4500 muted blue photo"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "3d"
+   ],
+   "evidence": "load-4500 and phone: hiker on a mountain ridge; scroll-08 and scroll-09: iridescent rendered human head"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "load-4500 and phone: mountain photo fills the first screen under the headline"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking"
+   ],
+   "evidence": "load-400 to load-2500: empty cream screen with only the nav, hero appears at load-4500; read.md 'page height 900px' and every step 'the page did not scroll' while scroll-01 to scroll-10 show content moving: scrolling runs inside its own container"
+  },
+  "brandDevice": "an iridescent rendered head on a terracotta field",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Get Your Blueprint",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Name the problem in one line on an empty field before the brand promise",
+    "does": "sets up the 'Welcome to what your health can be' chapter as the answer"
+   },
+   {
+    "pattern": "One abstract rendered figure as the brand's picture of health",
+    "does": "avoids stock clinic photos while still showing a person"
+   }
+  ],
+  "note": "Evidence is partial: the reader's scroll position stayed at 0 (inner scroll container) and an open Resources dropdown (Guides, Blogs, Learn) covers the top of every scroll frame. Primary action words taken from page-text.txt (header button too small to read in frames)."
+ },
+ "scores": {}
+}

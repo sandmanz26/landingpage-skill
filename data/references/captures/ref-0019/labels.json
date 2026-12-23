@@ -1,0 +1,106 @@
+{
+ "id": "ref-0019",
+ "url": "https://figurefilm.co.uk/",
+ "measured": "2026-12-23T04:04:28.573Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 1,
+   "autoplay": 1,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 1.3,
+   "titleS": null,
+   "firstLoadKB": 14092,
+   "jsKB": 144
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "phone: \"London based production company with a tight core and trusted network\""
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll-300/900: \"FEATURED WORK\" with project films; digest action \"SEE SHOWREEL\""
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "load-4500: wordmark cropped at the top edge; scroll-300/600: \"FEATURED\" and \"WORK\" pushed to opposite corners over pictures"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "load-4500: full-width wordmark over the cloud video; scroll-300: \"FEATURED WORK\" crossing the lower edge of a picture"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500: wordmark spans the full width; scroll-600 \"FEATURED\" and \"WORK\" at display size"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "scroll-300/600 and phone: heavy narrow all-caps display type with mono small text"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-1642: cobalt blue with cream type, black footer band"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-400 to scroll-1642: saturated cobalt ground throughout"
+  },
+  "imagery": {
+   "value": [
+    "video"
+   ],
+   "evidence": "load-4500 and phone: cloud footage behind the wordmark; read.md: videos 1 (1 autoplay); scroll-900 project film"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-4500: video fills the screen; scroll-900/1200: project film in a frame on the blue field"
+  },
+  "motionRecipes": {
+   "value": [
+    "type-as-image",
+    "staged-entrance"
+   ],
+   "evidence": "read.md step 3/6: project titles (H2) drift sideways ←53 to ←265px; load: 35 animations, line heights grow 800ms, wordmark rises at load-2500"
+  },
+  "brandDevice": "a full-width cream wordmark with a solid block in the I, on cobalt",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "See showreel",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "project as client x name",
+    "does": "each piece of work is titled \"client x artist\" (scroll-900 \"RING X EAST 17\"), the credit is the headline"
+   },
+   {
+    "pattern": "whole studio in one short page",
+    "does": "hero, featured work and contact fit in about 2,500px (read.md page height 2542px)"
+   },
+   {
+    "pattern": "visible column lines",
+    "does": "thin vertical guide lines run through every frame, the grid shown as texture (phone, scroll-1642)"
+   }
+  ],
+  "note": "load-400 and load-1200 show an empty blue screen while text animates in (read.md counts 14 text elements at 400 ms); facts say entrance none."
+ },
+ "scores": {}
+}

@@ -1,0 +1,133 @@
+{
+ "id": "ref-0089",
+ "url": "https://sadok.mx/",
+ "measured": "2026-12-23T04:53:53.401Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 1,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 7,
+   "titleS": 1,
+   "firstLoadKB": 3962,
+   "jsKB": 282
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 NOV 27",
+   "category": "web design/dev",
+   "tags": [
+    "animated",
+    "colorful",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.68,
+    "ux": 8.42,
+    "innovation": 8.92
+   },
+   "about": "Portfolio of Sadok Cervantes, product designer, engineer, and founder, showcasing his work through his love of video games."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "facts gallery about: portfolio of a product designer, engineer and founder"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "phone: \"Sadok Cervantes is a \\Designer \\Engineer \\Entrepreneur\""
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500 to scroll-10: one object centred on a road that sweeps across a dark field"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "load-4500: the handheld console stands alone on a rainbow road over a starry black ground"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll-01 to scroll-10: only small text in the top corners and a small instruction beside the object"
+  },
+  "typeStyle": {
+   "value": "mono",
+   "evidence": "phone: \"Sadok Cervantes is a\" and \"You are player/visitor #74,188\" in a narrow monospaced face"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-1200 to phone: black starfield ground"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-4500: saturated teal object on a rainbow road"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "load-2500 → load-4500: rendered console builds from scanlines to solid (WebGL canvas covers 100%)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out"
+   ],
+   "evidence": "load-4500: the console stands free on the ground with no frame"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load-1200 road appears → load-2500 console as scanline outline → load-4500 solid console; then the instruction appears in scroll-01"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate",
+    "loader",
+    "tiny-text"
+   ],
+   "evidence": "scroll-01 to scroll-10: \"Turn up your volume / Click to power on\" with an arrow at the power switch, content not reached (read.md keyframes gate-wave); load-400: small loading text (keyframes preloader-dot); top-corner text a few pixels high on desktop"
+  },
+  "brandDevice": "a retro handheld console the visitor powers on to enter",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Click to power on",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One personal object as the whole first screen",
+    "does": "tells the visitor the maker's interest before any words"
+   },
+   {
+    "pattern": "Visitor number shown in the corner",
+    "does": "makes the visit feel counted and personal"
+   }
+  ],
+  "note": "Seen only as an entrance gate: the console must be clicked on to enter; the portfolio content behind it was not reached."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.68,
+   "ux": 8.42,
+   "innovation": 8.92,
+   "judges": 6
+  }
+ }
+}

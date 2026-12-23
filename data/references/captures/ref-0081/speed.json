@@ -1,0 +1,64 @@
+{
+  "target": "https://unlabeled.aquest.it/",
+  "url": "https://unlabeled.aquest.it/",
+  "time": "2026-12-23T04:44:13.110Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 6578,
+  "lcpMs": 1584,
+  "lcpElement": {
+    "time": 1584,
+    "size": 46464,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "This website is using a security service to protect itself f"
+  },
+  "fcpMs": 1584,
+  "titleMs": 1580,
+  "hasH1": true,
+  "blockingMs": 195,
+  "firstLoad": {
+    "kb": 30,
+    "requests": 6,
+    "byKind": {
+      "css": 5,
+      "image": 8,
+      "js": 18,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 30,
+    "requests": 6,
+    "byKind": {
+      "css": 5,
+      "image": 8,
+      "js": 18,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": true,
+  "images": [],
+  "fonts": {
+    "files": 0,
+    "kb": 0,
+    "formats": [],
+    "faces": []
+  },
+  "headScripts": [],
+  "domNodes": 35,
+  "videos": [],
+  "findings": []
+}

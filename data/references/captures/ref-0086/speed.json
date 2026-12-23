@@ -1,0 +1,485 @@
+{
+  "target": "https://voltlites.com/",
+  "url": "https://voltlites.com/",
+  "time": "2026-12-23T04:46:56.183Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30089,
+  "lcpMs": 19924,
+  "lcpElement": {
+    "time": 19924,
+    "size": 49980,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Volt is a Burbank-based lighting company providing creative "
+  },
+  "fcpMs": 16072,
+  "titleMs": 20482,
+  "hasH1": true,
+  "blockingMs": 477,
+  "firstLoad": {
+    "kb": 7797,
+    "requests": 64,
+    "byKind": {
+      "html": 17,
+      "css": 27,
+      "js": 994,
+      "image": 1263,
+      "svg": 5,
+      "font": 60,
+      "video": 5431,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 7801,
+    "requests": 65,
+    "byKind": {
+      "html": 17,
+      "css": 27,
+      "js": 994,
+      "image": 1268,
+      "svg": 5,
+      "font": 60,
+      "video": 5431,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/01/home-img-1-600x337.jpg.webp",
+      "natural": [
+        600,
+        337
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/01/home-img-2-600x337.jpg.webp",
+      "natural": [
+        600,
+        337
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/01/home-img-3-600x337.jpg.webp",
+      "natural": [
+        600,
+        337
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/01/home-img-5-600x337.jpg.webp",
+      "natural": [
+        600,
+        337
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/01/home-img-6-600x337.jpg.webp",
+      "natural": [
+        600,
+        337
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/01/home-img-7-600x373.jpg.webp",
+      "natural": [
+        600,
+        373
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/01/home-img-7-1800x1119.jpg.webp",
+      "natural": [
+        1800,
+        1119
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 106
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2025/10/DSC08745-600x400.jpg",
+      "natural": [
+        600,
+        400
+      ],
+      "shown": [
+        432,
+        432
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 44
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2025/04/Screenshot_MauP-600x316.png",
+      "natural": [
+        600,
+        316
+      ],
+      "shown": [
+        432,
+        432
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 78
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2025/09/DSC05026-600x402.jpg",
+      "natural": [
+        600,
+        402
+      ],
+      "shown": [
+        432,
+        432
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 55
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/05/54741561342_250bd099c9_k-600x400.jpg",
+      "natural": [
+        600,
+        400
+      ],
+      "shown": [
+        432,
+        432
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://voltlites.com/wp-content/themes/volt/dist/img/logo-icon.svg",
+      "natural": [
+        75,
+        74
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/04/icon-instagram.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/04/icon-facebook.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/04/icon-tiktok.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/04/icon-youtube.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        24,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://voltlites.com/wp-content/uploads/2026/04/icon-linkedin.svg",
+      "natural": [
+        24,
+        26
+      ],
+      "shown": [
+        24,
+        26
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 60,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Roboto Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "NeueMontreal",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "NeueMontreal",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 619,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 19.9 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p Volt is a Burbank-based lighting company providing creative "
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 7797 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":17,\"css\":27,\"js\":994,\"image\":1263,\"svg\":5,\"font\":60,\"video\":5431,\"other-text\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "994 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "5 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://voltlites.com/wp-content/uploads/2026/01/home-img-7-1800x1119.jpg.webp",
+        "https://voltlites.com/wp-content/uploads/2025/10/DSC08745-600x400.jpg",
+        "https://voltlites.com/wp-content/uploads/2025/04/Screenshot_MauP-600x316.png",
+        "https://voltlites.com/wp-content/uploads/2025/09/DSC05026-600x402.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "5 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://voltlites.com/wp-content/uploads/2026/01/home-img-7-1800x1119.jpg.webp",
+        "https://voltlites.com/wp-content/uploads/2025/10/DSC08745-600x400.jpg",
+        "https://voltlites.com/wp-content/uploads/2025/04/Screenshot_MauP-600x316.png"
+      ]
+    }
+  ]
+}

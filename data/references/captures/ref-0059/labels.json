@@ -1,0 +1,139 @@
+{
+ "id": "ref-0059",
+ "url": "https://drone.riotters.com/",
+ "measured": "2026-12-23T04:53:53.376Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 0,
+   "videos": 3,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 8.7,
+   "titleS": null,
+   "firstLoadKB": 3206,
+   "jsKB": 762
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 SEP 11",
+   "category": "products",
+   "tags": [
+    "animated",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.59,
+    "ux": 8.34,
+    "innovation": 8.57
+   },
+   "about": "A Riotters R&D experiment turning raw drone LIDAR scans into a real-time 3D point cloud, rendered live in the browser with WebGL."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "scroll 710: 'Autonomous LIDAR inspection systems'; scroll 6469: Energy, Infrastructure, Industry, Geospatial"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "scroll 2149: 'Engineered around the DJI Zenmuse L2 LIDAR payload'; gallery about: a product experiment"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll 710-7189: visible column rules and cells, stats in three equal cells"
+  },
+  "compositions": {
+   "value": [
+    "statement-band"
+   ],
+   "evidence": "scroll 1429 'Gear', 6469 'Solutions', 7189 'Capabilities': one word as large as the column opens each section"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll 1429 and 6469: section titles about 10 times the body size"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll 710 and 6469: light neutral sans throughout"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll 710-5749: white ground, grey and black type, no accent"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 710-5749: white with grey lines"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll 6469 and 7189: aerial photos of solar fields"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll 6469 and 7189: photos inside grid cells"
+  },
+  "motionRecipes": {
+   "value": [
+    "build-on-scroll"
+   ],
+   "evidence": "scroll 2869 → 5749: the dial stays while '5 returns', '±2cm', '450m' light up in turn and marks are added; read.md step 7 'rotated 2 (<g> -240°'"
+  },
+  "brandDevice": "an instrument dial and spec numbers on a technical grid",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not seen",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "low-contrast",
+    "tiny-text"
+   ],
+   "evidence": "load-400 to load-2500: white screen with one dot; phone frame shows only a '100' counter; scroll 2149 and 3589: pale grey text on white; header and stat captions very small"
+  },
+  "takeaways": [
+   {
+    "pattern": "Sentence that darkens word by word as it is scrolled",
+    "does": "paces the reading of the one claim that matters"
+   },
+   {
+    "pattern": "Three spec numbers in cells, highlighted one at a time beside a dial",
+    "does": "turns a spec sheet into a short guided reading"
+   },
+   {
+    "pattern": "Solutions as tabs by industry with one photo each",
+    "does": "lets each buyer find their own use without a long page"
+   }
+  ],
+  "note": "The WebGL point cloud the gallery describes was not seen in the frames (read.md: canvases cover 0% of the first screen)."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.59,
+   "ux": 8.34,
+   "innovation": 8.57,
+   "judges": 6
+  }
+ }
+}

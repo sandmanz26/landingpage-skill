@@ -1,0 +1,94 @@
+{
+ "id": "ref-0033",
+ "url": "https://deadlyponies.com/",
+ "measured": "2026-12-23T04:04:28.583Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "swiper"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 18.8,
+   "titleS": null,
+   "firstLoadKB": 4716,
+   "jsKB": 2330
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "fashion",
+   "evidence": "read.md title: 'Deadly Ponies - Luxury Leather Bags & Accessories'"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll 1200: product row of bags and sandals with category labels; read.md: Shopify sections and cart"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll 1200-2100: even rows of product pictures and five equal photo columns"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll 300-2100: small type for navigation and captions; the wordmark is the only large type (scroll 2446)"
+  },
+  "typeStyle": {
+   "value": "mono",
+   "evidence": "scroll 2446: 'DEADLY PONIES' wordmark in a typewriter-like monospaced serif"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "all frames: off-white and grey interface; colour only from the product photos"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 1200: neutral ground with a few coloured bags"
+  },
+  "imagery": {
+   "value": [
+    "photo-product"
+   ],
+   "evidence": "load 1200: bags on a woven surface; scroll 600: sandals photographed from above"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "cut-out"
+   ],
+   "evidence": "scroll 600: edge-to-edge sandal photo; scroll 1200: bags cut out on a pale grey field"
+  },
+  "brandDevice": "a typewriter wordmark over warm-textured still lifes of the leather goods",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Continue shopping",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load 2500/4500 and phone 390: 'Welcome to Deadly Ponies, shopping from the United States?' popup over the first screen"
+  },
+  "takeaways": [
+   {
+    "pattern": "Values as a photo row",
+    "does": "Loyalty, transparency, journal and shipping each get one photo and two lines in a single row, instead of icon cards."
+   }
+  ]
+ },
+ "scores": {}
+}

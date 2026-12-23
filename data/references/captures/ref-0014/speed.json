@@ -1,0 +1,847 @@
+{
+  "target": "https://www.quilt.com/",
+  "url": "https://www.quilt.com/",
+  "time": "2026-12-23T03:58:30.218Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30233,
+  "lcpMs": 14504,
+  "lcpElement": {
+    "time": 14504,
+    "size": 177894,
+    "url": "https://quilt-pumps.transforms.svdcdn.com/production/general/Full-Width/Hero_Home_Static_Mobile.webp?w=1583&h=3000&auto=compress%2Cformat&fit=crop&dm=1754600211&s=0870363e6a1263e578204186f7f127f7",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 4152,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 955,
+  "firstLoad": {
+    "kb": 3463,
+    "requests": 81,
+    "byKind": {
+      "html": 37,
+      "js": 1984,
+      "css": 76,
+      "image": 1070,
+      "font": 178,
+      "json": 43,
+      "video": 65,
+      "svg": 4,
+      "other-text": 4,
+      "other": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 8130,
+    "requests": 99,
+    "byKind": {
+      "html": 37,
+      "js": 1987,
+      "css": 76,
+      "image": 2627,
+      "font": 178,
+      "json": 43,
+      "video": 3141,
+      "svg": 35,
+      "other-text": 5,
+      "other": 0
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Full-Width/Hero_Home_Static_Mobile.webp?w=1583&h=3000&auto=compress%2Cformat&fit=crop&dm=1754600211&s=0870363e6a1263e578204186f7f127f7",
+      "natural": [
+        1583,
+        3000
+      ],
+      "shown": [
+        429,
+        544
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 269
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Slideshow-Better-Climate/slideshow-idu-square-mobile.jpg?w=640&h=640&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1719589818&s=a553b86ad4c9d23778f229b605aae461",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        455,
+        455
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 78
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Slideshow-Better-Climate/slideshow_dial_square.jpg?w=640&h=640&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716321881&s=68a7e62a6df1dd54ff3a624ec939489a",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        455,
+        455
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 72
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Slideshow-Better-Climate/slideshow_app_alt_square.jpg?w=640&h=640&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716322086&s=5548b980711d905cec024ec6fc00882f",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        455,
+        455
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 121
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Slideshow-Better-Climate/slideshow_odu_square.jpg?w=640&h=640&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716321834&s=243d40475454882621a0e42d7ff63577",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        455,
+        455
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 199
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Slideshow-Better-Climate/Slideshow-idu-square-3.png?w=160&h=160&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1754600671&s=3b7a8fe839d2ed0ab5b0191a1c44b19c",
+      "natural": [
+        160,
+        160
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Slideshow-Better-Climate/slideshow_dial.jpg?w=160&h=160&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1754600677&s=ebc1ea7cf39a1ee882fdb939f107d6f3",
+      "natural": [
+        160,
+        160
+      ],
+      "shown": [
+        41,
+        41
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Slideshow-Better-Climate/slideshow_app_alt.jpg?w=160&h=160&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1754600684&s=b4bb5e16cf8499c30daed052ad554a99",
+      "natural": [
+        160,
+        160
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 13
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Slideshow-Better-Climate/slideshow_odu.jpg?w=160&h=160&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1754600688&s=b4c714fdf825a4de2ed566feb5ad3bd1",
+      "natural": [
+        160,
+        160
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 17
+    },
+    {
+      "src": "https://quilt-pumps.files.svdcdn.com/production/general/Illustrations/home_experience_square.svg?dm=1716319797",
+      "natural": [
+        1440,
+        1440
+      ],
+      "shown": [
+        390,
+        390
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Los_Angeles_ADU_PREVIEW.webp?w=100&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739553321&s=305dcc29bee4cfc37fd38cad1e99d6c7",
+      "natural": [
+        100,
+        100
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Los_Angeles_ADU_PREVIEW.webp?w=640&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739553321&s=fd7c7c874476f2393795c0588d3f1b52",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        163,
+        163
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Santa_Cruz_PREVIEW.webp?w=640&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1754408709&s=c54456944350a723c970774e314a8d2b",
+      "natural": [
+        390,
+        692
+      ],
+      "shown": [
+        165,
+        293
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Santa_Cruz_PREVIEW.webp?w=100&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1754408709&s=405edf69b88c29805e00503de61b4d49",
+      "natural": [
+        100,
+        177
+      ],
+      "shown": [
+        165,
+        293
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Los_Gatos_Bedroom_PREVIEW.webp?w=640&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739553366&s=b625b2d949ecba43d9f98203ea7d709c",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        163,
+        218
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 42
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Los_Gatos_Bedroom_PREVIEW.webp?w=100&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739553366&s=d4aa6dba8cd412338780bce7ba2818cc",
+      "natural": [
+        100,
+        100
+      ],
+      "shown": [
+        165,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Sausalito_PREVIEW.webp?w=640&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1747684138&s=64d939e7c7b1a77eb6649c00581b2b42",
+      "natural": [
+        390,
+        692
+      ],
+      "shown": [
+        165,
+        293
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Sausalito_PREVIEW.webp?w=100&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1747684138&s=702c466d4b416fb6f1925e4004486e58",
+      "natural": [
+        100,
+        177
+      ],
+      "shown": [
+        165,
+        293
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Lafayette_PREVIEW.webp?w=640&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739553375&s=cd87eadc3c9dca6462611c7ed62c1e6c",
+      "natural": [
+        390,
+        692
+      ],
+      "shown": [
+        165,
+        293
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 46
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Lafayette_PREVIEW.webp?w=100&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739553375&s=3640b6799c5ca7ba8fc12762ca69b2b2",
+      "natural": [
+        100,
+        177
+      ],
+      "shown": [
+        165,
+        293
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Redwood_City_Bungalow_PREVIEW.webp?w=640&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739553348&s=8ded2999e9dcd81cc9c1c890d61f4e52",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        163,
+        163
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Redwood_City_Bungalow_PREVIEW.webp?w=100&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739553348&s=1d77f16b919a188e6e5de8d2eb0b6c80",
+      "natural": [
+        100,
+        100
+      ],
+      "shown": [
+        165,
+        165
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Massachusetts_Winter_Outdoor_Unit_PREVIEW.webp?w=640&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1741126449&s=1604ef1614dd05e8918fae429e609725",
+      "natural": [
+        390,
+        519
+      ],
+      "shown": [
+        163,
+        186
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Preview/Massachusetts_Winter_Outdoor_Unit_PREVIEW.webp?w=100&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1741126449&s=9c706694d0e125917d3a0ea9cb505d10",
+      "natural": [
+        100,
+        133
+      ],
+      "shown": [
+        165,
+        188
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Lightbox/Los_Angeles_ADU.webp?w=150&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739550895&s=647b743458ff1d53882f351ac56cbf92",
+      "natural": [
+        150,
+        100
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Lightbox/Los_Gatos_Bedroom.webp?w=150&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739550875&s=96a69f005ad85599b2b59777dbba2e9f",
+      "natural": [
+        150,
+        100
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Lightbox/Redwood_City_Bungalow.webp?w=150&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1739551073&s=b1be74ea04b47f3683cc41bd676bd402",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Customer-Spotlight/Lightbox/Massachusetts_Winter_Outdoor_Unit.webp?w=150&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1741197323&s=af00877ccc0cac35bf8156ba1cbf3c58",
+      "natural": [
+        150,
+        200
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Square/Quilt_Services_1.jpg?w=2200&h=2200&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716321570&s=076794451b303eb0a5ff295325ca5f52",
+      "natural": [
+        1024,
+        1024
+      ],
+      "shown": [
+        215,
+        215
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1106
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Square/bento_odu_2.webp?w=1000&h=1000&auto=compress%2Cformat&fit=crop&dm=1755704417&s=448dd5acb03d1a11b53c3ea50c3affa9",
+      "natural": [
+        1000,
+        1000
+      ],
+      "shown": [
+        195,
+        195
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 77
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Square/bento_hand_app_usage.webp?w=2834&h=2834&auto=compress%2Cformat&fit=crop&dm=1755704364&s=0292f1fbb9fe92b2627ed2af47e3a16f",
+      "natural": [
+        2834,
+        2834
+      ],
+      "shown": [
+        195,
+        195
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 154
+    },
+    {
+      "src": "https://quilt-pumps.transforms.svdcdn.com/production/general/Full-Width/Quilt_Kitchen_1.jpg?w=640&h=640&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716319380&s=c5c24a2789764a5cf20107952d845ab5",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        429,
+        429
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 124
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/ot_company_logo.png",
+      "natural": [
+        2042,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "natural": [
+        568,
+        53
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 178,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Quilt Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Quilt Sans",
+        "weight": "500",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Quilt Sans",
+        "weight": "700",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Quilt Serif",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://ct.pinterest.com/static/ct/token_create.js"
+  ],
+  "domNodes": 947,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 14.5 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://quilt-pumps.transforms.svdcdn.com/production/general/Full-Width/Hero_Home_Static_Mobile.webp?w=1583&h=3000&auto=compress%2Cformat&fit=crop&dm=1754600211&s=0870363e6a1263e578204186f7f127f7"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 955 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3463 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":37,\"js\":1984,\"css\":76,\"image\":1070,\"font\":178,\"json\":43,\"video\":65,\"svg\":4,\"other-text\":4,\"other\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1984 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://quilt-pumps.transforms.svdcdn.com/production/general/Full-Width/Hero_Home_Static_Mobile.webp?w=1583&h=3000&auto=compress%2Cformat&fit=crop&dm=1754600211&s=0870363e6a1263e578204186f7f127f7"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "2 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "269 KB auto=compress%2Cformat&fit=crop&dm=1754600211&s=0870363e6a1263e578204186f7f127f7",
+        "1106 KB op=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716321570&s=076794451b303eb0a5ff295325ca5f52"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "18 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "auto=compress%2Cformat&fit=crop&dm=1754600211&s=0870363e6a1263e578204186f7f127f7",
+        "op=focalpoint&fp-x=0.5&fp-y=0.5&dm=1719589818&s=a553b86ad4c9d23778f229b605aae461",
+        "op=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716321881&s=68a7e62a6df1dd54ff3a624ec939489a",
+        "op=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716322086&s=5548b980711d905cec024ec6fc00882f"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "16 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "op=focalpoint&fp-x=0.5&fp-y=0.5&dm=1719589818&s=a553b86ad4c9d23778f229b605aae461",
+        "op=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716321881&s=68a7e62a6df1dd54ff3a624ec939489a",
+        "op=focalpoint&fp-x=0.5&fp-y=0.5&dm=1716322086&s=5548b980711d905cec024ec6fc00882f"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "4 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "121 KB .5&fp-y=0.5&dm=1716322086&s=5548b980711d905cec024ec6fc00882f",
+        "199 KB .5&fp-y=0.5&dm=1716321834&s=243d40475454882621a0e42d7ff63577",
+        "1106 KB .5&fp-y=0.5&dm=1716321570&s=076794451b303eb0a5ff295325ca5f52"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "178 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "4 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Quilt Sans",
+        "Quilt Sans",
+        "Quilt Sans"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://ct.pinterest.com/static/ct/token_create.js"
+      ]
+    }
+  ]
+}

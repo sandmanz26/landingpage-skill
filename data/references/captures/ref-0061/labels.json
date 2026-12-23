@@ -1,0 +1,138 @@
+{
+ "id": "ref-0061",
+ "url": "https://catskills-showcase.pages.dev/",
+ "measured": "2026-12-23T04:53:53.378Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "swiper"
+   ],
+   "webgl": false,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "light",
+   "lcpS": 6,
+   "titleS": 1.7,
+   "firstLoadKB": 891,
+   "jsKB": 96
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 SEP 24",
+   "category": "food/drink",
+   "tags": [
+    "animated",
+    "colorful",
+    "parallax"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.5,
+    "ux": 8.32,
+    "innovation": 8.49
+   },
+   "about": "A promotional website for Catskills, a premium, plant-based natural cat litter"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "phone 390: 'Shop Catskills' button under the headline; gallery about: a premium plant-based cat litter sold direct"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-2500: nav Timeline/Comparison/Philosophy/Routine/Reviews/FAQ and 'Shop Catskills' button; one product told section by section"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-900: product bag tilted over a drawn line on an empty field; scroll-4500: cards with flower-shaped photo masks; scroll-8100: cloud-shaped panel under cat paws"
+  },
+  "compositions": {
+   "value": [
+    "horizontal-track",
+    "pedestal"
+   ],
+   "evidence": "read.md step 5-6: notice-timeline cards move sideways ←243px then ←639px while the section is held (scroll-4500/5400 Week One Timeline); scroll-900: the product bag stands alone on the plain field"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-2500: 'Stop dumping and replacing your entire litter box' at about a third of the width; phone 390 headline fills the width"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "load-2500: condensed serif headline with italic words 'dumping' and 'litter box'; scroll-3600 'What you'll actually notice' mixes roman and italic"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-400 to scroll-9000: pale sage ground with olive-green buttons and dark-green drawn shapes"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-4500, scroll-6300: pale green ground, one green accent, no saturated fields"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product",
+    "illustration"
+   ],
+   "evidence": "scroll-1800: cat beside a litter tray photo; scroll-900: product bag cut-out; scroll-8100: line drawings of cats and paws"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out",
+    "framed",
+    "tilted"
+   ],
+   "evidence": "scroll-900: bag cut out and tilted; scroll-4500: photos inside flower and blob shapes on cards; scroll-1800: photo in a rounded frame"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "reveal-on-entry",
+    "type-as-image"
+   ],
+   "evidence": "read.md load: 400ms 0 animations → 1200ms 21 running, load-1200 headline 'Stop dumping' fading in; read.md step 2/7/10: routine items, comparison cards, philosophy card faded in; step 3: sh-word words faded in rotated -8°"
+  },
+  "brandDevice": "a hand-drawn line and cat drawings looping through a pale sage page around one bag",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Shop Catskills",
+   "visitorFacts": "yes",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "Day-by-day cards on a sideways track while the section is pinned",
+    "does": "turns a product claim into a first-week timeline the visitor scrolls through"
+   },
+   {
+    "pattern": "Three-column table: the problem, the usual product, ours",
+    "does": "puts the switching argument in one glance with the brand column filled in colour"
+   },
+   {
+    "pattern": "Small sticky product card with a buy button in the corner",
+    "does": "keeps the purchase one tap away through a long story page"
+   }
+  ],
+  "note": "Gallery category is food/drink but the product is cat litter; 'Reviews' in nav suggests review proof, not seen in frames. The sticky corner shop card is pinned through every step (read.md)."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.5,
+   "ux": 8.32,
+   "innovation": 8.49,
+   "judges": 6
+  }
+ }
+}

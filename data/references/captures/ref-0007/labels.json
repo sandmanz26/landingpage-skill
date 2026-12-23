@@ -1,0 +1,110 @@
+{
+ "id": "ref-0007",
+ "url": "https://swehl.com/",
+ "measured": "2026-12-23T04:04:28.565Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 6.4,
+   "titleS": null,
+   "firstLoadKB": 1407,
+   "jsKB": 1043
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "load-2500: 'Breastfeeding tools made for this century'; scroll-02 'Your #1 resource for pregnancy and beyond', 'expert-led video tutorials'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-2500 and phone: root page, wordmark, menu, one hero line with 'Let's learn'"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-03/scroll-04: row of equal video cards; scroll-06 three equal testimonial cards; scroll-07 press logo row"
+  },
+  "compositions": {
+   "value": [
+    "chapter-cover"
+   ],
+   "evidence": "scroll-01/scroll-02: the hero stays put while the marquee band and peach section slide up over it (read.md sticky '<div.top-0.sticky> 900px', step 1 'slower 3 ... ×0.13')"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-4500: two-line headline about 6x body, centred; phone headline fills the column width"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "phone: heavy soft-edged display capitals for 'BREASTFEEDING TOOLS MADE FOR THIS CENTURY' and the SWEHL wordmark"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-02 lilac band, scroll-03 peach section, scroll-05 yellow section, scroll-07 maroon footer"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-05: saturated peach above yellow with lilac and blue cards"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll-03/scroll-04: photos of parents and babies on a sofa as video cards"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll-04: photos inside rounded cards with tags and duration below"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 5 'faded in 3 (<div.duration-500> ...)': the testimonial cards in scroll-05"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "scroll-01 to scroll-03: lilac band 'expert-led video tutorials ✦ made by parents & docs' moving sideways (read.md steps 1-3 'sideways 41 (<ul.flex> ←48px ...)')"
+  },
+  "brandDevice": "chunky soft display capitals on warm saturated grounds, one colour per section",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Let's learn",
+   "visitorFacts": "no",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "Each section on its own warm ground colour",
+    "does": "makes a short page feel like several distinct rooms without dividers"
+   },
+   {
+    "pattern": "Press line in the announcement bar ('So nice The New York Times wrote about us (thrice)')",
+    "does": "puts proof above the logo, in the brand's own voice"
+   },
+   {
+    "pattern": "Hero held still while the next section slides over it",
+    "does": "makes the first content arrive as a layer instead of a scroll"
+   }
+  ],
+  "note": "Hero ground is a blurred ochre field at every load frame; it may be a blurred photo or a picture that had not loaded. Short page (3170px): scroll-08 to scroll-10 are the same end frame. Primary action read from the phone frame ('Let's learn'); the desktop button is too small to read."
+ },
+ "scores": {}
+}

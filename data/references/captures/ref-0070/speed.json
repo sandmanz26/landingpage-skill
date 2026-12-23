@@ -1,0 +1,678 @@
+{
+  "target": "https://rideradian.com/",
+  "url": "https://rideradian.com/",
+  "time": "2026-12-23T04:38:19.105Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 24824,
+  "lcpMs": 14180,
+  "lcpElement": {
+    "time": 14180,
+    "size": 28275,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "A new era of \nenduro starts here."
+  },
+  "fcpMs": 3360,
+  "titleMs": 14183,
+  "hasH1": true,
+  "blockingMs": 368,
+  "firstLoad": {
+    "kb": 8326,
+    "requests": 63,
+    "byKind": {
+      "html": 25,
+      "css": 65,
+      "js": 797,
+      "image": 716,
+      "font": 159,
+      "other-text": 70,
+      "json": 7,
+      "video": 6488
+    }
+  },
+  "afterScroll": {
+    "kb": 15060,
+    "requests": 77,
+    "byKind": {
+      "html": 25,
+      "css": 65,
+      "js": 797,
+      "image": 1810,
+      "font": 159,
+      "other-text": 70,
+      "json": 7,
+      "video": 12127
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69df517780f7b9d06e1fc450_80329477ef78fa8a81053343abdfddaa_Afbeelding%202-p-800.png",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69fc73d7c5685efb21460d68_9b6f8fc6e75e86044cc61d93a755cfb0_Video%20Frame%20Extractor%20%282%29%20%281%29-p-800.webp",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        143,
+        81
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e1f79fb3e20e739535280e_55420e800bdbd2c71ee95199817b060b_frame-30-placeholder-p-800.webp",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69f87da8fe9294e109e4acba_1%20Swap-p-800.webp",
+      "natural": [
+        390,
+        326
+      ],
+      "shown": [
+        195,
+        130
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69f87da8181709f934d5dd3f_2%20Power-p-800.webp",
+      "natural": [
+        390,
+        326
+      ],
+      "shown": [
+        195,
+        130
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 98
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69fc8170f752a008082de9ad_3-radian-p-800.webp",
+      "natural": [
+        390,
+        326
+      ],
+      "shown": [
+        195,
+        130
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 78
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69f87da836ed9b1a17c194a0_4%20silence-p-800.webp",
+      "natural": [
+        390,
+        326
+      ],
+      "shown": [
+        195,
+        130
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 107
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69f87da843abe87363281379_5%20maintenance-p-800.webp",
+      "natural": [
+        390,
+        326
+      ],
+      "shown": [
+        195,
+        130
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69f87da848a495f77d2d65dd_6%20-%20app-p-800.webp",
+      "natural": [
+        390,
+        326
+      ],
+      "shown": [
+        195,
+        130
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 76
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69f87da8d976ba002e61df71_7%20-%20design-p-800.webp",
+      "natural": [
+        390,
+        326
+      ],
+      "shown": [
+        195,
+        130
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69cbd1c5997f009c5c86f52f_B5A5494%20Squoosh-p-800.webp",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        390,
+        1013
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69cd2465cf61f9c747574bb1_Enduro%2002-p-800.webp",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        78,
+        104
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 46
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69f87fa2affc7dacfb4bd32b_endoru-p-800.webp",
+      "natural": [
+        390,
+        259
+      ],
+      "shown": [
+        156,
+        104
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 56
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69f87fa230dee903ea0d4dc5_radian-race-p-800.webp",
+      "natural": [
+        390,
+        259
+      ],
+      "shown": [
+        351,
+        234
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 70
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69fc789b8579c262fce4c9ba_Video%20Frame%20Extractor%20(4)-p-800.webp",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        351,
+        234
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 58
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e76045eb3a15f96de6906a_radian-1.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        174
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e7604589c59545118a5e3e_radian-6-p-800.webp",
+      "natural": [
+        390,
+        259
+      ],
+      "shown": [
+        261,
+        174
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 79
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e7604586b19abdceff1082_radian-2-p-800.webp",
+      "natural": [
+        390,
+        259
+      ],
+      "shown": [
+        261,
+        174
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 51
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e76045ef373c24042e5673_radian-3-p-800.webp",
+      "natural": [
+        390,
+        259
+      ],
+      "shown": [
+        261,
+        174
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 103
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e7604537eed64c7a0b90a0_radian-5.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        174
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e760452c49d82527f86784_Radian-4.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        174
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e60f1fa567203c624b1fcd_1%20-%20Background%20-%20Desktop.webp",
+      "natural": [
+        2000,
+        3146
+      ],
+      "shown": [
+        390,
+        1091
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 109
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e61150ef5b4f7d0708c37f_463a8c40316b9e236726156e8be04da7_Parallax%20Motor.webp",
+      "natural": [
+        2000,
+        3514
+      ],
+      "shown": [
+        390,
+        685
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 247
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e612909b13c3d89f65ab4c_e8909813dd5c4c8d5273ab87250fbeca_2-%20Bomen%20links.webp",
+      "natural": [
+        2000,
+        3146
+      ],
+      "shown": [
+        390,
+        1091
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 180
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e612d44dbaaad20b987a33_54d535443ba60e7e54e71a265618493f_2-%20Bomen%20rechts.webp",
+      "natural": [
+        2000,
+        3146
+      ],
+      "shown": [
+        390,
+        1091
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 199
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 159,
+    "formats": [
+      "ttf"
+    ],
+    "faces": [
+      {
+        "family": "Ibmplexmono",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Instrumentsans",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Instrumentsans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Instrumentsans",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5%2F66ba5a08efe71070f98dd10a%2F6a96c21986acf09fda71f4a1%2Fm7g644f2-1.1.1.js",
+    "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5%2F689e5ba67671442434f3ca35%2F69df800f23592c54a56151c8%2Fhome_hero_css-1.0.0.js"
+  ],
+  "domNodes": 835,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 14.2 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "h1 A new era of \nenduro starts here."
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 8326 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":25,\"css\":65,\"js\":797,\"image\":716,\"font\":159,\"other-text\":70,\"json\":7,\"video\":6488}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "797 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "247 KB /69e61150ef5b4f7d0708c37f_463a8c40316b9e236726156e8be04da7_Parallax%20Motor.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "4 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "2000px file shown at 390px, 109 KB e60f1fa567203c624b1fcd_1%20-%20Background%20-%20Desktop.webp",
+        "2000px file shown at 390px, 247 KB 8c37f_463a8c40316b9e236726156e8be04da7_Parallax%20Motor.webp",
+        "2000px file shown at 390px, 180 KB b4c_e8909813dd5c4c8d5273ab87250fbeca_2-%20Bomen%20links.webp",
+        "2000px file shown at 390px, 199 KB 33_54d535443ba60e7e54e71a265618493f_2-%20Bomen%20rechts.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "17 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "df517780f7b9d06e1fc450_80329477ef78fa8a81053343abdfddaa_Afbeelding%202-p-800.png",
+        "75e86044cc61d93a755cfb0_Video%20Frame%20Extractor%20%282%29%20%281%29-p-800.webp",
+        ".com/69c0f1e667a0fb75bfd742b5/69f87da8d976ba002e61df71_7%20-%20design-p-800.webp",
+        "m/69c0f1e667a0fb75bfd742b5/69cbd1c5997f009c5c86f52f_B5A5494%20Squoosh-p-800.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "159 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5%2F66ba5a08efe71070f98dd10a%2F6a96c21986acf09fda71f4a1%2Fm7g644f2-1.1.1.js",
+        "https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5%2F689e5ba67671442434f3ca35%2F69df800f23592c54a56151c8%2Fhome_hero_css-1.0.0.js"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

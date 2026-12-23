@@ -1,0 +1,273 @@
+{
+  "target": "https://buyaneuron.braincanada.ca/",
+  "url": "https://buyaneuron.braincanada.ca/",
+  "time": "2026-12-23T04:41:45.989Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 27797,
+  "lcpMs": 14768,
+  "lcpElement": {
+    "time": 14768,
+    "size": 29520,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "We use cookies to enhance your browsing experience, serve pe"
+  },
+  "fcpMs": 8452,
+  "titleMs": 1308,
+  "hasH1": true,
+  "blockingMs": 5755,
+  "firstLoad": {
+    "kb": 3543,
+    "requests": 153,
+    "byKind": {
+      "html": 52,
+      "css": 13,
+      "json": 23,
+      "js": 1160,
+      "image": 943,
+      "font": 20,
+      "other": 1328,
+      "other-text": 1,
+      "svg": 2
+    }
+  },
+  "afterScroll": {
+    "kb": 3549,
+    "requests": 154,
+    "byKind": {
+      "html": 52,
+      "css": 13,
+      "json": 23,
+      "js": 1165,
+      "image": 943,
+      "font": 20,
+      "other": 1328,
+      "other-text": 1,
+      "svg": 2
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn-cookieyes.com/assets/images/revisit.svg",
+      "natural": [
+        36,
+        36
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn-cookieyes.com/assets/images/close.svg",
+      "natural": [
+        10,
+        10
+      ],
+      "shown": [
+        10,
+        10
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://buyaneuron.braincanada.ca/logo/en.png",
+      "natural": [
+        957,
+        276
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://buyaneuron.wpenginepowered.com/wp-content/uploads/2026/08/Sleep.png",
+      "natural": [
+        600,
+        400
+      ],
+      "shown": [
+        286,
+        156
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 168
+    },
+    {
+      "src": "https://buyaneuron.wpenginepowered.com/wp-content/uploads/2026/08/Perception.png",
+      "natural": [
+        600,
+        400
+      ],
+      "shown": [
+        286,
+        156
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 179
+    },
+    {
+      "src": "https://buyaneuron.wpenginepowered.com/wp-content/uploads/2026/08/Movement.png",
+      "natural": [
+        600,
+        400
+      ],
+      "shown": [
+        286,
+        156
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 198
+    },
+    {
+      "src": "https://buyaneuron.wpenginepowered.com/wp-content/uploads/2026/08/Spatial-Navigation.png",
+      "natural": [
+        600,
+        400
+      ],
+      "shown": [
+        286,
+        156
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 352
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 20,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Host Grotesk",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Host Grotesk",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Host Grotesk",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Host Grotesk",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1225,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 14.8 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p We use cookies to enhance your browsing experience, serve pe"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 5755 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3543 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":52,\"css\":13,\"json\":23,\"js\":1160,\"image\":943,\"font\":20,\"other\":1328,\"other-text\":1,\"svg\":2}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1160 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "352 KB buyaneuron.wpenginepowered.com/wp-content/uploads/2026/08/Spatial-Navigation.png"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "4 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "168 KB ron.wpenginepowered.com/wp-content/uploads/2026/08/Sleep.png",
+        "179 KB penginepowered.com/wp-content/uploads/2026/08/Perception.png",
+        "198 KB .wpenginepowered.com/wp-content/uploads/2026/08/Movement.png"
+      ]
+    }
+  ]
+}

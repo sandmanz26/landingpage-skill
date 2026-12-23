@@ -1,0 +1,121 @@
+{
+ "id": "ref-0088",
+ "url": "https://www.gionatannese.com/",
+ "measured": "2026-12-23T04:53:53.401Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 2,
+   "titleS": 1.1,
+   "firstLoadKB": 14624,
+   "jsKB": 437
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 SEP 17",
+   "category": "web design/dev",
+   "tags": [
+    "minimal",
+    "video/sound",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.69,
+    "ux": 8.46,
+    "innovation": 8.69
+   },
+   "about": "Portfolio of Gionatan Nese, Multi-Disciplinary Designer based in Milan, Italy. Turning bold ideas into ambitious cool Stuff™."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "facts gallery about: portfolio of a multi-disciplinary designer in Milan"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "load-4500 and phone: project thumbnails arranged in a ring around the monogram \"GN .D\""
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll-01 to scroll-10: thumbnails in a circular cloud in the centre of an empty white screen, rearranging each step"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-2500 and phone: only the small monogram \"GN .D\" and small side labels"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: \"GN .D\" monogram and load-2500 side labels in a plain grotesk"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-400 to phone: white ground, black type, mostly black and white thumbnails"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-01 to scroll-10: white field with small dark thumbnails"
+  },
+  "imagery": {
+   "value": [
+    "photo-product"
+   ],
+   "evidence": "phone: thumbnails of objects on light grounds (pedal, bottle, shoe, sculpture)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "phone and load-4500: each object in a small square tile"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load-1200 near empty → load-2500 three text labels → load-4500 ring of thumbnails; read.md 23 → 37 text elements"
+  },
+  "avoid": {
+   "value": [
+    "scroll-jacking",
+    "tiny-text"
+   ],
+   "evidence": "read.md \"the page does not scroll\" while scroll-01 to scroll-10 show the ring turning on wheel; scroll frames: header and labels a few pixels high"
+  },
+  "brandDevice": "a ring of object thumbnails turning around a small monogram on white",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "none legible in frames",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Work shown as one ring of small objects on a white field",
+    "does": "shows the whole range at once with lots of air"
+   }
+  ]
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.69,
+   "ux": 8.46,
+   "innovation": 8.69,
+   "judges": 6
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+  "target": "https://chawanset.com/",
+  "url": "https://chawanset.com/",
+  "time": "2026-12-23T04:30:07.603Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 10377,
+  "lcpMs": 1756,
+  "lcpElement": {
+    "time": 1756,
+    "size": 38000,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "CHAWAN"
+  },
+  "fcpMs": 1756,
+  "titleMs": 1260,
+  "hasH1": true,
+  "blockingMs": 198,
+  "firstLoad": {
+    "kb": 875,
+    "requests": 25,
+    "byKind": {
+      "html": 39,
+      "css": 10,
+      "json": 0,
+      "js": 544,
+      "font": 279,
+      "svg": 2
+    }
+  },
+  "afterScroll": {
+    "kb": 875,
+    "requests": 25,
+    "byKind": {
+      "html": 39,
+      "css": 10,
+      "json": 0,
+      "js": 544,
+      "font": 279,
+      "svg": 2
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 8,
+    "kb": 279,
+    "formats": [
+      "woff2",
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "Inter Display",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Inter Display",
+        "weight": "500",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Inter Display",
+        "weight": "600",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Inter Display",
+        "weight": "700",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Inter Display",
+        "weight": "800",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Inter Display",
+        "weight": "900",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Azeret Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "block"
+      },
+      {
+        "family": "Kaisei Tokumin",
+        "weight": "300 400",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 3248,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "544 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "8 font files on first load (279 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "8 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Inter Display",
+        "Inter Display",
+        "Inter Display"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "3248 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

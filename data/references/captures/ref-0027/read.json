@@ -1,13 +1,13 @@
 {
   "url": "https://loiseau.framer.website/",
-  "readAt": "2026-11-16T04:38:06.176Z",
+  "readAt": "2026-12-23T03:49:35.371Z",
   "budgetSeconds": 90,
   "notDone": [],
   "load": [
     {
       "atMs": 400,
       "running": 0,
-      "visibleText": 8
+      "visibleText": 0
     },
     {
       "atMs": 1200,
@@ -17,18 +17,18 @@
     {
       "atMs": 2500,
       "running": 0,
-      "visibleText": 8
+      "visibleText": 9
     },
     {
       "atMs": 4500,
       "running": 0,
-      "visibleText": 8
+      "visibleText": 10
     }
   ],
   "scroll": [
     {
-      "at": 689,
-      "scrolledPx": 689,
+      "at": 827,
+      "scrolledPx": 827,
       "pinned": {
         "count": 7,
         "examples": [
@@ -37,11 +37,20 @@
           "<a.framer-iJV8B>",
           "<a.framer-6jWyo>"
         ]
+      },
+      "sideways": {
+        "count": 37,
+        "examples": [
+          "<ul> ←39px",
+          "<li.ticker-item> ←39px",
+          "<div.framer-blkckv> ←39px",
+          "<h4.framer-text> \"NEW IN\" ←39px"
+        ]
       }
     },
     {
-      "at": 1378,
-      "scrolledPx": 689,
+      "at": 1654,
+      "scrolledPx": 827,
       "pinned": {
         "count": 7,
         "examples": [
@@ -50,11 +59,17 @@
           "<a.framer-iJV8B>",
           "<a.framer-6jWyo>"
         ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<div.framer-lh4ymq> ×0.83"
+        ]
       }
     },
     {
-      "at": 2067,
-      "scrolledPx": 689,
+      "at": 2481,
+      "scrolledPx": 827,
       "pinned": {
         "count": 7,
         "examples": [
@@ -67,37 +82,10 @@
       "slower": {
         "count": 16,
         "examples": [
-          "<div.framer-rg2hxr> ×0.72",
-          "<div.framer-zxddos> ×0.72",
-          "<div.framer-lh4ymq> ×0.60",
-          "<div> ×0.60"
-        ]
-      },
-      "scaled": {
-        "count": 1,
-        "examples": [
-          "<div.framer-lh4ymq> ×0.83"
-        ]
-      }
-    },
-    {
-      "at": 2756,
-      "scrolledPx": 689,
-      "pinned": {
-        "count": 23,
-        "examples": [
-          "<div.framer-1yyf4a3-container>",
-          "<nav.framer-8x9oG>",
-          "<div.framer-rg2hxr>",
-          "<div.framer-zxddos>"
-        ]
-      },
-      "slower": {
-        "count": 3,
-        "examples": [
-          "<div.framer-vm5zxs> ×0.80",
-          "<div> ×0.80",
-          "<img> ×0.80"
+          "<div.framer-rg2hxr> ×0.27",
+          "<div.framer-zxddos> ×0.27",
+          "<div.framer-lh4ymq> ×0.27",
+          "<div> ×0.27"
         ]
       },
       "scaled": {
@@ -108,15 +96,24 @@
       }
     },
     {
-      "at": 3445,
-      "scrolledPx": 689,
+      "at": 3308,
+      "scrolledPx": 827,
       "pinned": {
-        "count": 39,
+        "count": 23,
         "examples": [
           "<div.framer-1yyf4a3-container>",
           "<nav.framer-8x9oG>",
           "<div.framer-rg2hxr>",
           "<div.framer-zxddos>"
+        ]
+      },
+      "slower": {
+        "count": 16,
+        "examples": [
+          "<div.framer-ybmdb2> ×0.27",
+          "<div.framer-o5wpg2> ×0.27",
+          "<div.framer-elcn47> ×0.27",
+          "<div.framer-1j2olym> ×0.27"
         ]
       },
       "scaled": {
@@ -127,8 +124,8 @@
       }
     },
     {
-      "at": 4134,
-      "scrolledPx": 689,
+      "at": 4135,
+      "scrolledPx": 827,
       "pinned": {
         "count": 7,
         "examples": [
@@ -136,6 +133,15 @@
           "<nav.framer-8x9oG>",
           "<a.framer-iJV8B>",
           "<a.framer-6jWyo>"
+        ]
+      },
+      "slower": {
+        "count": 18,
+        "examples": [
+          "<div.framer-rg2hxr> ×0.73",
+          "<div.framer-zxddos> ×0.73",
+          "<div.framer-lh4ymq> ×0.83",
+          "<div> ×0.83"
         ]
       },
       "scaled": {
@@ -148,8 +154,8 @@
       }
     },
     {
-      "at": 4823,
-      "scrolledPx": 689,
+      "at": 4962,
+      "scrolledPx": 827,
       "pinned": {
         "count": 7,
         "examples": [
@@ -162,16 +168,16 @@
       "slower": {
         "count": 7,
         "examples": [
-          "<div.framer-499fy0> ×0.51",
-          "<div.framer-1gvgivj> ×0.51",
-          "<h4.framer-text> \"We bring brands to life through\" ×0.51",
-          "<div.framer-17xagoq-container> ×0.51"
+          "<div.framer-499fy0> ×0.42",
+          "<div.framer-1gvgivj> ×0.42",
+          "<h4.framer-text> \"We bring brands to life through\" ×0.42",
+          "<div.framer-17xagoq-container> ×0.42"
         ]
       }
     },
     {
-      "at": 5512,
-      "scrolledPx": 689,
+      "at": 5789,
+      "scrolledPx": 827,
       "pinned": {
         "count": 14,
         "examples": [
@@ -179,6 +185,15 @@
           "<nav.framer-8x9oG>",
           "<div.framer-499fy0>",
           "<div.framer-1gvgivj>"
+        ]
+      },
+      "sideways": {
+        "count": 4,
+        "examples": [
+          "<ul> ←25px",
+          "<li.ticker-item> ←25px",
+          "<div.framer-1bc4ppj-container> ←25px",
+          "<div> ←25px"
         ]
       },
       "fadedIn": {
@@ -189,21 +204,8 @@
       }
     },
     {
-      "at": 6201,
-      "scrolledPx": 689,
-      "pinned": {
-        "count": 7,
-        "examples": [
-          "<div.framer-1yyf4a3-container>",
-          "<nav.framer-8x9oG>",
-          "<a.framer-iJV8B>",
-          "<a.framer-6jWyo>"
-        ]
-      }
-    },
-    {
-      "at": 6890,
-      "scrolledPx": 689,
+      "at": 6616,
+      "scrolledPx": 827,
       "pinned": {
         "count": 7,
         "examples": [
@@ -216,16 +218,16 @@
       "sideways": {
         "count": 14,
         "examples": [
-          "<ul> ←31px",
-          "<li.ticker-item> ←31px",
-          "<div.framer-1bc4ppj-container> ←31px",
-          "<div> ←31px"
+          "<ul> ←39px",
+          "<li.ticker-item> ←39px",
+          "<div.framer-1bc4ppj-container> ←39px",
+          "<div> ←39px"
         ]
       }
     },
     {
-      "at": 7579,
-      "scrolledPx": 689,
+      "at": 7443,
+      "scrolledPx": 827,
       "pinned": {
         "count": 7,
         "examples": [
@@ -238,15 +240,15 @@
       "slower": {
         "count": 3,
         "examples": [
-          "<div.framer-t0uyr9> ×0.40",
-          "<div.framer-13r21md> ×0.40",
-          "<h4.framer-text> \"Featured Products\" ×0.40"
+          "<div.framer-t0uyr9> ×0.66",
+          "<div.framer-13r21md> ×0.66",
+          "<h4.framer-text> \"Featured Products\" ×0.66"
         ]
       }
     },
     {
       "at": 8265,
-      "scrolledPx": 686,
+      "scrolledPx": 822,
       "pinned": {
         "count": 7,
         "examples": [
@@ -269,10 +271,6 @@
       },
       {
         "share": 100,
-        "webgl": true
-      },
-      {
-        "share": 0,
         "webgl": true
       }
     ],
@@ -327,5 +325,6 @@
   "phone": {
     "note": "1257 characters of text on the first load"
   },
-  "seconds": 34
+  "entered": [],
+  "seconds": 21
 }

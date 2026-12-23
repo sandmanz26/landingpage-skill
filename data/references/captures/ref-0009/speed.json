@@ -1,0 +1,751 @@
+{
+  "target": "https://summersmashtennis.ca/",
+  "url": "https://summersmashtennis.ca/",
+  "time": "2026-12-23T03:56:06.108Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30355,
+  "lcpMs": 21644,
+  "lcpElement": {
+    "time": 21644,
+    "size": 44703,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Summer Smash Tennis has helped over 10,000 students build th"
+  },
+  "fcpMs": 21644,
+  "titleMs": 21846,
+  "hasH1": true,
+  "blockingMs": 1113,
+  "firstLoad": {
+    "kb": 3262,
+    "requests": 88,
+    "byKind": {
+      "html": 19,
+      "css": 40,
+      "font": 159,
+      "js": 1668,
+      "image": 1352,
+      "svg": 10,
+      "other-text": 1,
+      "json": 13,
+      "other": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 3929,
+    "requests": 90,
+    "byKind": {
+      "html": 19,
+      "css": 40,
+      "font": 159,
+      "js": 1668,
+      "image": 2019,
+      "svg": 10,
+      "other-text": 1,
+      "json": 13,
+      "other": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://summersmashtennis.ca/wp-content/themes/summer-smash/assets/images/home-hero-left.jpg",
+      "natural": [
+        494,
+        658
+      ],
+      "shown": [
+        105,
+        140
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 22
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/themes/summer-smash/assets/images/home-hero-right.jpg",
+      "natural": [
+        494,
+        658
+      ],
+      "shown": [
+        179,
+        239
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 26
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/themes/summer-smash/assets/images/attention.png",
+      "natural": [
+        462,
+        320
+      ],
+      "shown": [
+        149,
+        103
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 8
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/themes/summer-smash/assets/images/peace.png",
+      "natural": [
+        192,
+        256
+      ],
+      "shown": [
+        60,
+        80
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/home-programs.jpg",
+      "natural": [
+        1400,
+        788
+      ],
+      "shown": [
+        358,
+        201
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 108
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2025/05/Tennis-BC-logo-124x128.png",
+      "natural": [
+        82,
+        85
+      ],
+      "shown": [
+        62,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2025/05/Yonex_Logo-468x128.png",
+      "natural": [
+        312,
+        85
+      ],
+      "shown": [
+        234,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-kerrisdale-community-centre-bw.png",
+      "natural": [
+        311,
+        85
+      ],
+      "shown": [
+        234,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-kitsilano-community-centre-bw.png",
+      "natural": [
+        272,
+        85
+      ],
+      "shown": [
+        204,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-mount-pleasant-community-centre-bw.png",
+      "natural": [
+        86,
+        85
+      ],
+      "shown": [
+        65,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-point-grey-community-centre-bw.png",
+      "natural": [
+        510,
+        85
+      ],
+      "shown": [
+        383,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-marpole-oakridge-community-centre-bw.png",
+      "natural": [
+        145,
+        85
+      ],
+      "shown": [
+        109,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-west-end-community-centre-bw.png",
+      "natural": [
+        76,
+        85
+      ],
+      "shown": [
+        58,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/12/musqueam-tennis-128x128.png",
+      "natural": [
+        85,
+        85
+      ],
+      "shown": [
+        64,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-squamish-nation-bw.png",
+      "natural": [
+        256,
+        85
+      ],
+      "shown": [
+        193,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-tsleil-waututh-nation-bw.png",
+      "natural": [
+        311,
+        85
+      ],
+      "shown": [
+        234,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-buntain-bw.png",
+      "natural": [
+        226,
+        85
+      ],
+      "shown": [
+        170,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-tad-sporting-goods-bw.png",
+      "natural": [
+        590,
+        85
+      ],
+      "shown": [
+        442,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-couve-bw.png",
+      "natural": [
+        228,
+        85
+      ],
+      "shown": [
+        171,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/partner-west-point-grey-academy-bw.png",
+      "natural": [
+        98,
+        85
+      ],
+      "shown": [
+        74,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2025/08/partner-onbox-2025.png",
+      "natural": [
+        255,
+        85
+      ],
+      "shown": [
+        192,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/05/SST_Map.png",
+      "natural": [
+        1042,
+        752
+      ],
+      "shown": [
+        334,
+        241
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 611
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/05/Kyrgios-x-Summer-Smash-Tennis-2100x1182.webp",
+      "natural": [
+        1400,
+        788
+      ],
+      "shown": [
+        358,
+        358
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 56
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/ss-est-2012.png",
+      "natural": [
+        240,
+        240
+      ],
+      "shown": [
+        180,
+        180
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/racquets.png",
+      "natural": [
+        324,
+        240
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/05/Untitled_1.24.2-1-e1716280458807-600x600.png",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        200,
+        200
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 160
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/05/Selected-Untitled_1.105.1-e1716279786668-600x600.png",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        200,
+        200
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 555
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/instagram-callout-05.jpg",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        200,
+        200
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/05/Selected-Untitled_1.34.1-e1716879998715-600x600.jpg",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        200,
+        200
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/uploads/2024/04/instagram-callout-03.jpg",
+      "natural": [
+        400,
+        400
+      ],
+      "shown": [
+        200,
+        200
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://summersmashtennis.ca/wp-content/themes/summer-smash/assets/images/play-beautifully-mobile.svg",
+      "natural": [
+        300,
+        104
+      ],
+      "shown": [
+        358,
+        124
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 159,
+    "formats": [
+      "woff2",
+      "application/font-woff2"
+    ],
+    "faces": [
+      {
+        "family": "obviously-narrow",
+        "weight": "600",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "obviously-narrow",
+        "weight": "700",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "founders-grotesk",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "founders-grotesk",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://summersmashtennis.ca/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+  ],
+  "domNodes": 418,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 21.6 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p Summer Smash Tennis has helped over 10,000 students build th"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1113 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3262 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":19,\"css\":40,\"font\":159,\"js\":1668,\"image\":1352,\"svg\":10,\"other-text\":1,\"json\":13,\"other\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1668 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "2 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "611 KB https://summersmashtennis.ca/wp-content/uploads/2024/05/SST_Map.png",
+        "555 KB /wp-content/uploads/2024/05/Selected-Untitled_1.105.1-e1716279786668-600x600.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "3 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "/summersmashtennis.ca/wp-content/themes/summer-smash/assets/images/attention.png",
+        "ps://summersmashtennis.ca/wp-content/themes/summer-smash/assets/images/peace.png",
+        "nnis.ca/wp-content/themes/summer-smash/assets/images/play-beautifully-mobile.svg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "3 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "ennis.ca/wp-content/uploads/2024/05/Untitled_1.24.2-1-e1716280458807-600x600.png",
+        "/wp-content/uploads/2024/05/Selected-Untitled_1.105.1-e1716279786668-600x600.png",
+        "a/wp-content/uploads/2024/05/Selected-Untitled_1.34.1-e1716879998715-600x600.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "4 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "108 KB rsmashtennis.ca/wp-content/uploads/2024/04/home-programs.jpg",
+        "611 KB /summersmashtennis.ca/wp-content/uploads/2024/05/SST_Map.png",
+        "160 KB uploads/2024/05/Untitled_1.24.2-1-e1716280458807-600x600.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "159 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "2 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "obviously-narrow",
+        "obviously-narrow"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://summersmashtennis.ca/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+      ]
+    }
+  ]
+}

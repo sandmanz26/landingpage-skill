@@ -1,0 +1,309 @@
+{
+  "target": "https://artemartemartem.com/",
+  "url": "https://artemartemartem.com/",
+  "time": "2026-12-23T04:29:14.708Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30114,
+  "lcpMs": 29560,
+  "lcpElement": {
+    "time": 29560,
+    "size": 43605,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "artem shcherbakov"
+  },
+  "fcpMs": 12880,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 979,
+  "firstLoad": {
+    "kb": 31748,
+    "requests": 61,
+    "byKind": {
+      "html": 254,
+      "css": 13,
+      "js": 1065,
+      "image": 4623,
+      "font": 334,
+      "video": 25459
+    }
+  },
+  "afterScroll": {
+    "kb": 31759,
+    "requests": 62,
+    "byKind": {
+      "html": 254,
+      "css": 13,
+      "js": 1076,
+      "image": 4623,
+      "font": 334,
+      "video": 25459
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://artemartemartem.com/illustrations/head.gif",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        83,
+        83
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 340
+    },
+    {
+      "src": "https://artemartemartem.com/gifs/1.gif",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        116,
+        116
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 304
+    },
+    {
+      "src": "https://artemartemartem.com/gifs/2.gif",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        130,
+        130
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 356
+    },
+    {
+      "src": "https://artemartemartem.com/gifs/3.gif",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        122,
+        122
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 323
+    },
+    {
+      "src": "https://artemartemartem.com/gifs/4.gif",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        128,
+        128
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 206
+    },
+    {
+      "src": "https://artemartemartem.com/gifs/5.gif",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        121,
+        121
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 306
+    },
+    {
+      "src": "https://artemartemartem.com/gifs/6.gif",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        110,
+        110
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 398
+    }
+  ],
+  "fonts": {
+    "files": 6,
+    "kb": 334,
+    "formats": [
+      "woff2",
+      "otf",
+      "ttf"
+    ],
+    "faces": [
+      {
+        "family": "EaseDouble",
+        "weight": "900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "EaseDouble",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Great Rebellion",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Arial Narrow",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Arial Narrow",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 774,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 29.6 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "span artem shcherbakov"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 979 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 31748 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":254,\"css\":13,\"js\":1065,\"image\":4623,\"font\":334,\"video\":25459}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1065 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "7 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "340 KB https://artemartemartem.com/illustrations/head.gif",
+        "304 KB https://artemartemartem.com/gifs/1.gif",
+        "356 KB https://artemartemartem.com/gifs/2.gif",
+        "323 KB https://artemartemartem.com/gifs/3.gif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "800px file shown at 83px, 340 KB https://artemartemartem.com/illustrations/head.gif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://artemartemartem.com/illustrations/head.gif"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "6 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://artemartemartem.com/gifs/1.gif",
+        "https://artemartemartem.com/gifs/2.gif",
+        "https://artemartemartem.com/gifs/3.gif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "6 font files on first load (334 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as otf, ttf: serve WOFF2"
+    }
+  ]
+}

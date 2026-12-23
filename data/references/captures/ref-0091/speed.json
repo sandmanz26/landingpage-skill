@@ -1,0 +1,2987 @@
+{
+  "target": "https://cristinagottardi.com/paparazza/",
+  "url": "https://cristinagottardi.com/paparazza/",
+  "time": "2026-12-23T04:50:05.736Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30179,
+  "lcpMs": 3708,
+  "lcpElement": {
+    "time": 3708,
+    "size": 15568,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "p"
+  },
+  "fcpMs": 2172,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 1299,
+  "firstLoad": {
+    "kb": 16707,
+    "requests": 293,
+    "byKind": {
+      "html": 122,
+      "css": 7,
+      "image": 16369,
+      "js": 76,
+      "font": 131
+    }
+  },
+  "afterScroll": {
+    "kb": 16708,
+    "requests": 295,
+    "byKind": {
+      "html": 122,
+      "css": 7,
+      "image": 16369,
+      "js": 76,
+      "font": 131,
+      "other-text": 0,
+      "svg": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2020-09-12/01.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 74
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/12.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 38
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/09.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 40
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-michele/15.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/01.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/15.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/emilia-gianluca/02.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/19.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 57
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/01.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-06-18/05.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/18.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/09.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-06-18/06.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/03.jpg",
+      "natural": [
+        420,
+        236
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 23
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/13.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-05-28/07.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 46
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2020-09-12/05.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 44
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/01.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/17.jpg",
+      "natural": [
+        420,
+        236
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/16.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/23.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/12.jpg",
+      "natural": [
+        420,
+        236
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 46
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/15.jpg",
+      "natural": [
+        420,
+        236
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/04.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/08.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/02.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-05-28/05.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/05.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/05.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/37.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/11.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/19.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/01.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/02.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 26
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/06.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/emilia-gianluca/04.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/01.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 40
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-05-28/03.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/01.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 25
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/emilia-gianluca/08.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/02.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 31
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/04.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/02.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/02.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-05-28/01.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/04.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/04.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/03.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 25
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/emilia-gianluca/05.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/10.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 40
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2020-09-12/03.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 55
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/03.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-06-18/09.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/02.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/15.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/05.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 62
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/05.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/05.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/04.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/emilia-gianluca/06.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/08.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2020-09-12/04.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 68
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-05-28/02.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-06-18/10.jpg",
+      "natural": [
+        278,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 54
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/03.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/16.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/07.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/07.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/08.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/06.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/12.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 38
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/04.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-06-18/11.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 46
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/17.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/06.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 64
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/09.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/11.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/08.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/05.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-05-28/06.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 44
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-06-18/12.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/07.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/09.jpg",
+      "natural": [
+        279,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/11.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/10.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/emilia-gianluca/09.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 38
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/32.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/06.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-06-18/13.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 75
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/06.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/02.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 71
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/11.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/13.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/13.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 40
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/10.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/01.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 25
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/03.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/10.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 40
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-05-28/08.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 40
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-06-18/16.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/09.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/10.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/14.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/13.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 48
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/14.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 23
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/emilia-gianluca/07.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/06.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/08.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alice-mirko/13.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/francesca-tommaso/12.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 68
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/22.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/09.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/10.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/17.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 52
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/20.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/11.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/18.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 47
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/19.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/21.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 42
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2021-09-12/14.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/23.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/18.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 54
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/22.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/21.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 23
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/21.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/19.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 66
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/22.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 65
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/35.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 44
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/20.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 26
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/24.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 48
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/23.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 47
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/24.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/25.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 47
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/26.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/07.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 26
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/26.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/27.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 60
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/32.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/23.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/27.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/04.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/36.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/30.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 48
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/33.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 26
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/39.jpg",
+      "natural": [
+        236,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/31.jpg",
+      "natural": [
+        280,
+        420
+      ],
+      "shown": [
+        99,
+        149
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/21.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/07.jpg",
+      "natural": [
+        420,
+        236
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/04.jpg",
+      "natural": [
+        420,
+        236
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/09.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/03.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 41
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/15.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/09.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/11.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img-s/def/giulia-maurizio/01.jpg",
+      "natural": [
+        420,
+        280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img/sofia-davide/14.jpg",
+      "natural": [
+        1067,
+        1600
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 192
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img/sofia-davide/01.jpg",
+      "natural": [
+        1600,
+        1067
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 264
+    },
+    {
+      "src": "https://cristinagottardi.com/paparazza/img/cristina/ritratto.jpg",
+      "natural": [
+        1600,
+        1068
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 331
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 131,
+    "formats": [
+      "woff2"
+    ],
+    "faces": []
+  },
+  "headScripts": [],
+  "domNodes": 2232,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.7 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "span p"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1299 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 16707 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":122,\"css\":7,\"image\":16369,\"js\":76,\"font\":131}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "2 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "264 KB https://cristinagottardi.com/paparazza/img/sofia-davide/01.jpg",
+        "331 KB https://cristinagottardi.com/paparazza/img/cristina/ritratto.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "28 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://cristinagottardi.com/paparazza/img-s/def/2022-09-11/01.jpg",
+        "https://cristinagottardi.com/paparazza/img-s/def/chiara-sara/02.jpg",
+        "https://cristinagottardi.com/paparazza/img-s/def/alessandra-federico/06.jpg",
+        "https://cristinagottardi.com/paparazza/img-s/def/emilia-gianluca/04.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "36 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://cristinagottardi.com/paparazza/img-s/def/2020-09-12/01.jpg",
+        "https://cristinagottardi.com/paparazza/img-s/def/sofia-davide/12.jpg",
+        "https://cristinagottardi.com/paparazza/img-s/def/2022-07-28/09.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "3 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "192 KB tps://cristinagottardi.com/paparazza/img/sofia-davide/14.jpg",
+        "264 KB tps://cristinagottardi.com/paparazza/img/sofia-davide/01.jpg",
+        "331 KB s://cristinagottardi.com/paparazza/img/cristina/ritratto.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2232 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

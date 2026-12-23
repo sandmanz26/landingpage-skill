@@ -1,0 +1,110 @@
+{
+ "id": "ref-0003",
+ "url": "https://scotchpos.com/",
+ "measured": "2026-12-23T04:04:28.561Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "swiper"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 6,
+   "autoplay": 1,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 8.7,
+   "titleS": 2.5,
+   "firstLoadKB": 3051,
+   "jsKB": 1966
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "load-1200: 'The system that knows liquor like you do... the all-in-one operating system designed exclusively for liquor retailers'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-1200: root page, nav Products/Integrations/Pricing/About/Blog, 'Book a demo' and 'See it in action'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-07: old-tool screenshots and paper notes scattered around one centred statement; scroll-06 hardware alone on black; other sections on a regular grid"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-1200 and phone: centred two-line headline about 4x body, section titles scroll-03, scroll-05 small"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: 'The system that knows liquor like you do.' in a neutral sans, same family throughout"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-400 to scroll-10: near-black ground on every section, orange buttons and accents"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-1200: black ground, white text, one orange accent on buttons"
+  },
+  "imagery": {
+   "value": [
+    "ui",
+    "video",
+    "photo-real",
+    "photo-product"
+   ],
+   "evidence": "load-1200: product screen in the hero; scroll-02: customer video tiles with play buttons (read.md 'videos: 6'); scroll-03: store-owner photo; scroll-06: POS terminal and card reader"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "tilted"
+   ],
+   "evidence": "phone and scroll-09: interface inside a device frame; scroll-07: tilted screenshots and receipts at the edges (read.md step 8 'rotated 2 ... -21°')"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 7 'faded in 5 (<span.inline-block> \"For\"; \"decades,\"; \"liquor\" ...)' word-by-word; steps 3, 8, 9 faded in groups"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "read.md step 4 'sideways 70 (<div.rfm-marquee> →25px ...)'; scroll-01 retailer logo row"
+  },
+  "brandDevice": "the product's own screens shown in a device frame on a black stage, with one orange accent",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Book a demo",
+   "visitorFacts": "yes",
+   "proof": "people"
+  },
+  "takeaways": [
+   {
+    "pattern": "Customer video portraits named with their store",
+    "does": "lets owners of the same kind of shop vouch in their own words"
+   },
+   {
+    "pattern": "The old way scattered as tilted screenshots and sticky notes",
+    "does": "shows the mess the product replaces before stating the promise"
+   },
+   {
+    "pattern": "Tabs under the hero that switch the product screen",
+    "does": "lets a visitor pick the job they care about (checkout, ordering, receiving, analytics)"
+   }
+  ],
+  "note": "Tab switching seen on the phone frame; its motion was not measured."
+ },
+ "scores": {}
+}

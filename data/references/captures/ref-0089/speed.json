@@ -1,0 +1,118 @@
+{
+  "target": "https://sadok.mx/",
+  "url": "https://sadok.mx/",
+  "time": "2026-12-23T04:48:10.633Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 16492,
+  "lcpMs": 6984,
+  "lcpElement": {
+    "time": 6984,
+    "size": 1080,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "#74,194"
+  },
+  "fcpMs": 1924,
+  "titleMs": 1037,
+  "hasH1": false,
+  "blockingMs": 411,
+  "firstLoad": {
+    "kb": 3962,
+    "requests": 30,
+    "byKind": {
+      "html": 7,
+      "css": 22,
+      "other": 1077,
+      "js": 282,
+      "font": 31,
+      "json": 6,
+      "video": 2526,
+      "image": 9,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 3964,
+    "requests": 31,
+    "byKind": {
+      "html": 7,
+      "css": 22,
+      "other": 1077,
+      "js": 284,
+      "font": 31,
+      "json": 6,
+      "video": 2526,
+      "image": 9,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 2,
+    "kb": 31,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Handjet",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Press Start 2P",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 137,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 7.0 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "span #74,194"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3962 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":7,\"css\":22,\"other\":1077,\"js\":282,\"font\":31,\"json\":6,\"video\":2526,\"image\":9,\"other-text\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "282 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

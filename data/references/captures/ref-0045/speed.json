@@ -1,0 +1,81 @@
+{
+  "target": "https://santionispirits.com/",
+  "url": "https://santionispirits.com/",
+  "time": "2026-12-23T04:22:23.314Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 15243,
+  "lcpMs": 1276,
+  "lcpElement": {
+    "time": 1276,
+    "size": 21080,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "YOUR BROWSER IS NOT SUPPORTED"
+  },
+  "fcpMs": 1240,
+  "titleMs": 1274,
+  "hasH1": true,
+  "blockingMs": 0,
+  "firstLoad": {
+    "kb": 641,
+    "requests": 10,
+    "byKind": {
+      "html": 25,
+      "js": 550,
+      "other-text": 7,
+      "json": 29,
+      "font": 31
+    }
+  },
+  "afterScroll": {
+    "kb": 641,
+    "requests": 10,
+    "byKind": {
+      "html": 25,
+      "js": 550,
+      "other-text": 7,
+      "json": 29,
+      "font": 31
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 1,
+    "kb": 31,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Charles Rosie Regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 28,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "550 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

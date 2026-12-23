@@ -1,0 +1,137 @@
+{
+ "id": "ref-0069",
+ "url": "https://www.fratellisimonetti.com/",
+ "measured": "2026-12-23T04:53:53.387Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": null,
+   "titleS": null,
+   "firstLoadKB": 14546,
+   "jsKB": 392
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 NOV 21",
+   "category": "products",
+   "tags": [
+    "photographic",
+    "responsive",
+    "typographic"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.37,
+    "ux": 8.25,
+    "innovation": 8.12
+   },
+   "about": "A responsive digital platform designed to showcase furniture and interior design solutions through intuitive navigation"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "scroll-887: showroom of 17,000 m² for building, flooring, furniture and bath; facts: 'showcase furniture and interior design solutions'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-887 to scroll-8987: company intro, product categories, brands, projects, services, journal, contact"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-1787: category cards in an even row; scroll-5387: services in a three-column grid; scroll-8087: journal in a three-column grid"
+  },
+  "compositions": {
+   "value": [
+    "index-in-type"
+   ],
+   "evidence": "scroll-2685: carried brands set as giant red type lines ('/Agape /Alessi'); read.md step 3: div.brand-single moving sideways"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-2685 and scroll-8987: brand names and the email address set across the full width, far above the small body text"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-887, scroll-2685: neutral sans for headings, body and the giant brand lines"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-887 to scroll-8987: off-white ground with near-black text, red used for the giant brand and email lines and one round badge"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-887, scroll-5387: pale ground and small dark text; red only in the bands"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product"
+   ],
+   "evidence": "scroll-1787: product room-sets per category; scroll-3585: interior project photo; scroll-6287: building-site photos"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "scroll-1787 and scroll-8087: photos in grid cards; scroll-3585: interior photo edge to edge with text over it"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md steps 1, 2, 6, 7, 8: 'faded in' word by word (<div.word> 'pavimenti,' 'rivestimenti,'); scroll-6287 headline half-revealed in grey"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "read.md step 3 and step 10: div.js-marquee-wrapper moving sideways (brand names, email address); scroll-2685 and scroll-8987"
+  },
+  "brandDevice": "carried brands and the contact email run as giant red type bands between quiet sections",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "contact by email (info@ address in the closing band)",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Brands carried set as one huge moving type line",
+    "does": "shows the range of makers stocked without a logo wall"
+   },
+   {
+    "pattern": "Numbered category slider beside the intro",
+    "does": "lets a visitor jump straight to the product family they came for"
+   },
+   {
+    "pattern": "Contact address as the closing band",
+    "does": "ends the page on the one action the business wants, at poster size"
+   }
+  ],
+  "note": "Load frames and the phone frame were dark (blank) in the sheet; labels come from the desktop scroll frames. Sector could also read as property (building and renovation services)."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.37,
+   "ux": 8.25,
+   "innovation": 8.12,
+   "judges": 6
+  }
+ }
+}

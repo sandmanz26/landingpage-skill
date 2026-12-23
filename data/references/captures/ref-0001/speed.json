@@ -1,0 +1,896 @@
+{
+  "target": "https://playfolly.com",
+  "url": "https://playfolly.com",
+  "time": "2026-12-23T03:51:47.139Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30037,
+  "lcpMs": null,
+  "lcpElement": null,
+  "fcpMs": 3060,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 470,
+  "firstLoad": {
+    "kb": 6258,
+    "requests": 104,
+    "byKind": {
+      "html": 29,
+      "css": 13,
+      "js": 344,
+      "other-text": 1,
+      "image": 5760,
+      "font": 108,
+      "other": 3,
+      "json": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 7048,
+    "requests": 186,
+    "byKind": {
+      "html": 29,
+      "css": 13,
+      "js": 1132,
+      "other-text": 1,
+      "image": 5762,
+      "font": 108,
+      "other": 3,
+      "json": 0
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://playfolly.com/cdn/shop/files/yellow-day.png?v=1772094355&width=1600",
+      "natural": [
+        1446,
+        2166
+      ],
+      "shown": [
+        585,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 209
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/blue-day.png?v=1772094356&width=1600",
+      "natural": [
+        1446,
+        2166
+      ],
+      "shown": [
+        585,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 195
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/green-day.png?v=1772094356&width=1600",
+      "natural": [
+        1446,
+        2166
+      ],
+      "shown": [
+        585,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 195
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/sand-day.png?v=1772094356&width=1600",
+      "natural": [
+        1446,
+        2166
+      ],
+      "shown": [
+        585,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 188
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_000_Close.jpg?v=1772264630&width=1600",
+      "natural": [
+        960,
+        1280
+      ],
+      "shown": [
+        318,
+        506
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 85
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_026.jpg?v=1772247798&width=1600",
+      "natural": [
+        1024,
+        683
+      ],
+      "shown": [
+        318,
+        506
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 52
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_021_Close.jpg?v=1772264365&width=1600",
+      "natural": [
+        960,
+        1280
+      ],
+      "shown": [
+        318,
+        506
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 53
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_008.jpg?v=1772247796&width=1600",
+      "natural": [
+        1024,
+        683
+      ],
+      "shown": [
+        318,
+        506
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 69
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_006.jpg?v=1772247796&width=1600",
+      "natural": [
+        1024,
+        1535
+      ],
+      "shown": [
+        318,
+        506
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 154
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_027.jpg?v=1772247798&width=1600",
+      "natural": [
+        1024,
+        683
+      ],
+      "shown": [
+        318,
+        506
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 70
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_030.jpg?v=1772247798&width=1600",
+      "natural": [
+        1024,
+        1535
+      ],
+      "shown": [
+        318,
+        506
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 151
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_041.jpg?v=1772247800&width=1600",
+      "natural": [
+        1024,
+        1536
+      ],
+      "shown": [
+        318,
+        506
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 98
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_005.jpg?v=1772247796&width=1600",
+      "natural": [
+        1024,
+        683
+      ],
+      "shown": [
+        358,
+        239
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 209
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_013.jpg?v=1772247797&width=1600",
+      "natural": [
+        1024,
+        1535
+      ],
+      "shown": [
+        1024,
+        1535
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 142
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_016.jpg?v=1772247797&width=1600",
+      "natural": [
+        1024,
+        683
+      ],
+      "shown": [
+        358,
+        239
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 175
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_024.jpg?v=1772247798&width=1600",
+      "natural": [
+        1024,
+        1535
+      ],
+      "shown": [
+        1024,
+        1535
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 214
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_002.jpg?v=1772247796&width=1600",
+      "natural": [
+        1024,
+        1535
+      ],
+      "shown": [
+        1024,
+        1535
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 158
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_032.jpg?v=1772247799&width=1600",
+      "natural": [
+        1024,
+        1535
+      ],
+      "shown": [
+        1024,
+        1535
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 380
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_042.jpg?v=1772247800&width=1600",
+      "natural": [
+        1024,
+        1535
+      ],
+      "shown": [
+        1024,
+        1535
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 92
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/Playfolly_048.jpg?v=1772247800&width=1600",
+      "natural": [
+        1024,
+        683
+      ],
+      "shown": [
+        358,
+        239
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 112
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/adapter-yellow.png?v=1772410640&width=1600",
+      "natural": [
+        910,
+        1638
+      ],
+      "shown": [
+        304,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/adapter-blue.png?v=1772410656&width=1600",
+      "natural": [
+        910,
+        1638
+      ],
+      "shown": [
+        304,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/adapter-green.png?v=1772410676&width=1600",
+      "natural": [
+        910,
+        1638
+      ],
+      "shown": [
+        304,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/adapter-sand.png?v=1772410692&width=1600",
+      "natural": [
+        910,
+        1638
+      ],
+      "shown": [
+        304,
+        547
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 17
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/hoop-yellow.png?v=1772410973&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 70
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/hoop-blue.png?v=1772410987&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 55
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/hoop-olive.png?v=1772505077&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 66
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/hoop-sand.png?v=1772411015&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 65
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/roof-yellow.png?v=1772410727&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 106
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/roof-blue.png?v=1772410744&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 76
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/roof-green.png?v=1772410762&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 74
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/roof-sand.png?v=1772410777&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 101
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/pulley-yellow.png?v=1772410806&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 85
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/pulley-blue.png?v=1772410826&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 90
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/pulley-green.png?v=1772410841&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 88
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/pulley-sand.png?v=1772410855&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 81
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/flag-yellow.png?v=1772410904&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/flag-blue.png?v=1772410918&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 51
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/flag-green.png?v=1772410933&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 51
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/flag-sand.png?v=1772410947&width=1600",
+      "natural": [
+        912,
+        1638
+      ],
+      "shown": [
+        304,
+        546
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 39
+    },
+    {
+      "src": "https://playfolly.com/cdn/shop/files/info_1fa6d5c2-76f1-4f3c-8412-c1a35b2673da.png?v=1772398453&width=1600",
+      "natural": [
+        821,
+        1088
+      ],
+      "shown": [
+        358,
+        474
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 71
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 108,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Geograph",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Geograph",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Geograph",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1219,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 6258 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":29,\"css\":13,\"js\":344,\"other-text\":1,\"image\":5760,\"font\":108,\"other\":3,\"json\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "344 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "4 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "209 KB https://playfolly.com/cdn/shop/files/yellow-day.png?v=1772094355&width=1600",
+        "209 KB https://playfolly.com/cdn/shop/files/Playfolly_005.jpg?v=1772247796&width=1600",
+        "214 KB https://playfolly.com/cdn/shop/files/Playfolly_024.jpg?v=1772247798&width=1600",
+        "380 KB https://playfolly.com/cdn/shop/files/Playfolly_032.jpg?v=1772247799&width=1600"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "8 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "960px file shown at 318px, 85 KB n/shop/files/Playfolly_000_Close.jpg?v=1772264630&width=1600",
+        "1024px file shown at 318px, 52 KB com/cdn/shop/files/Playfolly_026.jpg?v=1772247798&width=1600",
+        "960px file shown at 318px, 53 KB n/shop/files/Playfolly_021_Close.jpg?v=1772264365&width=1600",
+        "1024px file shown at 318px, 69 KB com/cdn/shop/files/Playfolly_008.jpg?v=1772247796&width=1600"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "41 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://playfolly.com/cdn/shop/files/yellow-day.png?v=1772094355&width=1600",
+        "https://playfolly.com/cdn/shop/files/blue-day.png?v=1772094356&width=1600",
+        "https://playfolly.com/cdn/shop/files/green-day.png?v=1772094356&width=1600",
+        "https://playfolly.com/cdn/shop/files/sand-day.png?v=1772094356&width=1600"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "33 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "s://playfolly.com/cdn/shop/files/Playfolly_000_Close.jpg?v=1772264630&width=1600",
+        "https://playfolly.com/cdn/shop/files/Playfolly_026.jpg?v=1772247798&width=1600",
+        "s://playfolly.com/cdn/shop/files/Playfolly_021_Close.jpg?v=1772264365&width=1600"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "15 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "209 KB ly.com/cdn/shop/files/yellow-day.png?v=1772094355&width=1600",
+        "195 KB olly.com/cdn/shop/files/blue-day.png?v=1772094356&width=1600",
+        "195 KB lly.com/cdn/shop/files/green-day.png?v=1772094356&width=1600"
+      ]
+    }
+  ]
+}

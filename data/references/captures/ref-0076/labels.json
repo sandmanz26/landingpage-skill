@@ -1,0 +1,134 @@
+{
+ "id": "ref-0076",
+ "url": "https://buyaneuron.braincanada.ca/",
+ "measured": "2026-12-23T04:53:53.393Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 14.8,
+   "titleS": 1.3,
+   "firstLoadKB": 3543,
+   "jsKB": 1160
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 DEC 10",
+   "category": "education",
+   "tags": [
+    "one page",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.32,
+    "ux": 8.28,
+    "innovation": 8.32
+   },
+   "about": "Buy a Neuron is an immersive 3D experience that makes brain science accessible and turns discovery into support for research."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "nonprofit",
+   "evidence": "facts: 'turns discovery into support for research'; read.md title 'Buy a neuron | Brain Canada Foundation'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "load-4500 'The brain contains 86 billion neurons.'; scroll frames: 'Scroll to explore the brain. Select a wonder to learn more.'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-0 frames: one brain centred, a small list of regions at the left, a button at top right"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "scroll-0 frames: the glowing brain alone in the centre of a dark field"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-4500 and phone: one short sentence at modest size; scroll frames: small list and labels"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500 'The brain contains 86 billion neurons.', phone: neutral sans"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "all frames: deep navy ground, cyan light on the brain"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: navy with glowing blue and one yellow-green region"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "read.md 'canvases: 1 (WebGL), largest covers 100%'; scroll-0 frames: rendered brain"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out"
+   ],
+   "evidence": "scroll-0 frames: the brain floats on the dark ground with no frame"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "state-change"
+   ],
+   "evidence": "load-1200 to load-4500: a ring draws, then the sentence appears; scroll-0 frames 1-3: a different brain region lights up as the selected list item changes"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen",
+    "scroll-jacking",
+    "tiny-text"
+   ],
+   "evidence": "load-1200/2500: ring progress on an empty screen; load-4500 to phone: cookie card over the scene; read.md 'page height 900px', every step 'did not scroll' while the brain changes; scroll frames: region list a few px high"
+  },
+  "brandDevice": "a glowing 3D brain whose regions light up one at a time",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Buy a neuron",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "One striking fact as the opening line",
+    "does": "gives the cause a scale before asking for anything"
+   },
+   {
+    "pattern": "Region list beside the object, each item lighting its part",
+    "does": "turns a dense subject into a short guided tour"
+   }
+  ],
+  "note": "Reader stopped at step 3; the page moves on wheel events only, so desktop frames all sit at 0px. Phone shows the opening sentence under a cookie card."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.32,
+   "ux": 8.28,
+   "innovation": 8.32,
+   "judges": 6
+  }
+ }
+}

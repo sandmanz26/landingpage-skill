@@ -1,0 +1,150 @@
+{
+ "id": "ref-0086",
+ "url": "https://voltlites.com/",
+ "measured": "2026-12-23T04:53:53.400Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis",
+    "three",
+    "barba"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 6,
+   "autoplay": 6,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 19.9,
+   "titleS": 20.5,
+   "firstLoadKB": 7797,
+   "jsKB": 994
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUN 18",
+   "category": "entertainment",
+   "tags": [
+    "animated",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.77,
+    "ux": 8.43,
+    "innovation": 8.37
+   },
+   "about": "Volt is an alighting company that provides creative solutions and top-tier equipment for entertainment productions worldwide."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "event",
+   "evidence": "facts gallery about: lighting company with equipment for entertainment productions; scroll-5388 project cards name festivals and venues"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-2690: \"Services\" tiles (Production Rental, Sales, Integration, Repairs); scroll-5388 \"Featured Rental Equipment\""
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-889: wordmark over a photo mosaic; scroll-2690 stepped service tiles; scroll-7194 a single giant letter"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "window-open",
+    "statement-band"
+   ],
+   "evidence": "scroll-889: VOLT wordmark and intro set over a mosaic of concert photos; scroll-7194 → scroll-8089: the wordmark letter O opens onto a stage photo (read.md step 8 svg scaled ×4.06); scroll-8988: one centred sentence on a yellow-green field with a small button"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-7194: one letter of the wordmark fills the screen; scroll-889 wordmark about a third of the width"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-2690 \"Services\", scroll-4494 \"Projects\", scroll-8988 sentence: plain grotesk; wordmark is a custom logo"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-3584: full acid yellow-green field; scroll-4494 to scroll-7194: yellow-green on dark green-black photos"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-3584 and scroll-8988: whole screen in saturated yellow-green"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product",
+    "video"
+   ],
+   "evidence": "scroll-889/1785: concert and stage photos; scroll-6285: a light fixture product shot; read.md \"videos: 6 (6 autoplay)\""
+  },
+  "pictureTreatment": {
+   "value": [
+    "collage",
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-889: photo mosaic around the wordmark; scroll-4494: edge-to-edge stage photo; scroll-5388: row of framed project cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "chapter-ground",
+    "reveal-on-entry",
+    "frame-grow"
+   ],
+   "evidence": "scroll-2690 white → scroll-3584 yellow → scroll-4494 dark ground; read.md step 1 \"faded in 17 (div.single-word…)\" and step 10 \"faded in 15\"; read.md step 8-10 svg scaled ×4.06 → ×1.53 as the letter opens onto the photo"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "tiny-text"
+   ],
+   "evidence": "load-2500/4500: pixel-tile loader with a percentage (read.md keyframes preloadLight, tileNumFlash); scroll-889 intro and scroll-6285 project list set in very small type"
+  },
+  "brandDevice": "the wordmark letters as giant shapes that open onto stage photos, in acid yellow-green",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not legible in frames (small yellow buttons in scroll-889, scroll-8988)",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "A letter of the logo grows into a window onto the work",
+    "does": "turns the brand mark into the transition between chapters"
+   },
+   {
+    "pattern": "Services as a row of coloured tiles stepping down",
+    "does": "lists the offer without icon cards and reads as one system"
+   },
+   {
+    "pattern": "Ground switches from white to full brand colour to dark per chapter",
+    "does": "marks each turn of the page with one strong move"
+   }
+  ],
+  "note": "Phone frame is a \"Confirm you are human\" security check: no phone layout was seen. Sector could also read as other (B2B equipment rental for productions)."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.77,
+   "ux": 8.43,
+   "innovation": 8.37,
+   "judges": 6
+  }
+ }
+}

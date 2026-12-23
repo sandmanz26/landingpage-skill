@@ -1,0 +1,75 @@
+{
+ "id": "ref-0013",
+ "url": "https://quitenice.com/",
+ "facts": {
+  "note": "closed on 2026-11-04; only the 2026-11-02 inspector screenshots exist (desktop-fold.png, mobile-fold.png, digest.md)"
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "desktop-fold.png: \"The Easy Breakfast for Gut Health\" over oatmeal bowls"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "desktop-fold.png: \"Cart (0)\", \"Try Now\", sale bar \"70% Off Everything\", \"Get Started\" button"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "desktop-fold.png: centred title and button over an arched photo, illustrated vines crossing its edges"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "desktop-fold.png: two-line title about 80px against 18px navigation"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "desktop-fold.png and mobile-fold.png: tightly set serif title \"The Easy Breakfast for Gut Health\""
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "desktop-fold.png: deep green on cream, a yellow pill button"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "desktop-fold.png: cream ground, green type, one soft yellow button"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "illustration"
+   ],
+   "evidence": "desktop-fold.png: top-down photo of oatmeal bowls; drawn leaves and vines at both sides"
+  },
+  "pictureTreatment": {
+   "value": [
+    "arched"
+   ],
+   "evidence": "desktop-fold.png and mobile-fold.png: the food photo sits in an arch-topped frame"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "digest.md: endless loops 7 (7 with text), pause control: no; page-text repeats the claim list three times"
+  },
+  "brandDevice": "an arched food photo with drawn vines growing over its edge",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Get Started",
+   "visitorFacts": "no",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "illustration breaking the photo frame",
+    "does": "drawn vines grow from outside the arched photo across its edge (desktop-fold.png), joining photo and illustration in one picture"
+   },
+   {
+    "pattern": "one centred column on both screens",
+    "does": "title, button and arched picture stack the same way on desktop and phone (mobile-fold.png)"
+   }
+  ],
+  "note": "No read-sheet.png: the site closed on 2026-11-04. Labelled from desktop-fold.png and mobile-fold.png only, with digest.md and page-text.txt for the marquee and reviews (\"Gut Feelings\" quotes). Nothing below the first screen was seen."
+ },
+ "scores": {}
+}

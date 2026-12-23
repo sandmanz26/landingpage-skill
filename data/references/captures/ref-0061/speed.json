@@ -1,0 +1,812 @@
+{
+  "target": "https://catskills-showcase.pages.dev/",
+  "url": "https://catskills-showcase.pages.dev/",
+  "time": "2026-12-23T04:33:44.058Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 9683,
+  "lcpMs": 5968,
+  "lcpElement": {
+    "time": 5968,
+    "size": 35621,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Stop dumping and replacing your entire litter box"
+  },
+  "fcpMs": 2196,
+  "titleMs": 1663,
+  "hasH1": true,
+  "blockingMs": 720,
+  "firstLoad": {
+    "kb": 891,
+    "requests": 57,
+    "byKind": {
+      "html": 122,
+      "js": 96,
+      "css": 19,
+      "image": 536,
+      "font": 118
+    }
+  },
+  "afterScroll": {
+    "kb": 1674,
+    "requests": 76,
+    "byKind": {
+      "html": 122,
+      "js": 96,
+      "css": 19,
+      "image": 1319,
+      "font": 118
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/noise-M-eIah7x.avif",
+      "natural": [
+        100,
+        100
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 10
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/border-line@2x.avif",
+      "natural": [
+        138,
+        139
+      ],
+      "shown": [
+        68,
+        68
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/card@2x.avif",
+      "natural": [
+        72,
+        72
+      ],
+      "shown": [
+        40,
+        40
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/burger-icon@2x.avif",
+      "natural": [
+        48,
+        36
+      ],
+      "shown": [
+        24,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/burger-close-icon@2x.avif",
+      "natural": [
+        48,
+        36
+      ],
+      "shown": [
+        24,
+        18
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/hero-image@2x.avif",
+      "natural": [
+        1591,
+        2087
+      ],
+      "shown": [
+        274,
+        359
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 169
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/hero-image-left-top@2x.avif",
+      "natural": [
+        261,
+        319
+      ],
+      "shown": [
+        44,
+        53
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/hero-image-left-bottom@2x.avif",
+      "natural": [
+        115,
+        166
+      ],
+      "shown": [
+        19,
+        28
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/hero-image-top-right@2x.avif",
+      "natural": [
+        440,
+        367
+      ],
+      "shown": [
+        77,
+        64
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/hero-image-top-right-2@2x.avif",
+      "natural": [
+        168,
+        113
+      ],
+      "shown": [
+        28,
+        19
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/hero-image-bottom-right@2x.avif",
+      "natural": [
+        115,
+        166
+      ],
+      "shown": [
+        19,
+        28
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/hero-card-1@2x.avif",
+      "natural": [
+        430,
+        390
+      ],
+      "shown": [
+        174,
+        158
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/hero-card-2@2x.avif",
+      "natural": [
+        430,
+        390
+      ],
+      "shown": [
+        174,
+        158
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 10
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/routine2@2x.avif",
+      "natural": [
+        1412,
+        1492
+      ],
+      "shown": [
+        358,
+        378
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 52
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/white-heart@2x.avif",
+      "natural": [
+        234,
+        225
+      ],
+      "shown": [
+        57,
+        55
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/white-heart-2@2x.avif",
+      "natural": [
+        112,
+        107
+      ],
+      "shown": [
+        29,
+        27
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/white-heart-3@2x.avif",
+      "natural": [
+        102,
+        107
+      ],
+      "shown": [
+        25,
+        26
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/testimonial-avatar-1@2x.avif",
+      "natural": [
+        148,
+        148
+      ],
+      "shown": [
+        75,
+        75
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/testimonial-avatar-2@2x.avif",
+      "natural": [
+        148,
+        148
+      ],
+      "shown": [
+        75,
+        75
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/timline-cat-1@2x.avif",
+      "natural": [
+        880,
+        1020
+      ],
+      "shown": [
+        280,
+        324
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 43
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/timline-cat-2@2x.avif",
+      "natural": [
+        880,
+        1020
+      ],
+      "shown": [
+        280,
+        324
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 103
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/timline-cat-3@2x.avif",
+      "natural": [
+        880,
+        1020
+      ],
+      "shown": [
+        280,
+        324
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 44
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/timline-cat-4@2x.avif",
+      "natural": [
+        880,
+        1020
+      ],
+      "shown": [
+        280,
+        324
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 29
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/product-small@2x.avif",
+      "natural": [
+        247,
+        336
+      ],
+      "shown": [
+        124,
+        169
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 11
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/paw-left-long@2x.avif",
+      "natural": [
+        806,
+        1932
+      ],
+      "shown": [
+        295,
+        435
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 77
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/paw-right-long@2x.avif",
+      "natural": [
+        806,
+        1932
+      ],
+      "shown": [
+        295,
+        435
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 75
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/philosophy@2x.avif",
+      "natural": [
+        1412,
+        1630
+      ],
+      "shown": [
+        358,
+        413
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 42
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/philosophy-card-image@2x.avif",
+      "natural": [
+        458,
+        338
+      ],
+      "shown": [
+        230,
+        170
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 8
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/image@2x.avif",
+      "natural": [
+        2304,
+        1650
+      ],
+      "shown": [
+        358,
+        185
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 44
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/review-image-1@2x.avif",
+      "natural": [
+        928,
+        1040
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 37
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/review-image-2@2x.avif",
+      "natural": [
+        928,
+        1040
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/review-image-3@2x.avif",
+      "natural": [
+        928,
+        1040
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 13
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/review-image-4@2x.avif",
+      "natural": [
+        928,
+        1040
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 26
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/new-routine-image1@2x.avif",
+      "natural": [
+        840,
+        984
+      ],
+      "shown": [
+        352,
+        412
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 32
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/new-routine-image2@2x.avif",
+      "natural": [
+        840,
+        984
+      ],
+      "shown": [
+        352,
+        412
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 25
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/guide-arrow@4x.avif",
+      "natural": [
+        291,
+        48
+      ],
+      "shown": [
+        70,
+        70
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/tail@2x.avif",
+      "natural": [
+        5180,
+        1440
+      ],
+      "shown": [
+        800,
+        222
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 133
+    },
+    {
+      "src": "https://catskills-showcase.pages.dev/assets/banner-bg@4x.avif",
+      "natural": [
+        7680,
+        2204
+      ],
+      "shown": [
+        390,
+        112
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 27
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 118,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Instrument Serif",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Instrument Serif",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      },
+      {
+        "family": "Instrument Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Instrument Sans",
+        "weight": "400",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1103,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 6.0 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "h1 Stop dumping and replacing your entire litter box"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 720 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "8 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1591px file shown at 274px, 169 KB tps://catskills-showcase.pages.dev/assets/hero-image@2x.avif",
+        "1412px file shown at 358px, 52 KB https://catskills-showcase.pages.dev/assets/routine2@2x.avif",
+        "880px file shown at 280px, 43 KB ://catskills-showcase.pages.dev/assets/timline-cat-1@2x.avif",
+        "880px file shown at 280px, 103 KB ://catskills-showcase.pages.dev/assets/timline-cat-2@2x.avif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "2 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://catskills-showcase.pages.dev/assets/testimonial-avatar-1@2x.avif",
+        "https://catskills-showcase.pages.dev/assets/testimonial-avatar-2@2x.avif"
+      ]
+    }
+  ]
+}

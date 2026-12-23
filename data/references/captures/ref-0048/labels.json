@@ -1,0 +1,104 @@
+{
+ "id": "ref-0048",
+ "url": "https://www.100lostspecies.com/",
+ "measured": "2026-12-23T04:53:53.357Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "loader",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 5.2,
+   "titleS": null,
+   "firstLoadKB": 3868,
+   "jsKB": 562
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUL 7",
+   "category": "education",
+   "tags": [
+    "grid",
+    "responsive",
+    "scroll"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.83,
+    "ux": 8.83,
+    "innovation": 8.67
+   },
+   "about": "A digital memorial that unfolds across time. In 100 seconds, 100 lost species are remembered, before the site itself disappears."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "nonprofit",
+   "evidence": "phone 390: 'it's a digital memorial, a wake-up call for humanity ... Fight for what we still have'; gallery lists education"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "gallery about: 'In 100 seconds, 100 lost species are remembered'; phone 390 title '100 Lost Species, A Journey Through Extinction'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500 and phone 390: centred title, paragraph and button on black, fragments scattered around the edges"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-4500: three-line centred title a few times the body size, not full width"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone 390: light high-contrast serif for '100 Lost Species, A Journey Through Extinction', grotesk for the paragraph"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-2500 to scroll frames: black ground with white type and grey fragments"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-4500: white and grey on black only, no accent colour"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "entrance-gate"
+   ],
+   "evidence": "load-400 and load-1200: black screen with no text (read.md: 0 text elements at all four load times); phone 390 and scroll frames: an 'Enter' button the visitor must press, the page does not scroll"
+  },
+  "brandDevice": "a field of drifting fragments around a memorial title",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Enter",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Quiet serif title centred on black with debris drifting around it",
+    "does": "sets a solemn, memorial tone before any content is shown"
+   }
+  ],
+  "note": "Seen only up to the entrance gate: the experience behind 'Enter' was not read (read.md: page did not scroll, 900px). Credit line names the studios; the site is a memorial project rather than a business."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.83,
+   "ux": 8.83,
+   "innovation": 8.67,
+   "judges": 6
+  }
+ }
+}

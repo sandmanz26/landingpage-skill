@@ -1,0 +1,102 @@
+{
+ "id": "ref-0044",
+ "url": "https://surfing.academy/",
+ "measured": "2026-12-23T04:04:28.589Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 5.8,
+   "titleS": null,
+   "firstLoadKB": 1426,
+   "jsKB": 257
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "sport",
+   "evidence": "title 'surf trips & academy | Andrey Khurtin'; phone: 'your surfing progress (starts here)'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-1698: schedule of surf trips with dates and 'learn more'; scroll-4262: '(online training that really works)'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500 and scroll-844: hand-drawn figures, scribbles and stickers placed around the headline; scroll-1698: list rows below"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "phone: headline about three times the body size; scroll-844: smaller section titles in lowercase"
+  },
+  "typeStyle": {
+   "value": "rounded",
+   "evidence": "phone: 'your surfing progress (starts here)' in a soft, rounded lowercase face"
+  },
+  "colour": {
+   "value": "full-palette",
+   "evidence": "scroll-1698 to scroll-3407: red bar and buttons, teal-green panels, light grey ground, pale blue surfboards"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "phone: red 'join the next surf trip' button with a black offset shadow; scroll-3407: saturated green panel"
+  },
+  "imagery": {
+   "value": [
+    "illustration",
+    "photo-real"
+   ],
+   "evidence": "scroll-844: line drawing of four surfers carrying a board; scroll-3407 and scroll-7683: surf and trip-group photos"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll-6828 to scroll-8538: vlog photos in rectangles with captions to the right; scroll-2553: photo inside a green panel"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "reveal-on-entry"
+   ],
+   "evidence": "load-1200 header only, load-4500 headline and drawing in place (read.md: opacity and transform 2000ms on the hero group); read.md steps 2 and 6-8: elements fade in as sections enter"
+  },
+  "brandDevice": "a hand-drawn surf crew and scribbled doodles around lowercase rounded type",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "join the next surf trip",
+   "visitorFacts": "yes",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "Trip schedule as rows on the home page",
+    "does": "each trip gets a row with place, wave and date tags and its own button, so the next date is found without a separate page"
+   },
+   {
+    "pattern": "Doodles carry a one-person brand",
+    "does": "drawn figures, scribbled arrows and sticker marks make a coach's site feel personal without a photo shoot"
+   },
+   {
+    "pattern": "Vlog list as proof",
+    "does": "trip photos with place tags and dates show the trips really happen, beside a reviews block (scroll-5972)"
+   }
+  ],
+  "note": "Load-400 is blank and the headline appears only by 4500ms (entrance fact: none)."
+ },
+ "scores": {}
+}

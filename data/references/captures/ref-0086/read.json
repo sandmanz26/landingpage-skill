@@ -1,0 +1,475 @@
+{
+  "url": "https://voltlites.com/",
+  "readAt": "2026-12-23T04:18:20.648Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 5,
+      "visibleText": 0
+    },
+    {
+      "atMs": 2500,
+      "running": 6,
+      "visibleText": 29
+    },
+    {
+      "atMs": 4500,
+      "running": 5,
+      "visibleText": 29
+    }
+  ],
+  "scroll": [
+    {
+      "at": 889,
+      "scrolledPx": 840,
+      "pinned": {
+        "count": 85,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      },
+      "slower": {
+        "count": 10,
+        "examples": [
+          "<div.w-[74px]> ×0.23",
+          "<a.block> ×0.23",
+          "<svg> ×0.23",
+          "<path> ×0.24"
+        ]
+      },
+      "fadedIn": {
+        "count": 17,
+        "examples": [
+          "<div.absolute>",
+          "<strong>",
+          "<div.single-word>",
+          "<div.single-word>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<h1.h4>"
+        ]
+      },
+      "scaled": {
+        "count": 10,
+        "examples": [
+          "<div.max-md:absolute> ×0.79",
+          "<img.fill-image> ×0.92",
+          "<img.fill-image> ×0.92",
+          "<img.fill-image> ×0.92"
+        ]
+      }
+    },
+    {
+      "at": 1785,
+      "scrolledPx": 887,
+      "pinned": {
+        "count": 85,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      },
+      "slower": {
+        "count": 5,
+        "examples": [
+          "<a.block> ×0.38",
+          "<svg> ×0.38",
+          "<picture.max-md:hidden> ×0.12",
+          "<picture.max-md:hidden> ×0.12"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.md:opacity-0>"
+        ]
+      },
+      "scaled": {
+        "count": 9,
+        "examples": [
+          "<div.max-md:absolute> ×0.69",
+          "<img.fill-image> ×0.90",
+          "<img.fill-image> ×0.90",
+          "<img.fill-image> ×0.90"
+        ]
+      }
+    },
+    {
+      "at": 2690,
+      "scrolledPx": 893,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      },
+      "slower": {
+        "count": 66,
+        "examples": [
+          "<section.h-screen> ×0.30",
+          "<span.noise> ×0.30",
+          "<div.absolute> ×0.30",
+          "<div.max-md:absolute> ×0.30"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.absolute>",
+          "<div.absolute>"
+        ]
+      }
+    },
+    {
+      "at": 3584,
+      "scrolledPx": 886,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      },
+      "slower": {
+        "count": 10,
+        "examples": [
+          "<div.bg-white> ×0.80",
+          "<div.stickyNO> ×0.80",
+          "<div.noise> ×0.80",
+          "<div.min-h-screen> ×0.80"
+        ]
+      }
+    },
+    {
+      "at": 4494,
+      "scrolledPx": 894,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      }
+    },
+    {
+      "at": 5388,
+      "scrolledPx": 888,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      }
+    },
+    {
+      "at": 6285,
+      "scrolledPx": 886,
+      "pinned": {
+        "count": 40,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      }
+    },
+    {
+      "at": 7194,
+      "scrolledPx": 895,
+      "pinned": {
+        "count": 41,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      },
+      "slower": {
+        "count": 3,
+        "examples": [
+          "<div.absolute> ×0.85",
+          "<div.absolute> ×0.85",
+          "<div.flex> ×0.85"
+        ]
+      },
+      "faster": {
+        "count": 5,
+        "examples": [
+          "<svg> ×1.26",
+          "<path> ×1.23",
+          "<path> ×1.26",
+          "<path> ×1.23"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<svg> ×4.06"
+        ]
+      }
+    },
+    {
+      "at": 8089,
+      "scrolledPx": 889,
+      "pinned": {
+        "count": 44,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      },
+      "slower": {
+        "count": 5,
+        "examples": [
+          "<svg> ×0.62",
+          "<path> ×0.59",
+          "<path> ×0.62",
+          "<path> ×0.59"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<svg> ×2.14"
+        ]
+      }
+    },
+    {
+      "at": 8988,
+      "scrolledPx": 888,
+      "pinned": {
+        "count": 86,
+        "examples": [
+          "<div>",
+          "<div.grid-column>",
+          "<div.grid-column>",
+          "<div.grid-column>"
+        ]
+      },
+      "slower": {
+        "count": 5,
+        "examples": [
+          "<svg> ×0.62",
+          "<path> ×0.59",
+          "<path> ×0.62",
+          "<path> ×0.59"
+        ]
+      },
+      "fadedIn": {
+        "count": 15,
+        "examples": [
+          "<div.absolute>",
+          "<div.single-word>",
+          "<div.single-word>",
+          "<div.single-word>"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<svg> ×1.53"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "scrollTrigger",
+      "lenis",
+      "three",
+      "barba"
+    ],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": false
+      },
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "rotating",
+        "durationMs": 8000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<em>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "rotating",
+        "durationMs": 8000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<em>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "rotating",
+        "durationMs": 8000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<em>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "rotating",
+        "durationMs": 8000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<em>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "rotating",
+        "durationMs": 8000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<em>"
+      }
+    ],
+    "keyframes": [
+      "moveUpDown1",
+      "moveUpDown2",
+      "moveUpDown3",
+      "moveUpDown4",
+      "rotating",
+      "mappulse",
+      "preloadLight",
+      "preloadDark",
+      "tileNumFlash",
+      "marquee"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 3,
+    "transitions": [
+      {
+        "rule": "letter-spacing · 0.4s · ease",
+        "uses": 15
+      },
+      {
+        "rule": "transform · 0.5s · cubic-bezier(0.66, 0, 0.34, 1)",
+        "uses": 8
+      },
+      {
+        "rule": "opacity · 0.6s · ease",
+        "uses": 6
+      },
+      {
+        "rule": "transform · 0.3s · cubic-bezier(0.66, 0, 0.34, 1)",
+        "uses": 6
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.15s · ease-in-out",
+        "uses": 5
+      },
+      {
+        "rule": "transform · 0.5s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "color, opacity, background-size · 0.3s, 0.3s, 0.3s · ease, ease, cubic-bezier(0.66, 0, 0.34, 1)",
+        "uses": 4
+      },
+      {
+        "rule": "all · 0.5s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "transform · 0.5s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 3
+      },
+      {
+        "rule": "opacity · 0.4s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "max-height, opacity · 0.4s, 0.5s · ease, ease",
+        "uses": 2
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<section#home-hero.h-screen.sticky>",
+        "height": 900
+      },
+      {
+        "el": "<div#projects-intro.pointer-events-none.sticky>",
+        "height": 900
+      },
+      {
+        "el": "<div.sticky.top-0>",
+        "height": 0
+      },
+      {
+        "el": "<div.sticky.top-0>",
+        "height": 0
+      },
+      {
+        "el": "<div.flex.items-center>",
+        "height": 900
+      },
+      {
+        "el": "<div#cta-section.h-screen.sticky>",
+        "height": 900
+      }
+    ],
+    "videos": 6,
+    "autoplayVideos": 6,
+    "pageHeight": 11829,
+    "title": "Volt - Lighting the Future of Entertainment"
+  },
+  "hover": [],
+  "phone": {
+    "note": "100 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 27
+}

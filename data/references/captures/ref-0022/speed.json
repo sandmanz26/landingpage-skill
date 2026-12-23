@@ -1,0 +1,986 @@
+{
+  "target": "https://theothersideoftruth.com/",
+  "url": "https://theothersideoftruth.com/",
+  "time": "2026-12-23T04:01:35.621Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30252,
+  "lcpMs": 1656,
+  "lcpElement": {
+    "time": 1656,
+    "size": 4950,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "RUSSIA-UKRAINE WAR"
+  },
+  "fcpMs": 1656,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 809,
+  "firstLoad": {
+    "kb": 2617,
+    "requests": 44,
+    "byKind": {
+      "html": 48,
+      "js": 801,
+      "image": 1665,
+      "font": 103,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 2617,
+    "requests": 44,
+    "byKind": {
+      "html": 48,
+      "js": 801,
+      "image": 1665,
+      "font": 103,
+      "other-text": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://theothersideoftruth.com/image/cities/borodyanka/1.jpg",
+      "natural": [
+        432,
+        432
+      ],
+      "shown": [
+        146,
+        146
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 40
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/kharkiv/1.jpg",
+      "natural": [
+        432,
+        432
+      ],
+      "shown": [
+        146,
+        146
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/mariupol/1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        146,
+        146
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/irpin/1.jpg",
+      "natural": [
+        432,
+        432
+      ],
+      "shown": [
+        146,
+        146
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 83
+    },
+    {
+      "src": "https://theothersideoftruth.com/",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        137,
+        42
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 48
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/start-war/ukraine/1.jpg",
+      "natural": [
+        433,
+        577
+      ],
+      "shown": [
+        161,
+        202
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 149
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/start-war/ukraine/2.jpg",
+      "natural": [
+        433,
+        577
+      ],
+      "shown": [
+        182,
+        215
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 69
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/start-war/ukraine/3.jpg",
+      "natural": [
+        433,
+        577
+      ],
+      "shown": [
+        168,
+        206
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 131
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/start-war/ukraine/4.jpg",
+      "natural": [
+        433,
+        577
+      ],
+      "shown": [
+        156,
+        198
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 94
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/start-war/ukraine/5.png",
+      "natural": [
+        432,
+        576
+      ],
+      "shown": [
+        157,
+        199
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 246
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/start-war/ukraine/6.jpg",
+      "natural": [
+        433,
+        576
+      ],
+      "shown": [
+        159,
+        200
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 68
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/start-war/ukraine/7.jpg",
+      "natural": [
+        433,
+        576
+      ],
+      "shown": [
+        141,
+        187
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 149
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/start-war/ukraine/8.jpg",
+      "natural": [
+        433,
+        577
+      ],
+      "shown": [
+        174,
+        210
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 80
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/kyiv/1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        303,
+        289
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/bucha/1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        303,
+        289
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/kyiv/2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        126,
+        154
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/mykolaiv/1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        126,
+        154
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/irpin/2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        126,
+        154
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/zaporizhzhia/1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        126,
+        154
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/kharkiv/2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        126,
+        154
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/bucha/2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        126,
+        154
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/mariupol/2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        126,
+        154
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/cities/borodyanka/2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        126,
+        154
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/3.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/4.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/5.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/6.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/7.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/8.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/9.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/10.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/11.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/12.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/13.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/14.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/15.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/16.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/17.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/18.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/19.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/destructions-small/ukraine/20.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        86,
+        86
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/bg/reason.jpg",
+      "natural": [
+        1920,
+        7500
+      ],
+      "shown": [
+        390,
+        2828
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 391
+    },
+    {
+      "src": "https://theothersideoftruth.com/image/qr.png",
+      "natural": [
+        156,
+        157
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 103,
+    "formats": [
+      "ttf",
+      "otf"
+    ],
+    "faces": [
+      {
+        "family": "Nitti-Normal",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "HelveticaNeueCyr-Heavy",
+        "weight": "900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "HelveticaNeueCyr-Roman",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1338,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 809 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 2617 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":48,\"js\":801,\"image\":1665,\"font\":103,\"other-text\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "801 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "2 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "246 KB https://theothersideoftruth.com/image/start-war/ukraine/5.png",
+        "391 KB https://theothersideoftruth.com/image/bg/reason.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "2 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "433px file shown at 141px, 149 KB ttps://theothersideoftruth.com/image/start-war/ukraine/7.jpg",
+        "1920px file shown at 390px, 391 KB https://theothersideoftruth.com/image/bg/reason.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "44 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://theothersideoftruth.com/image/cities/borodyanka/1.jpg",
+        "https://theothersideoftruth.com/image/cities/kharkiv/1.jpg",
+        "https://theothersideoftruth.com/image/cities/mariupol/1.jpg",
+        "https://theothersideoftruth.com/image/cities/irpin/1.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "5 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "149 KB ttps://theothersideoftruth.com/image/start-war/ukraine/1.jpg",
+        "131 KB ttps://theothersideoftruth.com/image/start-war/ukraine/3.jpg",
+        "246 KB ttps://theothersideoftruth.com/image/start-war/ukraine/5.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf, otf: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "3 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

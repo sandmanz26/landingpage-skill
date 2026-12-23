@@ -1,0 +1,254 @@
+{
+  "target": "https://drone.riotters.com/",
+  "url": "https://drone.riotters.com/",
+  "time": "2026-12-23T04:32:50.095Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 22221,
+  "lcpMs": 8712,
+  "lcpElement": {
+    "time": 8712,
+    "size": 104907,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "inspection"
+  },
+  "fcpMs": 3020,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 1112,
+  "firstLoad": {
+    "kb": 3206,
+    "requests": 25,
+    "byKind": {
+      "html": 21,
+      "font": 58,
+      "css": 10,
+      "js": 762,
+      "svg": 3,
+      "image": 1,
+      "other": 2352
+    }
+  },
+  "afterScroll": {
+    "kb": 7126,
+    "requests": 34,
+    "byKind": {
+      "html": 21,
+      "font": 58,
+      "css": 10,
+      "js": 762,
+      "svg": 5,
+      "image": 111,
+      "other": 2352,
+      "video": 3809
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://drone.riotters.com/nav/aevion.svg?dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M",
+      "natural": [
+        28,
+        28
+      ],
+      "shown": [
+        28,
+        28
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://drone.riotters.com/_next/image?url=%2Fcapabilities%2Fscan.webp&w=828&q=75&dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M",
+      "natural": [
+        390,
+        298
+      ],
+      "shown": [
+        430,
+        362
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://drone.riotters.com/_next/image?url=%2Fcapabilities%2Fconnection.webp&w=828&q=75&dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M",
+      "natural": [
+        390,
+        440
+      ],
+      "shown": [
+        430,
+        362
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://drone.riotters.com/_next/image?url=%2Fcapabilities%2Fcompactness.webp&w=828&q=75&dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M",
+      "natural": [
+        390,
+        298
+      ],
+      "shown": [
+        374,
+        315
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://drone.riotters.com/software/plus-small.svg?dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M",
+      "natural": [
+        20,
+        20
+      ],
+      "shown": [
+        16,
+        16
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://drone.riotters.com/footer/riotters.svg?dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M",
+      "natural": [
+        94,
+        16
+      ],
+      "shown": [
+        94,
+        16
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 58,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "switzer",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "protoMono",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/a6dad97d9634a72d.js?dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M"
+  ],
+  "domNodes": 2056,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 8.7 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "span inspection"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1112 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3206 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":21,\"font\":58,\"css\":10,\"js\":762,\"svg\":3,\"image\":1,\"other\":2352}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "762 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "3 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "?url=%2Fcapabilities%2Fscan.webp&w=828&q=75&dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M",
+        "2Fcapabilities%2Fconnection.webp&w=828&q=75&dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M",
+        "Fcapabilities%2Fcompactness.webp&w=828&q=75&dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/a6dad97d9634a72d.js?dpl=dpl_2gH45Gdvabtoz9RS4F51xzCde16M"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2056 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

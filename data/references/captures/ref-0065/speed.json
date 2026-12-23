@@ -1,0 +1,56 @@
+{
+  "target": "https://sunty.ae/",
+  "url": "https://sunty.ae/",
+  "time": "2026-12-23T04:35:31.888Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://sunty.ae/",
+  "loadMs": 554,
+  "lcpMs": null,
+  "lcpElement": null,
+  "fcpMs": null,
+  "titleMs": null,
+  "hasH1": null,
+  "blockingMs": null,
+  "firstLoad": {
+    "kb": 64,
+    "requests": 1,
+    "byKind": {
+      "html": 64
+    }
+  },
+  "afterScroll": {
+    "kb": 64,
+    "requests": 1,
+    "byKind": {
+      "html": 64
+    }
+  },
+  "estimatedCompression": true,
+  "images": [],
+  "fonts": {
+    "files": 0,
+    "kb": 0,
+    "formats": [],
+    "faces": []
+  },
+  "headScripts": [],
+  "domNodes": null,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The throttled load did not finish: page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://sunty.ae/"
+    }
+  ]
+}

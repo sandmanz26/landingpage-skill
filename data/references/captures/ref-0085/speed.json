@@ -1,0 +1,118 @@
+{
+  "target": "https://surya-aditya.com/",
+  "url": "https://surya-aditya.com/",
+  "time": "2026-12-23T04:46:21.401Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 26872,
+  "lcpMs": 1800,
+  "lcpElement": {
+    "time": 1800,
+    "size": 31416,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "SURYA ADITYA"
+  },
+  "fcpMs": 1800,
+  "titleMs": 1798,
+  "hasH1": true,
+  "blockingMs": 21299,
+  "firstLoad": {
+    "kb": 4812,
+    "requests": 25,
+    "byKind": {
+      "html": 7,
+      "font": 49,
+      "css": 8,
+      "js": 99,
+      "image": 383,
+      "other": 96,
+      "video": 4171
+    }
+  },
+  "afterScroll": {
+    "kb": 4812,
+    "requests": 25,
+    "byKind": {
+      "html": 7,
+      "font": 49,
+      "css": 8,
+      "js": 99,
+      "image": 383,
+      "other": 96,
+      "video": 4171
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://surya-aditya.com/ho/ho.webp",
+      "natural": [
+        3178,
+        3840
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 168
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 49,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "p",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "p",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 460,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 21299 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4812 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":7,\"font\":49,\"css\":8,\"js\":99,\"image\":383,\"other\":96,\"video\":4171}"
+      ]
+    }
+  ]
+}

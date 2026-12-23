@@ -1,0 +1,103 @@
+{
+ "id": "ref-0018",
+ "url": "https://www.squadeasy.com/en/",
+ "measured": "2026-12-23T04:04:28.572Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "light",
+   "lcpS": 3.1,
+   "titleS": 2.1,
+   "firstLoadKB": 747,
+   "jsKB": 224
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "phone: \"Talk to us\"; scroll-1800 \"Employees' favourite team-building app\"; scroll-900 phone app mock"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll frames: hero, app, customers, cohesion, figures, engagement, customisation"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-1200: centred headline with portraits scattered and tilted around it; scroll-1800 photos and stickers clustered"
+  },
+  "compositions": {
+   "value": [
+    "scale-scatter"
+   ],
+   "evidence": "load-1200: portraits at several sizes around the headline with empty space; scroll-5400 cluster of photos and notes"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-1200 and phone: five-line all-caps headline filling the column"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "load-1200 and phone: heavy narrow all-caps \"YOU'VE NEVER BEEN SO CLOSE TO BRINGING YOUR EMPLOYEES CLOSER TOGETHER\""
+  },
+  "colour": {
+   "value": "full-palette",
+   "evidence": "load frames sand ground, pink accent words, scroll-2700 blue band, scroll-6300 lavender, scroll-8100 lime"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-6300/8100: saturated lavender and lime bands"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "ui"
+   ],
+   "evidence": "load-1200 portraits; scroll-5400 cyclist photo; scroll-900/7200 app screens in a phone"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted",
+    "collage",
+    "cut-out"
+   ],
+   "evidence": "load-1200 rotated portraits (read.md rotated 9°, -7°); scroll-1800 photos with sticky notes; scroll-9000 cut-out people"
+  },
+  "motionRecipes": {
+   "value": [
+    "scatter-land"
+   ],
+   "evidence": "read.md step 2 and 7-8: post-it images fade in one by one; step 1 hero images rotate and move slower than the scroll"
+  },
+  "brandDevice": "tilted photos and sticky notes like a team pinboard",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Request a demo",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "figures on sticky notes",
+    "does": "small stats are written on tilted coloured notes stuck to photos (scroll-1800/4500), proof inside the picture"
+   },
+   {
+    "pattern": "two-tone headline",
+    "does": "the second half of the headline turns pink to carry the promise (load-1200)"
+   }
+  ],
+  "note": "Cookie banner stays in the lower left across all scroll frames. scroll-2700: \"MORE THAN 8 LOYAL CUSTOMERS\" shows a number mid-count (read.md step 3 faded in \"8\")."
+ },
+ "scores": {}
+}

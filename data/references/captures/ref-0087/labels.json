@@ -1,0 +1,130 @@
+{
+ "id": "ref-0087",
+ "url": "https://www.k95.it/",
+ "measured": "2026-12-23T04:53:53.400Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 4
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 8.2,
+   "titleS": null,
+   "firstLoadKB": 2209,
+   "jsKB": 536
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUL 8",
+   "category": "agency",
+   "tags": [
+    "animated",
+    "typographic",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.73,
+    "ux": 8.75,
+    "innovation": 8.82
+   },
+   "about": "A bold and immersive portfolio website for Studio K95, blending graphic design, motion, interaction and a dark editorial aesthetic"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "facts gallery about: portfolio website for Studio K95 (graphic design, motion)"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "phone: \"12 / 22 lavori\" counter and RINGS / SPIRAL view toggle; load-1200 nav \"Tutti i progetti\""
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "load-2500 to scroll-10: project pictures float in a 3D ring at many angles around a voxel sculpture"
+  },
+  "compositions": {
+   "value": [
+    "scale-scatter"
+   ],
+   "evidence": "scroll-01 to scroll-10: project pictures at many sizes scattered across the blue field with empty space between"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-1200 to scroll-10: only small nav text and a small logo; pictures carry the screen"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: \"MENU\", \"RINGS\", \"SPIRAL\", \"12 / 22 lavori\" in a plain grotesk"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-1200 to phone: electric blue ground with white type and white voxel sculpture"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-1200: the whole screen saturated electric blue"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-product"
+   ],
+   "evidence": "scroll-01 to scroll-10: white voxel sculpture (head, rose) in the centre; floating pictures of printed work, cards and posters"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted",
+    "collage"
+   ],
+   "evidence": "scroll-01 to scroll-10: pictures turned at different angles in 3D space and overlapping each other"
+  },
+  "avoid": {
+   "value": [
+    "scroll-jacking",
+    "tiny-text"
+   ],
+   "evidence": "read.md \"the page does not scroll\" while scroll-01 to scroll-10 show the ring turning and the sculpture changing on wheel; desktop nav and footer text a few pixels high"
+  },
+  "brandDevice": "project pictures orbiting a morphing white voxel sculpture on an electric-blue field",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Tutti i progetti",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "One saturated ground colour behind every project picture",
+    "does": "makes very different works read as one studio"
+   },
+   {
+    "pattern": "A view toggle (ring / spiral) with a work counter",
+    "does": "gives the visitor control and a sense of how much there is"
+   }
+  ],
+  "note": "Motion is wheel-driven 3D (ring rotates, central voxel form morphs between a head and a rose); no recipe in the list matches it."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.73,
+   "ux": 8.75,
+   "innovation": 8.82,
+   "judges": 6
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "ref-0024",
+ "url": "https://2019.makemepulse.com/",
+ "measured": "2026-12-23T04:04:28.575Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "loader",
+  "length": "short",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 13.6,
+   "titleS": null,
+   "firstLoadKB": 24410,
+   "jsKB": 791
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "read.md title: 'Nomadic Tribe — makemepulse' (a studio's own experience piece)"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll 0 px frames: cream disc on a slate-blue ground, slate type"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load 1200 ms and scroll 0 px: muted slate blue and cream only"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "read.md: canvases 3 (WebGL), largest covers 100% of the first screen"
+  },
+  "motionRecipes": {
+   "value": [
+    "draw-line"
+   ],
+   "evidence": "load 2500 to 4500 ms and phone 390: a thin line grows down the screen as the loading indicator"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "entrance-gate"
+   ],
+   "evidence": "load 400-4500 ms: blank then a growing line with 'Best experienced with sound'; scroll 0 px frames: a disc 'NOMA (Enter) TRIBE' that the page never passes (read.md: the page does not scroll)"
+  },
+  "brandDevice": "a single disc with an Enter button between the two words of the name",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Enter",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Loading shown as one line drawing itself",
+    "does": "gives the wait a calm, legible progress mark instead of a spinner"
+   }
+  ],
+  "note": "Seen only as a loader and an Enter gate: the WebGL experience behind it was never reached; layout, type and pictures are not labelled."
+ },
+ "scores": {}
+}

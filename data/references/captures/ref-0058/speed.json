@@ -1,0 +1,400 @@
+{
+  "target": "https://yaas-energy.com/",
+  "url": "https://yaas-energy.com/",
+  "time": "2026-12-23T04:32:20.752Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30247,
+  "lcpMs": 5080,
+  "lcpElement": {
+    "time": 5080,
+    "size": 77168,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "YAAS"
+  },
+  "fcpMs": 2164,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 1627,
+  "firstLoad": {
+    "kb": 1326,
+    "requests": 33,
+    "byKind": {
+      "html": 15,
+      "font": 106,
+      "js": 370,
+      "css": 10,
+      "image": 610,
+      "svg": 68,
+      "other": 148
+    }
+  },
+  "afterScroll": {
+    "kb": 3667,
+    "requests": 55,
+    "byKind": {
+      "html": 15,
+      "font": 106,
+      "js": 371,
+      "css": 10,
+      "image": 2950,
+      "svg": 68,
+      "other": 148
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://yaas-energy.com/icons/arrow-left.svg",
+      "natural": [
+        62,
+        62
+      ],
+      "shown": [
+        44,
+        54
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://yaas-energy.com/icons/arrow-right.svg",
+      "natural": [
+        62,
+        62
+      ],
+      "shown": [
+        44,
+        54
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://yaas-energy.com/textures/thumbnails/lemon.webp?v=4",
+      "natural": [
+        300,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 16
+    },
+    {
+      "src": "https://yaas-energy.com/textures/thumbnails/blueberry.webp?v=4",
+      "natural": [
+        300,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://yaas-energy.com/textures/thumbnails/strawberry.webp?v=4",
+      "natural": [
+        300,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://yaas-energy.com/textures/thumbnails/orange.webp?v=4",
+      "natural": [
+        300,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://yaas-energy.com/textures/thumbnails/apple.webp?v=4",
+      "natural": [
+        300,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 17
+    },
+    {
+      "src": "https://yaas-energy.com/images/about-brand-wordmark.svg",
+      "natural": [
+        4574,
+        1238
+      ],
+      "shown": [
+        3992,
+        1080
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://yaas-energy.com/images/about-brand-4.webp",
+      "natural": [
+        880,
+        1168
+      ],
+      "shown": [
+        404,
+        462
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 162
+    },
+    {
+      "src": "https://yaas-energy.com/images/about-brand-3.webp",
+      "natural": [
+        880,
+        1168
+      ],
+      "shown": [
+        375,
+        442
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 96
+    },
+    {
+      "src": "https://yaas-energy.com/images/about-brand-2.webp",
+      "natural": [
+        1760,
+        2336
+      ],
+      "shown": [
+        349,
+        435
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 263
+    },
+    {
+      "src": "https://yaas-energy.com/images/about-brand-1.webp",
+      "natural": [
+        880,
+        1168
+      ],
+      "shown": [
+        379,
+        444
+      ],
+      "loading": "lazy",
+      "fetchpriority": "low",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 179
+    },
+    {
+      "src": "https://yaas-energy.com/images/cans/orange.webp",
+      "natural": [
+        1093,
+        1583
+      ],
+      "shown": [
+        202,
+        268
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 155
+    },
+    {
+      "src": "https://yaas-energy.com/images/cans/blueberry.webp",
+      "natural": [
+        1092,
+        1583
+      ],
+      "shown": [
+        202,
+        268
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 144
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 106,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Soledago",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Bounded",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Soledago PL",
+        "weight": "normal",
+        "style": "normal",
+        "display": "block"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 353,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 5.1 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "span YAAS"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1627 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "370 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "263 KB https://yaas-energy.com/images/about-brand-2.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "3 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1760px file shown at 349px, 263 KB https://yaas-energy.com/images/about-brand-2.webp",
+        "1093px file shown at 202px, 155 KB https://yaas-energy.com/images/cans/orange.webp",
+        "1092px file shown at 202px, 144 KB https://yaas-energy.com/images/cans/blueberry.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "9 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://yaas-energy.com/icons/arrow-left.svg",
+        "https://yaas-energy.com/icons/arrow-right.svg",
+        "https://yaas-energy.com/images/about-brand-wordmark.svg",
+        "https://yaas-energy.com/images/about-brand-4.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display block: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Soledago PL"
+      ]
+    }
+  ]
+}

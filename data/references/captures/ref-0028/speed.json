@@ -1,0 +1,1584 @@
+{
+  "target": "https://indigo-laboratory.it/",
+  "url": "https://indigo-laboratory.it/",
+  "time": "2026-12-23T04:04:28.475Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30248,
+  "lcpMs": 3056,
+  "lcpElement": {
+    "time": 3056,
+    "size": 12891,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "RESONANCE"
+  },
+  "fcpMs": 3056,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 1628,
+  "firstLoad": {
+    "kb": 2879,
+    "requests": 57,
+    "byKind": {
+      "html": 33,
+      "css": 24,
+      "image": 1804,
+      "json": 15,
+      "js": 282,
+      "font": 173,
+      "video": 546,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 2879,
+    "requests": 57,
+    "byKind": {
+      "html": 33,
+      "css": 24,
+      "image": 1804,
+      "json": 15,
+      "js": 282,
+      "font": 173,
+      "video": 546,
+      "other-text": 1
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/ring-float-240x240.webp",
+      "natural": [
+        240,
+        240
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/ring-float-240x240.webp",
+      "natural": [
+        240,
+        240
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/ring-float-240x240.webp",
+      "natural": [
+        240,
+        240
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/ring-float-240x240.webp",
+      "natural": [
+        240,
+        240
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/ring-float-240x240.webp",
+      "natural": [
+        240,
+        240
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/ring-float-80x80.webp",
+      "natural": [
+        80,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/ring-float-80x80.webp",
+      "natural": [
+        80,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/ring-float-80x80.webp",
+      "natural": [
+        80,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/ring-float-80x80.webp",
+      "natural": [
+        80,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/ring-float-80x80.webp",
+      "natural": [
+        80,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_640&f_webp&q_85/pages/homepage/intro/intro-01.jpg",
+      "natural": [
+        152,
+        212
+      ],
+      "shown": [
+        169,
+        236
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_640&f_webp&q_85/pages/homepage/intro/intro-02.jpg",
+      "natural": [
+        152,
+        212
+      ],
+      "shown": [
+        169,
+        236
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/01_rhythm/cover-mobile.jpg",
+      "natural": [
+        390,
+        691
+      ],
+      "shown": [
+        332,
+        717
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 215
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/head-1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/01_rhythm/head-main.jpg",
+      "natural": [
+        390,
+        519
+      ],
+      "shown": [
+        390,
+        520
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 144
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/head-2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/lookbook-secondary.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        186,
+        249
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/lookbook-main.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        522
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/01_rhythm/ring-full.jpg",
+      "natural": [
+        390,
+        434
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 94
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/gallery/broken-heart.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/gallery/philosopher.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/gallery/selenes-orbit.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/gallery/selene-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/gallery/aura-earrings.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/gallery/chains-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/01_rhythm/outro-maker.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        195,
+        251
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/02_pulse/cover-mobile.jpg",
+      "natural": [
+        390,
+        691
+      ],
+      "shown": [
+        332,
+        717
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 188
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/head-1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/head-main.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        520
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/head-2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/lookbook-secondary.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        186,
+        249
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/lookbook-main.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        522
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/02_pulse/ring-full.jpg",
+      "natural": [
+        390,
+        434
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 85
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/gallery/column-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/gallery/delta.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/gallery/lava-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/gallery/morph-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/gallery/chains-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/02_pulse/outro-maker.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        195,
+        251
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/03_whisper/cover-mobile.jpg",
+      "natural": [
+        390,
+        691
+      ],
+      "shown": [
+        332,
+        717
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 248
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/head-1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/head-main.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        520
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/head-2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/lookbook-secondary.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        186,
+        249
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/lookbook-main.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        522
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/03_whisper/ring-full.jpg",
+      "natural": [
+        390,
+        434
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 45
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/gallery/dangle-earrings.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/gallery/layer-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/gallery/libra.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/gallery/petal-earrings.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/gallery/axis-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/03_whisper/outro-maker.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        195,
+        251
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/04_resonance/cover-mobile.jpg",
+      "natural": [
+        390,
+        691
+      ],
+      "shown": [
+        332,
+        717
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 285
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/head-1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/head-main.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        520
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/head-2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/lookbook-secondary.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        186,
+        249
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/lookbook-main.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        522
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/04_resonance/ring-full.jpg",
+      "natural": [
+        390,
+        434
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 94
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/gallery/axis-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/gallery/rock-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/gallery/rude.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/gallery/chains-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/gallery/raw-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/04_resonance/outro-maker.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        195,
+        251
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/05_subnoise/cover-mobile.jpg",
+      "natural": [
+        390,
+        691
+      ],
+      "shown": [
+        332,
+        717
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 218
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/head-1.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/head-main.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        520
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/head-2.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        171,
+        227
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/lookbook-secondary.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        186,
+        249
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/lookbook-main.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        522
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/05_subnoise/ring-full.jpg",
+      "natural": [
+        390,
+        434
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 62
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/gallery/cage-ear-cuff.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/gallery/coral.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/gallery/undertow-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/gallery/island-earrings.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/gallery/chains-ring.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        261,
+        349
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://indigo-laboratory.it/chapters/05_subnoise/outro-maker.jpg",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        195,
+        251
+      ],
+      "loading": "lazy",
+      "fetchpriority": "auto",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 173,
+    "formats": [
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "Hanken Grotesk",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Hanken Grotesk",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Palette Mosaic",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1936,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.1 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "span RESONANCE"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1628 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 2879 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":33,\"css\":24,\"image\":1804,\"json\":15,\"js\":282,\"font\":173,\"video\":546,\"other-text\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "282 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "4 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "215 KB indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/01_rhythm/cover-mobile.jpg",
+        "248 KB ndigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/03_whisper/cover-mobile.jpg",
+        "285 KB igo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/04_resonance/cover-mobile.jpg",
+        "218 KB digo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/05_subnoise/cover-mobile.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "10 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/01_rhythm/cover-mobile.jpg",
+        "://indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/01_rhythm/ring-full.jpg",
+        "/indigo-laboratory.it/_ipx/w_1024&f_webp&q_85/chapters/02_pulse/cover-mobile.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "6 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "215 KB /_ipx/w_1024&f_webp&q_85/chapters/01_rhythm/cover-mobile.jpg",
+        "144 KB .it/_ipx/w_1024&f_webp&q_85/chapters/01_rhythm/head-main.jpg",
+        "188 KB t/_ipx/w_1024&f_webp&q_85/chapters/02_pulse/cover-mobile.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "173 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1936 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

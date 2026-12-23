@@ -1,0 +1,111 @@
+{
+ "id": "ref-0040",
+ "url": "https://www.casamomo.at/",
+ "measured": "2026-12-23T04:04:28.587Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis",
+    "framerMotion"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 1,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 1.5,
+   "titleS": null,
+   "firstLoadKB": 7966,
+   "jsKB": 378
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "hospitality",
+   "evidence": "title 'Casa Momo • Boutique Apartments in Graz'; scroll-2668: 'Apartments' heading over room photos"
+  },
+  "pageType": {
+   "value": "booking",
+   "evidence": "scroll-870 to scroll-8972: a highlighted 'Book Now' button stays top right; scroll-8068: a booking button under the host's text"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-870: a sentence stepped line by line to the right; scroll-2668 to scroll-6267: photo pairs at different sizes and heights"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair",
+    "statement-band"
+   ],
+   "evidence": "scroll-2668 and scroll-5367: two room photos of different sizes side by side, one dropped lower, captions in the gap; scroll-870: one sentence 'Between quiet minimalism and warm coziness…' fills the screen"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-870 and scroll-7168: large but light headline lines; small nav and captions"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-870 and scroll-7168: light sans for headlines and text; the 'CASA MOMO' wordmark (load-2500) is a flared serif"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "every frame: very dark green ground, cream text, one pale-yellow 'Book Now' button"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-3565: dark green ground, the only colour comes from the room photos"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll-1768 to scroll-6267: daylight interiors of the apartments; scroll-7168: photo of the host"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-1768: one interior fills the screen; scroll-2668: photos in plain rectangles on the dark ground; scroll-7168: host photo with rounded corners"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow",
+    "reveal-on-entry",
+    "staged-entrance"
+   ],
+   "evidence": "read.md step 2: a container scales ×1.93 (scroll-1768 full screen); step 1: the sentence's words fade in; step 3 and 8: words rotate -4° to -8° into place; load-2500 to load-4500: wordmark alone, then 'CASA' and 'MOMO' part to open the hero"
+  },
+  "brandDevice": "deep green ground with photo pairs of each apartment and the host saying 'Hi, I'm Moritz'",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Book Now",
+   "visitorFacts": "no",
+   "proof": "people"
+  },
+  "takeaways": [
+   {
+    "pattern": "The host introduces himself",
+    "does": "a large 'Hi, I'm Moritz' with his photo makes a small rental feel personal and answers who looks after the guest"
+   },
+   {
+    "pattern": "One room per spread as a photo pair",
+    "does": "each apartment gets a wide and a narrower photo side by side with its name and small tags, so rooms read as a calm sequence"
+   },
+   {
+    "pattern": "Name parts to open the first screen",
+    "does": "the wordmark splits in two and the picture appears between the halves, an entrance without a separate loader"
+   }
+  ],
+  "note": "Load-400 and load-1200 are blank dark green and the phone frame shows only the wordmark, so the first seconds are the name alone (entrance fact: none). Page is 19327px; frames stop at 8972px."
+ },
+ "scores": {}
+}

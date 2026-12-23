@@ -1,0 +1,350 @@
+{
+  "target": "https://swehl.com/",
+  "url": "https://swehl.com/",
+  "time": "2026-12-23T03:55:17.701Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30053,
+  "lcpMs": 6448,
+  "lcpElement": {
+    "time": 6448,
+    "size": 66946,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "BREASTFEEDING TOOLS MADE FOR THIS CENTURY."
+  },
+  "fcpMs": 2916,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 1099,
+  "firstLoad": {
+    "kb": 1407,
+    "requests": 102,
+    "byKind": {
+      "html": 31,
+      "css": 12,
+      "font": 232,
+      "js": 1043,
+      "image": 75,
+      "svg": 1,
+      "json": 0,
+      "other": 4,
+      "video": 3,
+      "other-text": 6
+    }
+  },
+  "afterScroll": {
+    "kb": 1407,
+    "requests": 103,
+    "byKind": {
+      "html": 31,
+      "css": 12,
+      "font": 232,
+      "js": 1043,
+      "image": 75,
+      "svg": 1,
+      "json": 0,
+      "other": 4,
+      "video": 3,
+      "other-text": 6
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.sanity.io/images/9v7wdwfd/development/c87b571205da1adc100a82eb96f0cc8fc380856b-600x338.png?w=600&fit=max&auto=format&q=85",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAPoAAAD6AG1e1JrAAACfUlEQVQokUXL7U8SYQAA8PsX/NBcH7QVmuUUa+tDtZaKbW1uWYKKZkiCREKImEpkTipXfcitpc1ARF6Oe+denkOE47h77rk7+rdan/p9/2GVo0A1F6mVE03qXYvdbfN7UEwb4BOS9xHYR+CzIaWhuKsLO21+R2VTTWq7XtkQ8lHqOIhRxwEhv3qOJxRqS2WTGp+C0o4Bdk05bcppBNII7EHpgy6mNCGpctsKvXlBJKRClMkEMTbjk85W6nhEoWIqu6ZV41DcQGDLkpOWnDTl9wikDGkbipuakFC59Raz1iBjtdJrPreM8dkZkF+ol30K6W8zyzoXRMKqKcVsELflhCW/tcA6kmJIjEIhonHhNh1SyGC97Jfy85iQfQLy7npppkV4NeY55HwmH7TEsA2iHTnekeM2iFpS2BRCiA9BLqDR/hbx4qI0D07dGJ+ZBKdP60VPi5jXmUXILaHqS0sIdqTwH/lNR451QMT+l1cQv2L8z15wOo1xxxPiyeR54ZlSmdPoBZ1dNDifWV2yxUBHCtnglS2FLDGIeL9R9UPOr9E+pbJQL3qk3BTGHN7nf4/V8o+b5ak2Na3TboP1IM5jVmdtYc4WvZbgNflZk3MbrBsy0xo5pZQna/lHQmYMIw6G2cPbIHu3URhVKy6dnICUy6DHEDNqcuNW1WVxLpMdR8wopB5qxAMVv9co3JEyTubwJlb40kMcXOF/9Z3nBpWis42P6BWnTgxDcsignYi5hZgRg3ZCclirDKnlwWbxRi3Xxx314N+7sZOPXcVvl5ifl6VM78XZ1VbJ0cYdGu7QKg6d7DfoAYMegNR1jehXcYdScjQK10C2l/7RXfja9RfiqHlr+XD1DAAAAABJRU5ErkJggg==",
+      "natural": [
+        20,
+        11
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.sanity.io/images/9v7wdwfd/development/652635f06356dcc9837bdf6dda0549a17e41c5a5-38x38.png?w=900&fit=max&auto=format&q=85",
+      "natural": [
+        38,
+        38
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.sanity.io/images/9v7wdwfd/development/0218738b82acc6490ed2cf423912f8d5de993220-35x37.svg?w=900&fit=max&auto=format&q=85",
+      "natural": [
+        35,
+        37
+      ],
+      "shown": [
+        32,
+        34
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.sanity.io/images/9v7wdwfd/development/8d91e2cf2554fbbff13ec1e596520ad6920f0b4f-1920x1080.png?w=850&fit=max&auto=format&q=85",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://cdn.sanity.io/images/9v7wdwfd/development/e94006d1dcf3b8fcef754a3a072016b50c2502dc-285x78.png?w=900&fit=max&auto=format&q=85",
+      "natural": [
+        285,
+        78
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.sanity.io/images/9v7wdwfd/development/768027016ac1f3fa657205b914036fd68687d244-432x65.png?w=400&fit=max&auto=format&q=85",
+      "natural": [
+        390,
+        58
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://cdn.sanity.io/images/9v7wdwfd/development/86d2f800567736f672006e331017e347f3a7ab5e-56x57.png?w=900&fit=max&auto=format&q=85",
+      "natural": [
+        56,
+        57
+      ],
+      "shown": [
+        28,
+        28
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.sanity.io/images/9v7wdwfd/development/e7b892f9f02e9a5431fe9d113935c914c11b2e0a-47x54.png?w=900&fit=max&auto=format&q=85",
+      "natural": [
+        47,
+        54
+      ],
+      "shown": [
+        24,
+        28
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://t.co/1/i/adsct?bci=4&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26390%26844%264%2624%26390%26844%261%26na%262&eci=3&event=%7B%7D&event_id=c062d8a7-7023-4662-8875-21659589c7e0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4c4597f1-a135-439e-9e08-77f82a930810&tw_ch_fvl=Not.A%2FBrand%2F24.0.0.0%2CChromium%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fswehl.com%2F&tw_engaged_ms=5&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797998092555-984909717&tw_session_start=1&twpid=tw.1797998092553.274933874938666880&txn_id=oe595&type=javascript&version=2.4.15",
+      "natural": [
+        1,
+        1
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26390%26844%264%2624%26390%26844%261%26na%262&eci=3&event=%7B%7D&event_id=c062d8a7-7023-4662-8875-21659589c7e0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4c4597f1-a135-439e-9e08-77f82a930810&tw_ch_fvl=Not.A%2FBrand%2F24.0.0.0%2CChromium%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fswehl.com%2F&tw_engaged_ms=5&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797998092555-984909717&tw_session_start=1&twpid=tw.1797998092553.274933874938666880&txn_id=oe595&type=javascript&version=2.4.15",
+      "natural": [
+        1,
+        1
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 6,
+    "kb": 232,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Caslon Rounded",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Roobert",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Roobert",
+        "weight": "400",
+        "style": "italic",
+        "display": "auto"
+      },
+      {
+        "family": "Roobert",
+        "weight": "500",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Roobert",
+        "weight": "600",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 746,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 6.4 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "h1 BREASTFEEDING TOOLS MADE FOR THIS CENTURY."
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1099 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1043 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "0cYdGu7QKg6d7DfoAYMegNR1jehXcYdScjQK10C2l/7RXfja9RfiqHlr+XD1DAAAAABJRU5ErkJggg=="
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "6 font files on first load (232 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "5 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Caslon Rounded",
+        "Roobert",
+        "Roobert"
+      ]
+    }
+  ]
+}

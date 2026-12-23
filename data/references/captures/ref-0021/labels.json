@@ -1,0 +1,104 @@
+{
+ "id": "ref-0021",
+ "url": "https://en.manayerbamate.com/",
+ "measured": "2026-12-23T04:04:28.574Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": true,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 12.8,
+   "titleS": null,
+   "firstLoadKB": 7711,
+   "jsKB": 2493
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "read.md title: 'MANA yerba mate | Energizing infusion | Made in Quebec'; scroll 100 px: a drink can"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll 100 px: nav 'Shop', 'Learn', 'Subscription', cart icon and a 'Melon & Mint' flavour switcher with arrows; read.md: Shopify sections"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll 100-1005 px: can, flowers, fruit and a character illustration scattered across a full green field"
+  },
+  "compositions": {
+   "value": [
+    "pedestal",
+    "scale-scatter"
+   ],
+   "evidence": "scroll 100-805 px: one can centred with a flavour label and arrows under it, illustrations scattered at different sizes around it"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load 4500 ms: 'INFUSED OF BIO ENERGY' fills the first screen"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load 4500 ms and phone 390: plain grotesk capitals 'INFUSED OF BIO ENERGY'"
+  },
+  "colour": {
+   "value": "product-colours",
+   "evidence": "scroll 100 px: green field, red and orange illustrations matching the 'Melon & Mint' can"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll 100 px: saturated green ground with red, orange and blue shapes"
+  },
+  "imagery": {
+   "value": [
+    "illustration",
+    "3d"
+   ],
+   "evidence": "scroll 100-1005 px: flat illustrated flowers, fruit and a character around a rendered 3D can"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out",
+    "tilted"
+   ],
+   "evidence": "scroll 199-501 px: the can cut out and tilted at changing angles over the field"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "protagonist-travel"
+   ],
+   "evidence": "load 2500 to 4500 ms: 'INFUSED' then the full headline arrive in steps; scroll 100-1005 px: the can turns and moves down as the page scrolls (read.md: rotated <g>, slower ×0.35 layers)"
+  },
+  "brandDevice": "the can turns as protagonist inside its own flavour illustration",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Shop",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Flavour scene: product centred in a field drawn in its flavour colours",
+    "does": "makes each variant recognisable before a word is read"
+   },
+   {
+    "pattern": "Flavour switcher as arrows under the product",
+    "does": "lets a shop with few products browse them like slides"
+   }
+  ],
+  "note": "Desktop scroll frames only reach 1005 px of an 8268 px page; the rest was not seen. Phone frame shows only the type intro."
+ },
+ "scores": {}
+}

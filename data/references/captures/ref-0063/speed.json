@@ -1,0 +1,804 @@
+{
+  "target": "https://www.qinsaba.com/",
+  "url": "https://www.qinsaba.com/",
+  "time": "2026-12-23T04:35:02.914Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30243,
+  "lcpMs": 4184,
+  "lcpElement": {
+    "time": 4184,
+    "size": 174915,
+    "url": "https://www.qinsaba.com/images/home/shadows/hero-1-poster.jpg",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 3780,
+  "titleMs": 16068,
+  "hasH1": true,
+  "blockingMs": 1367,
+  "firstLoad": {
+    "kb": 4106,
+    "requests": 79,
+    "byKind": {
+      "html": 25,
+      "font": 63,
+      "svg": 16,
+      "image": 1843,
+      "css": 19,
+      "js": 443,
+      "video": 1694,
+      "other-text": 3,
+      "json": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 10148,
+    "requests": 103,
+    "byKind": {
+      "html": 25,
+      "font": 63,
+      "svg": 20,
+      "image": 2429,
+      "css": 19,
+      "js": 443,
+      "video": 7143,
+      "other-text": 6,
+      "json": 0
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://www.qinsaba.com/brand/qinsaba-wordmark-night.svg",
+      "natural": [
+        2858,
+        637
+      ],
+      "shown": [
+        150,
+        33
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://www.qinsaba.com/brand/qinsaba-wordmark-ivory.svg",
+      "natural": [
+        2858,
+        637
+      ],
+      "shown": [
+        150,
+        33
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://www.qinsaba.com/awards/cssda-nominee-white-vote.svg",
+      "natural": [
+        150,
+        150
+      ],
+      "shown": [
+        52,
+        52
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fhero%2Fhero-1.jpg&w=828&q=75",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        350,
+        322
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 91
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fhero%2Fhero-2.jpg&w=828&q=75",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        350,
+        322
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 130
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fhero%2Fhero-3.jpg&w=828&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        350,
+        322
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fcoves-1.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 112
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fcoves-2.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 81
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fcoves-3.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 141
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fwine-1.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 76
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fwine-2.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fwine-3.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fvillage-1.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fvillage-2.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 96
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fvillage-3.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 141
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fheights-1.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 104
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fheights-2.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 91
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fexperiences%2Fheights-3.jpg&w=640&q=75",
+      "natural": [
+        273,
+        409
+      ],
+      "shown": [
+        655,
+        983
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 76
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fatlas%2Fvaldorcia.jpg&w=640&q=75",
+      "natural": [
+        320,
+        213
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fatlas%2Forta.jpg&w=640&q=75",
+      "natural": [
+        320,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 67
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fatlas%2Ffunes.jpg&w=640&q=75",
+      "natural": [
+        320,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 67
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fjourney%2Fstep-1.jpg&w=828&q=75",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 70
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fjourney%2Fstep-2.jpg&w=828&q=75",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fjourney%2Fstep-3.jpg&w=828&q=75",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 48
+    },
+    {
+      "src": "https://www.qinsaba.com/brand/qinsaba-pictogram-reverse.svg",
+      "natural": [
+        977,
+        1299
+      ],
+      "shown": [
+        12,
+        16
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fapp%2Fitinerary.png&w=750&q=75",
+      "natural": [
+        351,
+        380
+      ],
+      "shown": [
+        370,
+        401
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 71
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fapp%2Fdocuments.png&w=750&q=75",
+      "natural": [
+        351,
+        380
+      ],
+      "shown": [
+        370,
+        401
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fapp%2Fhotel.png&w=750&q=75",
+      "natural": [
+        351,
+        380
+      ],
+      "shown": [
+        370,
+        401
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 73
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fapp%2Fcountdown.png&w=750&q=75",
+      "natural": [
+        351,
+        380
+      ],
+      "shown": [
+        370,
+        401
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 71
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fapp%2Fmaps.png&w=750&q=75",
+      "natural": [
+        351,
+        380
+      ],
+      "shown": [
+        370,
+        401
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 73
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fjournal%2Fstory-1.jpg&w=640&q=75",
+      "natural": [
+        214,
+        143
+      ],
+      "shown": [
+        390,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fjournal%2Fstory-2.jpg&w=640&q=75",
+      "natural": [
+        214,
+        143
+      ],
+      "shown": [
+        390,
+        224
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 69
+    },
+    {
+      "src": "https://www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fjournal%2Fstory-3.jpg&w=640&q=75",
+      "natural": [
+        214,
+        143
+      ],
+      "shown": [
+        390,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 61
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 63,
+    "formats": [
+      "woff2",
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "mollie",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Jost",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Jost",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Jost",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Jost",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=dpl_3UFLjXR6jNUjDN5zA3cePGVzxShC"
+  ],
+  "domNodes": 791,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.2 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://www.qinsaba.com/images/home/shadows/hero-1-poster.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 16.1 s, 11.9 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1367 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4106 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":25,\"font\":63,\"svg\":16,\"image\":1843,\"css\":19,\"js\":443,\"video\":1694,\"other-text\":3,\"json\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "443 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "7 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "/www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fhero%2Fhero-1.jpg&w=828&q=75",
+        "/www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fhero%2Fhero-2.jpg&w=828&q=75",
+        "/www.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fhero%2Fhero-3.jpg&w=828&q=75",
+        "w.qinsaba.com/_next/image?url=%2Fimages%2Fhome%2Fjourney%2Fstep-1.jpg&w=828&q=75"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=dpl_3UFLjXR6jNUjDN5zA3cePGVzxShC"
+      ]
+    }
+  ]
+}

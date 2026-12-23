@@ -1,0 +1,122 @@
+{
+  "target": "https://katiasmet.com/",
+  "url": "https://katiasmet.com/",
+  "time": "2026-12-23T04:44:44.928Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30136,
+  "lcpMs": 2196,
+  "lcpElement": {
+    "time": 2196,
+    "size": 870,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "LOADING"
+  },
+  "fcpMs": 1604,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 148,
+  "firstLoad": {
+    "kb": 573,
+    "requests": 22,
+    "byKind": {
+      "html": 15,
+      "font": 107,
+      "js": 154,
+      "other-text": 0,
+      "svg": 1,
+      "image": 94,
+      "video": 203
+    }
+  },
+  "afterScroll": {
+    "kb": 573,
+    "requests": 22,
+    "byKind": {
+      "html": 15,
+      "font": 107,
+      "js": 154,
+      "other-text": 0,
+      "svg": 1,
+      "image": 94,
+      "video": 203
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 4,
+    "kb": 107,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "PP Editorial New",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "PP Editorial New",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Satoshi",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Satoshi",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 473,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "154 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

@@ -1,0 +1,1829 @@
+{
+  "target": "https://www.fratellisimonetti.com/",
+  "url": "https://www.fratellisimonetti.com/",
+  "time": "2026-12-23T04:37:49.030Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30064,
+  "lcpMs": null,
+  "lcpElement": null,
+  "fcpMs": null,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 127,
+  "firstLoad": {
+    "kb": 14546,
+    "requests": 110,
+    "byKind": {
+      "html": 21,
+      "css": 23,
+      "js": 392,
+      "image": 14065,
+      "font": 44
+    }
+  },
+  "afterScroll": {
+    "kb": 14814,
+    "requests": 113,
+    "byKind": {
+      "html": 21,
+      "css": 23,
+      "js": 660,
+      "image": 14066,
+      "font": 44
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/arredamento.jpg",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 69
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/arredobagno.jpg",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 54
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/complementidarredo.jpg",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 93
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/legno.jpg",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 78
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/pavimenti.jpg",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 99
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/materialiedili.jpg",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 121
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/outdoor.jpg",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 182
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/WhatsApp-Image-2023-05-10-at-17.09.2126.jpg",
+      "natural": [
+        1024,
+        677
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Porte.jpg",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 75
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/twils.jpg",
+      "natural": [
+        2000,
+        1125
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 235
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/deco.jpg",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 283
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/gessi.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 282
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/aco.webp",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 64
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/agape2.jpg",
+      "natural": [
+        900,
+        500
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/alessi.jpg",
+      "natural": [
+        1200,
+        684
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 50
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/ALPAC.webp",
+      "natural": [
+        1024,
+        768
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 73
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/arclinea.jpeg",
+      "natural": [
+        2160,
+        1214
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 266
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/BITOSSI-HOME-.jpg",
+      "natural": [
+        871,
+        583
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 116
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/copernit.jpg",
+      "natural": [
+        1000,
+        851
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 76
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/COSMET.jpg",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 137
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/dada.jpg",
+      "natural": [
+        1600,
+        1067
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 181
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/DAKOTA.webp",
+      "natural": [
+        720,
+        360
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 53
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/davidegroppi.jpg",
+      "natural": [
+        1600,
+        900
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 51
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2026/03/grandebanner.jpg",
+      "natural": [
+        1600,
+        863
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 152
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2026/03/bannergrande.jpg",
+      "natural": [
+        1920,
+        1286
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 154
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/ESINCALCE.jpg",
+      "natural": [
+        768,
+        562
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 61
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/F.B.M.-FORNACI-BRIZIARELLI-MASCIANO.jpg",
+      "natural": [
+        1920,
+        835
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 278
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/FIANDRE.jpg",
+      "natural": [
+        720,
+        509
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 60
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/FIEMME.jpg",
+      "natural": [
+        700,
+        500
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 50
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/FISCHER.webp",
+      "natural": [
+        1940,
+        648
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 140
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/FLORIM.webp",
+      "natural": [
+        1920,
+        1358
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 798
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/focus-lampario.webp",
+      "natural": [
+        1400,
+        1400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 118
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/GAROFOLI.jpg",
+      "natural": [
+        1200,
+        750
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 108
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/brick-cross-mik-moon-more-up-pag-60-61.jpg",
+      "natural": [
+        1440,
+        900
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 72
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/HIKOKI.jpg",
+      "natural": [
+        800,
+        534
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 60
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/ICHENDORF.jpg",
+      "natural": [
+        1458,
+        1097
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 59
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/ideagroup.jpg",
+      "natural": [
+        2122,
+        1500
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 249
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/PLP-Blenders-benefits-food-blender-to-eat-a-rainbow_A.webp",
+      "natural": [
+        960,
+        720
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 50
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/KNAUF.webp",
+      "natural": [
+        1859,
+        1394
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 187
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/KNAUF-INSULATION.jpg",
+      "natural": [
+        1920,
+        1280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 437
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/knoll.jpg",
+      "natural": [
+        1859,
+        909
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 291
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/KOPEN-.jpg",
+      "natural": [
+        1024,
+        937
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 82
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/LA-LEGNAMI.jpg",
+      "natural": [
+        1024,
+        683
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 111
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/luchetti.jpg",
+      "natural": [
+        1275,
+        850
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 64
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/MAPEI.jpg",
+      "natural": [
+        768,
+        382
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 28
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/molteni.jpeg",
+      "natural": [
+        1600,
+        972
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 241
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/novellini.jpg",
+      "natural": [
+        1000,
+        578
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/OIKOS.jpg",
+      "natural": [
+        2000,
+        1000
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 138
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/PaolaLenti_Bistro-_03.jpg",
+      "natural": [
+        1080,
+        1350
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 326
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/PRATIC-1.webp",
+      "natural": [
+        630,
+        420
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 72
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/RAGNO.jpg",
+      "natural": [
+        1920,
+        1344
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 216
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2026/03/bnnergrande.webp",
+      "natural": [
+        2406,
+        1114
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 96
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/rimadesio.jpg",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 240
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Riva1920.jpg",
+      "natural": [
+        1200,
+        550
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 90
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Screenshot-2025-10-14-alle-8.49.18-AM.png",
+      "natural": [
+        2482,
+        2484
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2092
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/SCRIGNO.jpg",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 226
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/SMEG.jpg",
+      "natural": [
+        960,
+        690
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 87
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/STO.webp",
+      "natural": [
+        768,
+        512
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/talenti.jpg",
+      "natural": [
+        2048,
+        938
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 232
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/TREESSE.jpg",
+      "natural": [
+        1680,
+        900
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 106
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/URSA.jpg",
+      "natural": [
+        1200,
+        630
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 117
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Velux.jpg",
+      "natural": [
+        1600,
+        1200
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 75
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/VONDOM.jpg",
+      "natural": [
+        1320,
+        1320
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 229
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/WIENERBERGER.jpg",
+      "natural": [
+        1400,
+        700
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 237
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/WMF.jpg",
+      "natural": [
+        800,
+        1062
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 77
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/1.webp",
+      "natural": [
+        2560,
+        1440
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 147
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/WhatsApp-Image-2023-05-10-at-17.09.2126.webp",
+      "natural": [
+        1024,
+        677
+      ],
+      "shown": [
+        323,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Porte.webp",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        323,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/arredamento.webp",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        323,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/arredobagno.webp",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        323,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/complementidarredo.webp",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        323,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 40
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/legno.webp",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        323,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/pavimenti.webp",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        323,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 43
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/materialiedili.webp",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        323,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 63
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/outdoor.webp",
+      "natural": [
+        1080,
+        720
+      ],
+      "shown": [
+        323,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 125
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/DSC_1154-1.webp",
+      "natural": [
+        1774,
+        1181
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 268
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/WhatsApp-Image-2021-12-11-at-16.59.254.webp",
+      "natural": [
+        1920,
+        1281
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/WhatsApp-Image-2023-11-17-at-17.56.14-4.webp",
+      "natural": [
+        1600,
+        1468
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 112
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/WhatsApp-Image-2023-11-17-at-18.17.011.webp",
+      "natural": [
+        1600,
+        1199
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 90
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/WhatsApp-Image-2023-05-10-at-17.09.44.webp",
+      "natural": [
+        1024,
+        699
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 74
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/WhatsApp-Image-2022-09-30-at-17.44.31-2-8.webp",
+      "natural": [
+        1600,
+        1066
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 103
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/DSC_8244-1024x682-6.webp",
+      "natural": [
+        1024,
+        682
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 128
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/09/84-scaled-1.webp",
+      "natural": [
+        2560,
+        1920
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 318
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/riwega.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 207
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/soltech.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 86
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/deco.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 133
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/fisher.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 109
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/sferisterio.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 142
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Screenshot-2025-10-09-alle-14.54.24.webp",
+      "natural": [
+        1300,
+        1338
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 88
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/velux_94dicoloreinmeno.webp",
+      "natural": [
+        1426,
+        706
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 46
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/ristrutturarecasa.webp",
+      "natural": [
+        1514,
+        714
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 91
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Screenshot-2025-10-09-alle-15.13.57.webp",
+      "natural": [
+        1454,
+        710
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 73
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Screenshot-2025-10-09-alle-15.15.03.webp",
+      "natural": [
+        1570,
+        708
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 67
+    },
+    {
+      "src": "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Screenshot-2025-10-09-alle-15.18.43.webp",
+      "natural": [
+        615,
+        353
+      ],
+      "shown": [
+        390,
+        338
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 44,
+    "formats": [
+      "woff2"
+    ],
+    "faces": []
+  },
+  "headScripts": [
+    "https://www.fratellisimonetti.com/wp-content/themes/id-starter/dist/functions.js?ver=433"
+  ],
+  "domNodes": 1529,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 14546 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":21,\"css\":23,\"js\":392,\"image\":14065,\"font\":44}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "392 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "21 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "235 KB https://www.fratellisimonetti.com/wp-content/uploads/2025/10/twils.jpg",
+        "283 KB https://www.fratellisimonetti.com/wp-content/uploads/2025/10/deco.jpg",
+        "282 KB https://www.fratellisimonetti.com/wp-content/uploads/2025/10/gessi.webp",
+        "266 KB https://www.fratellisimonetti.com/wp-content/uploads/2025/10/arclinea.jpeg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "29 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/1.webp",
+        "etti.com/wp-content/uploads/2025/09/WhatsApp-Image-2023-05-10-at-17.09.2126.webp",
+        "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/Porte.webp",
+        "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/arredamento.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "85 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/arredamento.jpg",
+        "https://www.fratellisimonetti.com/wp-content/uploads/2025/10/arredobagno.jpg",
+        "ps://www.fratellisimonetti.com/wp-content/uploads/2025/10/complementidarredo.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "28 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "121 KB isimonetti.com/wp-content/uploads/2025/10/materialiedili.jpg",
+        "182 KB fratellisimonetti.com/wp-content/uploads/2025/10/outdoor.jpg",
+        "235 KB w.fratellisimonetti.com/wp-content/uploads/2025/10/twils.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://www.fratellisimonetti.com/wp-content/themes/id-starter/dist/functions.js?ver=433"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1529 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

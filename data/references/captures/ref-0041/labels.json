@@ -1,0 +1,120 @@
+{
+ "id": "ref-0041",
+ "url": "https://aventuradentalarts.com/",
+ "measured": "2026-12-23T04:04:28.587Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis",
+    "swiper"
+   ],
+   "webgl": false,
+   "canvasCover": 3,
+   "videos": 1,
+   "autoplay": 1,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 3
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.1,
+   "titleS": null,
+   "firstLoadKB": 5814,
+   "jsKB": 293
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "title 'Home | ADA' (Aventura Dental Arts); scroll-4489 to scroll-6287: 'Restorative Dentistry', 'Preventive Care'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-4489 to scroll-6287: one panel per treatment group with a list of treatments and 'Learn More'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-2685: small portrait, staggered sentence and avatar row; scroll-8090: title words placed at different indents"
+  },
+  "compositions": {
+   "value": [
+    "chapter-cover",
+    "type-over-picture",
+    "index-in-type",
+    "statement-band"
+   ],
+   "evidence": "scroll-4489 to scroll-6287: a pinned full-screen cover per service with its title in large italic serif on the lower edge of the photo; scroll-8987: technologies as large type lines 'iTero Digital Impressions', 'Solea Laser' with small notes; scroll-2685: 'Our goal is to deliver world-class dental…' as one large sentence"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-1787: 'Your smile, effortlessly enhanced' runs wider than the screen; scroll-8090: title fills the width"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll-8090: condensed serif 'Technology-Driven Dentistry' with italic 'for'; scroll-4489: italic 'Restorative' over roman 'Dentistry'"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll-3578 to scroll-8987: charcoal and off-white grounds, black-and-white photos, no accent colour"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-4489: greyscale photo on charcoal, white text only"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-3578: black-and-white portrait of the dentist; read.md: 1 autoplay video (video-el in the hero, step 3)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-7185: photo edge to edge; scroll-2685 and scroll-8987: small framed portrait and device photo on light ground"
+  },
+  "motionRecipes": {
+   "value": [
+    "type-as-image",
+    "chapter-ground",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md steps 1-2: the hero title lines drift 321-378px sideways (scroll-889 to scroll-1787); scroll-2685 light ground, scroll-3578 dark, scroll-8090 light again; steps 5-7: each service slide and its text fade in while pinned"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500 and phone: dark screen with a spinner, then the logo mark only"
+  },
+  "brandDevice": "black-and-white clinical portraits under large condensed serif with italics",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Learn More",
+   "visitorFacts": "no",
+   "proof": "people"
+  },
+  "takeaways": [
+   {
+    "pattern": "Pinned service covers",
+    "does": "each treatment group takes the whole screen in turn, with a title, a short line and a treatment list, so a long service menu reads as chapters"
+   },
+   {
+    "pattern": "Equipment list as large type lines",
+    "does": "the clinic's technology is named line by line in big type beside one device photo, turning a spec list into a showcase"
+   },
+   {
+    "pattern": "Team row next to the promise",
+    "does": "a row of staff avatars with '+20' sits beside the goal statement, giving the claim faces (scroll-2685)"
+   }
+  ],
+  "note": "Page is 18429px; frames stop at 8987px. The phone frame is the loader only."
+ },
+ "scores": {}
+}

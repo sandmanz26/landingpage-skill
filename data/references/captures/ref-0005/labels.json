@@ -1,0 +1,115 @@
+{
+ "id": "ref-0005",
+ "url": "https://maximatherapy.com/programs/3-to-18",
+ "measured": "2026-12-23T04:04:28.563Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 4
+  },
+  "entrance": "loader",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 10.8,
+   "titleS": null,
+   "firstLoadKB": 3455,
+   "jsKB": 881
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "scroll-01 to scroll-04: service cards 'Adaptive Skills Training', 'Evidence-based Practices', 'Positive Behavioral Intervention & Support', 'Parent/Caregiver Education'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "URL /programs/3-to-18 and scroll-07 'THE LEARNING YEARS SHAPE US' with the program description; scroll-10 'Next step' to the following program"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll-02/scroll-03: cards rotated and overlapping on a green field; scroll-08 tilted photo over illustration; load-1200 letters tumbling at angles"
+  },
+  "compositions": {
+   "value": [
+    "statement-band"
+   ],
+   "evidence": "scroll-07: 'THE LEARNING YEARS SHAPE US' in green, full column height, beside a short paragraph"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-2500 and phone: 'SEE LIFE FROM A DIFFERENT ANGLE' fills the first screen; scroll-10 'WORKFORCE' as large"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "load-2500, scroll-05, scroll-07: heavy condensed capitals"
+  },
+  "colour": {
+   "value": "full-palette",
+   "evidence": "scroll-01 green ground with orange card; scroll-02 green and blue cards; scroll-10 pink band; orange headline on cream in load-2500"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-01: saturated green field and orange card; scroll-10 saturated pink band"
+  },
+  "imagery": {
+   "value": [
+    "illustration",
+    "photo-real"
+   ],
+   "evidence": "scroll-09: flat-shape illustration with books and pencil; scroll-06: full photo of a carer and child; scroll-08: photo of a teenager"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "tilted"
+   ],
+   "evidence": "scroll-06: photo edge to edge; scroll-08: photo set at an angle; read.md step 3 'rotated ... -26°'"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "type-as-image"
+   ],
+   "evidence": "load-1200: headline letters tumbling at angles, load-2500 settled, load-4500 logo joins; read.md step 7 'scaled 1 (<g> ×2.66)' on drawn type"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400: empty cream first screen; read.md '1200ms: 0 text element(s) visible' (facts: entrance loader)"
+  },
+  "brandDevice": "flat toy-like shapes and clouds, with a ground colour per program behind condensed headlines",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Donate",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Each program page keeps the same structure but takes its own ground colour",
+    "does": "tells a visitor which program they are in without reading the title"
+   },
+   {
+    "pattern": "Headline letters fall into place on entry",
+    "does": "turns the brand's 'different angle' line into the first thing that happens"
+   },
+   {
+    "pattern": "'Next step' band leading to the following program",
+    "does": "turns the page end into a path instead of a footer"
+   }
+  ],
+  "note": "Sub-page of maximatherapy.com (ref-0004); shares its system. Headline is drawn (reader counted 0 text elements at every load step). Clouds parallax (×0.53) and drift; parallax has no recipe id. Header 'Donate' button on every frame; scroll-10 also shows 'Get started'."
+ },
+ "scores": {}
+}

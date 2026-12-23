@@ -1,0 +1,315 @@
+{
+  "url": "https://forgeautomotive.co.uk/",
+  "readAt": "2026-12-23T04:13:16.390Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 16,
+      "visibleText": 2
+    },
+    {
+      "atMs": 2500,
+      "running": 16,
+      "visibleText": 3
+    },
+    {
+      "atMs": 4500,
+      "running": 16,
+      "visibleText": 3
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "logoMarquee",
+        "durationMs": 20000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<ul>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "logoMarquee",
+        "durationMs": 20000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<ul>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "gradient-angle",
+        "durationMs": 4500,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [],
+        "on": "<i>"
+      }
+    ],
+    "keyframes": [
+      "page-fade-in",
+      "next-build-dim",
+      "next-build-rise",
+      "next-build-dim-lite",
+      "next-build-fade-out",
+      "next-build-fade-in",
+      "gradient-angle",
+      "shimmer",
+      "logoMarquee"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "overflow · 1ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.3s · ease-in-out",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.sc-2b3d2147-5.jIunOh>",
+        "height": 1080
+      },
+      {
+        "el": "<div.sc-337305d3-0.sc-3a017878-2>",
+        "height": 900
+      },
+      {
+        "el": "<div.sc-337305d3-0.sc-3a017878-6>",
+        "height": 900
+      },
+      {
+        "el": "<div.sc-337305d3-0.sc-ec8dda4b-5>",
+        "height": 900
+      },
+      {
+        "el": "<figure>",
+        "height": 900
+      },
+      {
+        "el": "<waffl-grid.sc-fb7e828b-0.kENtrF>",
+        "height": 154
+      }
+    ],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Bespoke Vehicle Builds & Styling | Forge Automotive"
+  },
+  "hover": [],
+  "phone": {
+    "note": "2858 characters of text on the first load"
+  },
+  "entered": [
+    "Accept analytics cookies and enter website ACCEPT & ENTER"
+  ],
+  "seconds": 28
+}

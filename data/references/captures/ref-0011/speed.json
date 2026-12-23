@@ -1,0 +1,589 @@
+{
+  "target": "https://itserly.com/",
+  "url": "https://itserly.com/",
+  "time": "2026-12-23T03:57:23.786Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30245,
+  "lcpMs": 12024,
+  "lcpElement": {
+    "time": 12024,
+    "size": 223080,
+    "url": "https://itserly.com/cdn/shop/files/erlyskin1mobile.jpg?crop=center&height=825&v=1797298843&width=563",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "high",
+    "text": "A woman in pink satin pajamas lies on a textured gray-blue f"
+  },
+  "fcpMs": 1756,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 414,
+  "firstLoad": {
+    "kb": 3558,
+    "requests": 159,
+    "byKind": {
+      "html": 46,
+      "css": 24,
+      "image": 1280,
+      "js": 1317,
+      "other-text": 705,
+      "font": 176,
+      "json": 9,
+      "other": 2
+    }
+  },
+  "afterScroll": {
+    "kb": 4184,
+    "requests": 348,
+    "byKind": {
+      "html": 46,
+      "css": 95,
+      "image": 1306,
+      "js": 1845,
+      "other-text": 705,
+      "font": 176,
+      "json": 9,
+      "other": 2
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://itserly.com/cdn/shop/files/erlygreenclawclipproductimage.jpg?v=1797431430&width=276",
+      "natural": [
+        46,
+        81
+      ],
+      "shown": [
+        46,
+        47
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/ERLYSKIN1.jpg?crop=center&height=561&v=1797298617&width=900",
+      "natural": [
+        350,
+        218
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 123
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/erlyskin1mobile.jpg?crop=center&height=825&v=1797298843&width=563",
+      "natural": [
+        390,
+        571
+      ],
+      "shown": [
+        390,
+        572
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 110
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/facefoamerly_5a9f2b70-cc7b-42c4-b943-70397b79f477_1.jpg?v=1795620037&width=600",
+      "natural": [
+        128,
+        134
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 76
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/hoverimages_1.jpg?v=1790364300&width=600",
+      "natural": [
+        128,
+        210
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 69
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/erlynight2_1.jpg?v=1795620015&width=600",
+      "natural": [
+        128,
+        160
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 34
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/Three_gift_boxes_stacked_2K_20261026094813.jpg?v=1793300828&width=900",
+      "natural": [
+        390,
+        522
+      ],
+      "shown": [
+        390,
+        506
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 45
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/ERLY-Morning-Kit-PDP-img1.png?v=1789068232&width=600",
+      "natural": [
+        390,
+        507
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/spf.jpg?crop=center&height=750&v=1782333558&width=447",
+      "natural": [
+        390,
+        654
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 58
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/erlyporereset.jpg?v=1792006665&width=600",
+      "natural": [
+        390,
+        465
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/hoverimages2_1.jpg?crop=center&height=750&v=1790364267&width=447",
+      "natural": [
+        390,
+        654
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/erlyovernight.jpg?v=1792006632&width=603",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/calmERLY_SKIN-C11394.jpg?crop=center&height=750&v=1782479657&width=447",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/serumtrio_8778432b-c54a-4f05-b8ad-4ea90558520c.jpg?v=1776368718&width=603",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/er-41-1408x.jpg?crop=center&height=750&v=1776365161&width=447",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/erlymethod.jpg?v=1792004194&width=603",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/hoverimages9_1.jpg?crop=center&height=750&v=1790364395&width=447",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        231,
+        391
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/preview_images/dad5bd70349f4864917899d52f1cbb34.thumbnail.0000000000_1440x.jpg?v=1797348374",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": "",
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 53
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/preview_images/783a23ec095f47668b83f7b2993e6767.thumbnail.0000000000_1440x.jpg?v=1797348438",
+      "natural": [
+        720,
+        1280
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": "",
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 81
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/instagram-icon.svg?v=1786458426&width=32",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/facebook-icon.svg?v=1786458385&width=32",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://itserly.com/cdn/shop/files/pinterest-icon.svg?v=1786458045&width=32",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://d3k81ch9hvuctc.cloudfront.net/company/UJmFRd/images/fa538901-9c93-4eb1-a11c-ca1a51218626.jpeg",
+      "natural": [
+        985,
+        1523
+      ],
+      "shown": [
+        195,
+        302
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 41
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 176,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Build",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Build",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Signifier",
+        "weight": "300",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Signifier",
+        "weight": "300",
+        "style": "italic",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 793,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 12.0 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://itserly.com/cdn/shop/files/erlyskin1mobile.jpg?crop=center&height=825&v=1797298843&width=563"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3558 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":46,\"css\":24,\"image\":1280,\"js\":1317,\"other-text\":705,\"font\":176,\"json\":9,\"other\":2}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1317 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "985px file shown at 195px, 41 KB pany/UJmFRd/images/fa538901-9c93-4eb1-a11c-ca1a51218626.jpeg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "1 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "c.cloudfront.net/company/UJmFRd/images/fa538901-9c93-4eb1-a11c-ca1a51218626.jpeg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "3 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "y.com/cdn/shop/files/ERLYSKIN1.jpg?crop=center&height=561&v=1797298617&width=900",
+        "ges/dad5bd70349f4864917899d52f1cbb34.thumbnail.0000000000_1440x.jpg?v=1797348374",
+        "ges/783a23ec095f47668b83f7b2993e6767.thumbnail.0000000000_1440x.jpg?v=1797348438"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "2 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "123 KB /ERLYSKIN1.jpg?crop=center&height=561&v=1797298617&width=900",
+        "110 KB kin1mobile.jpg?crop=center&height=825&v=1797298843&width=563"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "176 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    }
+  ]
+}

@@ -1,0 +1,1237 @@
+{
+  "target": "https://noho.ink/",
+  "url": "https://noho.ink/",
+  "time": "2026-12-23T04:43:21.389Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 32001,
+  "lcpMs": 2408,
+  "lcpElement": {
+    "time": 2408,
+    "size": 9840,
+    "url": "https://noho.ink/assets/media/6a394c9a94b85794c249539a_noho-hero-1-p-800.webp",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 2408,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 4404,
+  "firstLoad": {
+    "kb": 4446,
+    "requests": 67,
+    "byKind": {
+      "html": 20,
+      "js": 585,
+      "css": 34,
+      "font": 36,
+      "image": 1480,
+      "other": 2291,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 11021,
+    "requests": 99,
+    "byKind": {
+      "html": 20,
+      "js": 585,
+      "css": 34,
+      "font": 36,
+      "image": 2738,
+      "other": 7609,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://noho.ink/assets/media/69fdb301364b0a4d8f849a9f_noho-header-burger-move.webp",
+      "natural": [
+        284,
+        400
+      ],
+      "shown": [
+        161,
+        98
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 34
+    },
+    {
+      "src": "https://noho.ink/assets/media/69fdb30129cf808c6881a360_noho-header-burger-lightly.webp",
+      "natural": [
+        228,
+        400
+      ],
+      "shown": [
+        161,
+        98
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a394c9a94b85794c249539a_noho-hero-1-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        164,
+        216
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a394c9ac6ce1832b2cd9cce_noho-hero-2-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        116,
+        167
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a394c9a573f96c81e891bd1_noho-hero-3-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        116,
+        167
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a394c9b536154d2e1bb35aa_noho-hero-4-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        116,
+        167
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a394c9b0c3b2147b88721a1_noho-hero-5-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 52
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a394c9a8e927bfb3ba4a8f6_noho-hero-6-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        116,
+        167
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a394c9ae1dac340f6a1403a_noho-hero-7-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        116,
+        167
+      ],
+      "loading": "eager",
+      "fetchpriority": "low",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://noho.ink/assets/media/69ef5060a87a00315b3c71fe_9e26b2b16be8101cbac182e9a917af0a_noho-quote-1.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 9
+    },
+    {
+      "src": "https://noho.ink/assets/media/69ef5060494ab3f3ad124945_6622af31386237aa8d5948af1441e767_noho-quote-2.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://noho.ink/assets/media/69ef50601183d11dfd46de63_0f383e2da3a236259c53c8719357e1ad_noho-quote-3.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a2ad530365d3290a62f4c33_ad2e87c4b77dea6d3f72e1235abcf072_noho-quote-4.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a29211978d211d609c882b1_lightly-no-topper.webp",
+      "natural": [
+        1760,
+        1884
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 54
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a2920932fe3c453f8417d5f_move-no-topper.webp",
+      "natural": [
+        1760,
+        1884
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 123
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3407483e9b142380dab6d3_noho-gallery-1-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3407b883db49289978e91f_noho-gallery-02-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3407c12d3d23b9ed58b0d6_noho-gallery-03-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3407cc2d3d23b9ed58bad7_noho-gallery-04-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 59
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3407d869afa0c514672c28_noho-gallery-05-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3407e7c088d4d5cd1e3675_noho-gallery-06-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 81
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3408072d3d23b9ed58e6ae_noho-gallery-07-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34080f0887446598748271_noho-gallery-08-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 19
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34081df2f9c15217d89956_noho-gallery-09-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3408247642bd825190feaf_noho-gallery-10-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34082be15b758886a2c239_noho-gallery-11-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34083354107e1a4da7ec40_noho-gallery-12-p-800.webp",
+      "natural": [
+        390,
+        478
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 20
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34083a534a177bb2cab9e0_noho-gallery-13.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        133,
+        173
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3409d3530be22d4ac85617_noho-review-1.webp",
+      "natural": [
+        1200,
+        802
+      ],
+      "shown": [
+        321,
+        303
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 77
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a340a06443bc2708d7eca58_noho-review-2.webp",
+      "natural": [
+        1200,
+        802
+      ],
+      "shown": [
+        321,
+        303
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 119
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a4b9b58f49a46286035e3fa_noho-review-3.webp",
+      "natural": [
+        1200,
+        802
+      ],
+      "shown": [
+        321,
+        303
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 56
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a340a4683db4928997b5071_noho-review-4.webp",
+      "natural": [
+        1200,
+        802
+      ],
+      "shown": [
+        321,
+        303
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 111
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a340a653e9b142380ddd518_noho-review-5.webp",
+      "natural": [
+        1200,
+        802
+      ],
+      "shown": [
+        321,
+        303
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 150
+    },
+    {
+      "src": "https://noho.ink/assets/media/69ef506b0fd7cc11232bfc29_noho-about-1-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        116,
+        116
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 36
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a2953f88ed06150441f463c_noho-about-1-hovered.webp",
+      "natural": [
+        912,
+        912
+      ],
+      "shown": [
+        116,
+        116
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://noho.ink/assets/media/69ef506bcccf5466373070ac_noho-about-2-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        116,
+        116
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a2953f8b9600b5df851356f_noho-about-2-hovered.webp",
+      "natural": [
+        912,
+        912
+      ],
+      "shown": [
+        116,
+        116
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 24
+    },
+    {
+      "src": "https://noho.ink/assets/media/67bc9262988905a5cbe8bbe2_move-random-poster-p-800.webp",
+      "natural": [
+        390,
+        529
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 86
+    },
+    {
+      "src": "https://noho.ink/assets/media/69ef51fd5e251c50edcb4ab4_noho-socials-1-p-500.webp",
+      "natural": [
+        124,
+        156
+      ],
+      "shown": [
+        195,
+        241
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 54
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a340aef2aabea231ac505dd_noho-socials-2-p-500.webp",
+      "natural": [
+        124,
+        156
+      ],
+      "shown": [
+        195,
+        241
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://noho.ink/assets/media/69ef520d688d69dbc0247305_noho-socials-3-p-500.webp",
+      "natural": [
+        124,
+        156
+      ],
+      "shown": [
+        195,
+        241
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://noho.ink/assets/media/69ef50b8159c369edef59f0f_noho-gallery-1.webp",
+      "natural": [
+        2560,
+        2560
+      ],
+      "shown": [
+        368,
+        516
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 144
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34088c63e75681466064d4_noho-lightly-gallery-1-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34088c99fb6bbbbe26115f_noho-lightly-gallery-2-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34088c87df927e3a96f218_noho-lightly-gallery-3-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34088cf7c017e31c9937bb_noho-lightly-gallery-4-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34088c69afa0c51467cc7f_noho-lightly-gallery-5-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34088c7b363b2138fffb54_noho-lightly-gallery-6-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34088c28abf1e56b16c1e8_noho-lightly-gallery-7-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        242,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3ebe2723c58f9d8b0a8f95_noho-lightly-usage-1.webp",
+      "natural": [
+        1536,
+        1536
+      ],
+      "shown": [
+        368,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 23
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a3ebdee04e7fa84a6a96014_noho-lightly-usage-2.webp",
+      "natural": [
+        1536,
+        1536
+      ],
+      "shown": [
+        368,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 63
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a4b8cda0bdaaba4fc97676d_noho-move-popup-image-1.webp",
+      "natural": [
+        380,
+        476
+      ],
+      "shown": [
+        368,
+        516
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 13
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34086c63e7568146605066_noho-move-gallery-1-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 15
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34086c26199f7c6a755bc0_noho-move-gallery-2-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34086c1444463acf46929a_noho-move-gallery-3-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34086c7b363b2138ffd835_noho-move-gallery-4-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34086cc91a7974f386b080_noho-move-gallery-5-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34086d2aabea231ac251a4_noho-move-gallery-6-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        252,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 55
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34086c99d03a8870f077f2_noho-move-gallery-7-p-800.webp",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        242,
+        353
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34086c99d03a8870f077f2_noho-move-gallery-7.webp",
+      "natural": [
+        1626,
+        1626
+      ],
+      "shown": [
+        368,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 135
+    },
+    {
+      "src": "https://noho.ink/assets/media/6a34086c26199f7c6a755bc0_noho-move-gallery-2.webp",
+      "natural": [
+        1626,
+        1626
+      ],
+      "shown": [
+        368,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 95
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 36,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Switzer",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Switzer",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1758,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 4404 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4446 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":20,\"js\":585,\"css\":34,\"font\":36,\"image\":1480,\"other\":2291,\"other-text\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "585 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://noho.ink/assets/media/6a394c9a94b85794c249539a_noho-hero-1-p-800.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "9 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1200px file shown at 321px, 77 KB ink/assets/media/6a3409d3530be22d4ac85617_noho-review-1.webp",
+        "1200px file shown at 321px, 119 KB ink/assets/media/6a340a06443bc2708d7eca58_noho-review-2.webp",
+        "1200px file shown at 321px, 56 KB ink/assets/media/6a4b9b58f49a46286035e3fa_noho-review-3.webp",
+        "1200px file shown at 321px, 111 KB ink/assets/media/6a340a4683db4928997b5071_noho-review-4.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "4 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://noho.ink/assets/media/6a394c9b0c3b2147b88721a1_noho-hero-5-p-800.webp",
+        "https://noho.ink/assets/media/6a29211978d211d609c882b1_lightly-no-topper.webp",
+        "https://noho.ink/assets/media/6a2920932fe3c453f8417d5f_move-no-topper.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1758 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

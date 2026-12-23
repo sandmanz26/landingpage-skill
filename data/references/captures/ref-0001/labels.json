@@ -1,0 +1,109 @@
+{
+ "id": "ref-0001",
+ "url": "https://playfolly.com",
+ "measured": "2026-12-23T04:04:28.557Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "swiper"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": null,
+   "titleS": null,
+   "firstLoadKB": 6258,
+   "jsKB": 344
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "scroll-09 (6003px): 'Want one? Playfolly is released in limited production runs' with an email field: a product sold direct"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "scroll-09: waitlist for the next release ('Join the list to hear when the next release opens'), header button 'Get updates'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-400/scroll-01: product placed over a giant wordmark on a colour field; scroll-03 regular three-photo row; scroll-07 dimension drawing"
+  },
+  "compositions": {
+   "value": [
+    "pedestal",
+    "type-over-picture"
+   ],
+   "evidence": "load-400: the treehouse stands alone on a tan field with the 'Playfolly' wordmark crossing behind it; scroll-10 (6669px): 'Play beautiful' set on the lower edge of a full-bleed photo; phone: wordmark turned vertical behind the object"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-400: wordmark spans the full width of the first screen; scroll-10 'Play beautiful' at full width"
+  },
+  "typeStyle": {
+   "value": "rounded",
+   "evidence": "load-400, scroll-05: soft geometric sans with rounded terminals for the wordmark and headings"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-400 to scroll-09: warm tan ground plus saturated yellow (buttons, canopy, scroll-09 yellow band), black only in photo sections"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-09: full yellow band; load-400 saturated tan and yellow first screen"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real"
+   ],
+   "evidence": "load-400 and scroll-07: rendered product on a flat field; scroll-03: photos of children on the structure; scroll-04: night garden photo"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll-04 and scroll-10: edge-to-edge photos; scroll-03 and scroll-06: photos and renders inside rounded cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "read.md 'Running at load: appearUp 750ms [transform,opacity] ... fadeIn 750ms' and load-400 → load-1200: text 0 → 9 elements"
+  },
+  "brandDevice": "one sculptural treehouse object, recolourable by swatches, in front of a full-width wordmark",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Get updates",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Object on a plain field with the name crossing behind it",
+    "does": "makes the product the whole first screen and the logo at once"
+   },
+   {
+    "pattern": "Colour swatches under the hero object",
+    "does": "invites play with the product's finishes before any copy is read"
+   },
+   {
+    "pattern": "Dimension drawing beside a human figure",
+    "does": "answers 'will it fit my garden' with a picture instead of a spec table"
+   }
+  ],
+  "note": "Product is a modular play structure; sector could also read as other. Swatch control seen in frames but its motion was not measured."
+ },
+ "scores": {}
+}

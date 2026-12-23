@@ -11,11 +11,19 @@
 //        the voting page: each pair side by side (first screen, two scroll frames, the phone),
 //        five choices from "A much better" to "B much better", a reason, and per-site scores;
 //        pictures resized to WebP; publish the folder as an artifact that declares db
+//   node shadow.mjs history [--min-gap 1] [--n 30] [--dir data/references/shadow/history]
+//        a test set from the owner's past scores: pairs of scored references whose scores differ by
+//        at least --min-gap, all held out, the owner's side taken from the scores (a gap of 2+ = strong)
+//   node shadow.mjs knn [--k 3] [--dir …]
+//        a no-token baseline: each side's predicted owner score = the mean of the owner's scores for its
+//        k most similar OTHER scored references by label; the higher side wins → verdicts-knn.json
 //   node shadow.mjs votes <exported.json> [--dir …]     the owner's votes into owner-votes.json
-//   node shadow.mjs brief [--swap] [--all] [--dir …]
+//   node shadow.mjs brief [--swap] [--all] [--anchors 4] [--sheets] [--no-labels] [--dir …]
 //        the juror's input (brief.md / brief-swapped.md): the owner's training votes with their
 //        reasons as examples, then the held-out pairs (all pairs with --all) with each side's
-//        pictures and reading notes; --swap shows every pair with its sides exchanged
+//        pictures, reading notes and labels (library/labels.md); --swap shows every pair with its sides
+//        exchanged; --anchors n adds, per side, the n most similar sites the owner scored that appear in
+//        none of the brief's pairs, with the owner's score (no leak of any answer)
 //   node shadow.mjs score <verdicts.json> [--dir …]     a juror's verdicts against the owner:
 //        agreement on held-out pairs (and all), by sector, the owner's own consistency, and
 //        whether the juror may decide alone (rubric/shadow.md → When it may decide)
@@ -25,6 +33,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { parseArgs, launch } from './lib/browser.mjs';
 import { toWebp, mimeOf } from './lib/webp.mjs';
+import { readLabels, compactLabels, similarity } from './lib/labels.mjs';
 
 const args = parseArgs(process.argv.slice(2));
 const [cmd, arg] = args._;
@@ -149,6 +158,32 @@ if (cmd === 'pairs') {
   for (const p of pairs) for (const x of [p.a, p.b]) counts[x] = (counts[x] || 0) + 1;
   const vals = Object.values(counts);
   console.log(`${pairs.length} pairs over ${Object.keys(counts).length} references (each in ${Math.min(...vals)}-${Math.max(...vals)}), ${pairs.filter((p) => p.near).length} within a sector or style, ${pairs.filter((p) => p.repeatOf).length} repeats, ${pairs.filter((p) => p.heldOut).length} held out → ${path.relative(process.cwd(), path.join(dir, 'pairs.json'))}`);
+} else if (cmd === 'history') {
+  // The owner's earlier scores as ground truth (visual where given, else the one overall score).
+  const scored = libraryItems()
+    .map((x) => ({ ...x, o: x.owner ? x.owner.visual ?? x.owner.overall : null }))
+    .filter((x) => x.o != null && picturesOf(x.id).length && x.id !== 'ref-0005'); // ref-0005 is a second page of ref-0004
+  const gap = Number(args['min-gap'] || 1);
+  const r = rng(Number(args.seed || 3));
+  const all = [];
+  for (let i = 0; i < scored.length; i++) for (let j = i + 1; j < scored.length; j++) if (Math.abs(scored[i].o - scored[j].o) >= gap) all.push([scored[i], scored[j]]);
+  const chosen = shuffle(all, r).slice(0, Number(args.n || 30));
+  const pairs = chosen.map(([x, y], i) => {
+    const [a, b] = r() < 0.5 ? [x, y] : [y, x];
+    return { id: `h${String(i + 1).padStart(3, '0')}`, a: a.id, b: b.id, near: a.sector === b.sector, heldOut: true };
+  });
+  const votes = pairs.map((p) => {
+    const oa = scored.find((x) => x.id === p.a).o;
+    const ob = scored.find((x) => x.id === p.b).o;
+    return { pair: p.id, a: p.a, b: p.b, choice: Math.sign(oa - ob) * (Math.abs(oa - ob) >= 2 ? 2 : 1), reason: `owner scores ${oa} vs ${ob}`, from: 'scores' };
+  });
+  const hdir = path.resolve(args.dir || path.join(repo, 'data/references/shadow/history'));
+  writeJson(path.join(hdir, 'pairs.json'), { made: new Date().toISOString(), from: "the owner's earlier scores", minGap: gap, items: scored.length, pairs });
+  writeJson(path.join(hdir, 'owner-votes.json'), { imported: new Date().toISOString(), count: votes.length, votes });
+  // The old jurors on the same pairs: the library's AI score, for comparison.
+  const ai = new Map(scored.map((x) => [x.id, x.ai]));
+  writeJson(path.join(hdir, 'verdicts-old-jurors.json'), pairs.map((p) => ({ pair: p.id, choice: ai.get(p.a) == null || ai.get(p.b) == null || ai.get(p.a) === ai.get(p.b) ? 0 : Math.sign(ai.get(p.a) - ai.get(p.b)), confidence: 0.5 })));
+  console.log(`${pairs.length} pairs from ${scored.length} scored references (${all.length} possible with a gap of ${gap}+) → ${path.relative(process.cwd(), hdir)}/ (pairs, owner-votes, verdicts-old-jurors)`);
 } else if (cmd === 'page') {
   const set = readJson(path.join(dir, 'pairs.json'));
   if (!set) {
@@ -202,12 +237,30 @@ if (cmd === 'pairs') {
   const meta = new Map(set.pairs.map((p) => [p.id, p]));
   const train = votes.filter((v) => !meta.get(v.pair)?.heldOut && !meta.get(v.pair)?.repeatOf);
   const test = set.pairs.filter((p) => !p.repeatOf && (args.all || p.heldOut));
+  // Anchors come only from sites judged in NONE of this brief's pairs: one brief shows every pair,
+  // so a site's score shown as an anchor in one pair would give away another pair's answer
+  // (found by the jurors themselves on 2026-12-23).
+  const inBrief = [...new Set(test.flatMap((p) => [p.a, p.b]))];
   const swap = !!args.swap;
-  const side = (id) => {
-    const pics = picturesOf(id).map((p) => `${p.kind}: ${path.relative(repo, p.file)}`).join(' · ');
+  const labelsOf = (id) => compactLabels(readLabels(path.join(captures, id, 'labels.json')));
+  const scoredRefs = libraryItems().map((x) => ({ ...x, o: x.owner ? x.owner.visual ?? x.owner.overall : null, L: labelsOf(x.id) })).filter((x) => x.o != null && x.L);
+  const labelLine = (L) => (L ? [L.sector, L.pageType, L.layout && `layout ${L.layout}`, L.typeExpression && `type ${L.typeExpression}/${L.typeStyle || '?'}`, L.colour && `colour ${L.colour} ${L.colourEnergy || ''}`.trim(), L.imagery && `imagery ${[].concat(L.imagery).join('+')}`, L.compositions && L.compositions.length && `compositions ${L.compositions.join(', ')}`, L.motionRecipes && L.motionRecipes.length && `motion ${L.motionRecipes.join(', ')}`, L.weight && `weight ${L.weight}`, L.entrance && L.entrance !== 'none' && `entrance ${L.entrance}`, L.brandDevice && `brand device: ${L.brandDevice}`, L.avoid && L.avoid.length && `avoid: ${L.avoid.join(', ')}`].filter(Boolean).join(' · ') : 'no labels');
+  const anchorsFor = (id, exclude) => {
+    const L = labelsOf(id);
+    const n = Number(args.anchors || 0);
+    if (!n || !L) return '';
+    // By id and by site name: two pages of one site (ref-0004, ref-0005) are one answer.
+    const names = new Set(exclude.map((e) => (items.get(e) || {}).site).filter(Boolean));
+    const near = scoredRefs.filter((x) => !exclude.includes(x.id) && !names.has(x.site)).map((x) => ({ x, sim: similarity(L, x.L) })).sort((a, b) => b.sim - a.sim).slice(0, n);
+    return `\n    the owner's scores for the most similar other sites: ${near.map(({ x, sim }) => `${x.site} ${x.o}/10 (similarity ${sim.toFixed(2)}${x.L.brandDevice ? `; ${x.L.brandDevice}` : ''})`).join(' · ')}`;
+  };
+  const side = (id, exclude = []) => {
+    // --sheets: one image per site (read-sheet.png: load, scroll and phone frames) instead of four.
+    const sheet = path.join(captures, id, 'read-sheet.png');
+    const pics = args.sheets && fs.existsSync(sheet) ? `sheet: ${path.relative(repo, sheet)}` : picturesOf(id).map((p) => `${p.kind}: ${path.relative(repo, p.file)}`).join(' · ');
     const read = fs.existsSync(path.join(captures, id, 'read.md')) ? path.relative(repo, path.join(captures, id, 'read.md')) : 'none';
     const sp = readJson(path.join(captures, id, 'speed.json'));
-    return `${name(id)}\n    pictures: ${pics}\n    reading notes: ${read}${sp ? `\n    lab speed: LCP ${sp.lcpMs != null ? (sp.lcpMs / 1000).toFixed(1) + ' s' : '?'}, first load ${sp.firstLoad.kb} KB` : ''}`;
+    return `${name(id)}\n    pictures: ${pics}\n    reading notes: ${read}${sp ? `\n    lab speed: LCP ${sp.lcpMs != null ? (sp.lcpMs / 1000).toFixed(1) + ' s' : '?'}, first load ${sp.firstLoad.kb} KB` : ''}${args['no-labels'] ? '' : `\n    labels: ${labelLine(labelsOf(id))}`}${anchorsFor(id, exclude)}`;
   };
   const lines = [
     `# Shadow juror input${swap ? ' (sides swapped)' : ''}`,
@@ -222,7 +275,7 @@ if (cmd === 'pairs') {
     '',
     ...test.map((p) => {
       const [a, b] = swap ? [p.b, p.a] : [p.a, p.b];
-      return `### ${p.id}${swap ? ' (swapped)' : ''}\nA: ${side(a)}\nB: ${side(b)}\n`;
+      return `### ${p.id}${swap ? ' (swapped)' : ''}\nA: ${side(a, inBrief)}\nB: ${side(b, inBrief)}\n`;
     }),
     '## Answer',
     '',
@@ -231,6 +284,27 @@ if (cmd === 'pairs') {
   const out = path.join(dir, swap ? 'brief-swapped.md' : 'brief.md');
   fs.writeFileSync(out, lines.join('\n') + '\n');
   console.log(`${path.relative(process.cwd(), out)}: ${train.length} training votes, ${test.length} pairs${swap ? ', sides swapped' : ''}`);
+} else if (cmd === 'knn') {
+  const set = readJson(path.join(dir, 'pairs.json'), { pairs: [] });
+  const k = Number(args.k || 3);
+  const L = (id) => compactLabels(readLabels(path.join(captures, id, 'labels.json')));
+  const scored = libraryItems().map((x) => ({ id: x.id, o: x.owner ? x.owner.visual ?? x.owner.overall : null, L: L(x.id) })).filter((x) => x.o != null && x.L && x.id !== 'ref-0005');
+  const predict = (id, exclude) => {
+    const me = L(id);
+    if (!me) return null;
+    const near = scored.filter((x) => !exclude.includes(x.id)).map((x) => ({ o: x.o, sim: similarity(me, x.L) })).sort((a, b) => b.sim - a.sim).slice(0, k);
+    const w = near.reduce((a, n) => a + n.sim, 0);
+    return w ? near.reduce((a, n) => a + n.o * n.sim, 0) / w : null;
+  };
+  const verdicts = set.pairs.filter((p) => !p.repeatOf).map((p) => {
+    const ex = [p.a, p.b, 'ref-0004', 'ref-0005'].filter((x) => x === p.a || x === p.b || ([p.a, p.b].some((y) => ['ref-0004', 'ref-0005'].includes(y)) && ['ref-0004', 'ref-0005'].includes(x)));
+    const pa = predict(p.a, ex);
+    const pb = predict(p.b, ex);
+    const d = pa == null || pb == null ? 0 : pa - pb;
+    return { pair: p.id, choice: Math.abs(d) < 0.15 ? 0 : Math.sign(d) * (Math.abs(d) >= 1 ? 2 : 1), confidence: Math.min(1, Math.abs(d)), reason: `predicted ${pa?.toFixed(2)} vs ${pb?.toFixed(2)}` };
+  });
+  writeJson(path.join(dir, 'verdicts-knn.json'), verdicts);
+  console.log(`${verdicts.length} kNN verdicts (k=${k}), ${verdicts.filter((v) => v.choice === 0).length} too close to call → verdicts-knn.json`);
 } else if (cmd === 'merge') {
   // Two runs, the second with sides swapped: a verdict stands only when both agree on the same site.
   const a = readJson(path.resolve(arg || path.join(dir, 'verdicts.json')), []);

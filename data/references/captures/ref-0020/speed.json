@@ -1,0 +1,447 @@
+{
+  "target": "https://coveomusic.com/",
+  "url": "https://coveomusic.com/",
+  "time": "2026-12-23T04:00:27.829Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30375,
+  "lcpMs": 6312,
+  "lcpElement": {
+    "time": 6312,
+    "size": 9996,
+    "url": "https://coveomusic.com/assets/img/avatars/avatar-coveo.jpg",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 1856,
+  "titleMs": 6305,
+  "hasH1": true,
+  "blockingMs": 639,
+  "firstLoad": {
+    "kb": 4818,
+    "requests": 66,
+    "byKind": {
+      "html": 12,
+      "css": 15,
+      "js": 606,
+      "image": 3911,
+      "font": 233,
+      "other-text": 1,
+      "svg": 41
+    }
+  },
+  "afterScroll": {
+    "kb": 5253,
+    "requests": 67,
+    "byKind": {
+      "html": 12,
+      "css": 15,
+      "js": 606,
+      "image": 4346,
+      "font": 233,
+      "other-text": 1,
+      "svg": 41
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://coveomusic.com/assets/img/avatars/avatar-coveo.jpg",
+      "natural": [
+        160,
+        160
+      ],
+      "shown": [
+        100,
+        100
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/mydreamsofyou/mydreamsofyou-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        47,
+        47
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/autumn-14/autumn-14-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        56,
+        56
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/memoriesweshare/memoriesweshare-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        59,
+        59
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/youandi/youandi-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 8
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/chapter-i/chapter-i-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        53,
+        53
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/elouise/elouise-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        43,
+        43
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/still-dreaming/still-dreaming-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        52,
+        52
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/just-a-memory/just-a-memory-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/just-a-memory-stripped/just-a-memory-stripped-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        60,
+        60
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/wanna-get-to-know-you/wanna-get-to-know-you-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        56,
+        56
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://coveomusic.com/assets/releases/hold-out-hope/hold-out-hope-140.jpg",
+      "natural": [
+        140,
+        140
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://coveomusic.com/assets/img/about-scanning.jpg",
+      "natural": [
+        734,
+        734
+      ],
+      "shown": [
+        366,
+        366
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 180
+    },
+    {
+      "src": "https://coveomusic.com/assets/img/about-studio.jpg",
+      "natural": [
+        734,
+        952
+      ],
+      "shown": [
+        366,
+        475
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 168
+    },
+    {
+      "src": "https://coveomusic.com/assets/img/vinyls.jpg",
+      "natural": [
+        1320,
+        1320
+      ],
+      "shown": [
+        366,
+        366
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 435
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 233,
+    "formats": [
+      "woff2",
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "Inter",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Eiko",
+        "weight": "normal",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 418,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 6.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://coveomusic.com/assets/img/avatars/avatar-coveo.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 639 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4818 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":12,\"css\":15,\"js\":606,\"image\":3911,\"font\":233,\"other-text\":1,\"svg\":41}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "606 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-lcp-priority",
+      "message": "The first screen's main picture has no fetchpriority=\"high\"",
+      "sample": [
+        "https://coveomusic.com/assets/img/avatars/avatar-coveo.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "435 KB https://coveomusic.com/assets/img/vinyls.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1320px file shown at 366px, 435 KB https://coveomusic.com/assets/img/vinyls.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "15 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://coveomusic.com/assets/img/avatars/avatar-coveo.jpg",
+        "https://coveomusic.com/assets/releases/mydreamsofyou/mydreamsofyou-140.jpg",
+        "https://coveomusic.com/assets/releases/autumn-14/autumn-14-140.jpg",
+        "https://coveomusic.com/assets/releases/memoriesweshare/memoriesweshare-140.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "3 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "180 KB https://coveomusic.com/assets/img/about-scanning.jpg",
+        "168 KB https://coveomusic.com/assets/img/about-studio.jpg",
+        "435 KB https://coveomusic.com/assets/img/vinyls.jpg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "233 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Eiko"
+      ]
+    }
+  ]
+}

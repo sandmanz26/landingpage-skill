@@ -1,0 +1,138 @@
+{
+ "id": "ref-0074",
+ "url": "https://cipherdigital.com/",
+ "measured": "2026-12-23T04:53:53.391Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 4,
+   "autoplay": 3,
+   "pinned": true,
+   "sideways": true,
+   "parallax": true,
+   "scrollDriven": 2
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 5.3,
+   "titleS": 1.6,
+   "firstLoadKB": 27220,
+   "jsKB": 307
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUN 26",
+   "category": "services",
+   "tags": [
+    "grid",
+    "minimal",
+    "parallax"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.35,
+    "ux": 8.38,
+    "innovation": 8.28
+   },
+   "about": "Cipher Digital evolved from Bitcoin miner to global hyperscale infrastructure partner."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "facts: 'evolved from Bitcoin miner to global hyperscale infrastructure partner'; scroll-4287 MW capacity figures"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-464 to scroll-4763: headline, company story, capacity numbers, investor resources"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-942 to scroll-3809: visible grid lines with one picture moving across cells and growing; scroll-4287 numbers on a photo"
+  },
+  "compositions": {
+   "value": [
+    "horizontal-track"
+   ],
+   "evidence": "read.md steps 2-8: div.horiz-scroll__track moving sideways ~470px per step; scroll-942 to scroll-2375 picture shifts across the grid"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-4500 and phone: 'Built for Hyperscale.' at a moderate size over the render"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500, scroll-3332, phone: neutral sans throughout"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "all frames: near-black ground with fine grid lines, desert photo the only warm colour"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-4500 to scroll-4763: black, greys, muted desert tones"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real",
+    "video"
+   ],
+   "evidence": "load-2500: rendered metal plate field; scroll-942 to scroll-3809: data-centre and desert photos; read.md 'videos: 4 (3 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "scroll-942 to scroll-2853: photos inside grid cells; scroll-3809 and scroll-4287: desert photo edge to edge"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow",
+    "count-from-real",
+    "staged-entrance"
+   ],
+   "evidence": "scroll-2853 to scroll-3809: picture grows from a cell to full width; scroll-4287 MW figures mid-count, read.md step 10 digit spans moving faster; load-400 to load-4500: render lights up, then the headline and logos arrive"
+  },
+  "brandDevice": "a fine blueprint grid over everything, with the picture travelling through its cells",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Visible construction grid that the picture moves through",
+    "does": "makes an infrastructure company read as engineered and exact"
+   },
+   {
+    "pattern": "Capacity figures counting up over the landscape photo",
+    "does": "pairs the scale claim with the place it happens"
+   },
+   {
+    "pattern": "Client logos under the first-screen headline",
+    "does": "puts trust next to the promise before any scroll"
+   }
+  ],
+  "note": "Phone frame shows 'Trusted by aws Fluidstack' logos under the hero. Sector between software and other (data-centre infrastructure)."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.35,
+   "ux": 8.38,
+   "innovation": 8.28,
+   "judges": 6
+  }
+ }
+}

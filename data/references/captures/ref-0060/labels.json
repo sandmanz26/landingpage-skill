@@ -1,0 +1,139 @@
+{
+ "id": "ref-0060",
+ "url": "https://www.kristinamenissov.com/",
+ "measured": "2026-12-23T04:53:53.377Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 0,
+   "videos": 13,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "very-long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 10,
+   "titleS": 17,
+   "firstLoadKB": 7743,
+   "jsKB": 144
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": null,
+   "date": null,
+   "category": "fashion",
+   "tags": [
+    "illustrated",
+    "photographic",
+    "scroll"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.53,
+    "ux": 8.28,
+    "innovation": 8.48
+   },
+   "about": "A website for singer and model Kristina Menissov, inspired by vintage Los Angeles, blending music, fashion and interaction."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "scroll 1793-4494: 'Singer', 'Artist', 'Songwriter', 'Model' captions; gallery about: singer and model"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll 1793-4494: one portrait per role under a giant 'MUSIC'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 893-1343: torn paper edge, taped notes, stickers and a barcode around the hero photo"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "pedestal"
+   ],
+   "evidence": "load-4500 and scroll 444: name set over the lower edge of a full-bleed photo; scroll 1793-4494: small portrait centred in front of 'MUSIC' set across the screen"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500 'KRISTINA MENISSOV' across the width; scroll 1793 'MUSIC' fills the screen"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "load-4500 and scroll 893: heavy condensed capitals, with typewriter notes beside them"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-400 to scroll 4494: lime yellow and charcoal, plus the photos"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll 1793-4494: full lime field"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "load-4500 beach portrait; read.md 'videos: 13 (0 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed",
+    "collage"
+   ],
+   "evidence": "load-4500 full-bleed portrait; scroll 1793 small framed portrait; scroll 893-1343 taped notes, stickers and torn paper over the photo"
+  },
+  "motionRecipes": {
+   "value": [
+    "type-as-image"
+   ],
+   "evidence": "read.md step 2 'sideways 11 (<div> ←452px; <div> \"J\"' : 'JUST BE HOT.' drifts sideways in scroll 893"
+  },
+  "brandDevice": "vintage scrapbook: torn paper, tape and a round sun badge in lime",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "endless-marquee",
+    "tiny-text"
+   ],
+   "evidence": "load-400 to load-2500 and phone frame: round logo badge assembling on charcoal; read.md 'home-camera-marquee 33000ms linear ∞'; scroll 444 typewriter notes very small"
+  },
+  "takeaways": [
+   {
+    "pattern": "One pinned word with a small portrait and role caption that change per scroll",
+    "does": "tells several roles of one person in one place"
+   },
+   {
+    "pattern": "Scrapbook layer of tape, notes and a torn edge between hero and content",
+    "does": "gives a personal, handmade feel and marks the chapter change"
+   }
+  ],
+  "note": "Portrait and role caption swap per scroll step (read.md steps 5-10 home-second_word) — closest recipe is none."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.53,
+   "ux": 8.28,
+   "innovation": 8.48,
+   "judges": 6
+  }
+ }
+}

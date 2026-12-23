@@ -1,0 +1,137 @@
+{
+ "id": "ref-0047",
+ "url": "https://www.wembi.ai/",
+ "measured": "2026-12-23T04:53:53.356Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 13,
+   "autoplay": 13,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 3.3,
+   "titleS": null,
+   "firstLoadKB": 23149,
+   "jsKB": 370
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUN 16",
+   "category": "products",
+   "tags": [
+    "colorful",
+    "scroll",
+    "typographic"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.87,
+    "ux": 8.75,
+    "innovation": 8.82
+   },
+   "about": "Wembi instantly improves the performance of any device, machine, or digital system by creating its virtual twin."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "read.md title 'Wembi • Instant Digital Twin of Everything'; scroll-895: 'creating its virtual replica' of any device or digital system"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-1200: one-line promise 'Instant Digital Twin of Everything'; scroll-4495 to scroll-8995: the product explained in numbered parts Data, Device, Application"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-4495 to scroll-8995: square picture left, numbered title and rule right, set apart on a pale field; scroll-895: text over a large 3D disc"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair",
+    "statement-band",
+    "pedestal"
+   ],
+   "evidence": "scroll-4495/6246: picture left with title in the gap beside it; scroll-1794 and scroll-2694: one sentence set as large as the column; scroll-3595 and scroll-8089: a single 3D puck alone on a plain blue-grey field"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-1794: paragraph-size headline lines about 4-5× body; load-1200 title at moderate size, no full-width words"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-1200, scroll-1794, scroll-4495: one light neo-grotesk for headline and body"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-400 to load-4500: lime-green field; scroll-1794 to scroll-8995: pale blue-grey ground with lime highlight bars behind words"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-400: the whole first screen is saturated lime; scroll-4495: lime highlight on 'Digital Twin'"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "video"
+   ],
+   "evidence": "scroll-895, scroll-3595, scroll-8089: rendered discs and pucks; read.md 'videos: 13 (13 autoplay)'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll-4495 to scroll-8995: renders inside square, slightly rounded tiles"
+  },
+  "motionRecipes": {
+   "value": [
+    "build-on-scroll",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md steps 5-10: pinned transition cells while the steps 'Data', 'Device', 'Application' pass and the media scales ×1.20/×0.84; step 4: pills 'Digital Twin', 'Functioning' faded in and scaled ×2.02"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "phone 390: the cookie consent panel ('Rifiuta' / 'Accetta') covers the lower half of the first screen; load-1200 onwards the same panel sits over the desktop hero"
+  },
+  "brandDevice": "lime highlighter bars behind key words on a pale technical palette",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not visible in the frames",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Numbered product parts that swap beside one pinned picture",
+    "does": "explains a technical product in three short steps without leaving one screen"
+   },
+   {
+    "pattern": "Highlighter bar behind the key term",
+    "does": "marks the one phrase to remember in each section with a brand colour instead of bold type"
+   }
+  ],
+  "note": "Highlight pills tagged 'Of the Day' on the right edge are an award badge, not the site. Site copy and cookie banner in Italian."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.87,
+   "ux": 8.75,
+   "innovation": 8.82,
+   "judges": 6
+  }
+ }
+}

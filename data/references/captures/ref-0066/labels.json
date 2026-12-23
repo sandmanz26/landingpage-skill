@@ -1,0 +1,143 @@
+{
+ "id": "ref-0066",
+ "url": "https://www.virugroup.com/en/",
+ "measured": "2026-12-23T04:53:53.384Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 2
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 15,
+   "titleS": 16,
+   "firstLoadKB": 4616,
+   "jsKB": 525
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 SEP 27",
+   "category": "food/drink",
+   "tags": [
+    "animated",
+    "parallax",
+    "photographic"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.42,
+    "ux": 8,
+    "innovation": 8.08
+   },
+   "about": "Viru is a leading food company, driven by innovation, sustainability and quality to bring fresh, natural products worldwide."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "scroll-756: 'Viru is an international food group distinguished by our vertical integration ... quality fruits and vegetables'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-1516 'Know our Business Lines' (Preserved, Frozen, Fresh), scroll-2281 'Why Choose Us', scroll-3809 sustainability, scroll-5337 'Our News': a corporate home in chapters"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-756, scroll-2281, scroll-6865: sections joined by stair-stepped edges between dark green and pale grounds; centred headings with a small leaf mark above"
+  },
+  "compositions": {
+   "value": [
+    "statement-band",
+    "type-over-picture"
+   ],
+   "evidence": "scroll-756: one centred sentence 'Viru is an international food group...' at large size with key words in green; scroll-3044 'Vertically Integrated' over a full-width aerial photo, scroll-4571 'Environmental and social sustainability' over a full-bleed plant photo"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-1516 'Know our Business Lines', scroll-5337 'Our News': headings at a few times body size, never full width"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll-1516: italic serif 'Know our' over sans 'Business Lines'; scroll-2281 'Why Choose Us' and scroll-3809 'our mission' in italic serif beside sans"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-400 to scroll-7627: deep forest green and pale mint grounds, with a bright green for buttons and highlighted words"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-756 to scroll-6865: two greens alternate, no other saturated colour"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product",
+    "video"
+   ],
+   "evidence": "scroll-3044: aerial photo of the facilities, scroll-4571: plant photo; scroll-1516: jar of preserved vegetables cut out; read.md step 1: <video.hero__media>"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "cut-out",
+    "framed"
+   ],
+   "evidence": "scroll-3044 and scroll-4571: edge-to-edge photos; scroll-1516: jar cut out on the green ground; scroll-6101: news photos inside small frames with stepped tops"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 3 and step 5: <div.line> 'Why' and 'Sustainability is' faded in as the headings enter"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen",
+    "loader"
+   ],
+   "evidence": "phone 390: a cookie consent panel covers the lower half of the first screen and sits in every desktop frame from load-2500; load-400 to load-4500: plain green screen with no text (read.md 0 text at 400 and 1200ms)"
+  },
+  "brandDevice": "stair-stepped edges between forest green and mint grounds with a small leaf mark over each heading",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact",
+   "visitorFacts": "yes",
+   "proof": "certificates"
+  },
+  "takeaways": [
+   {
+    "pattern": "One plain-language sentence with key facts coloured as the opening statement",
+    "does": "says what the company is before any imagery or claims"
+   },
+   {
+    "pattern": "Stepped edges as the shape that joins every section",
+    "does": "gives a corporate page a single recognisable outline without extra decoration"
+   },
+   {
+    "pattern": "Business lines as a short list beside one product photo",
+    "does": "lets a visitor pick a line (preserved, frozen, fresh) in one glance"
+   }
+  ],
+  "note": "Hero video itself was not visible in any frame: the first screen shows only green ground and the cookie panel. News item mentions a BASC certification (scroll-5337). Page text is partly Spanish."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.42,
+   "ux": 8,
+   "innovation": 8.08,
+   "judges": 6
+  }
+ }
+}

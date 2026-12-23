@@ -1,0 +1,461 @@
+{
+  "target": "https://sstr.tech/",
+  "url": "https://sstr.tech/",
+  "time": "2026-12-23T04:41:16.213Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30048,
+  "lcpMs": 4524,
+  "lcpElement": {
+    "time": 4524,
+    "size": 23254,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Engineered systems that control friction, vibration, and loa"
+  },
+  "fcpMs": 4524,
+  "titleMs": 19096,
+  "hasH1": true,
+  "blockingMs": 431,
+  "firstLoad": {
+    "kb": 3905,
+    "requests": 31,
+    "byKind": {
+      "html": 19,
+      "css": 44,
+      "svg": 1,
+      "js": 321,
+      "image": 105,
+      "font": 382,
+      "video": 1079,
+      "other": 1953
+    }
+  },
+  "afterScroll": {
+    "kb": 7260,
+    "requests": 63,
+    "byKind": {
+      "html": 19,
+      "css": 50,
+      "svg": 211,
+      "js": 878,
+      "image": 2193,
+      "font": 382,
+      "video": 1079,
+      "other": 2438,
+      "json": 10
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://sstr.tech/images/shape.svg",
+      "natural": [
+        82,
+        127
+      ],
+      "shown": [
+        66,
+        102
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://sstr.tech/images/process-rig.svg",
+      "natural": [
+        355,
+        374
+      ],
+      "shown": [
+        292,
+        308
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 198
+    },
+    {
+      "src": "https://sstr.tech/api/media/file/frs-detail-800x777.webp",
+      "natural": [
+        390,
+        378
+      ],
+      "shown": [
+        198,
+        192
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 60
+    },
+    {
+      "src": "https://sstr.tech/images/svr-detail.webp",
+      "natural": [
+        390,
+        403
+      ],
+      "shown": [
+        186,
+        192
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 91
+    },
+    {
+      "src": "https://sstr.tech/api/media/file/TRANSFER%20X3-Photoroom-800x254.png",
+      "natural": [
+        390,
+        123
+      ],
+      "shown": [
+        292,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 117
+    },
+    {
+      "src": "https://sstr.tech/images/transfer-detail-bore.webp",
+      "natural": [
+        390,
+        409
+      ],
+      "shown": [
+        183,
+        192
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 83
+    },
+    {
+      "src": "https://sstr.tech/images/frs-tool-preview-p-800.webp",
+      "natural": [
+        390,
+        91
+      ],
+      "shown": [
+        80,
+        19
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://sstr.tech/api/media/file/logo-gazprom.svg",
+      "natural": [
+        65,
+        109
+      ],
+      "shown": [
+        79,
+        79
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://sstr.tech/api/media/file/logo-lukoil.svg",
+      "natural": [
+        85,
+        84
+      ],
+      "shown": [
+        79,
+        79
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://sstr.tech/api/media/file/rosneft-logo-eng-1.svg",
+      "natural": [
+        148,
+        200
+      ],
+      "shown": [
+        79,
+        79
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://sstr.tech/api/media/file/cck-logo.svg",
+      "natural": [
+        147,
+        61
+      ],
+      "shown": [
+        79,
+        79
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://sstr.tech/api/media/file/Elbrus_logo.png",
+      "natural": [
+        443,
+        104
+      ],
+      "shown": [
+        110,
+        110
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 24
+    },
+    {
+      "src": "https://sstr.tech/api/media/file/sachalinskaya-energia-logo.svg",
+      "natural": [
+        101,
+        101
+      ],
+      "shown": [
+        79,
+        79
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://sstr.tech/images/graph.webp",
+      "natural": [
+        900,
+        563
+      ],
+      "shown": [
+        279,
+        186
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 10
+    },
+    {
+      "src": "https://sstr.tech/api/media/file/%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%9A%D0%BE%D1%81%D1%82%D1%8F-1.png",
+      "natural": [
+        1086,
+        1448
+      ],
+      "shown": [
+        324,
+        432
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1662
+    },
+    {
+      "src": "https://sstr.tech/images/%D0%A1%D0%A1%D0%A2%D0%A0-logo-footer.svg",
+      "natural": [
+        200,
+        55
+      ],
+      "shown": [
+        192,
+        53
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 382,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Abc Monument Grotesk",
+        "weight": "200 1000",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Abc Monument Grotesk",
+        "weight": "200 1000",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1120,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "metadata",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 4.5 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p Engineered systems that control friction, vibration, and loa"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 19.1 s, 14.6 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3905 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":19,\"css\":44,\"svg\":1,\"js\":321,\"image\":105,\"font\":382,\"video\":1079,\"other\":1953}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "321 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "1 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "1662 KB /%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%9A%D0%BE%D1%81%D1%82%D1%8F-1.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "16 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://sstr.tech/images/shape.svg",
+        "https://sstr.tech/images/process-rig.svg",
+        "https://sstr.tech/api/media/file/frs-detail-800x777.webp",
+        "https://sstr.tech/images/svr-detail.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "2 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "117 KB sstr.tech/api/media/file/TRANSFER%20X3-Photoroom-800x254.png",
+        "1662 KB D1%82%D1%80%D0%B5%D1%82_%D0%9A%D0%BE%D1%81%D1%82%D1%8F-1.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "382 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "3 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "ref-0035",
+ "url": "https://www.nettiesbees.com/",
+ "measured": "2026-12-23T04:04:28.584Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "light",
+   "lcpS": 2.5,
+   "titleS": null,
+   "firstLoadKB": 549,
+   "jsKB": 217
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "read.md title: 'Raw Local Honey in Rochester, MA | Nettie's Bees'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll 900-9000: hive-to-home story, products, the honey year and the founder"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load 1200: headline left and photo right; scroll 900: small photos offset around the text"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "offset-pair"
+   ],
+   "evidence": "scroll 4500: 'Never heated. Never ultra-filtered. Just honey.' over a honey-dipper photo; scroll 900: photo top right and flower photo lower right with 'From hive to home' in the gap"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load 1200: 'Discover local honey' large serif, about a quarter of the screen"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll 4500: italic 'Just honey.'; scroll 5400: italic 'Blueberry blossom' beside upright serif"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll 900 cream, scroll 4500 dark brown, scroll 7200/8100 honey amber ground"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load 1200: cream and honey tones"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product",
+    "illustration"
+   ],
+   "evidence": "load 1200: beekeeper holding a frame; scroll 6300: jars; read.md: flap-l/flap-r animations on an illustrated bee"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "scroll 6300: product photos in card frames; scroll 4500: honey photo across the full width"
+  },
+  "motionRecipes": {
+   "value": [
+    "build-on-scroll",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md: sticky div.journey-stage with steps 01-04 passing (scroll 900-3600); step 1/7: faded in 'From hive to home' and the product cards"
+  },
+  "brandDevice": "a small flying bee and numbered steps carry the hive-to-jar journey",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Shop all products",
+   "visitorFacts": "yes",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "Numbered journey on a sticky stage",
+    "does": "Four steps (01 hive to 04 your table) pass beside one fixed picture area, telling the supply chain in order."
+   },
+   {
+    "pattern": "Colour scale of the product",
+    "does": "Honey varieties shown on a light-to-dark swatch scale, so the range is explained by colour, not by text."
+   },
+   {
+    "pattern": "Seasonal year chart",
+    "does": "A month bar chart shows when each honey is harvested, turning seasonality into a fact the visitor can read."
+   }
+  ],
+  "note": "Proof read from a star-rating badge near the top (scroll 900); price lines on product cards are small in frames."
+ },
+ "scores": {}
+}

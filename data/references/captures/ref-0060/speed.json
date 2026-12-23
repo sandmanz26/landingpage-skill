@@ -1,0 +1,896 @@
+{
+  "target": "https://www.kristinamenissov.com/",
+  "url": "https://www.kristinamenissov.com/",
+  "time": "2026-12-23T04:33:27.904Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 20862,
+  "lcpMs": 10012,
+  "lcpElement": {
+    "time": 10012,
+    "size": 71001,
+    "url": "https://www.kristinamenissov.com/_astro/home-hero-tape.HGlv_dzM_2qWulO.webp",
+    "tag": "img",
+    "lazy": true,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 2284,
+  "titleMs": 17037,
+  "hasH1": true,
+  "blockingMs": 1304,
+  "firstLoad": {
+    "kb": 7743,
+    "requests": 63,
+    "byKind": {
+      "html": 21,
+      "font": 153,
+      "json": 127,
+      "css": 14,
+      "js": 144,
+      "image": 1344,
+      "svg": 56,
+      "video": 5883
+    }
+  },
+  "afterScroll": {
+    "kb": 21238,
+    "requests": 79,
+    "byKind": {
+      "html": 21,
+      "font": 153,
+      "json": 127,
+      "css": 14,
+      "js": 144,
+      "image": 1904,
+      "svg": 56,
+      "video": 18818
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://www.kristinamenissov.com/_astro/nav-logo.BupxiLiY_1Mokf0.webp",
+      "natural": [
+        160,
+        160
+      ],
+      "shown": [
+        57,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 12
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-hero-bg.CwRn_ucJ_ZVgkKN.webp",
+      "natural": [
+        389,
+        584
+      ],
+      "shown": [
+        879,
+        1324
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 129
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-hero-barcode.NnKs4QuY_Z1V2JDl.svg",
+      "natural": [
+        363,
+        102
+      ],
+      "shown": [
+        120,
+        33
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-hero-circle.DLbVWeMk_Z1KEtzP.svg",
+      "natural": [
+        253,
+        253
+      ],
+      "shown": [
+        251,
+        263
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-hero-crown.CO49tKai_1X7Rfc.svg",
+      "natural": [
+        109,
+        100
+      ],
+      "shown": [
+        64,
+        60
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-hero-tape.HGlv_dzM_2qWulO.webp",
+      "natural": [
+        800,
+        800
+      ],
+      "shown": [
+        266,
+        266
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 57
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-paper.DYg9KNbr_UqYpX.webp",
+      "natural": [
+        389,
+        219
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-carousel-4.uBCsokA7_5YHfG.webp",
+      "natural": [
+        760,
+        1140
+      ],
+      "shown": [
+        207,
+        344
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-carousel-6.C6vAgXQ1_1xFJWJ.webp",
+      "natural": [
+        760,
+        1140
+      ],
+      "shown": [
+        194,
+        304
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 45
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-step-5.BCXoUBB-_12dsdM.webp",
+      "natural": [
+        760,
+        1140
+      ],
+      "shown": [
+        194,
+        304
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 65
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-carousel-3.CWZ4mp_2_ZTGGRl.webp",
+      "natural": [
+        760,
+        1140
+      ],
+      "shown": [
+        207,
+        344
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 68
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-step-1.DEUmfxja_Z2jfNr3.webp",
+      "natural": [
+        1247,
+        831
+      ],
+      "shown": [
+        456,
+        303
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 61
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-step-2.ClBdsl5C_Z2jzOsD.webp",
+      "natural": [
+        520,
+        780
+      ],
+      "shown": [
+        190,
+        286
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 70
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-step-3.C_Icz16r_Z9anf.webp",
+      "natural": [
+        1695,
+        780
+      ],
+      "shown": [
+        620,
+        286
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 67
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-step-4.gOGBhCQe_Z1s9n1P.webp",
+      "natural": [
+        520,
+        678
+      ],
+      "shown": [
+        190,
+        286
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 70
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-step-5.BCXoUBB-_1BV2MV.webp",
+      "natural": [
+        520,
+        780
+      ],
+      "shown": [
+        190,
+        286
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 36
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-step-6.BgXs8jOK_27SgCU.webp",
+      "natural": [
+        520,
+        923
+      ],
+      "shown": [
+        190,
+        338
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 35
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-second-edge.Cy2eALEI_ZV8vC9.webp",
+      "natural": [
+        389,
+        33
+      ],
+      "shown": [
+        614,
+        53
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 41
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-cta-paper.CsqsXZWk_MhiUd.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        1009
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-cta-photo.D8_FATUt_2hDnn3.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        1282,
+        1572
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-my-music-edge-photo.Di5iiiF1_HRgND.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        390,
+        112
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/home-my-music-polaroid-left.BBx6chtA_ZVNhVV.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        262,
+        310
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-01.CiUjXajY_1xgOE4.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-02.BaaCVlsU_A50yD.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-03.DsPod2yI_1OHseF.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-04.iR5W75kZ_Z1zpBIm.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-05.CF0X8eqa_Z1Nby2u.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-06.BW2LbEj1_Zp03NJ.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-07.JlBbhBtd_2iytBJ.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-08.Bt80OTBd_Z23o807.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-09.DNTPPWYi_1yFIIt.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-10.Cor1rX7P_Z3hRt9.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-11.BiYdNUxb_2ly7OR.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-12.DswAE6pA_Z1QKDkv.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-13.AnTq1S7E_Z1b6X6y.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/photo-14.DxT5achF_1T5lRl.webp",
+      "natural": [
+        1050,
+        680
+      ],
+      "shown": [
+        314,
+        389
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 60
+    },
+    {
+      "src": "https://www.kristinamenissov.com/_astro/footer-edge.DCuaOLgy_2qPKRK.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        1039,
+        77
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 153,
+    "formats": [
+      "ttf",
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Anton-5b280e7d4b74780c",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Courier Prime-26c1008c12d15428",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Oooh Baby-a0b6fe10b835b17f",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1052,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": true
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 10.0 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://www.kristinamenissov.com/_astro/home-hero-tape.HGlv_dzM_2qWulO.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 17.0 s, 7.0 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1304 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 7743 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":21,\"font\":153,\"json\":127,\"css\":14,\"js\":144,\"image\":1344,\"svg\":56,\"video\":5883}"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp-lazy",
+      "message": "The largest picture of the first screen has loading=\"lazy\": the browser waits to fetch the one picture that matters most; remove it and add fetchpriority=\"high\"",
+      "sample": [
+        "https://www.kristinamenissov.com/_astro/home-hero-tape.HGlv_dzM_2qWulO.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "6 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "800px file shown at 266px, 57 KB stinamenissov.com/_astro/home-hero-tape.HGlv_dzM_2qWulO.webp",
+        "760px file shown at 207px, 45 KB nissov.com/_astro/home-second-carousel-4.uBCsokA7_5YHfG.webp",
+        "760px file shown at 194px, 45 KB issov.com/_astro/home-second-carousel-6.C6vAgXQ1_1xFJWJ.webp",
+        "760px file shown at 194px, 65 KB amenissov.com/_astro/home-second-step-5.BCXoUBB-_12dsdM.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "153 KB of fonts on first load: subset, or fewer weights (a variable font)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf: serve WOFF2"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "ref-0063",
+ "url": "https://www.qinsaba.com/",
+ "measured": "2026-12-23T04:53:53.380Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 7,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 4.2,
+   "titleS": 16.1,
+   "firstLoadKB": 4106,
+   "jsKB": 443
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 NOV 25",
+   "category": "travel",
+   "tags": [
+    "animated",
+    "photographic",
+    "typographic"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.47,
+    "ux": 8.45,
+    "innovation": 8.5
+   },
+   "about": "Q'in Saba crafts bespoke trips across Italy: an editorial, slow-paced site with a living brass thread and moving leaf shadows"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "hospitality",
+   "evidence": "scroll-1040: 'Experience Italy differently' over trip themes Secret Coves, Wine Dine, Village Life, Wild Heights; gallery about: bespoke trips across Italy"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-504: 'Plan your journey' button; scroll-5318: map 'Italy is not one feeling' with places to choose"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-504: two photos staggered at two sizes; scroll-1040 to scroll-3742: one centred picture between two words with leaf drawings at the edges"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair"
+   ],
+   "evidence": "scroll-504: a small coast photo top right and a larger cliff photo lower left, staggered, with the 'Secret Coves' words in the gap"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-1040, scroll-2662: 'Secret' 'Coves', 'Village' 'Life' at about the height of a third of the picture, small caps labels above"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "scroll-1581, scroll-3742: high-contrast display serif for 'Wine Dine', 'Wild Heights'; scroll-5318 'Italy is not one feeling'"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "load-400: burgundy ground; scroll-504 to scroll-4279: cream; scroll-4823: sage; scroll-5318: deep green map"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-1040 to scroll-4279: muted cream ground, grey-green leaf drawings, desaturated type"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video",
+    "illustration"
+   ],
+   "evidence": "scroll-1040: coast photo, scroll-1581: wine still life; read.md: 7 videos, video and leaf-shadows inside the sticky decor; load-2500: line-drawn figure mark, leaf drawings at the edges"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "staggered"
+   ],
+   "evidence": "scroll-1581 to scroll-3742: centred photo in a framed card with cut corners and a caption tag; scroll-504: two photos staggered"
+  },
+  "motionRecipes": {
+   "value": [
+    "draw-line",
+    "frame-grow",
+    "reveal-on-entry",
+    "chapter-ground"
+   ],
+   "evidence": "read.md 'picto-draw 1500ms linear [strokeDashoffset]' on the mark (load-2500 → load-4500 drawn then filled); read.md steps 3-8: article.experience scaled ×1.68, ×1.87 while the decor is pinned; step 1: 'Secret' and 'Coves' fade in and slide apart; scroll-4279 → scroll-4823 → scroll-5318 ground cream → sage → deep green"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500 and phone 390: burgundy screen with only the drawn figure mark, no text (read.md 0 text at 400ms)"
+  },
+  "brandDevice": "a line-drawn figure mark and leaf shadows framing one photo between two serif words per trip theme",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Plan your journey",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Two-word theme split around one picture, swapped chapter by chapter in a held section",
+    "does": "lets a list of trip types read as a slow sequence of postcards"
+   },
+   {
+    "pattern": "Map of the country with feelings set as places",
+    "does": "turns choosing a destination into choosing a mood"
+   },
+   {
+    "pattern": "Soft botanical shadows at the screen edges",
+    "does": "adds warmth and place without competing with the photos"
+   }
+  ],
+  "note": "First screen frames (desktop and phone) show only the loader; the hero was seen only from scroll-504. Travel agency for Italy, labelled hospitality."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.47,
+   "ux": 8.45,
+   "innovation": 8.5,
+   "judges": 6
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "ref-0082",
+ "url": "https://katiasmet.com/",
+ "measured": "2026-12-23T04:53:53.397Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 3,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "light",
+   "lcpS": 2.2,
+   "titleS": null,
+   "firstLoadKB": 573,
+   "jsKB": 154
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 DEC 16",
+   "category": "web design/dev",
+   "tags": [
+    "colorful",
+    "video/sound",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.93,
+    "ux": 8.17,
+    "innovation": 9.38
+   },
+   "about": "Portfolio of creative developer Katia Smet."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "phone 390: 'Katia Smet, Creative developer ✱ Belgium'; facts.gallery: portfolio of a creative developer"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll frames: one project per scene, a project title ('Circle hq') in script behind the flower, arrows left and right to switch"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "scroll frames: one flower alone in the centre of a field, the project title crossing behind its stem"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-2500 and phone 390: script name about a third of the width, small caps line under it"
+  },
+  "typeStyle": {
+   "value": "script",
+   "evidence": "load-1200 to phone 390: the name in a swash script; scroll frame 2 project title in the same script"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll frames: orange field, pink field, purple field, green field, one per project"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-2500 pale pink ground with petals; scroll frames hazy pastel fields"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "scroll frames: rendered flower and grass field; read.md: 1 WebGL canvas covering 100% of the first screen"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll frames: the 3D scene fills the whole screen edge to edge"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "chapter-ground"
+   ],
+   "evidence": "read.md 'opacity 1200ms … on <p.c-fallback__name.is-in>', load-400 empty → load-1200 name with petals → load-4500 'start exploring'; scroll frames: the whole scene changes colour from orange to pink to purple to green between projects"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking"
+   ],
+   "evidence": "phone 390: name over 'LOADING'; read.md 'NOT DONE: the page does not scroll: it may move on wheel or key events only' while the scroll frames at 0 px show different projects"
+  },
+  "brandDevice": "one 3D flower per project, its colour and field changing with each piece of work",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Start exploring",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Each project gets its own colour of the same scene",
+    "does": "tells the visitor a new piece of work has started without a page change"
+   },
+   {
+    "pattern": "The project name set behind a single central object",
+    "does": "joins title and picture into one image"
+   }
+  ],
+  "note": "Page height 900px; the reader's wheel steps changed projects rather than scrolling. Three videos present, none autoplay. 'Start exploring' at load-4500 may act as an entrance, though facts record entrance none."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.93,
+   "ux": 8.17,
+   "innovation": 9.38,
+   "judges": 6
+  }
+ }
+}

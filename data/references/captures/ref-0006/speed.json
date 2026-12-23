@@ -1,0 +1,727 @@
+{
+  "target": "https://future.co/",
+  "url": "https://future.co/",
+  "time": "2026-12-23T03:54:45.371Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30172,
+  "lcpMs": 11984,
+  "lcpElement": {
+    "time": 11984,
+    "size": 302822,
+    "url": "https://future.co/images/health-coach/progress/hero/hero.mp4",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 5844,
+  "titleMs": 8934,
+  "hasH1": true,
+  "blockingMs": 1624,
+  "firstLoad": {
+    "kb": 8027,
+    "requests": 163,
+    "byKind": {
+      "html": 37,
+      "font": 285,
+      "css": 36,
+      "image": 193,
+      "js": 1999,
+      "video": 5445,
+      "other": 0,
+      "json": 18,
+      "other-text": 12
+    }
+  },
+  "afterScroll": {
+    "kb": 8217,
+    "requests": 177,
+    "byKind": {
+      "html": 37,
+      "font": 285,
+      "css": 36,
+      "image": 380,
+      "js": 1999,
+      "video": 5445,
+      "other": 0,
+      "json": 20,
+      "other-text": 13
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_828/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/hero/hero.webp?_a=BAVCd7Gg0",
+      "natural": [
+        390,
+        219
+      ],
+      "shown": [
+        390,
+        776
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 29
+    },
+    {
+      "src": "https://future.co/images/health-coach/progress/press/forbes.png",
+      "natural": [
+        212,
+        83
+      ],
+      "shown": [
+        51,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://future.co/images/health-coach/progress/press/nyt-wirecutter.png",
+      "natural": [
+        388,
+        50
+      ],
+      "shown": [
+        124,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://future.co/images/health-coach/progress/press/womens-health.png",
+      "natural": [
+        273,
+        55
+      ],
+      "shown": [
+        79,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://future.co/images/health-coach/progress/press/mens-health.png",
+      "natural": [
+        276,
+        56
+      ],
+      "shown": [
+        74,
+        15
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://future.co/images/health-coach/progress/press/wsj.png",
+      "natural": [
+        111,
+        111
+      ],
+      "shown": [
+        28,
+        28
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://future.co/images/health-coach/progress/press/gq.png",
+      "natural": [
+        103,
+        54
+      ],
+      "shown": [
+        46,
+        24
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://future.co/images/health-coach/progress/press/rolling-stone.png",
+      "natural": [
+        343,
+        193
+      ],
+      "shown": [
+        60,
+        34
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 7
+    },
+    {
+      "src": "https://future.co/images/health-coach/progress/press/mens-journal.png",
+      "natural": [
+        252,
+        54
+      ],
+      "shown": [
+        79,
+        17
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_750/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/how-it-works/iphone-bezel.webp?_a=BAVCd7Gg0",
+      "natural": [
+        351,
+        710
+      ],
+      "shown": [
+        300,
+        607
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_256/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/experts/health-coaches-1.webp?_a=BAVCd7Gg0",
+      "natural": [
+        78,
+        78
+      ],
+      "shown": [
+        78,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_256/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/experts/health-coaches-2.webp?_a=BAVCd7Gg0",
+      "natural": [
+        78,
+        78
+      ],
+      "shown": [
+        78,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_256/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/experts/health-coaches-3.webp?_a=BAVCd7Gg0",
+      "natural": [
+        78,
+        78
+      ],
+      "shown": [
+        78,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_256/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/experts/dietitians-1.webp?_a=BAVCd7Gg0",
+      "natural": [
+        78,
+        78
+      ],
+      "shown": [
+        78,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_256/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/experts/dietitians-2.webp?_a=BAVCd7Gg0",
+      "natural": [
+        78,
+        78
+      ],
+      "shown": [
+        78,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_256/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/experts/dietitians-3.webp?_a=BAVCd7Gg0",
+      "natural": [
+        78,
+        78
+      ],
+      "shown": [
+        78,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_256/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/experts/specialists-1.webp?_a=BAVCd7Gg0",
+      "natural": [
+        78,
+        78
+      ],
+      "shown": [
+        78,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_256/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/experts/specialists-2.webp?_a=BAVCd7Gg0",
+      "natural": [
+        78,
+        78
+      ],
+      "shown": [
+        78,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_256/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/experts/specialists-3.webp?_a=BAVCd7Gg0",
+      "natural": [
+        78,
+        78
+      ],
+      "shown": [
+        78,
+        78
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_828/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/diagnostics/bloodwork.webp?_a=BAVCd7Gg0",
+      "natural": [
+        348,
+        348
+      ],
+      "shown": [
+        346,
+        340
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_828/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/diagnostics/dexa.webp?_a=BAVCd7Gg0",
+      "natural": [
+        346,
+        346
+      ],
+      "shown": [
+        346,
+        340
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 51
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_828/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/diagnostics/vo2max.webp?_a=BAVCd7Gg0",
+      "natural": [
+        346,
+        346
+      ],
+      "shown": [
+        346,
+        340
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_828/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/diagnostics/functional-movement.webp?_a=BAVCd7Gg0",
+      "natural": [
+        346,
+        346
+      ],
+      "shown": [
+        346,
+        340
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_828/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/diagnostics/gut-microbiome.webp?_a=BAVCd7Gg0",
+      "natural": [
+        346,
+        346
+      ],
+      "shown": [
+        346,
+        340
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 88
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_828/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/diagnostics/sleep-analysis.webp?_a=BAVCd7Gg0",
+      "natural": [
+        344,
+        344
+      ],
+      "shown": [
+        346,
+        340
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 17
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_3840/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/stories/sarah.webp?_a=BAVCd7Gg0",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        311,
+        517
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_96/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/stories/coach-tess.webp?_a=BAVCd7Gg0",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        43,
+        43
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_3840/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/stories/marcus.webp?_a=BAVCd7Gg0",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        311,
+        517
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_96/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/stories/coach-tu.webp?_a=BAVCd7Gg0",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        43,
+        43
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_3840/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/stories/priya.webp?_a=BAVCd7Gg0",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        346,
+        574
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://res.cloudinary.com/future-web3/image/fetch/c_limit,w_96/f_auto/q_auto/v1/https://future.co/images/health-coach/progress/stories/coach-josh.webp?_a=BAVCd7Gg0",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        48,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    }
+  ],
+  "fonts": {
+    "files": 5,
+    "kb": 285,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "seasonMix",
+        "weight": "420",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "seasonSans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "seasonSans",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://ct.pinterest.com/static/ct/token_create.js",
+    "/_next/static/chunks/0cz1d0mv5g_q7.js"
+  ],
+  "domNodes": 716,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 12.0 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://future.co/images/health-coach/progress/hero/hero.mp4"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1624 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 8027 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":37,\"font\":285,\"css\":36,\"image\":193,\"js\":1999,\"video\":5445,\"other\":0,\"json\":18,\"other-text\":12}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1999 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "18 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "to/v1/https://future.co/images/health-coach/progress/hero/hero.webp?_a=BAVCd7Gg0",
+        "https://future.co/images/health-coach/progress/press/forbes.png",
+        "https://future.co/images/health-coach/progress/press/nyt-wirecutter.png",
+        "https://future.co/images/health-coach/progress/press/womens-health.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (285 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://ct.pinterest.com/static/ct/token_create.js",
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

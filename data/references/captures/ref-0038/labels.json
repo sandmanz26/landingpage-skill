@@ -1,0 +1,118 @@
+{
+ "id": "ref-0038",
+ "url": "https://bernicebakery.com/",
+ "measured": "2026-12-23T04:04:28.586Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": true,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 15.8,
+   "titleS": null,
+   "firstLoadKB": 2273,
+   "jsKB": 432
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "title 'Bernice Bakery - Best Homemade Cakes & Cookies in Montreal'; scroll-1373: cookies with prices"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll-1373 and scroll-3447: product cards with price, quantity stepper and 'Add to cart'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-681 to scroll-5519: product grid broken by tilted type bands, curved type around a cake picture and stickers"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "statement-band"
+   ],
+   "evidence": "load-2500: 'A BAKING LOVE AFFAIR' on the lower edge of a full-bleed food photo; scroll-2063: 'THE BEST THINGS IN LIFE…' as one line across the empty column"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "phone: 'A BAKING LOVE AFFAIR' fills the width in three lines; scroll-6902: 'BERNICE' set edge to edge in the footer"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-2500 and scroll-681: heavy wide sans caps for headlines and the wordmark"
+  },
+  "colour": {
+   "value": "full-palette",
+   "evidence": "scroll-1373 and scroll-4829: teal-blue, candy pink, deep navy and cream used together"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-1373: pink buttons and teal type bands on cream; load-2500: pink 'Indulge' badge on the photo"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product"
+   ],
+   "evidence": "load-2500: overhead spread of cakes and sweets; scroll-3447: single cookies shot on light grey"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-2500: hero photo edge to edge; scroll-3447: products in rounded cards; scroll-5519: cake in a rounded frame"
+  },
+  "motionRecipes": {
+   "value": [
+    "type-as-image",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md steps 1-3: tilted 'Bestsellers' bands move 78-135px sideways behind the cards (scroll-1373); step 4: 23 window images fade in as the section enters"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "read.md 'Running at load': MarqueeScroll 20000ms and 34000ms linear ∞ on Marquee_Content"
+  },
+  "brandDevice": "tilted 'Bestsellers' type bands and a pink 'Indulge' sticker",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Add to cart",
+   "visitorFacts": "yes",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "Bakery shop where the cart is on the home page",
+    "does": "products with price and a quantity stepper appear right after the hero, so ordering needs no extra page"
+   },
+   {
+    "pattern": "Press quotes on coloured cards",
+    "does": "Time Out, MTL Blog and Journal de Montréal quotes sit in a row of dark and teal cards with the outlet's logo as the signature (scroll-4829)"
+   },
+   {
+    "pattern": "Tilted type band behind products",
+    "does": "a slanted word band drifting sideways behind the product cards gives a plain grid energy without moving the products"
+   }
+  ],
+  "note": "Proof read from scroll-4829 (press logos). Load-400 and load-1200 are blank white; text appears by 1200ms (read.md)."
+ },
+ "scores": {}
+}

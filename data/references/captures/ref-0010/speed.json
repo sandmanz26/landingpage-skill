@@ -1,0 +1,466 @@
+{
+  "target": "https://academy.a-rete.com/",
+  "url": "https://academy.a-rete.com/",
+  "time": "2026-12-23T03:56:41.321Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30023,
+  "lcpMs": 5960,
+  "lcpElement": {
+    "time": 5960,
+    "size": 51012,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "CHAMPIONING\nEXCELLENCE\nONE PLAYER AT A TIME"
+  },
+  "fcpMs": 5960,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 100,
+  "firstLoad": {
+    "kb": 7984,
+    "requests": 55,
+    "byKind": {
+      "html": 20,
+      "css": 82,
+      "js": 87,
+      "image": 7679,
+      "svg": 6,
+      "font": 110,
+      "json": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 7985,
+    "requests": 56,
+    "byKind": {
+      "html": 20,
+      "css": 82,
+      "js": 87,
+      "image": 7680,
+      "svg": 6,
+      "font": 110,
+      "json": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2025/10/a-rete-academy-1.png",
+      "natural": [
+        365,
+        239
+      ],
+      "shown": [
+        180,
+        118
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 33
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2026/06/JAMIE1.jpg",
+      "natural": [
+        622,
+        752
+      ],
+      "shown": [
+        354,
+        443
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 58
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2026/07/AGONISTIok.jpg",
+      "natural": [
+        622,
+        752
+      ],
+      "shown": [
+        354,
+        443
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 450
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2025/10/immagine-stacco-1024x578.jpg",
+      "natural": [
+        390,
+        220
+      ],
+      "shown": [
+        390,
+        220
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 102
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2025/10/intensive-training-program.png",
+      "natural": [
+        373,
+        245
+      ],
+      "shown": [
+        330,
+        217
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2025/10/Livello-208.png",
+      "natural": [
+        532,
+        503
+      ],
+      "shown": [
+        414,
+        414
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 479
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2025/10/Livello-209.png",
+      "natural": [
+        517,
+        503
+      ],
+      "shown": [
+        414,
+        414
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 511
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2025/10/Livello-210.png",
+      "natural": [
+        865,
+        503
+      ],
+      "shown": [
+        414,
+        414
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 905
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/themes/vkdynamic/assets/images/arrow-left.png",
+      "natural": [
+        29,
+        29
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/themes/vkdynamic/assets/images/arrow-right.png",
+      "natural": [
+        29,
+        29
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2025/10/Tennista3.jpg",
+      "natural": [
+        620,
+        564
+      ],
+      "shown": [
+        354,
+        354
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 53
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/uploads/2026/06/JAMIE-TROFEO.jpg",
+      "natural": [
+        620,
+        564
+      ],
+      "shown": [
+        354,
+        354
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 79
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/themes/vkdynamic/assets/images/download.png",
+      "natural": [
+        24,
+        35
+      ],
+      "shown": [
+        11,
+        16
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 0
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/themes/vkdynamic/assets/images/app-store.svg",
+      "natural": [
+        300,
+        100
+      ],
+      "shown": [
+        165,
+        55
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://academy.a-rete.com/wp-content/themes/vkdynamic/assets/images/google-play.svg",
+      "natural": [
+        300,
+        89
+      ],
+      "shown": [
+        165,
+        49
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://academy.a-rete.com/",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 20
+    }
+  ],
+  "fonts": {
+    "files": 6,
+    "kb": 110,
+    "formats": [
+      "otf",
+      "ttf"
+    ],
+    "faces": []
+  },
+  "headScripts": [
+    "https://academy.a-rete.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "https://academy.a-rete.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"
+  ],
+  "domNodes": 849,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 6.0 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p CHAMPIONING\nEXCELLENCE\nONE PLAYER AT A TIME"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 7984 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":20,\"css\":82,\"js\":87,\"image\":7679,\"svg\":6,\"font\":110,\"json\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-weight",
+      "message": "4 picture(s) over 200 KB each: resize to the size shown and use AVIF or WebP",
+      "sample": [
+        "450 KB https://academy.a-rete.com/wp-content/uploads/2026/07/AGONISTIok.jpg",
+        "479 KB https://academy.a-rete.com/wp-content/uploads/2025/10/Livello-208.png",
+        "511 KB https://academy.a-rete.com/wp-content/uploads/2025/10/Livello-209.png",
+        "905 KB https://academy.a-rete.com/wp-content/uploads/2025/10/Livello-210.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "10 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://academy.a-rete.com/wp-content/uploads/2025/10/a-rete-academy-1.png",
+        "https://academy.a-rete.com/wp-content/uploads/2026/06/JAMIE1.jpg",
+        "https://academy.a-rete.com/wp-content/uploads/2026/07/AGONISTIok.jpg",
+        "https://academy.a-rete.com/wp-content/uploads/2025/10/Livello-208.png"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "10 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://academy.a-rete.com/wp-content/uploads/2025/10/a-rete-academy-1.png",
+        "https://academy.a-rete.com/wp-content/uploads/2026/06/JAMIE1.jpg",
+        "https://academy.a-rete.com/wp-content/uploads/2026/07/AGONISTIok.jpg"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-format",
+      "message": "5 JPEG or PNG picture(s) over 100 KB: AVIF or WebP is usually 30-50% smaller",
+      "sample": [
+        "450 KB academy.a-rete.com/wp-content/uploads/2026/07/AGONISTIok.jpg",
+        "102 KB .com/wp-content/uploads/2025/10/immagine-stacco-1024x578.jpg",
+        "479 KB cademy.a-rete.com/wp-content/uploads/2025/10/Livello-208.png"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "6 font files on first load (110 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as otf, ttf: serve WOFF2"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://academy.a-rete.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://academy.a-rete.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "2 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

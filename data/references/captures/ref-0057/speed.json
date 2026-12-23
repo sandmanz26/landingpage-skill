@@ -1,0 +1,452 @@
+{
+  "target": "https://ethiack.com/",
+  "url": "https://ethiack.com/",
+  "time": "2026-12-23T04:31:38.243Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30340,
+  "lcpMs": 2640,
+  "lcpElement": {
+    "time": 2640,
+    "size": 329160,
+    "url": "",
+    "tag": "span",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Ethiack — Autonomous Ethical Hacking for continuous security"
+  },
+  "fcpMs": 2640,
+  "titleMs": null,
+  "hasH1": true,
+  "blockingMs": 9603,
+  "firstLoad": {
+    "kb": 19801,
+    "requests": 190,
+    "byKind": {
+      "html": 54,
+      "json": 57,
+      "css": 60,
+      "js": 1453,
+      "font": 454,
+      "image": 251,
+      "other-text": 1,
+      "svg": 301,
+      "other": 0,
+      "video": 17170
+    }
+  },
+  "afterScroll": {
+    "kb": 32997,
+    "requests": 197,
+    "byKind": {
+      "html": 54,
+      "json": 57,
+      "css": 60,
+      "js": 1453,
+      "font": 454,
+      "image": 251,
+      "other-text": 1,
+      "svg": 301,
+      "other": 0,
+      "video": 30367
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.sanity.io/images/ah5kp358/production/bfd90eb65a612331e69cb3c991ecc9ddbfd49862-1656x1995.jpg?w=800&h=964&fm=webp",
+      "natural": [
+        400,
+        482
+      ],
+      "shown": [
+        354,
+        427
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ah5kp358/production/9f6dbe60c89b7926b6fff2880601242bf576d40b-1341x990.jpg?w=800&h=590&fm=webp",
+      "natural": [
+        399,
+        295
+      ],
+      "shown": [
+        354,
+        261
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 13
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ah5kp358/production/46ce51d17e8591f9771e17ea79547852aeae9b28-804x1606.jpg?w=800&h=1598&fm=webp",
+      "natural": [
+        400,
+        799
+      ],
+      "shown": [
+        390,
+        779
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 37
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ah5kp358/production/bedfc138b217a9388a3065d641993fb2fdccc321-512x467.jpg?w=2400&h=2190&fm=webp",
+      "natural": [
+        1200,
+        1094
+      ],
+      "shown": [
+        175,
+        159
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ah5kp358/production/e5dccb9061778f063a553b666f71b9383126e1ff-512x467.jpg?w=2400&h=2190&fm=webp",
+      "natural": [
+        1200,
+        1094
+      ],
+      "shown": [
+        175,
+        159
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ah5kp358/production/27cf0d2eba4fabef96580321904fb33048c3915a-512x467.jpg?w=2400&h=2190&fm=webp",
+      "natural": [
+        1200,
+        1094
+      ],
+      "shown": [
+        175,
+        159
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ah5kp358/production/0d0f0c448387f1d7234e8c7ed072a2b749d889af-880x553.png?w=800&h=502&fm=webp",
+      "natural": [
+        399,
+        251
+      ],
+      "shown": [
+        160,
+        100
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 27
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ah5kp358/production/7649f7ac96bbd874cde8d68f2097cb2414a6d535-880x590.png?w=800&h=536&fm=webp",
+      "natural": [
+        399,
+        268
+      ],
+      "shown": [
+        160,
+        100
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://t.co/1/i/adsct?bci=4&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26390%26844%264%2624%26390%26844%261%26na%262&eci=3&event=%7B%7D&event_id=87abad6b-228c-44e6-a06a-9b4df6350bbb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=06152625-95d6-4168-9623-832ba4129bf1&tw_ch_fvl=Not.A%2FBrand%2F24.0.0.0%2CChromium%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fethiack.com%2F&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798000272829-123921125&tw_session_start=1&twpid=tw.1798000272829.23049712202045528&txn_id=okiel&type=javascript&version=2.4.15",
+      "natural": [
+        1,
+        1
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26390%26844%264%2624%26390%26844%261%26na%262&eci=3&event=%7B%7D&event_id=87abad6b-228c-44e6-a06a-9b4df6350bbb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=06152625-95d6-4168-9623-832ba4129bf1&tw_ch_fvl=Not.A%2FBrand%2F24.0.0.0%2CChromium%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fethiack.com%2F&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798000272829-123921125&tw_session_start=1&twpid=tw.1798000272829.23049712202045528&txn_id=okiel&type=javascript&version=2.4.15",
+      "natural": [
+        1,
+        1
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 10,
+    "kb": 454,
+    "formats": [
+      "woff2",
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "fk-grotesk-light",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-medium",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-mono-medium",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-mono",
+        "weight": "normal",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-raster-blended",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-raster-rounded",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-display",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-mono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-display",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "fk-grotesk-regular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 3830,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 2.6 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "span Ethiack — Autonomous Ethical Hacking for continuous security"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) was never seen uncovered during the load (lab: phone on slow 4G, CPU 4x): a loader, an entrance screen or a pop-up stays over it"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 9603 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 19801 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":54,\"json\":57,\"css\":60,\"js\":1453,\"font\":454,\"image\":251,\"other-text\":1,\"svg\":301,\"other\":0,\"video\":17170}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1453 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "10 font files on first load (454 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "3830 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "5 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

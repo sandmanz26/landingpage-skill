@@ -1,0 +1,386 @@
+{
+  "url": "https://nofootballcolors.com/",
+  "readAt": "2026-12-23T04:16:39.248Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 14
+    },
+    {
+      "atMs": 2500,
+      "running": 13,
+      "visibleText": 14
+    },
+    {
+      "atMs": 4500,
+      "running": 10,
+      "visibleText": 18
+    }
+  ],
+  "scroll": [
+    {
+      "at": 508,
+      "scrolledPx": 508,
+      "pinned": {
+        "count": 39,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      }
+    },
+    {
+      "at": 1016,
+      "scrolledPx": 508,
+      "pinned": {
+        "count": 25,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      },
+      "slower": {
+        "count": 11,
+        "examples": [
+          "<div.mx-auto> ×0.54",
+          "<div.relative> ×0.54",
+          "<div.text-center> ×0.54",
+          "<div.bg-white> ×0.54"
+        ]
+      }
+    },
+    {
+      "at": 1524,
+      "scrolledPx": 508,
+      "pinned": {
+        "count": 26,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      }
+    },
+    {
+      "at": 2032,
+      "scrolledPx": 508,
+      "pinned": {
+        "count": 26,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      }
+    },
+    {
+      "at": 2540,
+      "scrolledPx": 508,
+      "pinned": {
+        "count": 26,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      }
+    },
+    {
+      "at": 3048,
+      "scrolledPx": 508,
+      "pinned": {
+        "count": 26,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      }
+    },
+    {
+      "at": 3556,
+      "scrolledPx": 508,
+      "pinned": {
+        "count": 26,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      }
+    },
+    {
+      "at": 4064,
+      "scrolledPx": 508,
+      "pinned": {
+        "count": 26,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      },
+      "sideways": {
+        "count": 11,
+        "examples": [
+          "<div.rfm-marquee> ←38px",
+          "<div.rfm-initial-child-container> ←38px",
+          "<div.rfm-child> ←38px",
+          "<div.flex> ←38px"
+        ]
+      }
+    },
+    {
+      "at": 4572,
+      "scrolledPx": 508,
+      "pinned": {
+        "count": 26,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      },
+      "sideways": {
+        "count": 11,
+        "examples": [
+          "<div.rfm-marquee> ←37px",
+          "<div.rfm-initial-child-container> ←37px",
+          "<div.rfm-child> ←37px",
+          "<div.flex> ←37px"
+        ]
+      }
+    },
+    {
+      "at": 5078,
+      "scrolledPx": 506,
+      "pinned": {
+        "count": 26,
+        "examples": [
+          "<button.tarteaucitronCTAButton>",
+          "<button.tarteaucitronCTAButton>",
+          "<button> \"Personalize\"",
+          "<div.flex>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 5655,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 5655,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 4365,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 4365,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 4268,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 4268,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 6401,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 6401,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 28809,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scroll",
+        "durationMs": 28809,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.rfm-marquee>"
+      }
+    ],
+    "keyframes": [
+      "kickFloat",
+      "spin",
+      "pulse",
+      "enter",
+      "exit",
+      "accordion-down",
+      "accordion-up",
+      "scroll"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "transform · 0.5s · cubic-bezier(0.18, 1.21, 0.75, 0.99)",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.5s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "color · 0.1s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, box-shadow · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "all · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "box-shadow · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      },
+      {
+        "rule": "transform, translate, scale, rotate · var(--tw-duration,var(--default-transition-duration)) · var(--tw-ease,var(--default-transition-timing-function))",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 5978,
+    "title": "No Football Colors | NOFC"
+  },
+  "hover": [],
+  "phone": {
+    "note": "1559 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 21
+}

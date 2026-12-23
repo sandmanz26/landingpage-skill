@@ -1,0 +1,109 @@
+{
+ "id": "ref-0042",
+ "url": "https://lavadental.lv/en",
+ "measured": "2026-12-23T04:04:28.588Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 5,
+   "autoplay": 1,
+   "pinned": true,
+   "sideways": true,
+   "parallax": true,
+   "scrollDriven": 50
+  },
+  "entrance": "none",
+  "length": "very-long",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 8.4,
+   "titleS": null,
+   "firstLoadKB": 1401,
+   "jsKB": 160
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "title 'LAVA dental studio – Dentistry that will make you smile'; phone: headline and 'Make an appointment'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "load-4500: nav with services, team, prices, FAQ; phone: 'Safe, modern, painless…' and 'Make an appointment'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-6295 to scroll-8995: photos of different sizes placed freely over a large interior photo with one sentence crossing it"
+  },
+  "compositions": {
+   "value": [
+    "window-open",
+    "horizontal-track",
+    "scale-scatter"
+   ],
+   "evidence": "scroll-2695 to scroll-4495: a pinned row of narrow cut panels of the clinic slides sideways (read.md steps 3-5: ←1074px), then at scroll-5394 the panels part and one interior fills the screen (step 6: left ←292px, right →284px); scroll-6295 to scroll-8995: treatment photos at three sizes over the interior"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-4500 and phone: 'Dentistry that will make you smile' set at a modest size, about twice the body text"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: geometric sans for the headline, text and button"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "every frame: deep green-black ground, pale mint button, the clinic's own green walls in the photos"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-3595: dark green ground and green-grey interior, no bright accent"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-1795 to scroll-4495: clinic interiors; phone: hero video preview with a play button (read.md: 5 videos, 1 autoplay)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed",
+    "collage"
+   ],
+   "evidence": "phone: hero video in a rounded frame; scroll-5394: interior edge to edge; scroll-7195 to scroll-8995: small photos layered over the full interior"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "reveal-on-entry",
+    "type-as-image"
+   ],
+   "evidence": "read.md 'Running at load': nav transform 2000ms, h1 words fade in over 3000ms (load-4500: 'smile' still fading); steps 2-3: lines 'We change the experience and…' fade in; scroll-6295 to scroll-8995: 'So that you feel good every step…' drifts sideways behind the photos"
+  },
+  "brandDevice": "a mountain-peak mark and the clinic's deep green interiors as the page ground",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Make an appointment",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Clinic shown as a walk-through",
+    "does": "pinned narrow panels of the interior slide past and then open into one full view, so a visitor sees the space before booking"
+   },
+   {
+    "pattern": "Page ground matches the interior",
+    "does": "the site's dark green is the colour of the clinic walls, so photos and page read as one place"
+   }
+  ],
+  "note": "Load-400 to load-2500 show an empty dark green screen; the hero appears by 4500ms (entrance fact: none). Page is 32807px; frames stop at 8995px, so prices, team and reviews were not seen."
+ },
+ "scores": {}
+}

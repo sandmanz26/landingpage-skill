@@ -1,0 +1,116 @@
+{
+ "id": "ref-0031",
+ "url": "https://tarubali.com/",
+ "measured": "2026-12-23T04:04:28.581Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 5,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 23.6,
+   "titleS": null,
+   "firstLoadKB": 5499,
+   "jsKB": 689
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "beauty",
+   "evidence": "read.md title: 'Taru Bali • Botanical Body Care'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll 533-5393: brand story, ingredients chapter, then product sections (Herbal Body Oil, Herbal Soap) with Shop buttons"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 533/1073: bottle placed across a row of arched photos and an off-centre headline"
+  },
+  "compositions": {
+   "value": [
+    "object-thread",
+    "window-open",
+    "statement-band",
+    "offset-pair"
+   ],
+   "evidence": "scroll 533-2153: the same oil bottle reappears and turns in each section; scroll 533: row of arched photo windows; scroll 2693: one centred sentence on dark green; scroll 4852: oil photo top right and soap photo lower left with text in the gap"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll 1073: 'A RITUAL ROOTED IN NATURE' serif caps at headline size, not screen-filling"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll 2693: script-italic 'Natural Ingredients' above serif caps; scroll 4313: italic 'The' over 'HERBAL BODY OIL'"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll 533-4313: cream ground and deep forest green, gold accent on the Shop button"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all scroll frames: muted cream and green"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product",
+    "video"
+   ],
+   "evidence": "scroll 533: people using the oil; scroll 5393: soap product still life; read.md: videos 5"
+  },
+  "pictureTreatment": {
+   "value": [
+    "arched",
+    "cut-out",
+    "framed"
+   ],
+   "evidence": "scroll 533: arch-topped photo frames; scroll 1073: bottle cut out and floating; scroll 4313: framed product photos"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "chapter-ground"
+   ],
+   "evidence": "read.md step 1-4: sticky div#bottle-frame, div.bottle rotated 83°, 88°, -273°, 82°; scroll 2153-3773: ground turns from cream to forest green for the ingredients chapter"
+  },
+  "brandDevice": "the green oil bottle travels and turns through the page as protagonist",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Shop",
+   "visitorFacts": "no",
+   "proof": "certificates"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load 400-2500: blank cream screen; load 4500 and phone 390: only the logo and a faded word, no content"
+  },
+  "takeaways": [
+   {
+    "pattern": "Product bottle as the thread",
+    "does": "One bottle stays on screen and rotates into each section, tying story, ingredients and product together."
+   },
+   {
+    "pattern": "Ground turns for the ingredients chapter",
+    "does": "The page switches from cream to deep green to mark the claim about plants, then returns to cream for products."
+   }
+  ],
+  "note": "Content appeared only after about 4.5 s; the phone frame shows the loading state only."
+ },
+ "scores": {}
+}

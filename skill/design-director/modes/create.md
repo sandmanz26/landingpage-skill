@@ -118,8 +118,10 @@ references with the role each one plays (see `rules/copyright.md`), and read the
 ### Stored references: read the style, then adapt or ask
 
 1. `node <skill>/scripts/library.mjs find <business type and customer words> --tags <the
-   direction's tags>` lists the closest references with their style card (tags, type, palette,
-   shape, motion), patterns, verdicts and a do-not-copy list.
+   direction's tags> --label sector=<sector>,layout=<the layout dial> --not avoid=loader,avoid=entrance-gate`
+   lists the closest references with their labels (`library/labels.md`: layout, type, colour,
+   imagery, compositions, brand device, takeaways, what to avoid, measured weight), style card,
+   patterns, verdicts and a do-not-copy list. Drop a `--label` filter when it leaves fewer than three.
 2. Each reference plays one role (`rules/copyright.md`). Read its style card for that role only.
 3. **Adapt without asking** when the role is structure, rhythm, a pattern or a motion device:
    rebuild it in the client's fonts and colours, and write the mapping in the spec ("Swehl's

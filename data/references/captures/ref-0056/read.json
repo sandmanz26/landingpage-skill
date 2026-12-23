@@ -1,0 +1,495 @@
+{
+  "url": "https://www.polpharmabiologics.com/",
+  "readAt": "2026-12-23T04:09:05.818Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "scroll stopped at step 2 of 10"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 24,
+      "visibleText": 11
+    },
+    {
+      "atMs": 2500,
+      "running": 24,
+      "visibleText": 11
+    },
+    {
+      "atMs": 4500,
+      "running": 24,
+      "visibleText": 9
+    }
+  ],
+  "scroll": [
+    {
+      "at": 1053,
+      "scrolledPx": 1053,
+      "pinned": {
+        "count": 19,
+        "examples": [
+          "<div.transition__dark>",
+          "<a.nav_brand>",
+          "<div.nav_logo>",
+          "<svg>"
+        ]
+      },
+      "slower": {
+        "count": 5,
+        "examples": [
+          "<div.home-hero_background> ×0.56",
+          "<div.home-hero_unicorn> ×0.56",
+          "<canvas> ×0.56",
+          "<div.home-hero_unicorn> ×0.56"
+        ]
+      },
+      "faster": {
+        "count": 16,
+        "examples": [
+          "<div.section-bg_wrapper> ×1.25",
+          "<video.section-bg_video> ×1.25",
+          "<div.w-layout-blockcontainer> ×1.25",
+          "<div.hwk_stats-block> ×1.25"
+        ]
+      }
+    },
+    {
+      "at": 2122,
+      "scrolledPx": 1042,
+      "pinned": {
+        "count": 37,
+        "examples": [
+          "<div.transition__dark>",
+          "<a.nav_brand>",
+          "<div.nav_logo>",
+          "<svg>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.home-how-it-works_header>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "scrollTrigger",
+      "lenis",
+      "swiper",
+      "barba"
+    ],
+    "canvases": [
+      {
+        "share": 99,
+        "webgl": true
+      },
+      {
+        "share": 99,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 350,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 1050,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 700,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 350,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 1050,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 700,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 350,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 1050,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 700,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 350,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 1050,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 700,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 350,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 1050,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 700,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 350,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 1050,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "dotPulse",
+        "durationMs": 1400,
+        "delayMs": 700,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<div.readmore_dot>"
+      }
+    ],
+    "keyframes": [
+      "spin",
+      "dotPulse"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 7
+      },
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 6
+      },
+      {
+        "rule": "transform · 0.3s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.35s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform, opacity · 0.4s, 0.4s · cubic-bezier(0.25, 1, 0.5, 1), ease",
+        "uses": 2
+      },
+      {
+        "rule": "inherit · inherit · inherit",
+        "uses": 1
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.1s, 0.1s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, color, background-color · 0.3s, 0.3s, 0.3s · ease, ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "width, margin · 0.3s, 0.3s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "margin-left, width · 0.3s, 0.3s · ease, ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.hiw_video-scroll>",
+        "height": 900
+      },
+      {
+        "el": "<div.vector_shape-wrapper>",
+        "height": 900
+      },
+      {
+        "el": "<div.home-we-know_stage>",
+        "height": 900
+      },
+      {
+        "el": "<div.home-key-pillars_pin>",
+        "height": 900
+      },
+      {
+        "el": "<div.how_grid_col-wrapper.is-home-how>",
+        "height": 900
+      },
+      {
+        "el": "<div.site-footer_shapes>",
+        "height": 220
+      },
+      {
+        "el": "<div.modal_unicorn>",
+        "height": 0
+      },
+      {
+        "el": "<div.modal_close-btn>",
+        "height": 0
+      }
+    ],
+    "videos": 5,
+    "autoplayVideos": 1,
+    "pageHeight": 26105,
+    "title": "Polpharma Biologics | Global Biosimilar Developer & Manufacturer"
+  },
+  "hover": [],
+  "phone": {
+    "note": "4458 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 84
+}

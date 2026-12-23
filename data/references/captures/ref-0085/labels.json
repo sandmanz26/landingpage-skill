@@ -1,0 +1,135 @@
+{
+ "id": "ref-0085",
+ "url": "https://surya-aditya.com/",
+ "measured": "2026-12-23T04:53:53.399Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "loader",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 1.8,
+   "titleS": 1.8,
+   "firstLoadKB": 4812,
+   "jsKB": 99
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 NOV 18",
+   "category": "web design/dev",
+   "tags": [
+    "animated",
+    "parallax",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.82,
+    "ux": 8.55,
+    "innovation": 8.6
+   },
+   "about": "Surya is a web developer who born in Bali, Indonesia."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "facts gallery about: \"Surya is a web developer\" (freelance web design/dev)"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "load-2500 and phone: a row of project thumbnails around a portrait"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500: name across the top, one small portrait centred at the bottom; scroll-01 to scroll-04 one picture centred"
+  },
+  "compositions": {
+   "value": [
+    "window-open"
+   ],
+   "evidence": "scroll-01 to scroll-04: the portrait frame widens step by step until it fills the screen"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-4500: the name \"SURYA ADITYA\" spans the full width of the first screen"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "load-4500: heavy condensed uppercase name; small mono-like green lines in scroll-04 to scroll-10"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-4500 black ground and white type; scroll-04 to scroll-10 grey silhouette photo with only small green text"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-03 to scroll-10: grey and black fields, colour limited to small green text"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll-01 to scroll-10: silhouette portrait photo; load-2500: project photo thumbnails"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "scroll-01/02: portrait in a small frame on black; scroll-04 to scroll-10: the portrait fills the screen"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow",
+    "staged-entrance"
+   ],
+   "evidence": "scroll-01 to scroll-04: picture grows out of its frame while read.md says the page did not scroll; read.md loading 0 → 1 → 2 text elements, load-1200 line → load-2500 thumbnails → load-4500 name"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking",
+    "tiny-text"
+   ],
+   "evidence": "load-400/1200: black screen with a progress line (facts entrance loader); read.md \"the page does not scroll\" yet frames change on wheel; scroll-04 to scroll-10: green text lines a few pixels high"
+  },
+  "brandDevice": "a silhouette portrait that grows from a small frame to fill the screen",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "none legible in frames",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Full-width name, then one small portrait that grows on scroll",
+    "does": "introduces the person in two beats: who, then a face"
+   },
+   {
+    "pattern": "Thumbnail strip of work during the entrance",
+    "does": "previews the range of work while the page is still arriving"
+   }
+  ],
+  "note": "Seen mostly as loader and intro: the page does not scroll natively, the reader saw the wheel-driven intro only; the rest of the portfolio was not reached."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.82,
+   "ux": 8.55,
+   "innovation": 8.6,
+   "judges": 6
+  }
+ }
+}

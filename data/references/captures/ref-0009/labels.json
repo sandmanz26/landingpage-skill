@@ -1,0 +1,116 @@
+{
+ "id": "ref-0009",
+ "url": "https://summersmashtennis.ca/",
+ "measured": "2026-12-23T04:04:28.566Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "swiper",
+    "lottie"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 21.6,
+   "titleS": 21.8,
+   "firstLoadKB": 3262,
+   "jsKB": 1668
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "sport",
+   "evidence": "load-4500 and phone: 'Vancouver's best tennis lessons', buttons 'Group lessons' and 'Private lessons'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-03: 'We offer beginner, intermediate, and advanced tennis lessons for kids and adults'; scroll-05 locations list with 'Find a class'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500: centred headline with photos at different heights on both sides and a tilted 'ATTENTION' sticker; scroll-04 wavy text band across the width; other sections centred on one column"
+  },
+  "compositions": {
+   "value": [
+    "statement-band"
+   ],
+   "evidence": "scroll-10: 'PLAY BEAUTIFULLY' across the full width at the page close, under a pile of tennis balls"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "phone: 'VANCOUVER'S BEST TENNIS LESSONS' about 6x body; scroll-03 and scroll-04 section statements smaller"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "phone and scroll-03: bold condensed capitals for headings and buttons"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-4500 to scroll-10: dark green and tennis-ball yellow on a cream ground; scroll-05 one light-blue map panel"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-01: saturated yellow panel with green outline; scroll-08 deep green band"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "illustration"
+   ],
+   "evidence": "scroll-02: photo of a player serving; scroll-08/scroll-09 Instagram photo row; scroll-05 drawn map of Vancouver with pins; stickers in load-4500 and scroll-01"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "staggered"
+   ],
+   "evidence": "scroll-02 and phone: photos in rounded frames with outlines; load-4500: hero photos placed at different heights left and right of the headline"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "reveal-on-entry"
+   ],
+   "evidence": "load-400 and load-1200 empty, load-2500 page fading in, load-4500 settled (read.md text 0 → 16 → 19); read.md step 8 'faded in 2 (<h2> \"Since 2...\")'"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "read.md 'scroller 128000ms linear ∞'; scroll-03/scroll-04 wavy band 'The pathway is the progression' running across; steps 8-9 'sideways 31 (<ul.instagram-callout_images> ←34px ...)'"
+  },
+  "brandDevice": "tennis-ball yellow and court green with sticker-like badges and a pile of balls",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Group lessons",
+   "visitorFacts": "yes",
+   "proof": "reviews"
+  },
+  "takeaways": [
+   {
+    "pattern": "Two booking paths as the two hero buttons (group, private)",
+    "does": "sorts visitors by what they want to buy at the first screen"
+   },
+   {
+    "pattern": "Drawn city map with every location pinned beside the list",
+    "does": "answers 'is there a class near me' in one look"
+   },
+   {
+    "pattern": "Close the page with the brand line and a pile of the sport's object",
+    "does": "ends on identity instead of a plain footer"
+   }
+  ],
+  "note": "First screen is empty at 400 ms and 1200 ms and still fading at 2500 ms (entrance fact: none, so not flagged as loader). Sub-pages (ref-0009-about, -classes, -coaches, -method, -private) were captured but not used for this label."
+ },
+ "scores": {}
+}

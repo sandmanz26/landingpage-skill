@@ -1,0 +1,140 @@
+{
+  "target": "https://www.theresolute.ai/",
+  "url": "https://www.theresolute.ai/",
+  "time": "2026-12-23T03:55:32.635Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 13249,
+  "lcpMs": 6264,
+  "lcpElement": {
+    "time": 6264,
+    "size": 2464,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Talk to our Health Coach"
+  },
+  "fcpMs": 1000,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 649,
+  "firstLoad": {
+    "kb": 3737,
+    "requests": 38,
+    "byKind": {
+      "html": 25,
+      "js": 3608,
+      "font": 91,
+      "css": 1,
+      "image": 11,
+      "json": 0,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 3743,
+    "requests": 43,
+    "byKind": {
+      "html": 25,
+      "js": 3614,
+      "font": 91,
+      "css": 1,
+      "image": 11,
+      "json": 0,
+      "other-text": 1
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0785/9001/7777/files/Screenshot_2025-08-07_at_11.43.38_AM.png?v=1772512593",
+      "natural": [
+        778,
+        765
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 7
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 91,
+    "formats": [
+      "woff2",
+      "font/woff2"
+    ],
+    "faces": [
+      {
+        "family": "PP Pangaia Ultralight",
+        "weight": "200",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Outfit",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 99,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 6.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "div Talk to our Health Coach"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 649 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3737 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":25,\"js\":3608,\"font\":91,\"css\":1,\"image\":11,\"json\":0,\"other-text\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "3608 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "1 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "PP Pangaia Ultralight"
+      ]
+    }
+  ]
+}

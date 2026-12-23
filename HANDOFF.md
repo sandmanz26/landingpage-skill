@@ -1,7 +1,7 @@
 # Handoff
 
 Read this first if you are a new session, a different model or a different AI tool picking up
-this project. It is kept up to date at every milestone. Last updated: **2026-12-22** (the shadow juror §5j; everything in English §5i; speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
+this project. It is kept up to date at every milestone. Last updated: **2026-12-23** (automated scanning, labels and the judge measured §5k; the shadow juror §5j; everything in English §5i; speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
 
 ## 0. Start here (written so a smaller model can continue)
 
@@ -51,7 +51,7 @@ not there yet: on 2026-11-12 the owner rejected all five test pages, two of them
 **Common jobs, step by step:**
 
 *The owner sends reference links (with or without scores).*
-1. Next free ids: look at the last `data/references/batch-0NN.json` (now batch-016, ref-0044; the next is batch-017, ref-0045).
+1. Next free ids: look at the last `data/references/batch-0NN.json` (now batch-017, ref-0092; the next is batch-018, ref-0093). For an automated scan without the owner, follow `library/labels.md` → How labelling runs.
 2. Write `data/references/batch-0NN.txt` with `<id> <url>` lines.
 3. `node skill/design-director/scripts/read.mjs <url> --out data/references/captures/<id>` for each
    (20-45 s; it presses consent panels and "enter" buttons by itself). Read `read.md` and look at
@@ -116,7 +116,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014, 015 and 016 have none.
 Batch-016 also carries a lab speed block per site.
 
-**Tests.** `npm test`: 175 checks, all passing on 2026-12-22 (169 on 2026-12-20; +6 for the shadow juror) (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 183 checks, all passing on 2026-12-23 (175 on 2026-12-22; +8 for labels, the gallery, the library search and anchor leaks) (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -1207,9 +1207,53 @@ the owner's own consistency beside it.
 reachable from here; the page was tested locally without a database); how the juror performs (no
 votes yet).
 
-## 6. Next steps, in order (2026-12-22)
+## 5k. 2026-12-23: automated reference scanning, labels, and the judge measured (owner: "i want more automation, without me give a score … improving juror and site references will be executed by you")
 
-**0. The owner's votes on the Taste pairs page → calibrate the shadow juror (§5j).** In progress.
+**Sources (checked first, nothing worked around).** Awwwards resets every connection from the
+cloud session (its terms could not be read); Land-book serves a Cloudflare challenge; Godly's
+robots.txt disallows AI crawlers; Frans Hals Museum (ref-0023) now shows a Vercel security
+checkpoint. Used: **CSS Design Awards** (robots.txt blocks only DotBot), one request every 3 s.
+`scripts/gallery.mjs cssda` collected 288 candidates (216 Website-of-the-Day winners, 72
+nominees) with the gallery's facts and six named judges' UI / UX / innovation scores each →
+`data/references/sources/cssda.json`. Links and facts only; no gallery screenshots or text are used.
+
+**Labels** (`library/labels.md`, `scripts/label.mjs`, `scripts/lib/labels.mjs`): three layers never
+mixed: measured facts (entrance gate/loader, length, weight, WebGL, pinned chapters, sideways
+scroll, parallax: tuned on known sites so fixed headers and marquees do not count), a description
+in a fixed vocabulary (sector, page type, layout dial, the 12 compositions, type, colour, imagery,
+picture treatment, motion recipes, brand device, business facts, what to avoid, takeaways) with
+evidence per label, and evaluations kept apart (gallery judges, AI, shadow, owner).
+`label.mjs check` refuses values outside the vocabulary or without evidence. All 43 existing
+references were labelled by 5 labeller subagents (about 700k tokens) and pass the check; every
+reference now has a lab speed measure; ref-0001 to ref-0028 were read again for frame sheets.
+`library.mjs find --label k=v --not k=v` searches them; `modes/create.md` step 5 uses it.
+Frames of newly scanned sites stay local (`.gitignore`); `first.webp`, read.md/json, speed.json,
+labels.json are committed.
+
+**Batch-017**: 48 picked by `label.mjs pick` (36 in the skill's sectors: products, services, food,
+education, travel, fashion, sport, real estate; 5 nominees), ref-0045 to ref-0092; read, speed-measured
+and labelled by 6 labeller subagents (about 765k tokens), all pass `label.mjs check`. 6 could not be
+seen (browser error, captcha, TLS error, bot slider, Cloudflare block, a power-on gate): `labels.seen`
+false, left out of `find`. Findings (`batch-017-review.md`): labellers flagged a loader on 31 of 48
+(the measured fact caught 6: counter loaders count as visible text), WebGL on 28, price on 3; median
+first load 4.0 MB, 14 of 47 show content and title within 2.5 s. **Library: 91 references, all
+labelled.** Cost of a scanned batch: about 1.5 min machine time and 16k tokens a site.
+
+**The judge, measured without new owner input** (`shadow.mjs history`: 30 pairs from the owner's
+earlier scores of 20 references; `rubric/shadow.md` → Measured on 2026-12-23):
+old jurors 57%, nearest neighbours by label 63%, **shadow juror v1 73%** (range 59-84%, both orders
+agreed on all 30). v2 (anchors) was discarded: the anchors leaked other pairs' answers, which the
+jurors themselves reported; `shadow.mjs brief` now takes anchors only from sites judged in none of
+the brief's pairs and never from another page of a judged site (selftest). An upper bound
+(`team/taste.md` names some scores); `report.json` stays unset until the owner's Taste-pairs votes.
+
+## 6. Next steps, in order (2026-12-23)
+
+**0. The owner's votes on the Taste pairs page → calibrate the shadow juror (§5j, §5k).** Still
+waiting (0 votes on 2026-12-23). The shadow juror v1 reached 73% on past scores; the votes decide
+whether it may stand in. Also: a person's spot check of 10% of batch-017's labels (the only check of
+their truth), and more scanned batches when wanted (`library/labels.md` → How labelling runs:
+`gallery.mjs cssda --pages 13-24`, `label.mjs pick … --from 93`, `batch … --batch 018`).
 
 **1. Prove the new rules on one page (the most important open job, still open on 2026-12-22).**
 Speed and the fundamentals now come with it. Rebuild one blind-test brief

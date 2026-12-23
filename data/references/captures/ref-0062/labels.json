@@ -1,0 +1,141 @@
+{
+ "id": "ref-0062",
+ "url": "https://www.aspensearch.com/",
+ "measured": "2026-12-23T04:53:53.379Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 6
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "light",
+   "lcpS": 2.3,
+   "titleS": null,
+   "firstLoadKB": 985,
+   "jsKB": 766
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 AUG 20",
+   "category": "services",
+   "tags": [
+    "grid",
+    "minimal",
+    "typographic"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.5,
+    "ux": 8.33,
+    "innovation": 8.4
+   },
+   "about": "Boutique executive search firm placing engineering and research talent with quantitative trading firms and tech startups."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "phone 390: 'Placing software engineers, quantitative researchers, and AI/ML scientists into the firms'; gallery about: boutique executive search firm"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "nav About/Clients/Testimonials/Team/Contact; scroll-4488: practice areas Quantitative Research, AI & Machine Learning, Leadership & Team Builds with 'Talk to a partner'"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "load-4500, scroll-855, scroll-2689: the screen split into hard rectangular cells with rules; every section snaps to the same cell grid"
+  },
+  "compositions": {
+   "value": [
+    "checker-fields"
+   ],
+   "evidence": "load-4500 and phone 390: dithered picture cell, white word cell, grey cell, black cell alternate; scroll-2689: mint, white and black cells each holding one figure"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "phone 390: 'PLACING WINNERS.' fills the width; scroll-855 'Search' and scroll-5388 'Clients' set as display words in a cell"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500, scroll-3588: neo-grotesk for 'Aspen', 'CONNECTING TOP-TIER TALENT' and body; mono for small labels"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-4500 to scroll-8089: black, white and grey with one mint green accent (scroll-2689 cell, scroll-8089 name bars, phone 'Menu' cell)"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-855: black cell with white caps beside grey; scroll-2689: full mint cell; strong black/white contrast throughout"
+  },
+  "imagery": {
+   "value": [
+    "3d",
+    "photo-real"
+   ],
+   "evidence": "read.md: 2 WebGL canvases, largest covers 100% of the first screen; load-4500: dithered rendering of the A mark; scroll-8089: black-and-white team portraits"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll-8089: portraits each inside a grid cell with a mint name bar; scroll-6290: client logo inside a cell"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "count-from-real",
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md load: 0 text at 400ms → 2 at 1200ms → 11 at 2500ms; scroll-2689: '$1M-5M', '500+', '10+' caught mid-roll and read.md step 3: digit spans '1','2','3' moving ×1.42; read.md step 4: words 'Connecting' 'top-tier' 'talent' faded in"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "endless-marquee"
+   ],
+   "evidence": "load-400 to load-2500: dark empty screen, only the A mark at 2500ms; read.md 'marqyL 12800ms linear ∞ [transform]' running at load"
+  },
+  "brandDevice": "a hard black/white/grey cell grid with one mint accent and a dithered A mark",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Talk to a partner",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Brand name, promise and service split across one cell grid",
+    "does": "makes a services firm read like a precise, technical system from the first screen"
+   },
+   {
+    "pattern": "Three outcome figures each in its own coloured cell",
+    "does": "states scale and track record before any long copy"
+   },
+   {
+    "pattern": "Team portraits in equal cells with a coloured name bar",
+    "does": "puts real people forward in a consistent, sober format"
+   }
+  ],
+  "note": "Sector is executive search (recruitment) for quantitative finance and tech; could also read as finance. Clients list and testimonials (scroll-6290, scroll-7186) are further proof besides numbers."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.5,
+   "ux": 8.33,
+   "innovation": 8.4,
+   "judges": 6
+  }
+ }
+}

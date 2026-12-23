@@ -1,0 +1,214 @@
+{
+  "target": "https://nofootballcolors.com/",
+  "url": "https://nofootballcolors.com/",
+  "time": "2026-12-23T04:44:04.705Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 19858,
+  "lcpMs": 3432,
+  "lcpElement": {
+    "time": 3432,
+    "size": 38808,
+    "url": "",
+    "tag": "h1",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "AMATEUR SPIRIT"
+  },
+  "fcpMs": 3432,
+  "titleMs": 3440,
+  "hasH1": true,
+  "blockingMs": 617,
+  "firstLoad": {
+    "kb": 1264,
+    "requests": 49,
+    "byKind": {
+      "html": 37,
+      "css": 28,
+      "image": 365,
+      "js": 706,
+      "font": 117,
+      "other-text": 11
+    }
+  },
+  "afterScroll": {
+    "kb": 1272,
+    "requests": 60,
+    "byKind": {
+      "html": 37,
+      "css": 28,
+      "image": 365,
+      "js": 706,
+      "font": 117,
+      "other-text": 19
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://nofootballcolors.com/_next/image?url=https%3A%2F%2Fexcellent-cheese-5ba4677c1a.media.strapiapp.com%2Fd_KLTAPSGX_Mbic_Ba_Akwq_CDBH_Sg_HM_16018d86d2.avif&w=828&q=75",
+      "natural": [
+        642,
+        964
+      ],
+      "shown": [
+        390,
+        844
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 144
+    },
+    {
+      "src": "https://nofootballcolors.com/_next/image?url=https%3A%2F%2Fexcellent-cheese-5ba4677c1a.media.strapiapp.com%2FSanta_Sfera_vertical_dda61fc8f9.jpg&w=828&q=75",
+      "natural": [
+        379,
+        508
+      ],
+      "shown": [
+        358,
+        477
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 68
+    },
+    {
+      "src": "https://nofootballcolors.com/_next/image?url=https%3A%2F%2Fexcellent-cheese-5ba4677c1a.media.strapiapp.com%2Fben_boring_12_copie_f0c7fb6efe.jpg&w=828&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        358,
+        409
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 47
+    },
+    {
+      "src": "https://nofootballcolors.com/_next/image?url=https%3A%2F%2Fexcellent-cheese-5ba4677c1a.media.strapiapp.com%2F037c0_05_copie_b0cdb81c85.jpg&w=828&q=75",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        358,
+        201
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://nofootballcolors.com/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter_image.jpg&w=256&q=75&dpl=dpl_8FJpWkHkLkWoNj6uDxwYssigppHR",
+      "natural": [
+        76,
+        95
+      ],
+      "shown": [
+        76,
+        95
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 117,
+    "formats": [
+      "application/font-woff2"
+    ],
+    "faces": [
+      {
+        "family": "obviously-narrow",
+        "weight": "800",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "polymath-text",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/chunks/a6dad97d9634a72d.js?dpl=dpl_8FJpWkHkLkWoNj6uDxwYssigppHR"
+  ],
+  "domNodes": 876,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 3.4 s (lab: phone on slow 4G, CPU 4x; good is 2.5 s or less)",
+      "sample": [
+        "h1 AMATEUR SPIRIT"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 617 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "706 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "4 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "ia.strapiapp.com%2Fd_KLTAPSGX_Mbic_Ba_Akwq_CDBH_Sg_HM_16018d86d2.avif&w=828&q=75",
+        "-5ba4677c1a.media.strapiapp.com%2FSanta_Sfera_vertical_dda61fc8f9.jpg&w=828&q=75",
+        "e-5ba4677c1a.media.strapiapp.com%2Fben_boring_12_copie_f0c7fb6efe.jpg&w=828&q=75",
+        "cheese-5ba4677c1a.media.strapiapp.com%2F037c0_05_copie_b0cdb81c85.jpg&w=828&q=75"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/chunks/a6dad97d9634a72d.js?dpl=dpl_8FJpWkHkLkWoNj6uDxwYssigppHR"
+      ]
+    }
+  ]
+}

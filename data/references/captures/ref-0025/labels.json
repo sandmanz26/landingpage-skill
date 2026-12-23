@@ -1,0 +1,114 @@
+{
+ "id": "ref-0025",
+ "url": "https://outfit.hellohello.is/",
+ "measured": "2026-12-23T04:04:28.576Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "loader",
+  "length": "medium",
+  "speed": {
+   "weight": "light",
+   "lcpS": 4.9,
+   "titleS": 11.4,
+   "firstLoadKB": 919,
+   "jsKB": 423
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "fashion",
+   "evidence": "scroll 480 px: caps, sweatshirts, tees and bags with prices; read.md title 'OUTFIT® by ++hellohello'"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll 480-2376 px: product photos with names and prices ($20-$60), 'Shop' and 'Bag (0)' in the header"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 1112-2376 px: products at mixed sizes placed in uneven columns with empty cells between them"
+  },
+  "compositions": {
+   "value": [
+    "stepped-drift",
+    "scale-scatter",
+    "statement-band"
+   ],
+   "evidence": "scroll 1428-2376 px: product photos of different sizes stepping across empty cells; scroll 2692 px: red rule and one-line statement 'Made to be worn. Or judged. Or both. ©26'"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll 2692 px: closing statement at about 6x body size; product captions small"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll 2692 px: tight grotesk 'Made to be worn. Or judged. Or both.'"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll 480-3159 px: warm off-white ground with red type and rules; product photos black and white"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 1112 px: pale ground, red used only for marks and the closing line"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "photo-real"
+   ],
+   "evidence": "scroll 480 px: studio product shots on grey; scroll 2060 px: models wearing the pieces"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "staggered",
+    "collage"
+   ],
+   "evidence": "scroll 1112-2376 px: framed shots staggered across the page; load 2500-4500 ms and phone 390: a stack of photo cards collaged into the wordmark"
+  },
+  "motionRecipes": {
+   "value": [
+    "type-as-image",
+    "frame-grow"
+   ],
+   "evidence": "load 2500-4500 ms: photo cards shuffle inside the 'OUTFIT' wordmark during the intro; read.md step 5: img.w-full scaled ×1.40 while scrolling"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "tiny-text"
+   ],
+   "evidence": "load 400-1200 ms: black screen with only a counter (fact: entrance loader); scroll 480 px: product names and prices in very small text"
+  },
+  "brandDevice": "a stack of photo cards shuffled inside the wordmark, red ++ marks",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Shop",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Small shop laid out like an editorial spread",
+    "does": "gives a few products room by stepping them across empty cells at different sizes"
+   },
+   {
+    "pattern": "Counter loader that resolves into the wordmark",
+    "does": "turns the wait into the first brand moment"
+   }
+  ]
+ },
+ "scores": {}
+}

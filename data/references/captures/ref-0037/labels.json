@@ -1,0 +1,107 @@
+{
+ "id": "ref-0037",
+ "url": "https://kremkanel.com/",
+ "measured": "2026-12-23T04:04:28.585Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 2,
+   "autoplay": 2,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "medium",
+   "lcpS": null,
+   "titleS": null,
+   "firstLoadKB": 1713,
+   "jsKB": 566
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "food",
+   "evidence": "load-2500 and phone: 'Comptoir Krem & Kanel' wordmark over a close-up of cinnamon buns; title 'Oupsi. Juste trop bon.'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-2500: wordmark, one product picture, address and phone in the top bar; scroll-475 opens an opening-hours panel"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-48 to scroll-428: centred wordmark, one framed picture centred over a wave-cut colour ground"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "scroll-95: the bun picture stands alone, centred on a brown wave field under the giant wordmark"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "phone: 'KREM& KANEL' fills the column width, far larger than the small top-bar text"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "load-2500: chunky, soft-edged heavy display lettering for the wordmark, small spaced caps for the top bar"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-48: cream ground and cinnamon brown, a pale wave line between them; light-blue only on the hours panel (scroll-475)"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-143: warm cream and brown, no saturated accent beside the photo"
+  },
+  "imagery": {
+   "value": [
+    "photo-product"
+   ],
+   "evidence": "phone: tight close-up of glazed cinnamon buns as the only picture"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "phone and scroll-190: the photo sits in a rounded-corner rectangle, not full-bleed"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 10: the hours panel and its lines slide 146px sideways and fade in as it enters"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 and load-1200: full-screen cinnamon swirl with 0 text visible (read.md 'While loading'); load-4500 to scroll-475: a consent panel sits over the right of the hero"
+  },
+  "brandDevice": "the cinnamon swirl: loader, wave ground and the product itself",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not seen in the frames (phone shows only 'Infos')",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Product shape becomes the page ground",
+    "does": "the swirl of the bun is redrawn as the wave between cream and brown, so the layout itself tastes of the product"
+   },
+   {
+    "pattern": "Wordmark as headline over a single product close-up",
+    "does": "a tiny shop gets a poster-like first screen with only a name, one photo and the address"
+   }
+  ],
+  "note": "Frames cover only the first 475px of an 8732px page; menu, sections below and any ordering were not seen."
+ },
+ "scores": {}
+}

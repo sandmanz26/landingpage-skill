@@ -1,0 +1,130 @@
+{
+ "id": "ref-0092",
+ "url": "https://a24.raviklaassens.com/",
+ "measured": "2026-12-23T04:53:53.402Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 14.7,
+   "titleS": 2,
+   "firstLoadKB": 5207,
+   "jsKB": 543
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 OCT 2",
+   "category": "web design/dev",
+   "tags": [
+    "animated",
+    "typographic",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.59,
+    "ux": 8.34,
+    "innovation": 8.59
+   },
+   "about": "An experimental, non-commercial project reimagining A24's filmography through a 3D disc-based experience."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "facts gallery about: project reimagining A24's filmography; scroll frames each show a film title"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll-01 to scroll-10: one disc per film with title, credits and two review quotes"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-01 to scroll-10: credits top left, three discs across the middle, quotes centred below"
+  },
+  "compositions": {
+   "value": [
+    "horizontal-track"
+   ],
+   "evidence": "scroll-01 to scroll-10: discs move sideways one film per step while read.md says the page did not scroll"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "scroll-01 to scroll-10: film title and quotes small; discs carry the screen"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "scroll-01 to scroll-10: title, credits and quotes in serif capitals; load-4500 counter \"100\" in serif"
+  },
+  "colour": {
+   "value": "product-colours",
+   "evidence": "scroll-01 to scroll-10: each disc carries its film's artwork colours on a pale grey ground"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-01 to scroll-10 and phone: pale grey ground dominates around the discs"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "scroll-01 to scroll-10: rendered discs with film artwork (WebGL canvas covers 100%)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted",
+    "cut-out"
+   ],
+   "evidence": "scroll-01 to scroll-10: discs at angles, free on the ground with no frame"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking",
+    "tiny-text"
+   ],
+   "evidence": "load-1200 \"0\" → load-2500 \"20\" → load-4500 \"100\" counter; read.md \"the page does not scroll\" while discs move on wheel; scroll frames: credits and quotes a few pixels high"
+  },
+  "brandDevice": "each film as a physical disc carrying its artwork, passed along a sideways row",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Projecting",
+   "visitorFacts": "no",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "A catalogue as a row of physical objects, one per item",
+    "does": "makes browsing a collection feel like flipping through it"
+   },
+   {
+    "pattern": "Two short starred press quotes under each item",
+    "does": "gives each item proof in one glance"
+   }
+  ],
+  "note": "Page type could also read as editorial (non-commercial concept piece)."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.59,
+   "ux": 8.34,
+   "innovation": 8.59,
+   "judges": 6
+  }
+ }
+}

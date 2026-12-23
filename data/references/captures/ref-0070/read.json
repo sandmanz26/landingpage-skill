@@ -1,0 +1,372 @@
+{
+  "url": "https://rideradian.com/",
+  "readAt": "2026-12-23T04:12:41.412Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 3
+    },
+    {
+      "atMs": 4500,
+      "running": 2,
+      "visibleText": 3
+    }
+  ],
+  "scroll": [
+    {
+      "at": 1124,
+      "scrolledPx": 1109,
+      "pinned": {
+        "count": 75,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      },
+      "fadedOut": {
+        "count": 2,
+        "examples": [
+          "<div.hero__overlay>",
+          "<div.home-hero__video>"
+        ]
+      }
+    },
+    {
+      "at": 2249,
+      "scrolledPx": 1124,
+      "pinned": {
+        "count": 67,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      },
+      "slower": {
+        "count": 7,
+        "examples": [
+          "<div.hero__sticky> ×0.80",
+          "<div.hero__video> ×0.80",
+          "<div.cover-media> ×0.80",
+          "<video.cover-video> ×0.80"
+        ]
+      },
+      "fadedOut": {
+        "count": 2,
+        "examples": [
+          "<canvas.hero__canvas>",
+          "<div.usp__transition-card>"
+        ]
+      }
+    },
+    {
+      "at": 3374,
+      "scrolledPx": 1124,
+      "pinned": {
+        "count": 91,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      }
+    },
+    {
+      "at": 4499,
+      "scrolledPx": 1124,
+      "pinned": {
+        "count": 69,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      }
+    },
+    {
+      "at": 5624,
+      "scrolledPx": 1124,
+      "pinned": {
+        "count": 69,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      }
+    },
+    {
+      "at": 6749,
+      "scrolledPx": 1124,
+      "pinned": {
+        "count": 69,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      },
+      "slower": {
+        "count": 1,
+        "examples": [
+          "<div.draw-scroll__coords> ×0.18"
+        ]
+      },
+      "sideways": {
+        "count": 1,
+        "examples": [
+          "<div.draw-scroll__coords> →406px"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<img.bunny-bg__placeholder>"
+        ]
+      }
+    },
+    {
+      "at": 7874,
+      "scrolledPx": 1124,
+      "pinned": {
+        "count": 69,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      }
+    },
+    {
+      "at": 8999,
+      "scrolledPx": 1125,
+      "pinned": {
+        "count": 69,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      },
+      "slower": {
+        "count": 6,
+        "examples": [
+          "<div.parallax-scroll-indicator__wrap> ×0.53",
+          "<div.parallax-scroll-indicator_inner> ×0.53",
+          "<div.parallax-scroll-indicator__label-wrap> ×0.53",
+          "<div.parallax__layer-title> ×0.85"
+        ]
+      }
+    },
+    {
+      "at": 10124,
+      "scrolledPx": 1125,
+      "pinned": {
+        "count": 69,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.parallax-scroll-indicator_inner> ×0.27",
+          "<div.parallax-scroll-indicator__label-wrap> ×0.27"
+        ]
+      },
+      "fadedOut": {
+        "count": 2,
+        "examples": [
+          "<img.cover-image>",
+          "<div.footer-wrap__dark>"
+        ]
+      }
+    },
+    {
+      "at": 10467,
+      "scrolledPx": 342,
+      "pinned": {
+        "count": 69,
+        "examples": [
+          "<div.transition__dark>",
+          "<div.container>",
+          "<div.nav>",
+          "<div.nav__bar>"
+        ]
+      },
+      "slower": {
+        "count": 72,
+        "examples": [
+          "<footer.footer> ×0.78",
+          "<div.container> ×0.78",
+          "<div.footer-inner> ×0.78",
+          "<div.footer-top> ×0.78"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.footer-wrap__dark>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "scrollTrigger",
+      "lenis",
+      "swiper",
+      "barba"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": false
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolldown-wave",
+        "durationMs": 1800,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<path>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrolldown-wave",
+        "durationMs": 1800,
+        "delayMs": 250,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<path>"
+      }
+    ],
+    "keyframes": [
+      "spin"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 2,
+    "transitions": [
+      {
+        "rule": "background-color · 0.2s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.3s · cubic-bezier(0.509, 0.188, 0.041, 0.989)",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.3s · cubic-bezier(0.509, 0.188, 0.041, 0.989)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.2s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.15s · linear",
+        "uses": 2
+      },
+      {
+        "rule": "padding, opacity · 0.2s, 0.2s · ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "border-color, background-color · 0.1s, 0.1s · ease, ease",
+        "uses": 2
+      },
+      {
+        "rule": "all · 0.1s, 0.1s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "inherit · inherit · inherit",
+        "uses": 1
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 1
+      },
+      {
+        "rule": "background-color, color · 0.1s, 0.1s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.hero__sticky>",
+        "height": 900
+      },
+      {
+        "el": "<div.usp__media-sticky>",
+        "height": 765
+      }
+    ],
+    "videos": 8,
+    "autoplayVideos": 1,
+    "pageHeight": 11295,
+    "title": "Radian | Electric Enduro Motorcycle | Pre-Order Now"
+  },
+  "hover": [
+    {
+      "el": "\"Deny\"",
+      "changes": [
+        "background"
+      ],
+      "transition": ""
+    },
+    {
+      "el": "\"Accept All\"",
+      "changes": [
+        "background"
+      ],
+      "transition": ""
+    }
+  ],
+  "phone": {
+    "note": "2136 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 23
+}

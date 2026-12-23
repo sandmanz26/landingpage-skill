@@ -1,0 +1,103 @@
+{
+ "id": "ref-0034",
+ "url": "https://almadalabel.com/",
+ "measured": "2026-12-23T04:04:28.583Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "swiper"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 2,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 9.4,
+   "titleS": null,
+   "firstLoadKB": 9479,
+   "jsKB": 1895
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "fashion",
+   "evidence": "read.md title: 'ALMADA LABEL - A modern take on a seasonless wardrobe'"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll 2576: product row of coats; phone 390: 'New Arrivals · Shop now'"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 644-1932: framed pair, then a full-bleed portrait, then a product row; sections change format"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load 1200: tiny caption on the hero; the only large type is the footer wordmark (scroll 3220)"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "scroll 3220: wide light serif 'ALMADA'; phone 390: italic serif 'New Arrivals'"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll 644-1932: black-and-white photographs on white"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: white, grey and black with the leopard coat as the only pattern"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product"
+   ],
+   "evidence": "scroll 1610: model portrait; scroll 2576: coats on plain ground"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll 1932: portrait edge to edge; scroll 644: two photos framed by white margins with captions"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 7: faded in div.collection-showcase as it entered"
+  },
+  "brandDevice": "black-and-white editorial portraits with a single patterned coat",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Shop now",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "phone 390: cookie banner with 'Accept' covers the lower half of the first screen"
+  },
+  "takeaways": [
+   {
+    "pattern": "Wordmark as the footer",
+    "does": "The brand name set across the full width closes the page and replaces a large closing statement."
+   },
+   {
+    "pattern": "Editorial before the products",
+    "does": "Monochrome lookbook photos come first and the product row only after, so the shop reads like a magazine."
+   }
+  ]
+ },
+ "scores": {}
+}

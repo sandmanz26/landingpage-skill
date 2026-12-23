@@ -1,0 +1,146 @@
+{
+ "id": "ref-0070",
+ "url": "https://rideradian.com/",
+ "measured": "2026-12-23T04:53:53.387Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis",
+    "swiper",
+    "barba"
+   ],
+   "webgl": false,
+   "canvasCover": 100,
+   "videos": 8,
+   "autoplay": 1,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 14.2,
+   "titleS": 14.2,
+   "firstLoadKB": 8326,
+   "jsKB": 797
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUL 2",
+   "category": "products",
+   "tags": [
+    "animated",
+    "eCommerce",
+    "scroll"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.37,
+    "ux": 8.3,
+    "innovation": 8.38
+   },
+   "about": "Radian is a launch experience for a new electric off-road motorbike!"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "sport",
+   "evidence": "facts: 'launch experience for a new electric off-road motorbike'; scroll-6749 'Ready for racing'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "phone: 'Play release video'; header yellow 'Pre-order' button on every frame; scroll-8999 reserve offer"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-2249 and scroll-3374: text left, tall photo right; scroll-5624: small photos joined by a drawn line; scroll-4499 and scroll-7874 full-bleed forest photos"
+  },
+  "compositions": {
+   "value": [
+    "pedestal",
+    "offset-pair",
+    "type-over-picture"
+   ],
+   "evidence": "scroll-1124: the bike alone on a plain grey field; scroll-2249/3374: copy column beside one offset tall picture; scroll-7874: 'Be the first' set on the lower edge of a full-bleed photo"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-2249 'Radian EXR', scroll-7874 'Be the first', scroll-8999 'on the line': headings moderately larger than body"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll-2249, scroll-4499, scroll-10467: neutral sans throughout; phone: spaced wide wordmark"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll-5624 to scroll-10467: near-black and deep forest-green sections; yellow only on buttons and the bike"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-4499 to scroll-10467: muted greens and black, yellow limited to small buttons"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-1124: studio product shot; scroll-4499, 6749: riders in forest; read.md 'videos: 8 (1 autoplay)', phone 'Play release video'"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed",
+    "full-bleed"
+   ],
+   "evidence": "scroll-2249, scroll-6749: photos in rectangles; scroll-4499, scroll-7874, scroll-10124: edge-to-edge photos"
+  },
+  "motionRecipes": {
+   "value": [
+    "draw-line"
+   ],
+   "evidence": "scroll-5624: thin line connecting small photos across the section; read.md step 6: div.draw-scroll__coords moving sideways"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "load-2500 to scroll-10467 and phone: 'Privacy Settings' card with Deny / Accept All over every frame"
+  },
+  "brandDevice": "yellow bike against dark forest green, the yellow repeated on the pre-order button",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Pre-order",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Product alone on a flat studio field right after the hero",
+    "does": "gives the object a clean look before any lifestyle picture"
+   },
+   {
+    "pattern": "Short benefit lines, one per tall picture",
+    "does": "turns specs into readable claims ('Swap in 30 seconds')"
+   },
+   {
+    "pattern": "Price and reservation fee stated near the close",
+    "does": "answers cost before asking for the pre-order"
+   }
+  ],
+  "note": "scroll-8999 reads roughly 'From €14,490 · Reserve now for €90' (small, partly legible). Hero bike turns between load-2500, load-4500 and scroll-1124 inside a sticky video (read.md hero__sticky) but the recipe is not certain."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.37,
+   "ux": 8.3,
+   "innovation": 8.38,
+   "judges": 6
+  }
+ }
+}

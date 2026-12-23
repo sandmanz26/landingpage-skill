@@ -1,0 +1,108 @@
+{
+ "id": "ref-0032",
+ "url": "https://truekindskincare.com/",
+ "measured": "2026-12-23T04:04:28.582Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis",
+    "swiper"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 2,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 1.1,
+   "titleS": null,
+   "firstLoadKB": 6293,
+   "jsKB": 433
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "beauty",
+   "evidence": "scroll 899: 'CLEAN, CONSCIOUS, PERFORMANCE skincare.'"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll 2699/3599: product cards in ranges (Pure Brilliance, Varnaya Blends); read.md: pinned cart-drawer elements"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 2699/3599: large face photo and a product panel swap sides from one section to the next"
+  },
+  "compositions": {
+   "value": [
+    "offset-pair",
+    "statement-band",
+    "pedestal"
+   ],
+   "evidence": "scroll 2699: big face photo beside a product-card panel; scroll 4499: 'RADICAL TRANSPARENCY. HIDE NOTHING.' across the width; scroll 6299: jar on white plinth blocks over a lilac field"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll 4499: statement set nearly full width in very large caps"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll 899/1799: grotesk caps paired with serif italic words ('skincare.', 'pure potency', 'HIDE')"
+  },
+  "colour": {
+   "value": "product-colours",
+   "evidence": "scroll 2699-6299: white ground, colour comes from the pink, orange and lilac product panels"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 899-8099: mostly white and skin tones"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product",
+    "video"
+   ],
+   "evidence": "scroll 2699: close-up face with cream; scroll 6299: product jar still life; read.md: videos 2"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "staggered"
+   ],
+   "evidence": "scroll 8999: product photo across the full width; scroll 8099: instagram photos at different sizes and heights"
+  },
+  "brandDevice": "grotesk caps with one serif-italic word against close-up skin photography",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not readable in frames",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load 400-2500: dark screen with a counter 00 → 67; phone 390: still on '99' with a spinner"
+  },
+  "takeaways": [
+   {
+    "pattern": "Face and range panel side by side",
+    "does": "Each product range sits beside a large skin close-up, alternating sides so the scroll has rhythm."
+   },
+   {
+    "pattern": "Grotesk statement with an italic turn",
+    "does": "A single serif-italic word inside grotesk caps gives the claim a voice without a second colour."
+   }
+  ],
+  "note": "Phone frame shows only the loader counter."
+ },
+ "scores": {}
+}

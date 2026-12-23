@@ -1,0 +1,106 @@
+{
+ "id": "ref-0015",
+ "url": "https://axisgroup.xyz/",
+ "measured": "2026-12-23T04:04:28.570Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 14.5,
+   "titleS": 3.8,
+   "firstLoadKB": 3829,
+   "jsKB": 325
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "other",
+   "evidence": "phone: \"Legal · Regulatory · Digital assets\", \"Axis specialises in emerging tech, helping founders navigate legal and regulatory challenges\""
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-723: service cards (authorisation, licensing, M&A, payroll); phone: \"Book a call\""
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-723: four equal cards in a row; scroll-1446: figures in ruled columns"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-1446: \"$2B+\" figure large; load-1200 title medium; scroll-6507 \"Talk to us in less than 10 minutes\" large"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "phone: \"Where technology meets trust.\" with \"trust.\" in italic; scroll-1446 \"Real people, real results.\" italic accent"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load frames, phone, scroll-6507, scroll-7230: deep navy grounds; light sections in between"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-2500: navy ground, white type, one pale blue accent"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "ui"
+   ],
+   "evidence": "load-1200 monument arch photo; scroll-5061 team portraits; scroll-4338 chat-bubble interface panels"
+  },
+  "pictureTreatment": {
+   "value": [
+    "framed"
+   ],
+   "evidence": "scroll-723: pictures inside round-topped cards; scroll-5061 portraits in rounded cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "count-from-real"
+   ],
+   "evidence": "read.md: panel-enter 500ms on h1, p and buttons at load; step 2 figure-cells fade in, step 3 the \"+\" and \"B\" of the figures shift as numbers run"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "read.md step 2: sideways 87 in div.rfm-marquee (client logo strip, scroll-1446)"
+  },
+  "brandDevice": "classical arches and statues tinted navy with a dot-screen texture",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Book a call",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "figures in ruled columns",
+    "does": "three or four large numbers, each with a small label, sit in thin-ruled columns (scroll-1446/2169), proof without cards"
+   },
+   {
+    "pattern": "response-time promise at the close",
+    "does": "\"Talk to us in less than 10 minutes\" makes the closing call to action a concrete commitment (scroll-6507)"
+   },
+   {
+    "pattern": "low-commitment second route",
+    "does": "\"Or send us a message on Telegram\" sits under the two hero buttons (phone)"
+   }
+  ],
+  "note": "Legal and regulatory firm for digital-asset companies; sector \"other\" (no legal sector in the vocabulary)."
+ },
+ "scores": {}
+}

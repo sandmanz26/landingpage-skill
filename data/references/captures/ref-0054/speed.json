@@ -1,0 +1,710 @@
+{
+  "target": "https://henrietta.wearetattoodigital.com/",
+  "url": "https://henrietta.wearetattoodigital.com/",
+  "time": "2026-12-23T04:29:55.560Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30216,
+  "lcpMs": 7088,
+  "lcpElement": {
+    "time": 7088,
+    "size": 99060,
+    "url": "https://pub-b2c64bfdca8843acb1e440deaef2ed8e.r2.dev/hero.webm",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 1856,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 418,
+  "firstLoad": {
+    "kb": 1591,
+    "requests": 46,
+    "byKind": {
+      "html": 90,
+      "css": 28,
+      "js": 199,
+      "svg": 4,
+      "font": 78,
+      "image": 548,
+      "video": 642
+    }
+  },
+  "afterScroll": {
+    "kb": 5287,
+    "requests": 173,
+    "byKind": {
+      "html": 90,
+      "css": 28,
+      "js": 199,
+      "svg": 4,
+      "font": 78,
+      "image": 4244,
+      "video": 642
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a181567c4c836a09c635320_lemon-1080.avif",
+      "natural": [
+        390,
+        505
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 46
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a18156828eb23cff2b181df_buffalo-1080.avif",
+      "natural": [
+        390,
+        505
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 83
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a181568c156cdd0656db96c_chicken-1080.avif",
+      "natural": [
+        390,
+        505
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 78
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a1815df97f7299d29f14f70_kimchi-1080.avif",
+      "natural": [
+        390,
+        466
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 65
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54eca88e59ec1b0444ac_nut-4-1.avif",
+      "natural": [
+        150,
+        130
+      ],
+      "shown": [
+        55,
+        48
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54eeda1a59a0bc5c1003_nut-11.avif",
+      "natural": [
+        235,
+        275
+      ],
+      "shown": [
+        82,
+        94
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54ef50d1913ae8572da5_nut-10.avif",
+      "natural": [
+        176,
+        158
+      ],
+      "shown": [
+        50,
+        45
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54ee8a891fc9573cb9b8_nut-7.avif",
+      "natural": [
+        98,
+        101
+      ],
+      "shown": [
+        29,
+        30
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54ec02dfefdc574160bf_nut-2.avif",
+      "natural": [
+        114,
+        100
+      ],
+      "shown": [
+        37,
+        33
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54f0a61ee881d1ae2ae0_nut-15.avif",
+      "natural": [
+        121,
+        145
+      ],
+      "shown": [
+        45,
+        52
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54f0eb06a752b232d522_nut-12.avif",
+      "natural": [
+        189,
+        229
+      ],
+      "shown": [
+        94,
+        112
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54ec8a891fc9573cb90f_nut-3.avif",
+      "natural": [
+        150,
+        162
+      ],
+      "shown": [
+        59,
+        63
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54eeb762dfb3f46f0fb3_nut-6.avif",
+      "natural": [
+        254,
+        264
+      ],
+      "shown": [
+        98,
+        102
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 5
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54ee1c2891698752691d_nut-8.avif",
+      "natural": [
+        83,
+        77
+      ],
+      "shown": [
+        29,
+        27
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54ecd3ceb7158b8e22fb_nut-4.avif",
+      "natural": [
+        169,
+        155
+      ],
+      "shown": [
+        73,
+        68
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54ec2c685bf6a8a72934_nut-5.avif",
+      "natural": [
+        97,
+        92
+      ],
+      "shown": [
+        15,
+        14
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54f07affbe765c40851b_nut-13.avif",
+      "natural": [
+        79,
+        104
+      ],
+      "shown": [
+        30,
+        39
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54ec2c685bf6a8a72931_nut-1.avif",
+      "natural": [
+        91,
+        102
+      ],
+      "shown": [
+        44,
+        49
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6adf54eea3f893ab83884251_nut-9.avif",
+      "natural": [
+        159,
+        122
+      ],
+      "shown": [
+        55,
+        44
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://pub-b2c64bfdca8843acb1e440deaef2ed8e.r2.dev/Henrietta-Hero/Comp%204_00000_result.webp",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        351,
+        494
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": null
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a15a84a41a9ae1e09abedca_Frame%2021_result.webp",
+      "natural": [
+        390,
+        599
+      ],
+      "shown": [
+        275,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 82
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a4baea3b88f19e25dd56f1b_5f5c6136c334d8eec8fa3154869989a1029e0185%203.avif",
+      "natural": [
+        390,
+        630
+      ],
+      "shown": [
+        261,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 55
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a15abb78f47dfbcaa70abcc_Frame%2019_result.webp",
+      "natural": [
+        390,
+        599
+      ],
+      "shown": [
+        275,
+        422
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 83
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a4265c0656444c5423770a4_a29d1a384727d9da7fcff3251972387f_kettlebell.avif",
+      "natural": [
+        407,
+        532
+      ],
+      "shown": [
+        43,
+        56
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a4265c0f9bf4c41f3a40589_lettuce.avif",
+      "natural": [
+        529,
+        539
+      ],
+      "shown": [
+        43,
+        44
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 13
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a4265c04d107968202f24fb_wings.avif",
+      "natural": [
+        390,
+        310
+      ],
+      "shown": [
+        43,
+        34
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a4265c0c2079b034bad5f41_peas.avif",
+      "natural": [
+        389,
+        316
+      ],
+      "shown": [
+        43,
+        35
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a4265c05394074d4054990f_avocado.avif",
+      "natural": [
+        390,
+        369
+      ],
+      "shown": [
+        43,
+        41
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 10
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69fc9bd208ea045856fc2c0a/6a4265c03a54650eb5eb649e_peanuts.avif",
+      "natural": [
+        390,
+        328
+      ],
+      "shown": [
+        43,
+        36
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a43996ca30451c2b5dd3f0e/6a4f8dc04cc574abd334fade_Frame%2050-p-800.avif",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 61
+    }
+  ],
+  "fonts": {
+    "files": 4,
+    "kb": 78,
+    "formats": [
+      "ttf",
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Thedodgerinky",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Sink",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Changa One",
+        "weight": "400",
+        "style": "italic",
+        "display": "auto"
+      },
+      {
+        "family": "Changa One",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [
+    "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+    "https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"
+  ],
+  "domNodes": 1139,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 7.1 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://pub-b2c64bfdca8843acb1e440deaef2ed8e.r2.dev/hero.webm"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-weight",
+      "message": "First load is 1591 KB, over the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":90,\"css\":28,\"js\":199,\"svg\":4,\"font\":78,\"image\":548,\"video\":642}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "199 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "20 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "website-files.com/69fc9bd208ea045856fc2c0a/6adf54eca88e59ec1b0444ac_nut-4-1.avif",
+        ".website-files.com/69fc9bd208ea045856fc2c0a/6adf54eeda1a59a0bc5c1003_nut-11.avif",
+        ".website-files.com/69fc9bd208ea045856fc2c0a/6adf54ef50d1913ae8572da5_nut-10.avif",
+        ".website-files.com/69fc9bd208ea045856fc2c0a/6adf54f0a61ee881d1ae2ae0_nut-15.avif"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as ttf: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "2 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Changa One",
+        "Changa One"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "2 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+        "https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

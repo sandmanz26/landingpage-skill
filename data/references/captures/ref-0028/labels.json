@@ -1,0 +1,118 @@
+{
+ "id": "ref-0028",
+ "url": "https://indigo-laboratory.it/",
+ "measured": "2026-12-23T04:04:28.580Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 1,
+   "autoplay": 1,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "gate",
+  "length": "very-long",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 3.1,
+   "titleS": null,
+   "firstLoadKB": 2879,
+   "jsKB": 282
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "fashion",
+   "evidence": "scroll 1077 px: 'Indigo gathers these invisible traces and transforms them into jewelry'; scroll 5398 px: 'Selene ring'"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "read.md title '5 tales of being'; load 4500 ms: chapter list 'Rhythm, Pulse, Whisper, Resonance, Sub-noise'; read.md: chapters-progress fill"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll 3236-4856 px: photos cut into irregular blocks that overlap white and black fields at shifting edges"
+  },
+  "compositions": {
+   "value": [
+    "chapter-cover",
+    "type-over-picture",
+    "stepped-drift"
+   ],
+   "evidence": "scroll 2697 px: 'RHYTHM' chapter title over a portrait; scroll 2157 px: chapter word set across the photo; scroll 3236-4319 px: photo blocks step across the screen"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load 2500 ms and phone 390: 'INDIGO' fills the screen in cut-out letters"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "load 2500 ms and scroll 2697 px: hand-cut, paper-like display letters 'INDIGO', 'RHYTHM'; body in condensed grotesk"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll 537-5398 px: black, white and off-white with photos; violet only on the loading screen and the cookie buttons"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load 2500 ms: white cut letters on full black; scroll 4856 px: hard black and white fields"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product",
+    "video"
+   ],
+   "evidence": "scroll 1616 px: model portrait; scroll 5398 px: ring on stone; read.md: 1 autoplay video, WebGL canvas covering the first screen"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "staggered",
+    "collage"
+   ],
+   "evidence": "scroll 1616 px: portrait fills the screen; scroll 3236-4319 px: cropped hand and portrait shots staggered and overlapping"
+  },
+  "motionRecipes": {
+   "value": [
+    "type-as-image",
+    "chapter-ground",
+    "staged-entrance"
+   ],
+   "evidence": "read.md step 4: letters of 'Rhythm' move sideways at different speeds; scroll 4856 px: ground switches white to black between tales; load 2500-4500 ms: wordmark then chapter list arrive in turn"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "entrance-gate",
+    "popup-first-screen",
+    "tiny-text"
+   ],
+   "evidence": "load 400-1200 ms: plain violet screen; read.md Entrance: page did not scroll until 'CONTINUE WITHOUT SOUND'; scroll 537-5398 px: cookie panel covers the right side on every frame; nav and captions very small"
+  },
+  "brandDevice": "cut-paper display letters and a chapter per sound word",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Continue without sound",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "A collection told as named chapters with a progress bar",
+    "does": "gives a few products a sequence the visitor can track and return to"
+   },
+   {
+    "pattern": "Hand-cut display letters against pure black and white",
+    "does": "carries the identity in type alone so photos can stay plain"
+   }
+  ]
+ },
+ "scores": {}
+}

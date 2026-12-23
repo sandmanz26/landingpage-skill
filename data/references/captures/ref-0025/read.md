@@ -1,5 +1,5 @@
 # Read: OUTFIT® by ++hellohello
-https://outfit.hellohello.is/ · read in 22s of 90s
+https://outfit.hellohello.is/ · read in 21s of 90s
 
 ## How it moves (measured)
 - Libraries: lenis · canvases: 0 · videos: 0 (0 autoplay)
@@ -10,31 +10,24 @@ https://outfit.hellohello.is/ · read in 22s of 90s
 
 ## While loading (first screen)
 - 400ms: 0 text element(s) visible, 0 animation(s) running
-- 1200ms: 9 text element(s) visible, 0 animation(s) running
+- 1200ms: 0 text element(s) visible, 0 animation(s) running
 - 2500ms: 0 text element(s) visible, 0 animation(s) running
 - 4500ms: 0 text element(s) visible, 0 animation(s) running
 
 ## While scrolling (desktop, what each step did)
-- step 1 at 465px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
-- step 2 at 765px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
-- step 3 at 1065px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
-- step 4 at 1365px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 3 (<div.absolute> →241px; <div.absolute> →230px; <div.absolute> →168px) · faded in 0 · scaled 1 (<img.w-full> ×1.12) · rotated 0
-- step 5 at 1665px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 1 (<div.absolute> →46px) · faded in 0 · scaled 0 · rotated 0
-- step 6 at 1965px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 3 (<div.absolute> →417px; <div.absolute> →233px; <div.absolute> →184px) · faded in 0 · scaled 1 (<img.h-auto> ×1.09) · rotated 0
-- step 7 at 2265px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 1 (<div.absolute> →33px) · faded in 0 · scaled 0 · rotated 0
-- step 8 at 2565px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
-- step 9 at 2865px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
-- step 10 at 3157px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
-- step 11 at 3161px: pinned 0 · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0 · the page did not scroll
-- step 12 at 3161px: pinned 0 · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0 · the page did not scroll
+- step 1 at 480px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
+- step 2 at 796px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
+- step 3 at 1112px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
+- step 4 at 1428px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 3 (<div.absolute> →241px; <div.absolute> →233px; <div.absolute> →184px) · faded in 0 · scaled 1 (<img.w-full> ×1.09) · rotated 0
+- step 5 at 1744px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 2 (<img.w-full> ×1.15; <img.h-auto> ×1.23) · sideways 2 (<div.absolute> →35px; <div.absolute> →343px) · faded in 0 · scaled 2 (<img.w-full> ×1.40; <img.h-auto> ×1.40) · rotated 0
+- step 6 at 2060px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 1 (<img.h-auto> ×0.77) · faster 0 · sideways 3 (<div.absolute> →51px; <div.absolute> →169px; <div.absolute> →239px) · faded in 0 · scaled 2 (<img.w-full> ×0.78; <img.h-auto> ×0.72) · rotated 0
+- step 7 at 2376px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
+- step 8 at 2692px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
+- step 9 at 3008px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
+- step 10 at 3159px: pinned 35 (<div.relative>; <div.overflow-hidden>; <svg>; <path>) · slower 0 · faster 0 · sideways 0 · faded in 0 · scaled 0 · rotated 0
 
 ## On hover (first controls)
-- "": transform, opacity
-- "Off by Design
-
-$36.50
-
-APPAREL": transform, opacity
+- nothing measured
 
 Phone first screen: 703 characters of text on the first load
 

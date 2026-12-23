@@ -1,6 +1,6 @@
 {
   "url": "https://outfit.hellohello.is/",
-  "readAt": "2026-11-16T04:45:01.147Z",
+  "readAt": "2026-12-23T03:48:43.059Z",
   "budgetSeconds": 90,
   "notDone": [],
   "load": [
@@ -12,7 +12,7 @@
     {
       "atMs": 1200,
       "running": 0,
-      "visibleText": 9
+      "visibleText": 0
     },
     {
       "atMs": 2500,
@@ -27,8 +27,8 @@
   ],
   "scroll": [
     {
-      "at": 465,
-      "scrolledPx": 243,
+      "at": 480,
+      "scrolledPx": 259,
       "pinned": {
         "count": 35,
         "examples": [
@@ -40,8 +40,8 @@
       }
     },
     {
-      "at": 765,
-      "scrolledPx": 298,
+      "at": 796,
+      "scrolledPx": 315,
       "pinned": {
         "count": 35,
         "examples": [
@@ -53,8 +53,8 @@
       }
     },
     {
-      "at": 1065,
-      "scrolledPx": 299,
+      "at": 1112,
+      "scrolledPx": 315,
       "pinned": {
         "count": 35,
         "examples": [
@@ -66,8 +66,8 @@
       }
     },
     {
-      "at": 1365,
-      "scrolledPx": 299,
+      "at": 1428,
+      "scrolledPx": 315,
       "pinned": {
         "count": 35,
         "examples": [
@@ -81,52 +81,6 @@
         "count": 3,
         "examples": [
           "<div.absolute> →241px",
-          "<div.absolute> →230px",
-          "<div.absolute> →168px"
-        ]
-      },
-      "scaled": {
-        "count": 1,
-        "examples": [
-          "<img.w-full> ×1.12"
-        ]
-      }
-    },
-    {
-      "at": 1665,
-      "scrolledPx": 299,
-      "pinned": {
-        "count": 35,
-        "examples": [
-          "<div.relative>",
-          "<div.overflow-hidden>",
-          "<svg>",
-          "<path>"
-        ]
-      },
-      "sideways": {
-        "count": 1,
-        "examples": [
-          "<div.absolute> →46px"
-        ]
-      }
-    },
-    {
-      "at": 1965,
-      "scrolledPx": 299,
-      "pinned": {
-        "count": 35,
-        "examples": [
-          "<div.relative>",
-          "<div.overflow-hidden>",
-          "<svg>",
-          "<path>"
-        ]
-      },
-      "sideways": {
-        "count": 3,
-        "examples": [
-          "<div.absolute> →417px",
           "<div.absolute> →233px",
           "<div.absolute> →184px"
         ]
@@ -134,13 +88,13 @@
       "scaled": {
         "count": 1,
         "examples": [
-          "<img.h-auto> ×1.09"
+          "<img.w-full> ×1.09"
         ]
       }
     },
     {
-      "at": 2265,
-      "scrolledPx": 299,
+      "at": 1744,
+      "scrolledPx": 315,
       "pinned": {
         "count": 35,
         "examples": [
@@ -150,16 +104,65 @@
           "<path>"
         ]
       },
+      "faster": {
+        "count": 2,
+        "examples": [
+          "<img.w-full> ×1.15",
+          "<img.h-auto> ×1.23"
+        ]
+      },
       "sideways": {
+        "count": 2,
+        "examples": [
+          "<div.absolute> →35px",
+          "<div.absolute> →343px"
+        ]
+      },
+      "scaled": {
+        "count": 2,
+        "examples": [
+          "<img.w-full> ×1.40",
+          "<img.h-auto> ×1.40"
+        ]
+      }
+    },
+    {
+      "at": 2060,
+      "scrolledPx": 315,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.relative>",
+          "<div.overflow-hidden>",
+          "<svg>",
+          "<path>"
+        ]
+      },
+      "slower": {
         "count": 1,
         "examples": [
-          "<div.absolute> →33px"
+          "<img.h-auto> ×0.77"
+        ]
+      },
+      "sideways": {
+        "count": 3,
+        "examples": [
+          "<div.absolute> →51px",
+          "<div.absolute> →169px",
+          "<div.absolute> →239px"
+        ]
+      },
+      "scaled": {
+        "count": 2,
+        "examples": [
+          "<img.w-full> ×0.78",
+          "<img.h-auto> ×0.72"
         ]
       }
     },
     {
-      "at": 2565,
-      "scrolledPx": 298,
+      "at": 2376,
+      "scrolledPx": 315,
       "pinned": {
         "count": 35,
         "examples": [
@@ -171,8 +174,8 @@
       }
     },
     {
-      "at": 2865,
-      "scrolledPx": 299,
+      "at": 2692,
+      "scrolledPx": 315,
       "pinned": {
         "count": 35,
         "examples": [
@@ -184,8 +187,8 @@
       }
     },
     {
-      "at": 3157,
-      "scrolledPx": 291,
+      "at": 3008,
+      "scrolledPx": 315,
       "pinned": {
         "count": 35,
         "examples": [
@@ -197,14 +200,17 @@
       }
     },
     {
-      "at": 3161,
-      "moved": 0,
-      "note": "the page did not scroll"
-    },
-    {
-      "at": 3161,
-      "moved": 0,
-      "note": "the page did not scroll"
+      "at": 3159,
+      "scrolledPx": 150,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.relative>",
+          "<div.overflow-hidden>",
+          "<svg>",
+          "<path>"
+        ]
+      }
     }
   ],
   "motion": {
@@ -283,27 +289,10 @@
     "pageHeight": 4061,
     "title": "OUTFIT® by ++hellohello"
   },
-  "hover": [
-    {
-      "el": "\"\"",
-      "changes": [
-        "transform",
-        "opacity"
-      ],
-      "transition": ""
-    },
-    {
-      "el": "\"Off by Design\n\n$36.50\n\nAPPAREL\"",
-      "changes": [
-        "transform",
-        "opacity"
-      ],
-      "transition": ""
-    }
-  ],
+  "hover": [],
   "phone": {
     "note": "703 characters of text on the first load"
   },
   "entered": [],
-  "seconds": 22
+  "seconds": 21
 }

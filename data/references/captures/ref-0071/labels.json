@@ -1,0 +1,128 @@
+{
+ "id": "ref-0071",
+ "url": "https://latentelight.com/",
+ "measured": "2026-12-23T04:53:53.388Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 99,
+   "videos": 2,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 5.3,
+   "titleS": null,
+   "firstLoadKB": 4995,
+   "jsKB": 400
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 DEC 11",
+   "category": "products",
+   "tags": [
+    "grid",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.35,
+    "ux": 8.3,
+    "innovation": 8.23
+   },
+   "about": "One switch, two hours. Turn any piece from 14:00 to 22:00 and watch the room change around it. Light objects from Porto."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "facts: 'Light objects from Porto'; scroll-900 header 'Collection' and 'Cart'; read.md keyframes cart-row-in"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-900: brand header with menu, collection, cart and a hero statement"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-900: script title left, lit sculpture centre, clock '21:46' bottom right, small text block bottom centre"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "pedestal"
+   ],
+   "evidence": "scroll-900: flourished 'Your Space' crossing the left side of the picture; the lamp stands alone in the centre of the room"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-900: 'Your Space' fills about half the screen height"
+  },
+  "typeStyle": {
+   "value": "script",
+   "evidence": "scroll-900: 'Your Space' in a swash script; wordmark and body in a small serif"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-400 to scroll-900: near-black brown ground, warm cream type and light"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-900: low-key warm browns, one light source"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "read.md: 'canvases: 1 (WebGL), largest covers 99% of the first screen'; scroll-900 rendered room and lamp"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll-900: the room scene fills the screen edge to edge"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-1200 to load-4500: only the small 'Latente' wordmark and a rule on a dark ground for over four seconds"
+  },
+  "brandDevice": "a clock in the corner that sets the light of the room",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Cart / Collection (header)",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Time of day shown as a live clock beside the product",
+    "does": "frames a lamp by the hour it is used, not by its specs"
+   },
+   {
+    "pattern": "One object lit in a dark room as the whole hero",
+    "does": "lets the light itself be the product demonstration"
+   }
+  ],
+  "note": "Reader stopped at scroll step 1 and no phone frame was captured: labelled from four loading frames and one scroll frame only."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.35,
+   "ux": 8.3,
+   "innovation": 8.23,
+   "judges": 6
+  }
+ }
+}

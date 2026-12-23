@@ -1,0 +1,108 @@
+{
+ "id": "ref-0006",
+ "url": "https://future.co/",
+ "measured": "2026-12-23T04:04:28.564Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 2,
+   "autoplay": 2,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 12,
+   "titleS": 8.9,
+   "firstLoadKB": 8027,
+   "jsKB": 1999
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "load-2500: 'Health is human. Your care should be too.' with coaches, registered dietitians and specialists in scroll-02"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-01: three steps to a health plan; scroll-06: plans at $179 and $379; phone 'From $99/mo, HSA/FSA eligible'"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-02 three equal expert cards; scroll-03 and scroll-04 equal tile grids; scroll-06 two plan columns"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-2500 and phone: light-weight headline about 4x body; section titles scroll-02 to scroll-09 small"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "phone: 'Health is human. Your care should be too.' in a light neutral sans, same family throughout"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll-01 to scroll-09: warm grey ground, black text and buttons; colour only inside photos; scroll-10 black footer"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-05: grey ground, black and white cards, no accent colour"
+  },
+  "imagery": {
+   "value": [
+    "video",
+    "photo-real",
+    "ui"
+   ],
+   "evidence": "load-1200 to load-4500: hero footage changing scene (read.md 'videos: 2 (2 autoplay)'); scroll-03 macro photos as tiles; scroll-01 app screen in a phone"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-2500 and phone: hero footage edge to edge under the title; scroll-03 photos inside rounded tiles; scroll-08 testimonial in a rounded card"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance",
+    "reveal-on-entry"
+   ],
+   "evidence": "load-400 blank gradient → load-1200 footage → load-2500 headline (read.md text 0 → 5 → 6); read.md steps 2-5, 7, 9 'faded in 1 (<div.mx-auto>)'"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen",
+    "endless-marquee"
+   ],
+   "evidence": "phone and load-2500: cookie banner across the bottom of the first screen; read.md 'v2-marquee 114000ms linear ∞' on the press-logo row (load-400 bottom)"
+  },
+  "brandDevice": "warm, documentary footage of real people under a quiet light headline",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Get Started",
+   "visitorFacts": "yes",
+   "proof": "press"
+  },
+  "takeaways": [
+   {
+    "pattern": "Price and payment eligibility under the first button",
+    "does": "answers 'what does it cost' before the visitor scrolls"
+   },
+   {
+    "pattern": "Itemised cost of doing it yourself beside the one plan price",
+    "does": "frames the price against the alternative ($950+ vs $179)"
+   },
+   {
+    "pattern": "Three numbered steps next to the app screen",
+    "does": "explains how the service works in one view"
+   }
+  ]
+ },
+ "scores": {}
+}

@@ -1,0 +1,119 @@
+{
+ "id": "ref-0026",
+ "url": "https://www.collabcapitolium.fr/",
+ "measured": "2026-12-23T04:04:28.576Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 11,
+   "autoplay": 4,
+   "pinned": true,
+   "sideways": true,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "gate",
+  "length": "very-long",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": null,
+   "titleS": null,
+   "firstLoadKB": 16192,
+   "jsKB": 659
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "sport",
+   "evidence": "read.md title: 'Capitolium | TéFéCé x Stade Toulousain'; scroll 1786 px: 'Plus qu'un maillot, le symbole de notre cité'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "scroll 1786 px: a jersey presented as 'more than a shirt'; read.md: block-shirts section, Nike mark at load 4500 ms"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 3542-4442 px: three arched windows centred under a framed masthead; scroll 8940 px: picture and text panel side by side"
+  },
+  "compositions": {
+   "value": [
+    "window-open",
+    "chapter-cover",
+    "horizontal-track",
+    "pedestal"
+   ],
+   "evidence": "scroll 3542-6241 px: an arch opens until the photo fills the screen; scroll 4442 px: 'Chapitre 1' masthead; read.md steps 9-10: chapter__track moves sideways ←513px; scroll 2641 px: two marble pedestals"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll 6241-8041 px: script 'Les arcades' runs across the full width over the photo"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll 3542 px: spaced serif capitals 'CAPITOLIUM'; scroll 6241 px: script italic 'Les arcades'; scroll 1786 px: condensed caps statement"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "load 4500 ms: dark aerial photo with gold type; scroll 1786 px: slate band; scroll 3542 px: cream marble ground"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 3542 px: cream marble, muted brick and gold"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video",
+    "3d"
+   ],
+   "evidence": "after 'Entrer': photo of the Capitole facade; read.md: videos 11 (4 autoplay); scroll 2641 px: rendered marble pedestals"
+  },
+  "pictureTreatment": {
+   "value": [
+    "arched",
+    "full-bleed"
+   ],
+   "evidence": "scroll 3542-4442 px: photos cut in arch shapes; scroll 7141 px: the arcade photo fills the screen"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow",
+    "chapter-ground",
+    "type-as-image",
+    "staged-entrance"
+   ],
+   "evidence": "scroll 3542-6241 px: the centre arch grows to full screen; read.md steps 5-7: chapter-title chars move at different speeds; load 2500-4500 ms: logo, name, tagline appear in turn over the aerial video"
+  },
+  "avoid": {
+   "value": [
+    "entrance-gate",
+    "heavy-video",
+    "popup-first-screen"
+   ],
+   "evidence": "read.md Entrance: the page did not scroll until 'Entrer' and the cookie button were pressed; read.md: 11 videos on a 31991px page; load frames: cookie banner before entry"
+  },
+  "brandDevice": "the city's arcades and Capitole as the frame for the jersey",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Entrer",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Arched windows that open into full-screen chapters",
+    "does": "uses a local architectural shape as the picture frame and the chapter transition"
+   },
+   {
+    "pattern": "Product launched through the place it belongs to",
+    "does": "tells the story of the city before showing the shirt, so the product reads as a symbol"
+   }
+  ],
+  "note": "Cookie banner and the 'Entrer' gate were inferred from read.md; the gate frame itself shows a Capitole photo with a small 'Scroll' cue."
+ },
+ "scores": {}
+}

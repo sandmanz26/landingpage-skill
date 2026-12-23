@@ -1,0 +1,325 @@
+{
+  "url": "https://www.virugroup.com/en/",
+  "readAt": "2026-12-23T04:11:59.639Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 2500,
+      "running": 2,
+      "visibleText": 8
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 8
+    }
+  ],
+  "scroll": [
+    {
+      "at": 756,
+      "scrolledPx": 718,
+      "pinned": {
+        "count": 51,
+        "examples": [
+          "<div.icons>",
+          "<div.icons__inner>",
+          "<div.icon>",
+          "<img>"
+        ]
+      },
+      "slower": {
+        "count": 6,
+        "examples": [
+          "<div.pr-t> ×0.83",
+          "<video.hero__media> ×0.83",
+          "<figure.media> ×0.83",
+          "<picture.media__picture> ×0.83"
+        ]
+      },
+      "scaled": {
+        "count": 1,
+        "examples": [
+          "<div.hero__media__wrap> ×0.89"
+        ]
+      }
+    },
+    {
+      "at": 1516,
+      "scrolledPx": 755,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.icons>",
+          "<div.intro__inner>",
+          "<div.intro__line>",
+          "<div.intro__line>"
+        ]
+      }
+    },
+    {
+      "at": 2281,
+      "scrolledPx": 758,
+      "pinned": {
+        "count": 46,
+        "examples": [
+          "<div.icons>",
+          "<div.icons__inner>",
+          "<div.icon>",
+          "<img>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.line> \"Why\"",
+          "<div.line>"
+        ]
+      }
+    },
+    {
+      "at": 3044,
+      "scrolledPx": 757,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.icons>",
+          "<div.intro__inner>",
+          "<div.intro__line>",
+          "<div.intro__line>"
+        ]
+      }
+    },
+    {
+      "at": 3809,
+      "scrolledPx": 758,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.icons>",
+          "<div.intro__inner>",
+          "<div.intro__line>",
+          "<div.intro__line>"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<div.line> \"Sustainability is\"",
+          "<div.line>"
+        ]
+      }
+    },
+    {
+      "at": 4571,
+      "scrolledPx": 756,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.icons>",
+          "<div.intro__inner>",
+          "<div.intro__line>",
+          "<div.intro__line>"
+        ]
+      },
+      "slower": {
+        "count": 11,
+        "examples": [
+          "<div.icons__inner> ×0.21",
+          "<div.icon> ×0.21",
+          "<img> ×0.21",
+          "<div.icon> ×0.21"
+        ]
+      },
+      "scaled": {
+        "count": 2,
+        "examples": [
+          "<div.ci-c> ×1.27",
+          "<div.ci-c> ×1.27"
+        ]
+      }
+    },
+    {
+      "at": 5337,
+      "scrolledPx": 758,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.icons>",
+          "<div.intro__inner>",
+          "<div.intro__line>",
+          "<div.intro__line>"
+        ]
+      },
+      "slower": {
+        "count": 22,
+        "examples": [
+          "<div.icons__inner> ×0.28",
+          "<div.icon> ×0.28",
+          "<img> ×0.28",
+          "<div.icon> ×0.28"
+        ]
+      }
+    },
+    {
+      "at": 6101,
+      "scrolledPx": 759,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.icons>",
+          "<div.intro__inner>",
+          "<div.intro__line>",
+          "<div.intro__line>"
+        ]
+      },
+      "slower": {
+        "count": 11,
+        "examples": [
+          "<div.icons__inner> ×0.28",
+          "<div.icon> ×0.28",
+          "<img> ×0.28",
+          "<div.icon> ×0.28"
+        ]
+      }
+    },
+    {
+      "at": 6865,
+      "scrolledPx": 759,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.icons>",
+          "<div.intro__inner>",
+          "<div.intro__line>",
+          "<div.intro__line>"
+        ]
+      }
+    },
+    {
+      "at": 7627,
+      "scrolledPx": 757,
+      "pinned": {
+        "count": 35,
+        "examples": [
+          "<div.icons>",
+          "<div.intro__inner>",
+          "<div.intro__line>",
+          "<div.intro__line>"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "slideIcons-d6871f12"
+    ],
+    "cssScrollDriven": 2,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "transform · 1s · cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 5
+      },
+      {
+        "rule": "width · 2s · cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 4
+      },
+      {
+        "rule": "unset · unset · unset",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.75s · cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 2s · cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "transform · 0.4s · ease",
+        "uses": 2
+      },
+      {
+        "rule": "none · 0.01ms · ease",
+        "uses": 1
+      },
+      {
+        "rule": "fill · 1s · cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "scale, background · 0.75s, 0.75s · cubic-bezier(0.19, 1, 0.22, 1), cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.75s · cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 1.25s · cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform, opacity · 1s, 1s · cubic-bezier(0.19, 1, 0.22, 1), cubic-bezier(0.19, 1, 0.22, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 0,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Viru® — Naturally Ahead"
+  },
+  "hover": [
+    {
+      "el": "\"Política de Privacidad\"",
+      "changes": [
+        "deco"
+      ],
+      "transition": ""
+    },
+    {
+      "el": "\"Saber más y personalizar\"",
+      "changes": [
+        "shadow"
+      ],
+      "transition": ""
+    },
+    {
+      "el": "\"Rechazar\"",
+      "changes": [
+        "shadow"
+      ],
+      "transition": ""
+    },
+    {
+      "el": "\"Aceptar\"",
+      "changes": [
+        "shadow"
+      ],
+      "transition": ""
+    }
+  ],
+  "phone": {
+    "note": "676 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 22
+}

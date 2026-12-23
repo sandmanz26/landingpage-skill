@@ -1,0 +1,101 @@
+{
+ "id": "ref-0057",
+ "url": "https://ethiack.com/",
+ "measured": "2026-12-23T04:53:53.374Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 5,
+   "autoplay": 4,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 2.6,
+   "titleS": null,
+   "firstLoadKB": 19801,
+   "jsKB": 1453
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 NOV 23",
+   "category": "services",
+   "tags": [
+    "animated",
+    "typographic",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.61,
+    "ux": 8.23,
+    "innovation": 8.68
+   },
+   "about": "Agentic AI Pentesting. Proven, Continous."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "gallery about: 'Agentic AI Pentesting'; load-4500 'AI Offensive Security. Proven, Continuous.'"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll frames: 'What vulnerabilities is your domain exposed to?' form with 'Check your exposure'"
+  },
+  "typeStyle": {
+   "value": "mono",
+   "evidence": "load-2500: terminal-style monospaced boot text; scroll 6289 'THE SOLUTION' in thin type"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-400 to scroll 8988: near-black green ground with neon green accents"
+  },
+  "imagery": {
+   "value": [
+    "ui",
+    "video"
+   ],
+   "evidence": "load-2500 terminal output, scroll 891 form with scan results panel; read.md 'videos: 5 (4 autoplay)'"
+  },
+  "brandDevice": "hacker-terminal green on black",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Check your exposure",
+   "visitorFacts": "no",
+   "proof": "numbers"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen",
+    "loader"
+   ],
+   "evidence": "scroll 891 to 8988: the same exposure-check modal covers the centre of every frame; load-4500 and phone: cookie consent over the first screen; load-400 to load-2500: blank then terminal boot text before the page"
+  },
+  "takeaways": [
+   {
+    "pattern": "Free self-check of the visitor's own domain as the offer",
+    "does": "turns a technical service into an action the visitor can try at once"
+   }
+  ],
+  "note": "Seen mostly through a popup: the exposure modal and cookie banner hide the page in all scroll frames and the phone frame; layout and type scale not readable. 'MEET' and '30x' glimpsed in scroll 7190 and 8988."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.61,
+   "ux": 8.23,
+   "innovation": 8.68,
+   "judges": 6
+  }
+ }
+}

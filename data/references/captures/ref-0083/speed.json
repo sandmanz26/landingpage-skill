@@ -1,0 +1,827 @@
+{
+  "target": "https://longhoang-lyo.com/",
+  "url": "https://longhoang-lyo.com/",
+  "time": "2026-12-23T04:45:17.754Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30246,
+  "lcpMs": 2120,
+  "lcpElement": {
+    "time": 2120,
+    "size": 45850,
+    "url": "https://longhoang-lyo.com/assets/elements/hud/title-intro.svg",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": ""
+  },
+  "fcpMs": 1888,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 188,
+  "firstLoad": {
+    "kb": 4656,
+    "requests": 104,
+    "byKind": {
+      "html": 7,
+      "svg": 23,
+      "font": 74,
+      "js": 1189,
+      "css": 9,
+      "other-text": 0,
+      "image": 1206,
+      "other": 2148
+    }
+  },
+  "afterScroll": {
+    "kb": 6278,
+    "requests": 376,
+    "byKind": {
+      "html": 7,
+      "svg": 349,
+      "font": 118,
+      "js": 1466,
+      "css": 36,
+      "other-text": 0,
+      "image": 2153,
+      "other": 2148,
+      "json": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/icons/secondary-settings.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        25,
+        25
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/joystick/move.svg",
+      "natural": [
+        49,
+        49
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/joystick/shoot.svg",
+      "natural": [
+        48,
+        48
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/characters/art-mail-desktop.webp",
+      "natural": [
+        880,
+        1080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/characters/art-mail-mobile.webp",
+      "natural": [
+        740,
+        400
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 14
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/work/thumbs/hanzii.svg",
+      "natural": [
+        80,
+        80
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/hud/title-about.svg",
+      "natural": [
+        1021,
+        206
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/hud/title-about-mobile.svg",
+      "natural": [
+        678,
+        373
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 9
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/hud/title-2-about.svg",
+      "natural": [
+        839,
+        361
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 18
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/hud/title-3-about.svg",
+      "natural": [
+        699,
+        217
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/icons/behance.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/icons/instagram.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/icons/x.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/icons/facebook.svg",
+      "natural": [
+        20,
+        20
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/icons/linkedin.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/work/hanzii/mobile/00-thumbnail.webp",
+      "natural": [
+        1200,
+        686
+      ],
+      "shown": [
+        390,
+        223
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 131
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/work/hanzii/mobile/01-overview.webp",
+      "natural": [
+        1200,
+        968
+      ],
+      "shown": [
+        390,
+        315
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 64
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/work/hanzii/mobile/02-the-bottleneck.webp",
+      "natural": [
+        1200,
+        943
+      ],
+      "shown": [
+        390,
+        306
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 47
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/work/hanzii/mobile/03-strategic-impact.webp",
+      "natural": [
+        1200,
+        840
+      ],
+      "shown": [
+        390,
+        273
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": false,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/work/hanzii/mobile/04-design-process.webp",
+      "natural": [
+        1200,
+        910
+      ],
+      "shown": [
+        390,
+        296
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 31
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/work/hanzii/mobile/05-phase-1-discover.webp",
+      "natural": [
+        1200,
+        471
+      ],
+      "shown": [
+        390,
+        153
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/work/hanzii/mobile/06-competitor-swot.webp",
+      "natural": [
+        1200,
+        898
+      ],
+      "shown": [
+        390,
+        292
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 47
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/work/hanzii/mobile/07-design-audit.webp",
+      "natural": [
+        1200,
+        1699
+      ],
+      "shown": [
+        390,
+        552
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 157
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/icons/primary-settings.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/icons/selected.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/characters/fodder-right-active.webp",
+      "natural": [
+        1008,
+        1008
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 61
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/characters/player-right-inactive.webp",
+      "natural": [
+        1008,
+        1008
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 52
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/items/toolbox.webp",
+      "natural": [
+        504,
+        504
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/items/gear.webp",
+      "natural": [
+        420,
+        420
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 19
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/items/tools.webp",
+      "natural": [
+        420,
+        420
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 27
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/items/circuit.webp",
+      "natural": [
+        420,
+        420
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 24
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/items/fuel.webp",
+      "natural": [
+        420,
+        420
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 22
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/icons/warning.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/characters/player-left-active.webp",
+      "natural": [
+        1008,
+        1008
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 63
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/hud/player.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/hud/fast-travel.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/elements/hud/target.svg",
+      "natural": [
+        24,
+        24
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/other/map-light.webp",
+      "natural": [
+        1080,
+        1080
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 66
+    },
+    {
+      "src": "https://longhoang-lyo.com/assets/art/items/map.webp",
+      "natural": [
+        504,
+        504
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 16
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 74,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Crocante",
+        "weight": "400 900",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Barlow",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Barlow",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Crocante",
+        "weight": "400 900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 136,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 4656 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":7,\"svg\":23,\"font\":74,\"js\":1189,\"css\":9,\"other-text\":0,\"image\":1206,\"other\":2148}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1189 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-image-eager",
+      "message": "4 pictures below the first screen load at once: add loading=\"lazy\"",
+      "sample": [
+        "https://longhoang-lyo.com/assets/art/characters/fodder-right-active.webp",
+        "https://longhoang-lyo.com/assets/art/characters/player-right-inactive.webp",
+        "https://longhoang-lyo.com/assets/art/characters/player-left-active.webp"
+      ]
+    }
+  ]
+}

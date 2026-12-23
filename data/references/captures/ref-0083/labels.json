@@ -1,0 +1,117 @@
+{
+ "id": "ref-0083",
+ "url": "https://longhoang-lyo.com/",
+ "measured": "2026-12-23T04:53:53.398Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 5,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.1,
+   "titleS": null,
+   "firstLoadKB": 4656,
+   "jsKB": 1189
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 OCT 28",
+   "category": "web design/dev",
+   "tags": [
+    "animated",
+    "colorful",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.93,
+    "ux": 8.95,
+    "innovation": 8.98
+   },
+   "about": "Designer & developer from Hanoi, crafting emotive digital products and edge-pushing 3D experiences."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "scroll frames: 'LYOOO PORTFOLIO' title; facts.gallery: designer and developer from Hanoi"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll frames: 'LYOOO PORTFOLIO' in the lower left with a short intro paragraph top left"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll frames: the title takes about a fifth of the width in two stacked lines"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "scroll frames: chunky game-style letters with a lime fill and thick dark outline; phone 390 'PREPARING WORLD...' in the same face"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "scroll frames: night-time street scene in deep browns and black"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll frames: lime-green title, 'Let's go' button and vehicle glowing against the dark scene"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "scroll frames: top-down rendered street with a toy vehicle; read.md: WebGL canvas covering 100% of the first screen"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll frames: the 3D world fills the whole screen"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-4500: white screen with 'Preparing world…' progress bar; phone 390 still on the bar"
+  },
+  "brandDevice": "a drivable toy vehicle in a top-down 3D street, framed as a game",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Let's go",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Progress bar worded as the world being prepared, in the site's own display face",
+    "does": "turns waiting time into the start of the story"
+   },
+   {
+    "pattern": "A spotlight shape around the controllable object with one action button inside it",
+    "does": "shows the visitor what to touch first in a busy scene"
+   }
+  ],
+  "note": "Only three desktop frames past the loader, all the same scene (read.md: 'scroll stopped at step 3 of 10', page does not scroll); the phone frame shows only the loader. Navigation and project pages were not seen."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.93,
+   "ux": 8.95,
+   "innovation": 8.98,
+   "judges": 6
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "ref-0002",
+ "url": "https://www.replay.ai/",
+ "measured": "2026-12-23T04:04:28.560Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 1,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 3,
+   "titleS": 3,
+   "firstLoadKB": 3555,
+   "jsKB": 211
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "software",
+   "evidence": "load-400: 'Fund growth by licensing the data you already have', nav 'AI buyers / Data privacy': a data-licensing platform"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load-400: root page with nav, one hero headline and 'Value my data' button"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-01/scroll-02: UI panels set in perspective inside a grid; scroll-08 ring of cards around one central tile"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-400: headline about 4x body, centred, two lines; section titles scroll-05 and scroll-07 small"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "load-400 and phone: headline and body in a book serif; read.md faded-in '<p.font-serif> \"$75K - $500K\"'"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll-01 light grey, scroll-03 deep blue, scroll-05 near-black, scroll-07 light again"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-400: grey ground, black button; blue and black chapters muted"
+  },
+  "imagery": {
+   "value": [
+    "ui"
+   ],
+   "evidence": "scroll-02: lists of data folders as interface panels; phone: stacked app screens under the hero"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted"
+   ],
+   "evidence": "load-1200, scroll-02, phone: interface sheets laid back in perspective, as a stack"
+  },
+  "motionRecipes": {
+   "value": [
+    "reveal-on-entry"
+   ],
+   "evidence": "read.md step 3: 'faded in 3 (<p.font-serif> \"$75K - $500K\" ...)'; keyframes reveal-fade, reveal-fade-slide, reveal-grow-height"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen"
+   ],
+   "evidence": "read.md 'the page did not scroll until this was pressed: \"Accept optional Accept\"'; phone: cookie banner covering the lower first screen"
+  },
+  "brandDevice": "interface sheets stacked in perspective, like data layers",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Value my data",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Payout ranges by company size as a bar chart",
+    "does": "lets a visitor place themselves and see what they could earn before talking to anyone"
+   },
+   {
+    "pattern": "Proof numbers in one row right under the hero",
+    "does": "states scale ($10M, 4X, 25B+) before the explanation starts"
+   },
+   {
+    "pattern": "Light, blue and black chapters for one page",
+    "does": "separates what it is, what it pays, and how it works without section titles"
+   }
+  ],
+  "note": "priceVisible means payout ranges to the seller (scroll-03), not a price to buy."
+ },
+ "scores": {}
+}

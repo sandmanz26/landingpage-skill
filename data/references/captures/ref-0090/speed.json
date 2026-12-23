@@ -1,0 +1,408 @@
+{
+  "target": "https://orchestrated.nl/",
+  "url": "https://orchestrated.nl/",
+  "time": "2026-12-23T04:49:33.748Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 25539,
+  "lcpMs": 7352,
+  "lcpElement": {
+    "time": 7352,
+    "size": 1236,
+    "url": "",
+    "tag": "button",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Tap to enable sound"
+  },
+  "fcpMs": 7352,
+  "titleMs": 25155,
+  "hasH1": false,
+  "blockingMs": 4293,
+  "firstLoad": {
+    "kb": 3211,
+    "requests": 43,
+    "byKind": {
+      "html": 9,
+      "js": 560,
+      "css": 12,
+      "image": 2532,
+      "font": 28,
+      "svg": 10,
+      "json": 60
+    }
+  },
+  "afterScroll": {
+    "kb": 3440,
+    "requests": 51,
+    "byKind": {
+      "html": 9,
+      "js": 560,
+      "css": 12,
+      "image": 2761,
+      "font": 28,
+      "svg": 10,
+      "json": 60
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://orchestrated.nl/assets/images/svg/awards/awwwards.svg",
+      "natural": [
+        32,
+        18
+      ],
+      "shown": [
+        36,
+        20
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/svg/awards/fwa.svg",
+      "natural": [
+        300,
+        93
+      ],
+      "shown": [
+        62,
+        19
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/svg/awards/cssda.svg",
+      "natural": [
+        30,
+        23
+      ],
+      "shown": [
+        40,
+        31
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/svg/awards/webby.svg",
+      "natural": [
+        38,
+        23
+      ],
+      "shown": [
+        55,
+        33
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/svg/awards/lovie.svg",
+      "natural": [
+        78,
+        17
+      ],
+      "shown": [
+        88,
+        19
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/svg/close_icon.svg",
+      "natural": [
+        11,
+        10
+      ],
+      "shown": [
+        12,
+        12
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/cases/vast/03endcardmoonrockonvaporgray16x9medium-mv5872fy.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        359,
+        202
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 6
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/cases/featured/extraexplainer01v0031x1-mvaztkix-frame-mvazxp8f.webp",
+      "natural": [
+        1080,
+        1080
+      ],
+      "shown": [
+        258,
+        323
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 30
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/cases/persepolis/02persepolistumbeditfirstframehigh-mv6s73mi.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        359,
+        202
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 69
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/cases/new-case/coach01-mvwhd2e1.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        359,
+        202
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 58
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/cases/mugler/muglerclip02-mv59v5yb.webp",
+      "natural": [
+        1920,
+        1080
+      ],
+      "shown": [
+        359,
+        202
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 20
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/cases/year-of-greta/gretashotmobile01medium-mv5as3rc.webp",
+      "natural": [
+        720,
+        1200
+      ],
+      "shown": [
+        359,
+        598
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 24
+    },
+    {
+      "src": "https://orchestrated.nl/assets/images/portrait.webp",
+      "natural": [
+        360,
+        450
+      ],
+      "shown": [
+        160,
+        200
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 12
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 28,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Metro Sans",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Metro Sans",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 2077,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "none",
+      "poster": true,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 7.4 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "button Tap to enable sound"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 25.2 s, 17.8 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 4293 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3211 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":9,\"js\":560,\"css\":12,\"image\":2532,\"font\":28,\"svg\":10,\"json\":60}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "560 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "2 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1920px file shown at 359px, 69 KB /persepolis/02persepolistumbeditfirstframehigh-mv6s73mi.webp",
+        "1920px file shown at 359px, 58 KB trated.nl/assets/images/cases/new-case/coach01-mvwhd2e1.webp"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "5 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "nl/assets/images/cases/vast/03endcardmoonrockonvaporgray16x9medium-mv5872fy.webp",
+        "ssets/images/cases/featured/extraexplainer01v0031x1-mvaztkix-frame-mvazxp8f.webp",
+        "/assets/images/cases/persepolis/02persepolistumbeditfirstframehigh-mv6s73mi.webp",
+        "https://orchestrated.nl/assets/images/cases/mugler/muglerclip02-mv59v5yb.webp"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "2077 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

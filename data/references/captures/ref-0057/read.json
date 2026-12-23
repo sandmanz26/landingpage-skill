@@ -1,0 +1,868 @@
+{
+  "url": "https://ethiack.com/",
+  "readAt": "2026-12-23T04:09:24.760Z",
+  "budgetSeconds": 90,
+  "notDone": [],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 2,
+      "visibleText": 3
+    },
+    {
+      "atMs": 1200,
+      "running": 3,
+      "visibleText": 8
+    },
+    {
+      "atMs": 2500,
+      "running": 32,
+      "visibleText": 12
+    },
+    {
+      "atMs": 4500,
+      "running": 32,
+      "visibleText": 24
+    }
+  ],
+  "scroll": [
+    {
+      "at": 891,
+      "scrolledPx": 875,
+      "pinned": {
+        "count": 148,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<span.page-container>",
+          "<span.sections-container>",
+          "<span.gradient-overlay>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.gradient-top>"
+        ]
+      }
+    },
+    {
+      "at": 1789,
+      "scrolledPx": 889,
+      "pinned": {
+        "count": 159,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<span.page-container>",
+          "<span.sections-container>",
+          "<span.gradient-overlay>"
+        ]
+      },
+      "slower": {
+        "count": 31,
+        "examples": [
+          "<div.shader-container> ×0.65",
+          "<span.shader> ×0.65",
+          "<div.frame> ×0.73",
+          "<svg> ×0.73"
+        ]
+      }
+    },
+    {
+      "at": 2688,
+      "scrolledPx": 889,
+      "pinned": {
+        "count": 201,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<div.shader-container>",
+          "<span.shader>",
+          "<div.frame>"
+        ]
+      }
+    },
+    {
+      "at": 3590,
+      "scrolledPx": 891,
+      "pinned": {
+        "count": 170,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<div.shader-container>",
+          "<span.shader>",
+          "<div.frame>"
+        ]
+      }
+    },
+    {
+      "at": 4490,
+      "scrolledPx": 891,
+      "pinned": {
+        "count": 167,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<div.shader-container>",
+          "<span.shader>",
+          "<p.last-description> \"AI PENTESTING AGENT COMBINING FREQUENCY \""
+        ]
+      }
+    },
+    {
+      "at": 5388,
+      "scrolledPx": 889,
+      "pinned": {
+        "count": 201,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<div.shader-container>",
+          "<span.shader>",
+          "<div.frame>"
+        ]
+      }
+    },
+    {
+      "at": 6289,
+      "scrolledPx": 890,
+      "pinned": {
+        "count": 163,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<span.page-container>",
+          "<span.sections-container>",
+          "<span.gradient-overlay>"
+        ]
+      },
+      "slower": {
+        "count": 9,
+        "examples": [
+          "<div.shader-container> ×0.35",
+          "<span.shader> ×0.35",
+          "<div.frame> ×0.34",
+          "<svg> ×0.34"
+        ]
+      },
+      "sideways": {
+        "count": 2,
+        "examples": [
+          "<code.snippet> ←46px",
+          "<code.snippet> ←355px"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<p.last-description> \"AI PENTESTING AGENT COMBINING FREQUENCY \""
+        ]
+      }
+    },
+    {
+      "at": 7190,
+      "scrolledPx": 890,
+      "pinned": {
+        "count": 148,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<span.page-container>",
+          "<span.sections-container>",
+          "<span.gradient-overlay>"
+        ]
+      },
+      "slower": {
+        "count": 15,
+        "examples": [
+          "<div.scroller-container> ×0.20",
+          "<div.content-code> ×0.20",
+          "<div.code> ×0.20",
+          "<div.typed-content> ×0.20"
+        ]
+      },
+      "fadedIn": {
+        "count": 2,
+        "examples": [
+          "<span.bg>",
+          "<span.-mono-1>"
+        ]
+      },
+      "scaled": {
+        "count": 2,
+        "examples": [
+          "<span.bg> ×1.11",
+          "<span.-mono-1> ×1.11"
+        ]
+      },
+      "rotated": {
+        "count": 1,
+        "examples": [
+          "<div.snippet> 13°"
+        ]
+      }
+    },
+    {
+      "at": 8086,
+      "scrolledPx": 888,
+      "pinned": {
+        "count": 148,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<span.page-container>",
+          "<span.sections-container>",
+          "<span.gradient-overlay>"
+        ]
+      }
+    },
+    {
+      "at": 8988,
+      "scrolledPx": 890,
+      "pinned": {
+        "count": 167,
+        "examples": [
+          "<canvas.is-loaded>",
+          "<span.page-container>",
+          "<span.sections-container>",
+          "<span.gradient-overlay>"
+        ]
+      },
+      "slower": {
+        "count": 1,
+        "examples": [
+          "<span.gradient> ×0.52"
+        ]
+      },
+      "faster": {
+        "count": 1,
+        "examples": [
+          "<div.list-container> ×2.06"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      },
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSTransition",
+        "name": "height",
+        "durationMs": 500,
+        "delayMs": 250,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "iterations": 1,
+        "properties": [
+          "height"
+        ],
+        "on": "<div.bottom-container>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "transform",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "iterations": 1,
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.bottom-container>"
+      },
+      {
+        "kind": "CSSTransition",
+        "name": "width",
+        "durationMs": 500,
+        "delayMs": 0,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "iterations": 1,
+        "properties": [
+          "width"
+        ],
+        "on": "<div.bottom-container>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "loop-7d08c8be",
+        "durationMs": 111575,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform"
+        ],
+        "on": "<div.carousel-container>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeOutOverlay-9eba207c",
+        "durationMs": 1000,
+        "delayMs": 2000,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.fade-overlay>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 50,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 100,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 150,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 200,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 250,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 300,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 350,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 400,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 450,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 500,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 550,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 600,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 650,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 700,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 750,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 800,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "fadeIn-e1ddc3ec",
+        "durationMs": 200,
+        "delayMs": 850,
+        "easing": "linear",
+        "iterations": 1,
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "exc-newpulse",
+        "durationMs": 2400,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "boxShadow"
+        ],
+        "on": "<span.exc-eyebrow>"
+      }
+    ],
+    "keyframes": [
+      "imageLoading",
+      "back-btn-in-cc48ab3b",
+      "fadeIn-e1ddc3ec",
+      "fadeOutOverlay-9eba207c",
+      "loop-7d08c8be",
+      "hubspot-form-sending-76e4f51a",
+      "rotate-3d-73773489",
+      "fade-out-73773489",
+      "fade-in-73773489",
+      "exc-newpulse",
+      "CookiebotWidgetFadeIn"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 1,
+    "transitions": [
+      {
+        "rule": "opacity · 0.3s · cubic-bezier(0.23, 1, 0.32, 1)",
+        "uses": 28
+      },
+      {
+        "rule": "opacity · 0.5s · cubic-bezier(0.23, 1, 0.32, 1)",
+        "uses": 16
+      },
+      {
+        "rule": "background-color · 0.5s · cubic-bezier(0.23, 1, 0.32, 1)",
+        "uses": 10
+      },
+      {
+        "rule": "all · 0.3s · cubic-bezier(0.23, 1, 0.32, 1)",
+        "uses": 10
+      },
+      {
+        "rule": "transform · 0.5s · cubic-bezier(0.23, 1, 0.32, 1)",
+        "uses": 8
+      },
+      {
+        "rule": "color · 0.3s · cubic-bezier(0.23, 1, 0.32, 1)",
+        "uses": 6
+      },
+      {
+        "rule": "color · 0.5s · cubic-bezier(0.23, 1, 0.32, 1)",
+        "uses": 6
+      },
+      {
+        "rule": "background-color · 9999s · ease-in-out",
+        "uses": 6
+      },
+      {
+        "rule": "transform · 0.3s · cubic-bezier(0.23, 1, 0.32, 1)",
+        "uses": 4
+      },
+      {
+        "rule": "opacity, transform · 0.1s, 0.5s · cubic-bezier(0.86, 0, 0.07, 1), cubic-bezier(0.86, 0, 0.07, 1)",
+        "uses": 4
+      },
+      {
+        "rule": "opacity, transform · 0.12s, 0.5s · cubic-bezier(0.86, 0, 0.07, 1), cubic-bezier(0.86, 0, 0.07, 1)",
+        "uses": 4
+      },
+      {
+        "rule": "opacity · 0.1s · ease-in",
+        "uses": 4
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.shader-container>",
+        "height": 900
+      },
+      {
+        "el": "<div.item>",
+        "height": 900
+      },
+      {
+        "el": "<span.gradient>",
+        "height": 1080
+      },
+      {
+        "el": "<div.top-container>",
+        "height": 97
+      },
+      {
+        "el": "<div.top-container>",
+        "height": 97
+      },
+      {
+        "el": "<div.top-container>",
+        "height": 97
+      },
+      {
+        "el": "<div.sticky-viewport>",
+        "height": 900
+      }
+    ],
+    "videos": 5,
+    "autoplayVideos": 4,
+    "pageHeight": 18324,
+    "title": "Ethiack"
+  },
+  "hover": [],
+  "phone": {
+    "note": "6005 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 51
+}

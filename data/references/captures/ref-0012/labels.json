@@ -1,0 +1,100 @@
+{
+ "id": "ref-0012",
+ "url": "https://sunnywithin.com/",
+ "measured": "2026-12-23T04:04:28.569Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 12.5,
+   "titleS": 2.4,
+   "firstLoadKB": 3744,
+   "jsKB": 2174
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "read.md title: \"Sunny Within | Supremely absorbable supplements\"; scroll-452 supplement grid"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll-452/904: product cards with prices, stars and add-to-cart; digest prices $55-$109"
+  },
+  "layout": {
+   "value": "grid",
+   "evidence": "scroll-452/904: product cards in a regular 3-column grid"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "load-1200 and phone: \"Build your stack and save\" large serif title over the scene"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "load-1200: \"Build your stack\" upright serif with \"and save\" in italic; scroll-1356 \"a cellular level.\" italic"
+  },
+  "colour": {
+   "value": "full-palette",
+   "evidence": "load frames orange sunset, scroll-1356 sky blue, scroll-2712 dark olive, scroll-3616 lime footer"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "load-1200: saturated orange sunset; scroll-4053: lime footer with a giant dark wordmark"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "photo-real",
+    "3d"
+   ],
+   "evidence": "load-1200: product box in a desert scene; scroll-3164 model with sachet; scroll-1356 rendered golden sphere"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-1200: full-width hero scene; scroll-1356/1808: rounded panels holding sky pictures"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee"
+   ],
+   "evidence": "read.md: scrolling-left 16848ms linear ∞ on div.promotion; step 1 sideways 66 trust-banner items"
+  },
+  "brandDevice": "warm sunset light and a sun-shaped mark in the wordmark",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Save now",
+   "visitorFacts": "no",
+   "proof": "people"
+  },
+  "takeaways": [
+   {
+    "pattern": "expert card in the flow",
+    "does": "one practitioner portrait with a short quote sits as its own card between product sections (scroll-2712), proof from a named person"
+   },
+   {
+    "pattern": "shop card with everything on it",
+    "does": "each grid card holds name, benefit line, stars, price and add-to-cart (scroll-904), so buying needs no product page"
+   },
+   {
+    "pattern": "wordmark as footer",
+    "does": "the brand name runs the full width of the footer at display size (scroll-4053), closing the page on the identity"
+   }
+  ]
+ },
+ "scores": {}
+}

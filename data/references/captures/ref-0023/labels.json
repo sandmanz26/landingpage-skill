@@ -1,0 +1,35 @@
+{
+ "id": "ref-0023",
+ "url": "https://franshalsmuseum.nl/en",
+ "measured": "2026-12-23T04:04:28.575Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "light",
+   "lcpS": 1.2,
+   "titleS": null,
+   "firstLoadKB": 0,
+   "jsKB": 0
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "culture",
+   "evidence": "read.md line 2: franshalsmuseum.nl, a museum site (only the URL was readable)"
+  },
+  "note": "Not seen: every frame (load 400 ms to scroll, and phone 390) shows a Vercel Security Checkpoint, 'Failed to verify your browser, Code 21'. Read.md: the page does not scroll. No design was visible; nothing else is labelled. Re-read from another network before use."
+ },
+ "scores": {}
+}

@@ -1,0 +1,135 @@
+{
+ "id": "ref-0052",
+ "url": "https://sondaven.com/en",
+ "measured": "2026-12-23T04:53:53.367Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis",
+    "swiper",
+    "barba"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 3,
+   "autoplay": 1,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 2
+  },
+  "entrance": "none",
+  "length": "very-long",
+  "speed": null,
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 AUG 7",
+   "category": "travel",
+   "tags": [
+    "parallax",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.68,
+    "ux": 8.72,
+    "innovation": 8.63
+   },
+   "about": "Son Daven is a new place of power in the Carpathians, where Hutsul culture meets contemporary architecture, art and modern comfort."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "hospitality",
+   "evidence": "read.md title 'Son Daven — Design Resort Hotel in Yaremche'; scroll 0px: 'RESORT DESIGN HOTEL IN YAREMCHE'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll 0px final frames: hotel name, location, investment figures and header navigation on one hero"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 0px: wordmark top left, figures top right, serif line bottom left, round badge bottom right around a full photo; scroll-1800: photo set into a tan field"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "window-open"
+   ],
+   "evidence": "scroll 0px frames 2-4: 'SON DAVEN' wordmark set across the hotel photo; scroll-1800: the photo sits as a window in a tan field with torn, striped edges"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load-2500 and scroll 0px frame 1: the wordmark spans the full screen width"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "load-2500: wide heavy wordmark built from horizontal scan lines; scroll 0px: serif caps 'RESORT DESIGN HOTEL' beside it"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load-2500 to scroll-1800: dark brown ground and tan, carried into the warm sunset photo"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-2500 and scroll-1800: muted brown and tan, no saturated accent"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "illustration"
+   ],
+   "evidence": "scroll 0px: photo of the hotel in the mountains at sunset; load-2500: hatched drawing of a sheep"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "scroll 0px frames 3-6: photo edge to edge; scroll-1800: photo inset inside the tan field"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load-1200 empty → load-2500 sheep and wordmark → scroll 0px frame 2: the photo wipes in as vertical strips → frame 4: headline, figures and badge in place"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 to load-4500: intro screen with a walking sheep and the wordmark before the hero; scroll 0px frames 5-6: 'COOKIES' card over the lower left of the hero"
+  },
+  "brandDevice": "a scan-line wordmark and a hatched sheep tying the hotel to mountain herding culture",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not readable in the frames",
+   "visitorFacts": "yes",
+   "proof": "numbers"
+  },
+  "takeaways": [
+   {
+    "pattern": "Photo revealed in vertical strips behind the name",
+    "does": "turns the hero's arrival into a moment while the name stays readable"
+   },
+   {
+    "pattern": "Investment returns shown as two large figures on the hero",
+    "does": "speaks to buyers as well as guests from the first screen"
+   }
+  ],
+  "note": "Hero shows 'INVESTMENT PROJECT' with 'up to 10%' and 'up to 30%' figures, so it sells units as well as stays (property could also apply). Read stopped at step 7 (1800px of 33203px); phone not captured. At scroll-1800 the photo shrinks into its window, the reverse of frame-grow; not labelled as a recipe."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.68,
+   "ux": 8.72,
+   "innovation": 8.63,
+   "judges": 6
+  }
+ }
+}

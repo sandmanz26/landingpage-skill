@@ -1,7 +1,7 @@
 {
   "url": "https://www.collabcapitolium.fr/",
-  "readAt": "2026-11-16T04:39:15.710Z",
-  "budgetSeconds": 110,
+  "readAt": "2026-12-23T03:49:04.081Z",
+  "budgetSeconds": 90,
   "notDone": [],
   "load": [
     {
@@ -16,19 +16,19 @@
     },
     {
       "atMs": 2500,
-      "running": 0,
+      "running": 61,
       "visibleText": 10
     },
     {
       "atMs": 4500,
-      "running": 17,
+      "running": 0,
       "visibleText": 12
     }
   ],
   "scroll": [
     {
       "at": 887,
-      "scrolledPx": 838,
+      "scrolledPx": 829,
       "pinned": {
         "count": 83,
         "examples": [
@@ -40,8 +40,8 @@
       }
     },
     {
-      "at": 1785,
-      "scrolledPx": 887,
+      "at": 1786,
+      "scrolledPx": 894,
       "pinned": {
         "count": 56,
         "examples": [
@@ -74,8 +74,8 @@
       }
     },
     {
-      "at": 2688,
-      "scrolledPx": 888,
+      "at": 2641,
+      "scrolledPx": 848,
       "pinned": {
         "count": 56,
         "examples": [
@@ -86,20 +86,20 @@
         ]
       },
       "slower": {
-        "count": 5,
+        "count": 7,
         "examples": [
-          "<div.hero__anims> ×0.65",
-          "<div.hero__text> ×0.65",
-          "<div.hero__text__sticky> ×0.65",
-          "<picture.bg-marble__media> ×0.84"
+          "<div.hero__anims> ×0.60",
+          "<div.hero__video> ×0.60",
+          "<video.hero__video__media> ×0.60",
+          "<div.hero__text> ×0.60"
         ]
       }
     },
     {
-      "at": 3594,
-      "scrolledPx": 894,
+      "at": 3542,
+      "scrolledPx": 893,
       "pinned": {
-        "count": 59,
+        "count": 56,
         "examples": [
           "<video.modal-video__video>",
           "<video.modal-video__video>",
@@ -108,20 +108,20 @@
         ]
       },
       "slower": {
-        "count": 15,
+        "count": 13,
         "examples": [
           "<div.block-shirts__wrapper> ×0.47",
           "<div.bg-marble> ×0.47",
-          "<picture.bg-marble__media> ×0.36",
-          "<img> ×0.36"
+          "<picture.bg-marble__media> ×0.35",
+          "<img> ×0.35"
         ]
       }
     },
     {
-      "at": 4488,
-      "scrolledPx": 888,
+      "at": 4442,
+      "scrolledPx": 893,
       "pinned": {
-        "count": 298,
+        "count": 59,
         "examples": [
           "<video.modal-video__video>",
           "<video.modal-video__video>",
@@ -141,16 +141,16 @@
       "sideways": {
         "count": 10,
         "examples": [
-          "<div.chapter-title__track> ←155px",
-          "<span.chapter-title__copy> ←155px",
-          "<span.chapter-title__char> \"L\" ←155px",
-          "<span.chapter-title__copy> ←154px"
+          "<div.chapter-title__track> ←142px",
+          "<span.chapter-title__copy> ←142px",
+          "<span.chapter-title__char> \"L\" ←142px",
+          "<span.chapter-title__copy> ←143px"
         ]
       }
     },
     {
-      "at": 5386,
-      "scrolledPx": 887,
+      "at": 5342,
+      "scrolledPx": 892,
       "pinned": {
         "count": 298,
         "examples": [
@@ -165,22 +165,22 @@
         "examples": [
           "<span.chapter-title__char> \"L\" ×0.21",
           "<span.chapter-title__char> \"e\" ×0.23",
-          "<span.chapter-title__char> \"s\" ×0.25",
-          "<span.chapter-title__char> \"a\" ×0.24"
+          "<span.chapter-title__char> \"s\" ×0.26",
+          "<span.chapter-title__char> \"a\" ×0.22"
         ]
       },
       "sideways": {
         "count": 34,
         "examples": [
-          "<div.chapter-title__track> ←196px",
-          "<span.chapter-title__copy> ←196px",
-          "<span.chapter-title__char> \"L\" ←196px",
-          "<span.chapter-title__char> \"e\" ←196px"
+          "<div.chapter-title__track> ←203px",
+          "<span.chapter-title__copy> ←203px",
+          "<span.chapter-title__char> \"L\" ←203px",
+          "<span.chapter-title__char> \"e\" ←203px"
         ]
       }
     },
     {
-      "at": 6288,
+      "at": 6241,
       "scrolledPx": 890,
       "pinned": {
         "count": 298,
@@ -194,25 +194,25 @@
       "slower": {
         "count": 44,
         "examples": [
-          "<span.chapter-title__char> \"L\" ×0.09",
+          "<span.chapter-title__char> \"L\" ×0.10",
           "<span.chapter-title__char> \"e\" ×0.11",
-          "<span.chapter-title__char> \"s\" ×0.12",
-          "<span.chapter-title__char> \"a\" ×0.16"
+          "<span.chapter-title__char> \"s\" ×0.13",
+          "<span.chapter-title__char> \"a\" ×0.17"
         ]
       },
       "sideways": {
         "count": 50,
         "examples": [
-          "<div.chapter-title__track> ←38px",
-          "<span.chapter-title__copy> ←38px",
-          "<span.chapter-title__char> \"L\" ←38px",
-          "<span.chapter-title__char> \"e\" ←38px"
+          "<div.chapter-title__track> ←45px",
+          "<span.chapter-title__copy> ←45px",
+          "<span.chapter-title__char> \"L\" ←45px",
+          "<span.chapter-title__char> \"e\" ←44px"
         ]
       }
     },
     {
-      "at": 7186,
-      "scrolledPx": 887,
+      "at": 7141,
+      "scrolledPx": 891,
       "pinned": {
         "count": 298,
         "examples": [
@@ -221,11 +221,20 @@
           "<nav.nav__inner>",
           "<div.bg-marble>"
         ]
+      },
+      "slower": {
+        "count": 4,
+        "examples": [
+          "<span.chapter-title__sep> \"·\" ×0.08",
+          "<span.chapter-title__sep> \"·\" ×0.08",
+          "<span.chapter-title__sep> \"·\" ×0.08",
+          "<span.chapter-title__sep> \"·\" ×0.08"
+        ]
       }
     },
     {
-      "at": 8082,
-      "scrolledPx": 883,
+      "at": 8041,
+      "scrolledPx": 891,
       "pinned": {
         "count": 310,
         "examples": [
@@ -238,16 +247,16 @@
       "sideways": {
         "count": 104,
         "examples": [
-          "<div.chapter__track> ←141px",
-          "<div.chapter__parallax> ←42px",
-          "<div.bg-marble> →99px",
-          "<picture.bg-marble__media> →99px"
+          "<div.chapter__track> ←118px",
+          "<div.chapter__parallax> ←35px",
+          "<div.bg-marble> →82px",
+          "<picture.bg-marble__media> →82px"
         ]
       }
     },
     {
-      "at": 8990,
-      "scrolledPx": 890,
+      "at": 8940,
+      "scrolledPx": 889,
       "pinned": {
         "count": 342,
         "examples": [
@@ -264,68 +273,6 @@
           "<div.chapter__parallax> ←154px",
           "<div.bg-marble> →360px",
           "<picture.bg-marble__media> →360px"
-        ]
-      }
-    },
-    {
-      "at": 9887,
-      "scrolledPx": 887,
-      "pinned": {
-        "count": 335,
-        "examples": [
-          "<video.modal-video__video>",
-          "<video.modal-video__video>",
-          "<nav.nav__inner>",
-          "<div.bg-marble>"
-        ]
-      },
-      "slower": {
-        "count": 8,
-        "examples": [
-          "<div.panel-content> ×0.23",
-          "<div.panel-content__media> ×0.23",
-          "<div.mouse-follower> ×0.23",
-          "<picture> ×0.23"
-        ]
-      },
-      "sideways": {
-        "count": 112,
-        "examples": [
-          "<div.chapter__track> ←512px",
-          "<div.chapter__parallax> ←154px",
-          "<div.bg-marble> →358px",
-          "<picture.bg-marble__media> →358px"
-        ]
-      }
-    },
-    {
-      "at": 10786,
-      "scrolledPx": 886,
-      "pinned": {
-        "count": 335,
-        "examples": [
-          "<video.modal-video__video>",
-          "<video.modal-video__video>",
-          "<nav.nav__inner>",
-          "<div.bg-marble>"
-        ]
-      },
-      "slower": {
-        "count": 12,
-        "examples": [
-          "<div.panel-content> ×0.44",
-          "<div.panel-content__media> ×0.44",
-          "<picture> ×0.44",
-          "<img.is-loaded> ×0.44"
-        ]
-      },
-      "sideways": {
-        "count": 109,
-        "examples": [
-          "<div.chapter__track> ←511px",
-          "<div.chapter__parallax> ←154px",
-          "<div.bg-marble> →358px",
-          "<picture.bg-marble__media> →358px"
         ]
       }
     }
@@ -470,11 +417,11 @@
     }
   ],
   "phone": {
-    "note": "6575 characters of text on the first load"
+    "note": "6897 characters of text on the first load"
   },
   "entered": [
     "OK pour moi - Accepter les cookies OK pour moi",
     "Entrer"
   ],
-  "seconds": 40
+  "seconds": 31
 }

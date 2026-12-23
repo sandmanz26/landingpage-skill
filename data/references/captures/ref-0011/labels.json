@@ -1,0 +1,91 @@
+{
+ "id": "ref-0011",
+ "url": "https://itserly.com/",
+ "measured": "2026-12-23T04:04:28.568Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 2,
+   "autoplay": 2,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 12,
+   "titleS": null,
+   "firstLoadKB": 3558,
+   "jsKB": 1317
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "beauty",
+   "evidence": "read.md title: \"ERLY Skincare | Dermatologist-Founded Everyday Skincare\"; load frames: skincare products around a face"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll-2864/3323: \"Start ERLY with Bundles\" product row with prices; digest prices $16, $22"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-569: text block and rounded photo offset left/right; scroll-2405: photo half beside a red colour half"
+  },
+  "typeExpression": {
+   "value": "quiet",
+   "evidence": "load-1200: hero line \"Doing less does more\" small at the lower left of the photo"
+  },
+  "typeStyle": {
+   "value": "serif-italic-mix",
+   "evidence": "scroll-569: serif paragraph heading; scroll-1946/2405: italic serif \"Give the Gift of Good Skin\""
+  },
+  "colour": {
+   "value": "product-colours",
+   "evidence": "scroll-1946/3782: teal, red, lilac and green fields taken from the packaging"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-2405: saturated red half-screen field; scroll-3782: teal band"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product",
+    "video"
+   ],
+   "evidence": "load frames: product flat-lay with model; scroll-3323 product packshots; read.md: videos 2 (2 autoplay)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load-1200: full-width hero photo; scroll-569: rounded-corner photo of woman with horse"
+  },
+  "brandDevice": "the ERLY wordmark cropped huge on the packaging",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Shop the essentials",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "routine as three numbered panels",
+    "does": "step 1 cleanse, step 2, step 3 moisturize sit as three tall product-crop panels side by side (scroll-1487), teaching the order of use"
+   },
+   {
+    "pattern": "photo half, colour half",
+    "does": "a gift message gets one picture and one flat brand-colour field with a single line and button (scroll-2405)"
+   }
+  ],
+  "note": "An \"Enjoy 10% Off\" email modal opens over the footer at the end of the scroll (scroll-4241), not on the first screen. Cookie banner covers the phone first screen."
+ },
+ "scores": {}
+}

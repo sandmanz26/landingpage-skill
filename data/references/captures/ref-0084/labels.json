@@ -1,0 +1,121 @@
+{
+ "id": "ref-0084",
+ "url": "https://huyml.co/",
+ "measured": "2026-12-23T04:53:53.398Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "framerMotion"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 19.2,
+   "titleS": null,
+   "firstLoadKB": 5151,
+   "jsKB": 773
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 SEP 10",
+   "category": "web design/dev",
+   "tags": [
+    "scroll",
+    "typographic",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.83,
+    "ux": 8.47,
+    "innovation": 8.78
+   },
+   "about": "Huy Phan is an independent digital designer based in Vietnam. Passionate about creating memorable digital experiences."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "agency",
+   "evidence": "scroll frames: nav 'Work, About, Playground, Contact' beside project names and pictures; facts.gallery: independent digital designer"
+  },
+  "pageType": {
+   "value": "portfolio",
+   "evidence": "scroll frames: one project per step, numbered 02 to 19, with title, year and a short description column"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll frames: pictures tilted in perspective, stacked and overlapping, a large project number laid over the stack"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll frames: small sans labels, nav and project list in a grotesk"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "scroll frames: light grey ground, black type; colour only from the project pictures"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll frames: pale grey page with small dark type"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "illustration",
+    "ui"
+   ],
+   "evidence": "scroll frames: portraits and project photos; load-4500 and phone 390: cartoon figure leaning on the name; scroll frame 16: a website screen"
+  },
+  "pictureTreatment": {
+   "value": [
+    "tilted",
+    "collage"
+   ],
+   "evidence": "scroll frames: pictures turned in 3D perspective and overlapping one another in a fanned stack"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking"
+   ],
+   "evidence": "load-400 to load-2500: black screen, read.md text 0 → 140 elements only at 1200ms; read.md 'the page does not scroll' while scroll frames at 0 px advance projects 02 → 19"
+  },
+  "brandDevice": "a cartoon self-portrait pushing the red name, then the work as a tilted stack of prints",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Contact",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Work shown as a fanned stack of tilted pictures with the project number large over it",
+    "does": "gives a long project list a physical, flick-through feel"
+   },
+   {
+    "pattern": "Illustrated self-portrait interacting with the name on the intro",
+    "does": "puts the designer's personality on screen before any work"
+   }
+  ],
+  "note": "Phone 390 frame shows the intro cut off: left strip white with the illustration, the rest black. Framer Motion and a 100% WebGL canvas per read.md; the step-by-step project change was driven by wheel events, not page scroll."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.83,
+   "ux": 8.47,
+   "innovation": 8.78,
+   "judges": 6
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "id": "ref-0046",
+ "url": "https://why.zero.university/",
+ "measured": "2026-12-23T04:53:53.354Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 2,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2,
+   "titleS": null,
+   "firstLoadKB": 5629,
+   "jsKB": 538
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 AUG 11",
+   "category": "education",
+   "tags": [
+    "animated",
+    "one page",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 9.02,
+    "ux": 9.05,
+    "innovation": 9.08
+   },
+   "about": "Why Zero is an immersive site on how Zero University replaces the broken degree system with AI-native learning and real jobs."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "education",
+   "evidence": "read.md title 'Zero — Human Infrastructure to Get Hired'; gallery: education, an AI-native university"
+  },
+  "pageType": {
+   "value": "story",
+   "evidence": "gallery about: 'an immersive site on how Zero University replaces the broken degree system'; scroll frames: one 3D scene with a progress ring, no sections"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll 0px frames: a single WebGL scene covering the screen, island centred, HUD ring around the cursor, no grid visible"
+  },
+  "compositions": {
+   "value": [
+    "pedestal"
+   ],
+   "evidence": "scroll 0px frames: a floating green 3D island alone in the centre of a textured teal water field"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "phone 390: rough, brushed numerals '06'; load-400: heavy rounded countdown numerals '99'"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "load-400 to scroll frames: teal-green ground and water texture, white HUD, green island in the same hue"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "load-1200 and scroll frames: soft teal gradients and pale water texture, no contrasting accent"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "read.md 'canvases: 1 (WebGL), largest covers 100% of the first screen'; scroll frames: rendered island"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "read.md canvas covers 100% of the first screen; scroll frames edge to edge"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "scroll-jacking"
+   ],
+   "evidence": "load-400 to load-4500: countdown 99 → 96 → 72 → 15 before the scene; read.md: 'the page does not scroll: it may move on wheel or key events only' while a scroll ruler/indicator is drawn"
+  },
+  "brandDevice": "a floating island in a frozen sea as the world of the story, with a game-like HUD",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not visible in the frames",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Loading counter that counts down over the scene's own texture",
+    "does": "turns the wait into the first frame of the world instead of a blank spinner"
+   },
+   {
+    "pattern": "A ring around the cursor as the only control hint",
+    "does": "tells the visitor the scene is interactive without a line of instructions"
+   }
+  ],
+  "note": "Only the first scene was seen: the reader could not scroll (read.md, all 10 steps at 0px). Text on the first screen was too small to read in the frames. Videos: 2, none autoplay."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 9.02,
+   "ux": 9.05,
+   "innovation": 9.08,
+   "judges": 6
+  }
+ }
+}

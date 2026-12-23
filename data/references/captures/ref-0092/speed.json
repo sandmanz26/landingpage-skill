@@ -1,0 +1,115 @@
+{
+  "target": "https://a24.raviklaassens.com/",
+  "url": "https://a24.raviklaassens.com/",
+  "time": "2026-12-23T04:50:34.324Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 24138,
+  "lcpMs": 14740,
+  "lcpElement": {
+    "time": 14740,
+    "size": 3648,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Chiwetel Ejiofor\nRenate Reinsve"
+  },
+  "fcpMs": 2648,
+  "titleMs": 2022,
+  "hasH1": false,
+  "blockingMs": 326,
+  "firstLoad": {
+    "kb": 5207,
+    "requests": 40,
+    "byKind": {
+      "html": 12,
+      "font": 141,
+      "js": 543,
+      "css": 9,
+      "json": 4,
+      "image": 4249,
+      "other": 236,
+      "other-text": 13
+    }
+  },
+  "afterScroll": {
+    "kb": 6094,
+    "requests": 50,
+    "byKind": {
+      "html": 12,
+      "font": 141,
+      "js": 543,
+      "css": 12,
+      "json": 4,
+      "image": 5113,
+      "other": 236,
+      "other-text": 33
+    }
+  },
+  "estimatedCompression": false,
+  "images": [],
+  "fonts": {
+    "files": 3,
+    "kb": 141,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "PP Neue Montreal-c353d2d1095f08cd",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "PP Eiko-368ff82d3ff46b15",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "PP Museum-e540505848aa114c",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 342,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 14.7 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p Chiwetel Ejiofor\nRenate Reinsve"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 5207 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":12,\"font\":141,\"js\":543,\"css\":9,\"json\":4,\"image\":4249,\"other\":236,\"other-text\":13}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "543 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    }
+  ]
+}

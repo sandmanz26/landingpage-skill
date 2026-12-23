@@ -1,0 +1,136 @@
+{
+ "id": "ref-0078",
+ "url": "https://noho.ink/",
+ "measured": "2026-12-23T04:53:53.395Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "gsap",
+    "scrollTrigger",
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": true,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.4,
+   "titleS": null,
+   "firstLoadKB": 4446,
+   "jsKB": 585
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUL 31",
+   "category": "products",
+   "tags": [
+    "minimal",
+    "one page",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.3,
+    "ux": 8.1,
+    "innovation": 8.27
+   },
+   "about": "Non-commercial redesign concept for Noho. A modern, sustainable, ergonomic, and aesthetically pleasing furniture website."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "commerce",
+   "evidence": "scroll-1598: two chairs with 'From $329' / 'From $450' and Learn more / Buy buttons; phone 390: 'We make furniture'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll-754 to scroll-8800: manifesto, products, values cards, quiz, team, awards, stories: a whole brand on one page"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load-4500: statement left with photos stepping down the right; scroll-2525 and scroll-5216 regular card rows"
+  },
+  "compositions": {
+   "value": [
+    "stepped-drift",
+    "horizontal-track"
+   ],
+   "evidence": "load-4500: small square photos stepping diagonally beside one short statement; read.md step 9-10: blog cards moved sideways ←496px while the section ran slower (×0.12), scroll-7902/8800 'Noho stories' row"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "phone 390: headline fills the width in five lines; load-4500 desktop headline about a third of the width"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load-4500, scroll-754, phone 390: tight bold neo-grotesk for headline and body"
+  },
+  "colour": {
+   "value": "product-colours",
+   "evidence": "load-4500 and scroll-3425: neutral beige ground; colour comes from yellow, purple, red and green photo backdrops behind the chairs"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll-2525, scroll-5216, scroll-6105: beige and warm grey panels with dark text"
+  },
+  "imagery": {
+   "value": [
+    "photo-product",
+    "3d"
+   ],
+   "evidence": "load-4500, scroll-3425: people posing with chairs on coloured backdrops; scroll-1598: rendered chairs on soft grey fields"
+  },
+  "pictureTreatment": {
+   "value": [
+    "staggered",
+    "framed"
+   ],
+   "evidence": "load-4500: photos at staggered heights; scroll-1598 and scroll-5216: pictures held inside panels"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "read.md loading: text 0 → 6 → 13 elements at 400/1200/2500ms; load-1200 dark panel slides before load-2500 headline and photos appear"
+  },
+  "brandDevice": "chairs posed with people on flat colour backdrops, stepped across a beige page",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Buy",
+   "visitorFacts": "yes",
+   "proof": "reviews, press"
+  },
+  "takeaways": [
+   {
+    "pattern": "Short statement on one side, product photos stepping diagonally down the other",
+    "does": "gives the first screen a direction without a single large hero picture"
+   },
+   {
+    "pattern": "Three fact cards with one hard number each (recycled share, renewable power, warranty years)",
+    "does": "turns a sustainability claim into checkable facts"
+   },
+   {
+    "pattern": "An energy-usage switch in the header",
+    "does": "lets the visitor choose a lighter page and states the brand's values in the interface"
+   }
+  ],
+  "note": "Gallery calls it a non-commercial redesign concept. Quiz ('Take a quiz' / 'Ask a question') at scroll-4307; awards list at scroll-6105; star reviews at scroll-4307 top. Read.md also measured faster-moving images (×1.15-1.52) and a scaled gallery item (×1.21) at step 4."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.3,
+   "ux": 8.1,
+   "innovation": 8.27,
+   "judges": 6
+  }
+ }
+}

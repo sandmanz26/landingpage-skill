@@ -1,0 +1,149 @@
+{
+  "target": "https://2019.makemepulse.com/",
+  "url": "https://2019.makemepulse.com/",
+  "time": "2026-12-23T04:02:21.089Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": "page.goto: Timeout 30000ms exceeded.",
+  "loadMs": 30061,
+  "lcpMs": 13576,
+  "lcpElement": {
+    "time": 13576,
+    "size": 2076,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Best experienced with sound"
+  },
+  "fcpMs": 2264,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 763,
+  "firstLoad": {
+    "kb": 24410,
+    "requests": 174,
+    "byKind": {
+      "html": 1,
+      "css": 5,
+      "js": 791,
+      "image": 7833,
+      "other-text": 1,
+      "font": 39,
+      "video": 7536,
+      "other": 8203,
+      "json": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 24412,
+    "requests": 175,
+    "byKind": {
+      "html": 1,
+      "css": 5,
+      "js": 791,
+      "image": 7835,
+      "other-text": 1,
+      "font": 39,
+      "video": 7536,
+      "other": 8203,
+      "json": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://2019.makemepulse.com/assets/img/logo.png",
+      "natural": [
+        1143,
+        101
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": false,
+      "kb": 61
+    }
+  ],
+  "fonts": {
+    "files": 2,
+    "kb": 39,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Gotham",
+        "weight": "700",
+        "style": "normal",
+        "display": "auto"
+      },
+      {
+        "family": "Gotham Book",
+        "weight": "400",
+        "style": "normal",
+        "display": "auto"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 179,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-unmeasured",
+      "message": "The page had not finished loading after 30 s on the lab phone (the load event never fired): what follows is measured at that moment"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 13.6 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "div Best experienced with sound"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 763 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 24410 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":1,\"css\":5,\"js\":791,\"image\":7833,\"other-text\":1,\"font\":39,\"video\":7536,\"other\":8203,\"json\":1}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "791 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-font-display",
+      "message": "2 font face(s) with font-display auto: text stays invisible while they load; use swap (or optional with a matched fallback)",
+      "sample": [
+        "Gotham",
+        "Gotham Book"
+      ]
+    }
+  ]
+}

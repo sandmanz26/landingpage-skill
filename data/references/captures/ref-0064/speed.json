@@ -1,0 +1,142 @@
+{
+  "target": "https://gucci-la-famiglia-2026-master.monogrid.io/",
+  "url": "https://gucci-la-famiglia-2026-master.monogrid.io/",
+  "time": "2026-12-23T04:35:29.272Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 24568,
+  "lcpMs": 13268,
+  "lcpElement": {
+    "time": 13268,
+    "size": 33672,
+    "url": "",
+    "tag": "p",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "FAMIGLIA"
+  },
+  "fcpMs": 1612,
+  "titleMs": 14402,
+  "hasH1": true,
+  "blockingMs": 354,
+  "firstLoad": {
+    "kb": 6185,
+    "requests": 44,
+    "byKind": {
+      "html": 3,
+      "js": 331,
+      "css": 10,
+      "image": 38,
+      "json": 24,
+      "font": 123,
+      "video": 5656
+    }
+  },
+  "afterScroll": {
+    "kb": 6190,
+    "requests": 45,
+    "byKind": {
+      "html": 3,
+      "js": 331,
+      "css": 10,
+      "image": 43,
+      "json": 24,
+      "font": 123,
+      "video": 5656
+    }
+  },
+  "estimatedCompression": true,
+  "images": [],
+  "fonts": {
+    "files": 5,
+    "kb": 123,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "Gucci Sans Pro",
+        "weight": "100",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Gucci Sans Pro",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Gucci Sans Pro",
+        "weight": "500",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Gucci Sans Pro",
+        "weight": "700",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Gucci Serif",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 47,
+  "videos": [
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 13.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "p FAMIGLIA"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-title-late",
+      "message": "The title (h1) is first seen, uncovered, after 14.4 s, 1.1 s after the largest paint: a loader, an entrance screen or a slow reveal holds it back (lab: phone on slow 4G, CPU 4x)"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 6185 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":3,\"js\":331,\"css\":10,\"image\":38,\"json\":24,\"font\":123,\"video\":5656}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "331 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "5 font files on first load (123 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    }
+  ]
+}

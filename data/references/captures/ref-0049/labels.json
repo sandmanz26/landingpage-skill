@@ -1,0 +1,128 @@
+{
+ "id": "ref-0049",
+ "url": "https://zorge9.estate/",
+ "measured": "2026-12-23T04:53:53.362Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.7,
+   "titleS": null,
+   "firstLoadKB": 3091,
+   "jsKB": 172
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 AUG 5",
+   "category": "real estate",
+   "tags": [
+    "animated",
+    "minimal",
+    "parallax"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.78,
+    "ux": 8.55,
+    "innovation": 8.58
+   },
+   "about": "Luxury website for a premium real estate project"
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "property",
+   "evidence": "read.md title 'Business class apartments Zorge 9 | Luxury Real Estate'; scroll frames: 'PREMIUM RESIDENCE — THE EMBODIMENT OF YOUR STATUS'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "scroll 0px frames: one hero for a single residential project with the project name and a status line"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 0px frames: black column at left with a small statement, photo filling the rest, wordmark across the bottom"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "scroll 0px frames: the 'ZORGE Nº9' wordmark runs across the lower edge of the photo of a woman and the towers"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll 0px frames: the wordmark spans the whole screen width"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "scroll 0px frames: wide geometric sans for the wordmark, small caps sans for the statement"
+  },
+  "colour": {
+   "value": "dark",
+   "evidence": "load-400 to load-2500 and scroll frames: black ground, bronze wordmark, warm evening photo"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll frames: black, bronze and dusk tones, no saturated accent"
+  },
+  "imagery": {
+   "value": [
+    "photo-real"
+   ],
+   "evidence": "scroll 0px frames: photo of a woman in a black dress in front of the residential towers at dusk"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "scroll 0px frames: the photo bleeds off the top, right and bottom edges"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load-400 → load-1200: framed logo card appears, then load-4500: the photo enters from the right edge; read.md 'transform, opacity · 1.6s'"
+  },
+  "avoid": {
+   "value": [
+    "loader",
+    "popup-first-screen"
+   ],
+   "evidence": "load-400 to load-2500: black screen with only the logo card 'The luxury of experience'; read.md 'Entrance: the page did not scroll until this was pressed: Accept cookies'"
+  },
+  "brandDevice": "a bronze, widely spaced wordmark across a status portrait in front of the building",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "not readable in the frames",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Person and building in one hero photo with the name across its foot",
+    "does": "sells the lifestyle and the place in a single first screen"
+   }
+  ],
+  "note": "Only the hero was seen: after accepting cookies the page still did not scroll (read.md steps 1-10 at 0px). The hero photo changes light between frames (a slow sequence of shots), not measured as a recipe."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.78,
+   "ux": 8.55,
+   "innovation": 8.58,
+   "judges": 6
+  }
+ }
+}

@@ -1,0 +1,932 @@
+{
+  "target": "https://scotchpos.com/",
+  "url": "https://scotchpos.com/",
+  "time": "2026-12-23T03:52:48.313Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 24297,
+  "lcpMs": 8680,
+  "lcpElement": {
+    "time": 8680,
+    "size": 68640,
+    "url": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMAST-Order.png&w=1920&q=75",
+    "tag": "img",
+    "lazy": true,
+    "fetchpriority": "",
+    "text": "MAST Order"
+  },
+  "fcpMs": 2444,
+  "titleMs": 2507,
+  "hasH1": true,
+  "blockingMs": 1885,
+  "firstLoad": {
+    "kb": 3051,
+    "requests": 115,
+    "byKind": {
+      "html": 23,
+      "font": 119,
+      "css": 24,
+      "svg": 180,
+      "js": 1966,
+      "image": 214,
+      "video": 511,
+      "json": 12,
+      "other-text": 4,
+      "other": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 3209,
+    "requests": 132,
+    "byKind": {
+      "html": 23,
+      "font": 119,
+      "css": 24,
+      "svg": 188,
+      "js": 1966,
+      "image": 344,
+      "video": 511,
+      "json": 32,
+      "other-text": 4,
+      "other": 0
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMAST-Order.png&w=1920&q=75",
+      "natural": [
+        1920,
+        1206
+      ],
+      "shown": [
+        330,
+        207
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 51
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FLogo-Greens.svg&w=256&q=75",
+      "natural": [
+        36,
+        11
+      ],
+      "shown": [
+        72,
+        22
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F03%2Flogo-tls-white-sm-1.svg&w=96&q=75",
+      "natural": [
+        23,
+        21
+      ],
+      "shown": [
+        46,
+        42
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F03%2Flogo-big-bear-white-sm-1.svg&w=256&q=75",
+      "natural": [
+        46,
+        18
+      ],
+      "shown": [
+        92,
+        35
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 12
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FLogo-Bevvys.svg&w=96&q=75",
+      "natural": [
+        23,
+        24
+      ],
+      "shown": [
+        46,
+        47
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 32
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FLogo-Applejacks.svg&w=256&q=75",
+      "natural": [
+        47,
+        17
+      ],
+      "shown": [
+        94,
+        34
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F03%2Flogo-sinkers-white-sm.svg&w=256&q=75",
+      "natural": [
+        46,
+        15
+      ],
+      "shown": [
+        92,
+        30
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 7
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F03%2Flogo-cork-dorks-white-sm-1.svg&w=256&q=75",
+      "natural": [
+        51,
+        11
+      ],
+      "shown": [
+        102,
+        21
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FLogo-Argonaught.svg&w=256&q=75",
+      "natural": [
+        50,
+        14
+      ],
+      "shown": [
+        99,
+        28
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 26
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FLogo-busters.svg&w=96&q=75",
+      "natural": [
+        21,
+        22
+      ],
+      "shown": [
+        41,
+        43
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F10%2Flogo-jax_sm.svg&w=128&q=75",
+      "natural": [
+        25,
+        15
+      ],
+      "shown": [
+        50,
+        30
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 5
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fc.jpg&w=828&q=75",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        288,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 16
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fcheers-poster.jpg&w=828&q=75",
+      "natural": [
+        390,
+        520
+      ],
+      "shown": [
+        288,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCheers-staging-white.svg&w=750&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        48,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcorkdorks-poster.jpg&w=1920&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        288,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flogo-cork-dorks-white-sm-1-1.svg&w=256&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        99,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fbacchus-poster.jpg&w=1920&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        288,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F12%2FBacchus-logo-white.svg&w=480&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        85,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fsimmons-poster.jpg&w=1920&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        288,
+        390
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSimmons-wordmark.svg&w=1920&q=75",
+      "natural": [
+        0,
+        0
+      ],
+      "shown": [
+        99,
+        32
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": null
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FFrame-1948763142.svg&w=48&q=75",
+      "natural": [
+        12,
+        13
+      ],
+      "shown": [
+        20,
+        21
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FFrame-1948762946.svg&w=64&q=75",
+      "natural": [
+        13,
+        13
+      ],
+      "shown": [
+        25,
+        26
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FIcon.svg&w=64&q=75",
+      "natural": [
+        13,
+        13
+      ],
+      "shown": [
+        25,
+        26
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FIcon-1.svg&w=64&q=75",
+      "natural": [
+        13,
+        13
+      ],
+      "shown": [
+        25,
+        26
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F12%2FF3-Ordering-agent.png&w=1920&q=75",
+      "natural": [
+        1920,
+        1239
+      ],
+      "shown": [
+        350,
+        226
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 69
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FIcon-2.svg&w=64&q=75",
+      "natural": [
+        13,
+        13
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/IntegrationAnimContent/dark%20background.png?dpl=dpl_ESxBo3Y5C5oS56mwyjbuXUyQnw7T",
+      "natural": [
+        1070,
+        656
+      ],
+      "shown": [
+        300,
+        184
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 49
+    },
+    {
+      "src": "https://scotchpos.com/IntegrationAnimContent/DoorDashLogoDark.svg?dpl=dpl_ESxBo3Y5C5oS56mwyjbuXUyQnw7T",
+      "natural": [
+        86,
+        86
+      ],
+      "shown": [
+        46,
+        46
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/IntegrationAnimContent/UberLogoDark.svg?dpl=dpl_ESxBo3Y5C5oS56mwyjbuXUyQnw7T",
+      "natural": [
+        86,
+        86
+      ],
+      "shown": [
+        46,
+        46
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://scotchpos.com/IntegrationAnimContent/BottlecappsLogoDark.svg?dpl=dpl_ESxBo3Y5C5oS56mwyjbuXUyQnw7T",
+      "natural": [
+        86,
+        86
+      ],
+      "shown": [
+        46,
+        46
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 4
+    },
+    {
+      "src": "https://scotchpos.com/IntegrationAnimContent/CityHiveLogoDark.svg?dpl=dpl_ESxBo3Y5C5oS56mwyjbuXUyQnw7T",
+      "natural": [
+        86,
+        86
+      ],
+      "shown": [
+        46,
+        46
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://scotchpos.com/IntegrationAnimContent/scotchlogomain.svg?dpl=dpl_ESxBo3Y5C5oS56mwyjbuXUyQnw7T",
+      "natural": [
+        152,
+        153
+      ],
+      "shown": [
+        80,
+        80
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2Fcash-icon.svg&w=48&q=75",
+      "natural": [
+        12,
+        13
+      ],
+      "shown": [
+        20,
+        21
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FIcon-4.svg&w=64&q=75",
+      "natural": [
+        13,
+        13
+      ],
+      "shown": [
+        26,
+        25
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FIcon-1-2.svg&w=64&q=75",
+      "natural": [
+        13,
+        13
+      ],
+      "shown": [
+        26,
+        25
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FIcon-2-2.svg&w=64&q=75",
+      "natural": [
+        13,
+        13
+      ],
+      "shown": [
+        26,
+        25
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FGroup-1948761378.png&w=750&q=75",
+      "natural": [
+        187,
+        455
+      ],
+      "shown": [
+        156,
+        379
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FGroup-1948761377.png&w=1080&q=75",
+      "natural": [
+        231,
+        561
+      ],
+      "shown": [
+        176,
+        426
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 28
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FFrame-1948763093.svg&w=48&q=75",
+      "natural": [
+        11,
+        12
+      ],
+      "shown": [
+        22,
+        23
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FFrame-1948763093-1.svg&w=48&q=75",
+      "natural": [
+        11,
+        12
+      ],
+      "shown": [
+        22,
+        23
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FFrame-1948763093-2.svg&w=48&q=75",
+      "natural": [
+        11,
+        12
+      ],
+      "shown": [
+        22,
+        23
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fnew-way-visual.png&w=1920&q=75",
+      "natural": [
+        1920,
+        1226
+      ],
+      "shown": [
+        350,
+        223
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 44
+    },
+    {
+      "src": "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FCTA-prod-2.png&w=1920&q=75",
+      "natural": [
+        1854,
+        1729
+      ],
+      "shown": [
+        350,
+        326
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 34
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 119,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "mori",
+        "weight": "600",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "Inter",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 930,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 8.7 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMAST-Order.png&w=1920&q=75"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 1885 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3051 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":23,\"font\":119,\"css\":24,\"svg\":180,\"js\":1966,\"image\":214,\"video\":511,\"json\":12,\"other-text\":4,\"other\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "1966 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp-lazy",
+      "message": "The largest picture of the first screen has loading=\"lazy\": the browser waits to fetch the one picture that matters most; remove it and add fetchpriority=\"high\"",
+      "sample": [
+        "https://scotchpos.com/_next/image/?url=https%3A%2F%2Fscotchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMAST-Order.png&w=1920&q=75"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-oversize",
+      "message": "1 picture(s) far larger than shown (more than 3x the width on screen, no srcset): give sizes that fit, or srcset",
+      "sample": [
+        "1070px file shown at 300px, 49 KB t/dark%20background.png?dpl=dpl_ESxBo3Y5C5oS56mwyjbuXUyQnw7T"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "11 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "tchcms.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fc.jpg&w=828&q=75",
+        "inepowered.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fcheers-poster.jpg&w=828&q=75",
+        "owered.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcorkdorks-poster.jpg&w=1920&q=75",
+        "epowered.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fbacchus-poster.jpg&w=1920&q=75"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "1 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

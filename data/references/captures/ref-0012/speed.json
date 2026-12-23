@@ -1,0 +1,841 @@
+{
+  "target": "https://sunnywithin.com/",
+  "url": "https://sunnywithin.com/",
+  "time": "2026-12-23T03:57:56.508Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30178,
+  "lcpMs": 12456,
+  "lcpElement": {
+    "time": 12456,
+    "size": 288210,
+    "url": "https://sunnywithin.com/cdn/shop/files/Sunny_Homepage_Mobile_square.png?v=1797281085&width=860",
+    "tag": "img",
+    "lazy": false,
+    "fetchpriority": "high",
+    "text": ""
+  },
+  "fcpMs": 2376,
+  "titleMs": 2433,
+  "hasH1": true,
+  "blockingMs": 747,
+  "firstLoad": {
+    "kb": 3744,
+    "requests": 262,
+    "byKind": {
+      "html": 62,
+      "css": 79,
+      "js": 2174,
+      "font": 679,
+      "svg": 69,
+      "image": 589,
+      "json": 19,
+      "other-text": 70,
+      "other": 2
+    }
+  },
+  "afterScroll": {
+    "kb": 4030,
+    "requests": 306,
+    "byKind": {
+      "html": 62,
+      "css": 79,
+      "js": 2445,
+      "font": 679,
+      "svg": 69,
+      "image": 604,
+      "json": 19,
+      "other-text": 70,
+      "other": 3
+    }
+  },
+  "estimatedCompression": true,
+  "images": [
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-logo-d-d.svg?v=1776712622&width=600",
+      "natural": [
+        117,
+        23
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-logo-m.svg?v=1776712661&width=420",
+      "natural": [
+        102,
+        20
+      ],
+      "shown": [
+        186,
+        36
+      ],
+      "loading": "eager",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/Sunny_Homepage_Mobile_square.png?v=1797281085&width=860",
+      "natural": [
+        390,
+        767
+      ],
+      "shown": [
+        390,
+        767
+      ],
+      "loading": "eager",
+      "fetchpriority": "high",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": true,
+      "kb": 67
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/ld_f6870992-1ca5-424c-9b80-e98a10a523fa.svg?height=120&v=1779397276",
+      "natural": [
+        44,
+        44
+      ],
+      "shown": [
+        30,
+        30
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/h-icon-1.png?height=120&v=1788982585",
+      "natural": [
+        77,
+        77
+      ],
+      "shown": [
+        30,
+        30
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 3
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/tick-icon_20fa9c07-0dff-4415-bbf0-e895f3a55a30.svg?height=120&v=1752524058",
+      "natural": [
+        31,
+        31
+      ],
+      "shown": [
+        30,
+        30
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/close-icon-white.svg?height=120&v=1796766821",
+      "natural": [
+        32,
+        31
+      ],
+      "shown": [
+        30,
+        30
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/PDP_NAD__1.jpg?v=1781278405&width=510",
+      "natural": [
+        255,
+        319
+      ],
+      "shown": [
+        253,
+        317
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-icon-vanilla-berry.png?height=52&v=1790325276",
+      "natural": [
+        277,
+        173
+      ],
+      "shown": [
+        14,
+        9
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-thumb-nad.png?v=1790325276&width=120",
+      "natural": [
+        60,
+        60
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/PDP_Creatine_1.png?v=1781303480&width=510",
+      "natural": [
+        255,
+        319
+      ],
+      "shown": [
+        253,
+        317
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-icon-tropical-fruit.png?height=52&v=1790325275",
+      "natural": [
+        389,
+        654
+      ],
+      "shown": [
+        5,
+        9
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-thumb-creatine.png?v=1790325276&width=120",
+      "natural": [
+        60,
+        60
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/PDP_Longevity_Strawberry_1_4897b48d-f2c5-41e4-a267-ac1638fa3e70.jpg?v=1781296436&width=510",
+      "natural": [
+        255,
+        319
+      ],
+      "shown": [
+        253,
+        317
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-icon-strawberry-lime.png?height=52&v=1790325276",
+      "natural": [
+        314,
+        212
+      ],
+      "shown": [
+        13,
+        9
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-thumb-longevity-strawberry.png?v=1790325276&width=120",
+      "natural": [
+        60,
+        60
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/PDP_Immunity_1_f56eef04-7ae9-4c2f-87c2-5c460b7719c0.jpg?v=1781296771&width=510",
+      "natural": [
+        255,
+        319
+      ],
+      "shown": [
+        253,
+        317
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 23
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-icon-pineapple-passion-fruit.png?height=52&v=1790325276",
+      "natural": [
+        390,
+        450
+      ],
+      "shown": [
+        8,
+        9
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-thumb-immunity.png?v=1790325276&width=120",
+      "natural": [
+        60,
+        60
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/PDP_Cognitive_1_adf0a3bd-4207-45f5-9d60-101a9424dc8e.jpg?v=1781296627&width=510",
+      "natural": [
+        255,
+        319
+      ],
+      "shown": [
+        253,
+        317
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 25
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-icon-vanilla-citrus.png?height=52&v=1790325276",
+      "natural": [
+        338,
+        211
+      ],
+      "shown": [
+        14,
+        9
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 3
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-thumb-cognitive.png?v=1790325276&width=120",
+      "natural": [
+        60,
+        60
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/PDP_Sleep_1_3cc19fbe-5048-451d-a030-bf5ab0e7c745.jpg?v=1781296701&width=510",
+      "natural": [
+        255,
+        319
+      ],
+      "shown": [
+        253,
+        317
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 22
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-icon-honey.png?height=52&v=1790325276",
+      "natural": [
+        313,
+        321
+      ],
+      "shown": [
+        9,
+        9
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/sw-flavor-thumb-sleep.png?v=1790325276&width=120",
+      "natural": [
+        60,
+        60
+      ],
+      "shown": [
+        58,
+        58
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 4
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/tab-1-m.png?v=1775852487&width=860",
+      "natural": [
+        390,
+        657
+      ],
+      "shown": [
+        368,
+        621
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 55
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/tab-2-m.png?v=1775852487&width=860",
+      "natural": [
+        390,
+        635
+      ],
+      "shown": [
+        368,
+        600
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 42
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/theresa_97029_studio_overhead_shot_of_sliced_open_avocad_7aa8074b-a5f2-4420-aa75-8f7f462ab9fa_2.jpg?v=1778259827&width=860",
+      "natural": [
+        390,
+        635
+      ],
+      "shown": [
+        368,
+        600
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/checked.svg?v=1724659593&width=52",
+      "natural": [
+        10,
+        10
+      ],
+      "shown": [
+        17,
+        17
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/SNWN-Box-BG-SuperHuman_2_2.jpg?v=1778259698&width=600",
+      "natural": [
+        265,
+        322
+      ],
+      "shown": [
+        261,
+        425
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 33
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/SNWN-Box-BG-SuperHuman_2.png?v=1789997443&width=600",
+      "natural": [
+        265,
+        363
+      ],
+      "shown": [
+        261,
+        318
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 42
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/immunity-box.png?v=1789995366&width=600",
+      "natural": [
+        265,
+        366
+      ],
+      "shown": [
+        261,
+        318
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 50
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/dr-m.png?v=1776192184&width=260",
+      "natural": [
+        130,
+        130
+      ],
+      "shown": [
+        130,
+        130
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/glass-m.png?v=1789997638&width=860",
+      "natural": [
+        390,
+        447
+      ],
+      "shown": [
+        366,
+        460
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 61
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/icon-1_33a7a9f9-1fae-41f8-a1f6-3784c90de927.svg?v=1776195070&width=120",
+      "natural": [
+        31,
+        31
+      ],
+      "shown": [
+        42,
+        42
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/icon-2_3836ff05-dcac-4b3b-8bc2-c8b6edb0dfd8.svg?v=1776195129&width=120",
+      "natural": [
+        31,
+        31
+      ],
+      "shown": [
+        42,
+        42
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/icon-3_e4e7c4ea-0539-4c65-a496-c893ad1ed586.svg?v=1776195200&width=120",
+      "natural": [
+        31,
+        31
+      ],
+      "shown": [
+        42,
+        42
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 57
+    },
+    {
+      "src": "https://sunnywithin.com/cdn/shop/files/final-footer-m.png?v=1776283395&width=860",
+      "natural": [
+        379,
+        190
+      ],
+      "shown": [
+        370,
+        185
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 14
+    }
+  ],
+  "fonts": {
+    "files": 7,
+    "kb": 679,
+    "formats": [
+      "woff2",
+      "woff"
+    ],
+    "faces": [
+      {
+        "family": "HerbikRegular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "HerbikItalic",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "RegolaRegular",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "RegolaBold",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "RegolaSemibold",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "RegolaMedium",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 1463,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 12.5 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "img https://sunnywithin.com/cdn/shop/files/Sunny_Homepage_Mobile_square.png?v=1797281085&width=860"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 747 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 3744 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":62,\"css\":79,\"js\":2174,\"font\":679,\"svg\":69,\"image\":589,\"json\":19,\"other-text\":70,\"other\":2}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "2174 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-fonts",
+      "message": "7 font files on first load (679 KB): keep to 2-4 files, WOFF2, subset to the languages used"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-font-format",
+      "message": "Fonts served as woff: serve WOFF2"
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1463 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

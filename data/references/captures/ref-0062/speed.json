@@ -1,0 +1,374 @@
+{
+  "target": "https://www.aspensearch.com/",
+  "url": "https://www.aspensearch.com/",
+  "time": "2026-12-23T04:34:24.145Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 30095,
+  "lcpMs": 2348,
+  "lcpElement": {
+    "time": 2348,
+    "size": 113883,
+    "url": "",
+    "tag": "div",
+    "lazy": false,
+    "fetchpriority": "",
+    "text": "Aspen Search was founded on a simple observation: the best q"
+  },
+  "fcpMs": 2348,
+  "titleMs": null,
+  "hasH1": false,
+  "blockingMs": 4605,
+  "firstLoad": {
+    "kb": 985,
+    "requests": 52,
+    "byKind": {
+      "html": 55,
+      "css": 20,
+      "js": 766,
+      "font": 121,
+      "svg": 6,
+      "image": 17,
+      "json": 1,
+      "other": 0,
+      "other-text": 1
+    }
+  },
+  "afterScroll": {
+    "kb": 1209,
+    "requests": 60,
+    "byKind": {
+      "html": 55,
+      "css": 20,
+      "js": 766,
+      "font": 121,
+      "svg": 6,
+      "image": 240,
+      "json": 1,
+      "other": 0,
+      "other-text": 1
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/f5fb3a87acdba82f53673a9c1ac410a950f974f5-100x80.svg?w=100&h=80&max-h=2048&max-w=2048&q=85&auto=format&dpr=2",
+      "natural": [
+        50,
+        40
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/9db4baa1c58e326b05ab7dd3b8dfd9561b89b12d-100x80.svg?w=100&h=80&max-h=2048&max-w=2048&q=85&auto=format&dpr=2",
+      "natural": [
+        50,
+        40
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/9af40fc280bfd39303f6a129a6c012d40a2c899a-100x80.svg?w=100&h=80&max-h=2048&max-w=2048&q=85&auto=format&dpr=2",
+      "natural": [
+        50,
+        40
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 1
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/97eb1b906686744b41f3a6f9198440655449d9bd-100x80.svg?w=100&h=80&max-h=2048&max-w=2048&q=85&auto=format&dpr=2",
+      "natural": [
+        50,
+        40
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 2
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/984e2dddf5e6c4e2b1c4bde6d05650ffd18867d2-320x320.png?w=320&h=320&max-h=2048&max-w=2048&q=85&auto=format&dpr=2",
+      "natural": [
+        320,
+        320
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 6
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/5ad3ad0420927d47a3261b187ce0e84d89f8bb92-1280x348.png?w=1024&h=278&max-h=2048&max-w=2048&q=85&auto=format",
+      "natural": [
+        389,
+        105
+      ],
+      "shown": [
+        0,
+        0
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": false,
+      "srcset": true,
+      "kb": 8
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/973a2ccadcce24edf8d6fc956df34420caf4b479-800x800.jpg?w=800&h=800&max-h=2048&max-w=2048&q=85&auto=format",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        109,
+        109
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 49
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/fa4b699af304c0a34367428ad309bd14bc16699a-1536x1024.png?rect=1,0,1535,1024&w=1024&h=683&max-h=2048&max-w=2048&q=85&auto=format",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        390,
+        488
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 24
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/9323703b796fed9cae6a750a2f02fb377984368e-1447x1087.png?w=1024&h=769&max-h=2048&max-w=2048&q=85&auto=format",
+      "natural": [
+        390,
+        292
+      ],
+      "shown": [
+        390,
+        488
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 21
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/3dedfcc7fd604c30f42ed035357542b106f902b7-518x514.png?w=518&h=514&max-h=2048&max-w=2048&q=85&auto=format&dpr=2",
+      "natural": [
+        518,
+        514
+      ],
+      "shown": [
+        390,
+        488
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 18
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/a1a1333de76fb2b9956fd07906dec52acc5b1c15-618x516.png?w=618&h=516&max-h=2048&max-w=2048&q=85&auto=format",
+      "natural": [
+        390,
+        325
+      ],
+      "shown": [
+        390,
+        488
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 11
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/41ff53823df89f3f3cc58c68acd19f1318e57b06-1254x1254.png?w=1024&h=1024&max-h=2048&max-w=2048&q=85&auto=format",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        390,
+        488
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 30
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/d2daca672e27ee661c38cfe5cb5e4169b0f8c0f1-1254x1254.png?w=1024&h=1024&max-h=2048&max-w=2048&q=85&auto=format",
+      "natural": [
+        390,
+        390
+      ],
+      "shown": [
+        390,
+        488
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    },
+    {
+      "src": "https://cdn.sanity.io/images/rxr9fhnm/production/f3b87f2487fff100d177ce92d873ff06d5df50dc-1254x1254.png?rect=181,22,894,810&w=1024&h=928&max-h=2048&max-w=2048&q=85&fit=crop&auto=format",
+      "natural": [
+        390,
+        353
+      ],
+      "shown": [
+        390,
+        488
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 35
+    }
+  ],
+  "fonts": {
+    "files": 3,
+    "kb": 121,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "suisseIntl",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "suisseIntl",
+        "weight": "450",
+        "style": "normal",
+        "display": "swap"
+      },
+      {
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [
+    "/_next/static/immutable/chunks/0c0hxoamwjsbw.js"
+  ],
+  "domNodes": 1412,
+  "videos": [],
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking",
+      "message": "Scripts block the main thread for 4605 ms during load (lab: phone on slow 4G, CPU 4x; aim for 200 ms or less): less JavaScript, or later"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "766 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-blocking-script",
+      "message": "1 script(s) in <head> without defer or async block the first paint",
+      "sample": [
+        "/_next/static/immutable/chunks/0c0hxoamwjsbw.js"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "speed-dom-size",
+      "message": "1412 elements in the page body (Lighthouse warns above about 800, errs above about 1,400): every style and layout pass pays for each"
+    }
+  ]
+}

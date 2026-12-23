@@ -1,0 +1,110 @@
+{
+ "time": "2026-12-23T03:57:05.503Z",
+ "verdicts": "data/references/shadow/history/verdicts-knn.json",
+ "all": {
+  "n": 25,
+  "agreement": 0.52,
+  "interval90": [
+   0.36,
+   0.67
+  ]
+ },
+ "heldOut": {
+  "n": 25,
+  "agreement": 0.52,
+  "interval90": [
+   0.36,
+   0.67
+  ]
+ },
+ "strong": {
+  "n": 10,
+  "agreement": 0.8,
+  "interval90": [
+   0.54,
+   0.93
+  ]
+ },
+ "bySector": {
+  "finance": {
+   "n": 5,
+   "agreement": 0,
+   "interval90": [
+    0,
+    0.35
+   ]
+  },
+  "food": {
+   "n": 8,
+   "agreement": 0.5,
+   "interval90": [
+    0.25,
+    0.75
+   ]
+  },
+  "software": {
+   "n": 9,
+   "agreement": 0.4444444444444444,
+   "interval90": [
+    0.22,
+    0.7
+   ]
+  },
+  "health": {
+   "n": 12,
+   "agreement": 0.5,
+   "interval90": [
+    0.29,
+    0.71
+   ]
+  },
+  "creative": {
+   "n": 3,
+   "agreement": 0.6666666666666666,
+   "interval90": [
+    0.25,
+    0.92
+   ]
+  },
+  "nonprofit": {
+   "n": 3,
+   "agreement": 0.6666666666666666,
+   "interval90": [
+    0.25,
+    0.92
+   ]
+  },
+  "commerce": {
+   "n": 3,
+   "agreement": 1,
+   "interval90": [
+    0.53,
+    1
+   ]
+  },
+  "music": {
+   "n": 1,
+   "agreement": 0,
+   "interval90": [
+    0,
+    0.73
+   ]
+  },
+  "beauty": {
+   "n": 2,
+   "agreement": 1,
+   "interval90": [
+    0.42,
+    1
+   ]
+  }
+ },
+ "ownerConsistency": {
+  "n": 0,
+  "agreement": null,
+  "interval90": null
+ },
+ "abstained": 5,
+ "status": "not-trusted",
+ "why": "held-out agreement 52% (decide alone from 75%, advise from 65%)"
+}

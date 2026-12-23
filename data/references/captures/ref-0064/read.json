@@ -1,0 +1,141 @@
+{
+  "url": "https://gucci-la-famiglia-2026-master.monogrid.io/",
+  "readAt": "2026-12-23T04:11:37.770Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 2,
+      "visibleText": 0
+    },
+    {
+      "atMs": 2500,
+      "running": 3,
+      "visibleText": 1
+    },
+    {
+      "atMs": 4500,
+      "running": 3,
+      "visibleText": 1
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [],
+    "canvases": [],
+    "running": [],
+    "keyframes": [
+      "preloader-rotate",
+      "preloader-dash",
+      "pulse",
+      "spin",
+      "animate-chevron-left-dacdd83f",
+      "animate-chevron-right-dacdd83f",
+      "animate-underline-dacdd83f"
+    ],
+    "cssScrollDriven": 1,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "all · var(--transition-duration) · ease",
+        "uses": 2
+      },
+      {
+        "rule": "transform · var(--transition-duration) · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke, transform · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "backdrop-filter · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 1,
+    "autoplayVideos": 0,
+    "pageHeight": 900,
+    "title": "Home | Gucci La Famiglia"
+  },
+  "hover": [],
+  "phone": {
+    "note": "346 characters of text on the first load"
+  },
+  "entered": [
+    "ENTER THE VILLA"
+  ],
+  "seconds": 24
+}

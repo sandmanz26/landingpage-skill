@@ -1,0 +1,248 @@
+{
+  "url": "https://pivotmaritime.com/",
+  "readAt": "2026-12-23T04:06:56.842Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "scroll stopped at step 7 of 10"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 0,
+      "visibleText": 41
+    },
+    {
+      "atMs": 2500,
+      "running": 0,
+      "visibleText": 38
+    },
+    {
+      "atMs": 4500,
+      "running": 0,
+      "visibleText": 37
+    }
+  ],
+  "scroll": [
+    {
+      "at": 899,
+      "scrolledPx": 899,
+      "pinned": {
+        "count": 112,
+        "examples": [
+          "<svg>",
+          "<rect>",
+          "<div.relative>",
+          "<svg>"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<a.header-logo>"
+        ]
+      }
+    },
+    {
+      "at": 1790,
+      "scrolledPx": 890,
+      "pinned": {
+        "count": 97,
+        "examples": [
+          "<svg>",
+          "<rect>",
+          "<div.relative>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 2690,
+      "scrolledPx": 890,
+      "pinned": {
+        "count": 100,
+        "examples": [
+          "<svg>",
+          "<rect>",
+          "<div.relative>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 3575,
+      "scrolledPx": 875,
+      "pinned": {
+        "count": 74,
+        "examples": [
+          "<svg>",
+          "<rect>",
+          "<div.relative>",
+          "<svg>"
+        ]
+      },
+      "fadedOut": {
+        "count": 1,
+        "examples": [
+          "<div.hidden>"
+        ]
+      }
+    },
+    {
+      "at": 4498,
+      "scrolledPx": 898,
+      "pinned": {
+        "count": 100,
+        "examples": [
+          "<svg>",
+          "<rect>",
+          "<div.relative>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 5397,
+      "scrolledPx": 897,
+      "pinned": {
+        "count": 100,
+        "examples": [
+          "<svg>",
+          "<rect>",
+          "<div.relative>",
+          "<svg>"
+        ]
+      }
+    },
+    {
+      "at": 6238,
+      "scrolledPx": 838,
+      "pinned": {
+        "count": 52,
+        "examples": [
+          "<svg>",
+          "<rect>",
+          "<div.relative>",
+          "<svg>"
+        ]
+      },
+      "slower": {
+        "count": 42,
+        "examples": [
+          "<div.sticky> ×0.46",
+          "<div.pointer-events-none> ×0.46",
+          "<div.container> ×0.46",
+          "<p.is-big-paragraph> \"Pivot is a pioneer and leader in portabl\" ×0.46"
+        ]
+      }
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "lenis"
+    ],
+    "canvases": [
+      {
+        "share": 100,
+        "webgl": true
+      }
+    ],
+    "running": [],
+    "keyframes": [
+      "gform-submit-spin"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "all · 0.15s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "opacity · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.2s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "color, opacity · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "max-height · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "opacity, visibility · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color, border-color, text-decoration-color, fill, stroke · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.15s · cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.3s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [
+      {
+        "el": "<div.sticky.left-0>",
+        "height": 900
+      },
+      {
+        "el": "<div.sticky.left-0>",
+        "height": 900
+      },
+      {
+        "el": "<div.pointer-events-none.sticky>",
+        "height": 900
+      },
+      {
+        "el": "<div.pointer-events-none.sticky>",
+        "height": 900
+      }
+    ],
+    "videos": 1,
+    "autoplayVideos": 0,
+    "pageHeight": 27744,
+    "title": "Maritime Simulators Built to Go Anywhere | Pivot Maritime"
+  },
+  "hover": [
+    {
+      "el": "\"Menu\nM\ne\nn\nu\nC\nl\no\ns\ne\"",
+      "changes": [
+        "transform",
+        "opacity"
+      ],
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke 0.3s cubic-bezier(0, 0, 0.2, 1)"
+    }
+  ],
+  "phone": {
+    "note": "4881 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 83
+}

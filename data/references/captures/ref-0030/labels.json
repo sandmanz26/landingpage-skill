@@ -1,0 +1,102 @@
+{
+ "id": "ref-0030",
+ "url": "https://yogamaya.com/",
+ "measured": "2026-12-23T04:04:28.581Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 2
+  },
+  "entrance": "none",
+  "length": "short",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 2.5,
+   "titleS": null,
+   "firstLoadKB": 5274,
+   "jsKB": 558
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "health",
+   "evidence": "read.md title: 'Yogamaya: Yoga Studio in Chelsea NYC'"
+  },
+  "pageType": {
+   "value": "brand-home",
+   "evidence": "load 1200: the whole first screen is the studio's menu (CLASSES, RATES, TEACHER TRAINING, EVENTS, STUDIO, BLOG)"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "load 1200: menu words set left and right in two justified columns across the screen, address and terms in rules above and below"
+  },
+  "compositions": {
+   "value": [
+    "index-in-type"
+   ],
+   "evidence": "load 1200 and phone 390: the navigation list set as giant type lines filling the screen"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load 1200: display caps several lines tall fill the full width"
+  },
+  "typeStyle": {
+   "value": "serif",
+   "evidence": "phone 390: high-contrast display serif capitals for CLASSES, RATES, TRAINING"
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "load 1200-4500: dark green type and line drawing on sand-beige ground"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: two muted tones only"
+  },
+  "imagery": {
+   "value": [
+    "illustration"
+   ],
+   "evidence": "scroll frames: line drawing of concentric arcs and a lotus/hand behind the type"
+  },
+  "motionRecipes": {
+   "value": [
+    "staged-entrance"
+   ],
+   "evidence": "load 1200 to 4500: type appears first, then the concentric line drawing builds behind it"
+  },
+  "brandDevice": "the menu itself set as giant display serif with a line-drawn lotus behind",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Submit (popup: 2 weeks for only $59)",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "avoid": {
+   "value": [
+    "popup-first-screen",
+    "endless-marquee",
+    "tiny-text"
+   ],
+   "evidence": "scroll 0 frames: '2 WEEKS FOR ONLY $59' form covers the lower first screen; read.md: marqueeAnimation 16356ms linear infinite on the top band; load 1200: address and marquee lines far smaller than body size"
+  },
+  "takeaways": [
+   {
+    "pattern": "Menu as the hero",
+    "does": "The section names are the first screen, set huge, so a returning visitor goes straight to classes or rates."
+   },
+   {
+    "pattern": "Line drawing woven through type",
+    "does": "A single-colour line illustration runs behind and between the letters, adding the yoga motif without a photo."
+   }
+  ],
+  "note": "The page is one screen tall (900px) and did not scroll; every scroll frame shows the same screen with the popup."
+ },
+ "scores": {}
+}

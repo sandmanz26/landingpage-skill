@@ -1,0 +1,101 @@
+{
+ "id": "ref-0010",
+ "url": "https://academy.a-rete.com/",
+ "measured": "2026-12-23T04:04:28.567Z",
+ "facts": {
+  "motion": {
+   "libraries": [],
+   "webgl": false,
+   "canvasCover": 0,
+   "videos": 2,
+   "autoplay": 2,
+   "pinned": false,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "none",
+  "length": "long",
+  "speed": {
+   "weight": "heavy",
+   "lcpS": 6,
+   "titleS": null,
+   "firstLoadKB": 7984,
+   "jsKB": 87
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "sport",
+   "evidence": "load-1200: \"A-Rete Academy, championing excellence one player at a time\"; scroll-1800/2700 tennis players and court"
+  },
+  "pageType": {
+   "value": "service",
+   "evidence": "scroll-4500 and scroll-8100: application band \"Think you're up for it?\" with an apply button; digest action \"APPLY FOR YOUR SPOT\""
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll-5400/6300/7200: photo blocks of different widths beside text columns, a clay-court photo spanning across a white field"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture"
+   ],
+   "evidence": "load-1200: condensed title over the full-bleed terrace photo; scroll-4500: \"PERFORMANCE\" set over a green-tinted player photo"
+  },
+  "typeExpression": {
+   "value": "firm",
+   "evidence": "scroll-2700: \"CONSTANT IMPROVEMENT / AS A PROFESSIONAL\" large condensed lines; hero title moderate on load-1200"
+  },
+  "typeStyle": {
+   "value": "condensed",
+   "evidence": "load-1200 and phone: all-caps condensed \"CHAMPIONING EXCELLENCE ONE PLAYER AT A TIME\""
+  },
+  "colour": {
+   "value": "duo",
+   "evidence": "scroll-4500, scroll-8100: tennis-green bands with white; dark grey header; red only in the logo"
+  },
+  "colourEnergy": {
+   "value": "bold",
+   "evidence": "scroll-4500 and scroll-8100: full-width saturated green bands"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "video"
+   ],
+   "evidence": "scroll-900/5400/6300: photos of players and coaches; read.md: videos 2 (2 autoplay)"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed"
+   ],
+   "evidence": "load-4500 and phone: hero photo fills the screen under the title; scroll-1800 full-width court photo"
+  },
+  "avoid": {
+   "value": [
+    "low-contrast"
+   ],
+   "evidence": "scroll-4500: small light body text set over the green-tinted player photo"
+  },
+  "brandDevice": "condensed all-caps titles on tennis-green bands",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "Apply for your spot at A-Rete Academy",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "scarcity stated beside the action",
+    "does": "a line \"8 spots available\" sits in the application band next to the apply button (scroll-4500), so the limit and the step read together"
+   },
+   {
+    "pattern": "where-you-will-live chapter",
+    "does": "the page closes with photos of the residence and grounds and a short accommodation text (scroll-9000), answering the practical question before applying"
+   }
+  ],
+  "note": "read.md step 2: a ghost word \"ACADEMY\" behind the content moves faster than the scroll (×1.20); vertical parallax, not a listed recipe."
+ },
+ "scores": {}
+}

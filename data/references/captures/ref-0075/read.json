@@ -1,0 +1,348 @@
+{
+  "url": "https://sstr.tech/",
+  "readAt": "2026-12-23T04:15:05.341Z",
+  "budgetSeconds": 90,
+  "notDone": [
+    "the page does not scroll: it may move on wheel or key events only, or sit behind an entrance this reader could not pass"
+  ],
+  "load": [
+    {
+      "atMs": 400,
+      "running": 0,
+      "visibleText": 0
+    },
+    {
+      "atMs": 1200,
+      "running": 1,
+      "visibleText": 9
+    },
+    {
+      "atMs": 2500,
+      "running": 50,
+      "visibleText": 2
+    },
+    {
+      "atMs": 4500,
+      "running": 5,
+      "visibleText": 2
+    }
+  ],
+  "scroll": [
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 0,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 890,
+      "scrolledPx": 890,
+      "pinned": {
+        "count": 158,
+        "examples": [
+          "<div.container>",
+          "<div.nav_wrap>",
+          "<div.nav_items-wrap>",
+          "<a.nav_logo-container>"
+        ]
+      },
+      "slower": {
+        "count": 2,
+        "examples": [
+          "<div.hero_bg-video> ×0.79",
+          "<video> ×0.79"
+        ]
+      },
+      "sideways": {
+        "count": 2,
+        "examples": [
+          "<img.shape> →43px",
+          "<img.shape> ←45px"
+        ]
+      },
+      "fadedIn": {
+        "count": 5,
+        "examples": [
+          "<div.hero_scroll-darken>",
+          "<div.heading_container>",
+          "<div.grid-col>",
+          "<div.grid-col>"
+        ]
+      },
+      "scaled": {
+        "count": 7,
+        "examples": [
+          "<img.shape> ×1.25",
+          "<img.shape> ×1.14",
+          "<img.shape> ×1.14",
+          "<img.shape-engineering> ×1.21"
+        ]
+      },
+      "rotated": {
+        "count": 3,
+        "examples": [
+          "<img.shape-engineering> 38°",
+          "<img.shape-engineering> -38°",
+          "<img.shape-engineering> 77°"
+        ]
+      }
+    },
+    {
+      "at": 1788,
+      "scrolledPx": 892,
+      "pinned": {
+        "count": 158,
+        "examples": [
+          "<div.container>",
+          "<div.nav_wrap>",
+          "<div.nav_items-wrap>",
+          "<a.nav_logo-container>"
+        ]
+      },
+      "faster": {
+        "count": 2,
+        "examples": [
+          "<span> \"0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\" ×1.42",
+          "<span> \"0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\" ×1.84"
+        ]
+      },
+      "fadedIn": {
+        "count": 5,
+        "examples": [
+          "<div.heading_container>",
+          "<div.grid-col>",
+          "<div.grid-col>",
+          "<div.grid-col>"
+        ]
+      }
+    },
+    {
+      "at": 2681,
+      "scrolledPx": 887,
+      "pinned": {
+        "count": 158,
+        "examples": [
+          "<div.container>",
+          "<div.nav_wrap>",
+          "<div.nav_items-wrap>",
+          "<a.nav_logo-container>"
+        ]
+      },
+      "faster": {
+        "count": 2,
+        "examples": [
+          "<span> \"0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\" ×1.21",
+          "<span> \"0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\" ×1.32"
+        ]
+      }
+    },
+    {
+      "at": 3594,
+      "scrolledPx": 894,
+      "pinned": {
+        "count": 158,
+        "examples": [
+          "<div.container>",
+          "<div.nav_wrap>",
+          "<div.nav_items-wrap>",
+          "<a.nav_logo-container>"
+        ]
+      }
+    },
+    {
+      "at": 3787,
+      "scrolledPx": 187,
+      "pinned": {
+        "count": 154,
+        "examples": [
+          "<div.container>",
+          "<div.nav_wrap>",
+          "<div.nav_items-wrap>",
+          "<a.nav_logo-container>"
+        ]
+      },
+      "slower": {
+        "count": 4,
+        "examples": [
+          "<div.cap-line> \"Friction and vibration act in\" ×0.19",
+          "<div.cap-line> \"different zones — the\" ×0.19",
+          "<div.cap-line> \"solution has to work in\" ×0.19",
+          "<div.cap-line> \"every one of them\" ×0.19"
+        ]
+      },
+      "fadedIn": {
+        "count": 1,
+        "examples": [
+          "<div.cap>"
+        ]
+      }
+    },
+    {
+      "at": 3787,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 3787,
+      "moved": 0,
+      "note": "the page did not scroll"
+    },
+    {
+      "at": 3787,
+      "moved": 0,
+      "note": "the page did not scroll"
+    }
+  ],
+  "motion": {
+    "libraries": [
+      "gsap",
+      "scrollTrigger",
+      "lenis",
+      "barba"
+    ],
+    "canvases": [
+      {
+        "share": 0,
+        "webgl": true
+      }
+    ],
+    "running": [
+      {
+        "kind": "CSSAnimation",
+        "name": "cctpPreloaderBlink",
+        "durationMs": 1200,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.preloader__square>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrollHintMove",
+        "durationMs": 3000,
+        "delayMs": 1000,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.scroll-hint__chev>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrollHintMove",
+        "durationMs": 3000,
+        "delayMs": 2000,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.scroll-hint__chev>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrollHintMove",
+        "durationMs": 3000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "transform",
+          "opacity"
+        ],
+        "on": "<div.scroll-hint__chev>"
+      },
+      {
+        "kind": "CSSAnimation",
+        "name": "scrollHintPulse",
+        "durationMs": 2000,
+        "delayMs": 0,
+        "easing": "linear",
+        "iterations": "infinite",
+        "properties": [
+          "opacity"
+        ],
+        "on": "<span.scroll-hint__text>"
+      }
+    ],
+    "keyframes": [
+      "cctpPreloaderBlink",
+      "cctpRevealFallback",
+      "scrollHintMove",
+      "scrollHintPulse"
+    ],
+    "cssScrollDriven": 0,
+    "unreadableSheets": 0,
+    "transitions": [
+      {
+        "rule": "opacity · 0.3s · ease",
+        "uses": 5
+      },
+      {
+        "rule": "background-color · 0.2s · ease",
+        "uses": 4
+      },
+      {
+        "rule": "color · 0.2s · ease",
+        "uses": 3
+      },
+      {
+        "rule": "all · 0.65s · cubic-bezier(0.625, 0.05, 0, 1)",
+        "uses": 2
+      },
+      {
+        "rule": "background-color · 0.3s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "color, background-color · 0.2s, 0.2s · ease, ease",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.4s · cubic-bezier(0.625, 0.05, 0, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "border-color · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "opacity · 0.5s · cubic-bezier(0.33, 1, 0.68, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "all · 0.4s · cubic-bezier(0.625, 0.05, 0, 1)",
+        "uses": 1
+      },
+      {
+        "rule": "transform · 0.2s · ease",
+        "uses": 1
+      },
+      {
+        "rule": "background · 0.25s · ease",
+        "uses": 1
+      }
+    ],
+    "sticky": [],
+    "videos": 3,
+    "autoplayVideos": 3,
+    "pageHeight": 13934,
+    "title": "SSTR — Friction Reduction Systems"
+  },
+  "hover": [],
+  "phone": {
+    "note": "4249 characters of text on the first load"
+  },
+  "entered": [],
+  "seconds": 32
+}

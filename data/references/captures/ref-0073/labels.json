@@ -1,0 +1,136 @@
+{
+ "id": "ref-0073",
+ "url": "https://thewatch.60fps.fr/",
+ "measured": "2026-12-23T04:53:53.390Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "lenis"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": false,
+   "parallax": false,
+   "scrollDriven": 0
+  },
+  "entrance": "loader",
+  "length": "very-long",
+  "speed": {
+   "weight": "very-heavy",
+   "lcpS": 1.5,
+   "titleS": null,
+   "firstLoadKB": 11118,
+   "jsKB": 301
+  },
+  "gallery": {
+   "source": "cssda",
+   "award": "website of the day",
+   "date": "2026 JUL 17",
+   "category": "products",
+   "tags": [
+    "responsive",
+    "scroll",
+    "WebGL"
+   ],
+   "judges": {
+    "n": 6,
+    "ui": 8.35,
+    "ux": 8.4,
+    "innovation": 8.45
+   },
+   "about": "The FS 60P is our take on showing a luxury watch at its best. A real-time WebGL piece that interacts with the content around it."
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "fashion",
+   "evidence": "facts: 'The FS 60P is our take on showing a luxury watch at its best'; scroll-785 'The timeless automatic 60mm'"
+  },
+  "pageType": {
+   "value": "launch",
+   "evidence": "scroll-785 to scroll-4404: one watch model presented section after section"
+  },
+  "layout": {
+   "value": "wild",
+   "evidence": "scroll-785: overlapping type at several sizes and greys around the watch; scroll-3501 and scroll-4404: giant letters turned vertical, cut by the screen edge"
+  },
+  "compositions": {
+   "value": [
+    "pedestal",
+    "object-thread",
+    "type-over-picture"
+   ],
+   "evidence": "scroll-2606: the watch alone centred on a pale field; scroll-1692 to scroll-4404: the same watch stays centred as sections change; scroll-785: 'FS—60P' and 'Timeless Automatic' crossing behind and over it"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "scroll-785 'FS—60P THE TIMELESS AUTOMATIC 60MM' and scroll-4404 vertical letters at full screen height"
+  },
+  "typeStyle": {
+   "value": "custom-display",
+   "evidence": "scroll-785 and scroll-1692 'WATCH /': wide geometric display letters; small grotesk for body"
+  },
+  "colour": {
+   "value": "mono",
+   "evidence": "all frames: pale grey ground, black and grey type, steel watch"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "all frames: greys only"
+  },
+  "imagery": {
+   "value": [
+    "3d"
+   ],
+   "evidence": "read.md 'canvases: 1 (WebGL), largest covers 100%'; scroll-1692 to scroll-4404: rendered watch turning"
+  },
+  "pictureTreatment": {
+   "value": [
+    "cut-out"
+   ],
+   "evidence": "scroll-785 to scroll-4404: the watch with no frame or background, floating on the page ground"
+  },
+  "motionRecipes": {
+   "value": [
+    "protagonist-travel",
+    "type-as-image"
+   ],
+   "evidence": "scroll-785 to scroll-4404: watch turns and lands in each section; read.md step 1: div.swap moving sideways 62px; scroll-3501/4404 giant vertical 'FS 60P' letters behind it"
+  },
+  "avoid": {
+   "value": [
+    "loader"
+   ],
+   "evidence": "load-400 to load-2500: thin circle drawing around a small 'loading' word (read.md fill-circle 1200ms); phone frame shows the circle only"
+  },
+  "brandDevice": "the steel watch turning centre-screen while giant model letters slide around it",
+  "business": {
+   "priceVisible": "no",
+   "primaryAction": "none seen",
+   "visitorFacts": "yes",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Model name broken into huge letters that move past the product",
+    "does": "makes the name the backdrop instead of a heading above it"
+   },
+   {
+    "pattern": "Product stays centred while the copy changes beside it",
+    "does": "keeps attention on one object through a long page"
+   }
+  ],
+  "note": "A studio's showcase piece built around a watch (could read as agency/portfolio). Reader stopped at step 5 of 10; phone seen only as the loader."
+ },
+ "scores": {
+  "gallery": {
+   "ui": 8.35,
+   "ux": 8.4,
+   "innovation": 8.45,
+   "judges": 6
+  }
+ }
+}

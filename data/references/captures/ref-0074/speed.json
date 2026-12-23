@@ -1,0 +1,270 @@
+{
+  "target": "https://cipherdigital.com/",
+  "url": "https://cipherdigital.com/",
+  "time": "2026-12-23T04:40:20.663Z",
+  "lab": {
+    "device": "390x844 phone, DPR 2",
+    "network": "Slow 4G: 563 ms latency, 1.44 Mbps",
+    "cpu": "4x slower"
+  },
+  "budget": {
+    "page": 1500,
+    "image": 200,
+    "js": 150,
+    "source": "starting budget (rubric/council.md)"
+  },
+  "loadError": null,
+  "loadMs": 20133,
+  "lcpMs": 5288,
+  "lcpElement": {
+    "time": 5288,
+    "size": 328380,
+    "url": "https://cipherdigital.com/wp-content/uploads/2026/04/Cipher_Hero_60fps.webm",
+    "tag": "video",
+    "lazy": false,
+    "fetchpriority": "high",
+    "text": ""
+  },
+  "fcpMs": 2056,
+  "titleMs": 1624,
+  "hasH1": true,
+  "blockingMs": 316,
+  "firstLoad": {
+    "kb": 27220,
+    "requests": 48,
+    "byKind": {
+      "html": 16,
+      "css": 22,
+      "js": 307,
+      "video": 26739,
+      "font": 28,
+      "svg": 5,
+      "image": 102,
+      "other-text": 0
+    }
+  },
+  "afterScroll": {
+    "kb": 31931,
+    "requests": 54,
+    "byKind": {
+      "html": 16,
+      "css": 22,
+      "js": 307,
+      "video": 31448,
+      "font": 28,
+      "svg": 6,
+      "image": 102,
+      "other-text": 0
+    }
+  },
+  "estimatedCompression": false,
+  "images": [
+    {
+      "src": "https://cipherdigital.com/wp-content/uploads/2026/03/google.svg",
+      "natural": [
+        75,
+        25
+      ],
+      "shown": [
+        75,
+        25
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cipherdigital.com/wp-content/uploads/2026/03/aws.svg",
+      "natural": [
+        61,
+        36
+      ],
+      "shown": [
+        61,
+        36
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://cipherdigital.com/wp-content/uploads/2026/03/fluidstack.svg",
+      "natural": [
+        148,
+        33
+      ],
+      "shown": [
+        133,
+        30
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": false,
+      "firstScreen": true,
+      "visible": true,
+      "srcset": false,
+      "kb": 2
+    },
+    {
+      "src": "https://cipherdigital.com/wp-content/uploads/2026/03/Home_KPI-Image-768x512.webp",
+      "natural": [
+        358,
+        238
+      ],
+      "shown": [
+        358,
+        202
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 39
+    },
+    {
+      "src": "https://cipherdigital.com/wp-content/uploads/2026/03/Home_KPI-Image-1024x683.webp",
+      "natural": [
+        390,
+        260
+      ],
+      "shown": [
+        390,
+        719
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": true,
+      "kb": 62
+    },
+    {
+      "src": "https://cipherdigital.com/wp-content/uploads/2026/03/social-linkedin.svg",
+      "natural": [
+        20,
+        20
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    },
+    {
+      "src": "https://cipherdigital.com/wp-content/uploads/2026/03/social-x.svg",
+      "natural": [
+        20,
+        20
+      ],
+      "shown": [
+        20,
+        20
+      ],
+      "loading": "lazy",
+      "fetchpriority": "",
+      "sized": true,
+      "firstScreen": false,
+      "visible": true,
+      "srcset": false,
+      "kb": 1
+    }
+  ],
+  "fonts": {
+    "files": 1,
+    "kb": 28,
+    "formats": [
+      "woff2"
+    ],
+    "faces": [
+      {
+        "family": "articulat-cf",
+        "weight": "400",
+        "style": "normal",
+        "display": "swap"
+      }
+    ]
+  },
+  "headScripts": [],
+  "domNodes": 413,
+  "videos": [
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": true
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": true,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    },
+    {
+      "autoplay": false,
+      "preload": "auto",
+      "poster": false,
+      "firstScreen": false
+    }
+  ],
+  "findings": [
+    {
+      "severity": "FAIL",
+      "rule": "speed-lcp",
+      "message": "The main content appears after 5.3 s (lab: phone on slow 4G, CPU 4x; poor is over 4.0 s): lighten the first screen (rules/objective.md → Speed)",
+      "sample": [
+        "video https://cipherdigital.com/wp-content/uploads/2026/04/Cipher_Hero_60fps.webm"
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "rule": "speed-weight",
+      "message": "First load is 27220 KB, more than twice the budget of 1500 KB (starting budget (rubric/council.md))",
+      "sample": [
+        "{\"html\":16,\"css\":22,\"js\":307,\"video\":26739,\"font\":28,\"svg\":5,\"image\":102,\"other-text\":0}"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-js",
+      "message": "307 KB of JavaScript on first load, over the budget of 150 KB (starting budget (rubric/council.md))"
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-image-unsized",
+      "message": "3 picture(s) without width and height (or aspect-ratio): the page jumps while they load",
+      "sample": [
+        "https://cipherdigital.com/wp-content/uploads/2026/03/google.svg",
+        "https://cipherdigital.com/wp-content/uploads/2026/03/aws.svg",
+        "https://cipherdigital.com/wp-content/uploads/2026/03/fluidstack.svg"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "speed-video-poster",
+      "message": "3 autoplaying video(s) without a poster: the screen is empty until the video arrives"
+    }
+  ]
+}

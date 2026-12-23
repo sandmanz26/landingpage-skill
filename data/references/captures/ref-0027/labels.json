@@ -1,0 +1,114 @@
+{
+ "id": "ref-0027",
+ "url": "https://loiseau.framer.website/",
+ "measured": "2026-12-23T04:04:28.578Z",
+ "facts": {
+  "motion": {
+   "libraries": [
+    "framerMotion"
+   ],
+   "webgl": true,
+   "canvasCover": 100,
+   "videos": 0,
+   "autoplay": 0,
+   "pinned": true,
+   "sideways": true,
+   "parallax": true,
+   "scrollDriven": 1
+  },
+  "entrance": "none",
+  "length": "medium",
+  "speed": {
+   "weight": "medium",
+   "lcpS": 1.1,
+   "titleS": 7.6,
+   "firstLoadKB": 1252,
+   "jsKB": 336
+  }
+ },
+ "description": {
+  "sector": {
+   "value": "beauty",
+   "evidence": "phone 390: 'E-commerce, Cosmetics, Beauty'; scroll 1654-3308 px: 'Skin care', 'Cosmetics', 'Face health'"
+  },
+  "pageType": {
+   "value": "shop",
+   "evidence": "scroll 6616-7443 px: 'Featured products' with names and prices, brands list"
+  },
+  "layout": {
+   "value": "composed",
+   "evidence": "scroll 4135-5789 px: photos placed in alternating cells of a green field with empty cells between"
+  },
+  "compositions": {
+   "value": [
+    "type-over-picture",
+    "checker-fields",
+    "offset-pair"
+   ],
+   "evidence": "load 1200 ms: 'L'OISEAU DÉ' set across a full-bleed portrait; scroll 4962 px: product photos in a checkerboard of green cells; scroll 1654-3308 px: portrait half beside a flat colour half with a small inset"
+  },
+  "typeExpression": {
+   "value": "expressive",
+   "evidence": "load 1200 ms and phone 390: the wordmark spans the full width over the photo"
+  },
+  "typeStyle": {
+   "value": "grotesk",
+   "evidence": "load 1200 ms: wide grotesk 'L'OISEAU DÉ'; scroll 827 px: grotesk caps with a small italic serif line"
+  },
+  "colour": {
+   "value": "chapter-colours",
+   "evidence": "scroll 1654 px: lime field; scroll 4135 px: deep green field; scroll 8265 px: black footer; orange accent from the flower"
+  },
+  "colourEnergy": {
+   "value": "calm",
+   "evidence": "scroll 2481-4962 px: muted greens, cream and skin tones"
+  },
+  "imagery": {
+   "value": [
+    "photo-real",
+    "photo-product"
+   ],
+   "evidence": "load 1200 ms: close-up portrait with a flower; scroll 4962 px: bottles on plinths"
+  },
+  "pictureTreatment": {
+   "value": [
+    "full-bleed",
+    "framed"
+   ],
+   "evidence": "load 1200 ms: portrait fills the first screen; scroll 6616 px: product shots in framed cards"
+  },
+  "motionRecipes": {
+   "value": [
+    "frame-grow"
+   ],
+   "evidence": "read.md steps 2-5: picture blocks scale ×0.83 to ×1.20 while sticky panels hold"
+  },
+  "avoid": {
+   "value": [
+    "endless-marquee",
+    "sample-content",
+    "tiny-text"
+   ],
+   "evidence": "scroll 827 px: 'NEW IN 50% DISCOUNT' ticker repeating (read.md step 1: ticker-item sideways); scroll 8265 px and phone 390: 'Get for free', 'Made in Framer' badge on a template; scroll 4135 px: very small captions"
+  },
+  "brandDevice": "a portrait with an orange flower under the full-width wordmark",
+  "business": {
+   "priceVisible": "yes",
+   "primaryAction": "Get for free",
+   "visitorFacts": "no",
+   "proof": "none"
+  },
+  "takeaways": [
+   {
+    "pattern": "Category chapters as a portrait half beside a flat colour half",
+    "does": "gives each product line its own ground colour and face without new layouts"
+   },
+   {
+    "pattern": "Checkerboard of product shots on one green",
+    "does": "shows many small products at once while keeping the page calm"
+   }
+  ],
+  "note": "A Framer template ('Get for free', 'Made in Framer'): brand names and products are placeholders."
+ },
+ "scores": {}
+}
