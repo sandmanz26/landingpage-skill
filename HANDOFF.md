@@ -1,7 +1,7 @@
 # Handoff
 
 Read this first if you are a new session, a different model or a different AI tool picking up
-this project. It is kept up to date at every milestone. Last updated: **2026-11-16** (start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
+this project. It is kept up to date at every milestone. Last updated: **2026-12-24** (first full standard run with the floor, composition and Higgsfield pictures: Sidang Receh §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
 
 ## 0. Start here (written so a smaller model can continue)
 
@@ -20,7 +20,7 @@ not there yet: on 2026-11-12 the owner rejected all five test pages, two of them
    background). One check is a known flake: "the kit demo passes the inspector" sometimes fails with
    `layout-shift`; run `node scripts/inspect.mjs kit/index.html --allow kit-sample,system-font-only`
    alone, and if that is clean, say so and go on. Any other failure is real.
-4. Commit and push to branch `claude/affectionate-cray-t2nlj1`. Never open a pull request unless asked.
+4. Commit and push to the branch the session names (2026-12-24 session: `claude/magical-newton-822xnw`; earlier work: `claude/affectionate-cray-t2nlj1`). Never open a pull request unless asked.
 5. Update this file at every milestone (add a dated block under §5, update §6).
 6. Every change to the skill goes in the module that owns the topic, is listed in SKILL.md's tables,
    is enforced by `progress.mjs` or a check when it is a rule, and has a selftest. No loose files.
@@ -1082,9 +1082,32 @@ find` shows their patterns and motion but no palette or type numbers.
 
 **Test run after this work (2026-11-16):** `npm test` → 147 checks, all passed (the kit-demo flake did not appear). A first run had 2 failures, both in new tests, not in the skill: the floor gate test sat in a `section`-mode project (the floor does not apply there) and an older Materials test used a brief with no Visitor facts; both tests were corrected.
 
-## 6. Next steps, in order (2026-11-16)
+## 5h. 2026-12-24: first full standard run on the current skill (Sidang Receh)
 
-**1. Prove the new rules on one page (the most important open job).** Rebuild one blind-test brief
+**Owner's request (verbatim):** "work as head of design, gunakan skill kita. generate html saja. saya berikan 20 kredit higgsfield kita coba simulasikan dengan skill kamu. saya mau kamu buatkan sebuah landing page berbahasa inggris untuk sebuah website tentang ini: Sidang Receh: pengguna mengajukan kasus sepele, misalnya "teman makan gorengan 5, ngaku 3". Orang lain jadi juri, lalu keluar vonis dan hukuman konyol. Bikin balik: penasaran hasil putusan. saya berikan 30". Read as: create mode, standard effort, autopilot gates, at most 30 Higgsfield credits.
+
+**Where:** `examples/sidang-receh/` (index.html, styles.css, app.js, fonts/, img/), design trail in `examples/sidang-receh/design/` (copy of `.design/`, page screenshots and motion frames removed; `.design/` itself is gitignored). Deliver report in Indonesian: `design/deliver.md`.
+
+**What happened, in order:** brief (8 visitor facts) → research (8 sources, web search; App Store pages not opened) → strategy → roast subagent (14 points, verdict "change"; 13 accepted: open hero case, vote first, consent of the accused, "not a real court", wrapper-paper idea, friends' gallery, verdict vocabulary, 7 sections) → direction C page-is-the-object + B stamp motif, dials bold / x10 / photo / story / wild / strong → skeleton → spec with Council → copy (copycheck clean, visitor walk 7 rows) → build → reason roast subagent (62 elements: 51 keep, 8 fix, 2 merge, 1 cut; martabak picture read as pizza and was regenerated) → gate (lint 0, inspector 0 FAIL, floor 8/8) → engineering review subagent (fix, 0 blocking, 9 of 11 fixed) → two jurors (business 7, customer 7, story 8, clarity 8, distinctiveness 7, craft 6; weighted 7.2) → verifier round 2 (craft 6, distinctiveness 8, business 7, customer 7) → round-3 fixes checked by the builder only → deliver. Learn skipped: no owner feedback yet.
+
+**Pictures:** 7 Higgsfield generations (nano_banana_3 via auto, 1k), all passed the quality bar on a contact sheet except the first martabak (pizza-like). Credits 466 → 462.5 (3.5 used; the quote said 0.75 each, the charge was 0.5). Marked `data-generated`. Raw PNGs are gitignored (`examples/**/img/raw/`).
+
+**Measured cost:** subagents about 626k tokens (roast 89k, reason 125k, engineering 113k, jurors 97k + 94k, verifier 92k, one web read 16k), above the standard estimate of 320-430k. Main session not measured.
+
+**Lessons for the skill (not yet applied; each needs its module, SKILL.md row, check and selftest per CLAUDE.md):**
+1. Re-running `elements.mjs` into `.design/reason` after fixes overwrites the numbering the roast used; `done reason` then compares against the wrong IDs. The fix-photo must go to `reason/after` only (modes/create.md step 10 says so, but nothing stops the overwrite). Proposed: `elements.mjs` refuses to overwrite a `reason/elements.json` that `reason.md` already cites.
+2. `progress.mjs` reads the verdict from the **last** cell of any row starting with an element ID, so a Response table with the decision in a middle column fails. Document the Response format in `rubric/reason.md` or parse the Response section separately.
+3. CSS `mask-image` and font preloads fail when a page is opened as `file://` (CORS); the inspector serves pages over http and does not see it. The stamp texture went invisible locally. Inline masks as data URIs; consider an inspector check that also loads the page from `file://`.
+4. The `chapter-ground` recipe's colour cross-fade was caught mid-way in screenshots (grey ground, low contrast); a dark section with its own ground was used instead. Add this to the recipe's "not when".
+5. `fit.mjs` took a 23px lead paragraph as body text (type ratio 7.2 against 9.8 measured on running text), and counts only chromatic families for "bold" colour. Both misses were answered in the critique's Fit section.
+
+**Not verified:** owner's judgement; any human vote; the slam animation and sheet thud in a juror's eyes (only stills); legal points (UU ITE, state symbols) beyond the roast's reasoning; non-Indonesian visitors; the licence of the generated pictures for production use.
+
+## 6. Next steps, in order (2026-11-16; see §5h for 2026-12-24)
+
+**0 (2026-12-24). Show the owner Sidang Receh** (`examples/sidang-receh/index.html`) and ask for their score (visual, ship) and reasons; ideally blind next to a no-skill version of the same brief. Then turn §5h lessons 1-5 into skill changes.
+
+**1. Prove the new rules on one page (the most important open job).** Partly done 2026-12-24 with a new brief (Sidang Receh, §5h), not the yoga rebuild; the owner has not judged it yet. Rebuild one blind-test brief
 (suggested: yoga "Napas Pagi", prompt in `examples/slop-test/prompts.md`) with the current skill at
 standard effort: layout `composed` or `wild`, brand `strong`, pictures by the best path available,
 two or three motion recipes, the floor cleared with no excuses. Put it beside the old page

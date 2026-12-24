@@ -1,0 +1,937 @@
+{
+  "url": "http://127.0.0.1:40083/index.html",
+  "time": "2026-12-24T09:07:20.550Z",
+  "sheets": {
+    "desktop": ".design/inspect/sheet-desktop.png",
+    "mobile": ".design/inspect/sheet-mobile.png",
+    "motion": ".design/inspect/motion-sheet.png"
+  },
+  "load": {
+    "status": 200,
+    "retries": 0,
+    "failed": false
+  },
+  "overlaysDismissed": [],
+  "outline": {
+    "title": "Sidang Receh: the small-change court",
+    "description": "File a case too small for anywhere else. Strangers sit as the jury, the loser serves a silly sentence. Free, in the browser. Not a real court.",
+    "headings": [
+      "H1 1% HE ATE 5. NGAKU 3.",
+      "H2 6% THE PEOPLE V. @BAKWAN.BOY",
+      "H2 13% FOUR STEPS FROM ARGUMENT TO SENTENCE",
+      "H3 17% THE SUMMONS",
+      "H3 21% BOTH SIDES",
+      "H3 24% THE JURY SITS",
+      "H3 26% VERDICT AND SENTENCE",
+      "H2 29% DEMO DOCKET: THREE OPEN CASES",
+      "H3 41% BORROWED THE CHARGER IN MARCH. STILL “BORROWING”.",
+      "H3 35% ONE ES TEH. TWO STRAWS.",
+      "H3 42% SAID “OTW” 50 MINUTES AGO.",
+      "H2 45% YESTERDAY’S VERDICT",
+      "H3 50% THE LAST PIECE OF MARTABAK",
+      "H3 56% FOUR VERDICTS THE COURT CAN GIVE",
+      "H2 60% THE SENTENCE MENU",
+      "H2 71% COURT RULES",
+      "H3 73% STRANGERS JUDGE. FRIENDS SIT IN THE GALLERY.",
+      "H3 75% NICKNAMES ONLY.",
+      "H3 77% NOBODY IS TRIED WITHOUT SAYING YES.",
+      "H3 78% PETTY ONLY.",
+      "H3 80% NOT A REAL COURT.",
+      "H3 73% QUESTIONS",
+      "H2 83% GOT A CASE? FILE IT."
+    ],
+    "actions": [
+      {
+        "label": "The docket",
+        "count": 1,
+        "firstAt": 0,
+        "firstScreen": true,
+        "sticky": false
+      },
+      {
+        "label": "How it works",
+        "count": 1,
+        "firstAt": 0,
+        "firstScreen": true,
+        "sticky": false
+      },
+      {
+        "label": "Sentences",
+        "count": 1,
+        "firstAt": 0,
+        "firstScreen": true,
+        "sticky": false
+      },
+      {
+        "label": "Rules",
+        "count": 1,
+        "firstAt": 0,
+        "firstScreen": true,
+        "sticky": false
+      },
+      {
+        "label": "File a case",
+        "count": 1,
+        "firstAt": 0,
+        "firstScreen": true,
+        "sticky": false
+      },
+      {
+        "label": "Notify me",
+        "count": 1,
+        "firstAt": 10,
+        "firstScreen": true,
+        "sticky": false
+      },
+      {
+        "label": "Guilty as fried",
+        "count": 4,
+        "firstAt": 10,
+        "firstScreen": true,
+        "sticky": false
+      },
+      {
+        "label": "Not guilty",
+        "count": 4,
+        "firstAt": 10,
+        "firstScreen": true,
+        "sticky": false
+      },
+      {
+        "label": "Stamp the verdict",
+        "count": 1,
+        "firstAt": 52,
+        "firstScreen": false,
+        "sticky": false
+      },
+      {
+        "label": "Send the summons",
+        "count": 1,
+        "firstAt": 93,
+        "firstScreen": false,
+        "sticky": false
+      }
+    ],
+    "prices": [
+      "Rp4.500",
+      "Rp100.000,"
+    ],
+    "proofMentions": {},
+    "logoImages": 0,
+    "forms": 2,
+    "imagery": {
+      "photos": 6,
+      "illustrations": 0,
+      "videos": 0,
+      "rasterChecked": [
+        {
+          "src": "exhibit-gorengan.webp",
+          "cutout": false,
+          "flat": 0.33,
+          "drawn": false
+        },
+        {
+          "src": "gavel-spatula.webp",
+          "cutout": false,
+          "flat": 0.52,
+          "drawn": false
+        },
+        {
+          "src": "exhibit-charger.webp",
+          "cutout": false,
+          "flat": 0.29,
+          "drawn": false
+        },
+        {
+          "src": "exhibit-esteh.webp",
+          "cutout": false,
+          "flat": 0.21,
+          "drawn": false
+        },
+        {
+          "src": "exhibit-martabak.webp",
+          "cutout": false,
+          "flat": 0.27,
+          "drawn": false
+        },
+        {
+          "src": "sentence-bag.webp",
+          "cutout": false,
+          "flat": 0.28,
+          "drawn": false
+        }
+      ]
+    },
+    "pageHeight": 8402
+  },
+  "motion": {
+    "libraries": {
+      "gsap": false,
+      "scrollTrigger": false,
+      "splitText": false,
+      "lenis": false,
+      "locomotive": false,
+      "swiper": false,
+      "lottie": false,
+      "framerMotion": false,
+      "viewTransitions": false
+    },
+    "stickyPanels": [],
+    "maxRunning": 13,
+    "durationsMs": {
+      "min": 600,
+      "max": 600
+    },
+    "easings": [
+      "linear",
+      "cubic-bezier(0.16, 1, 0.3, 1)"
+    ],
+    "properties": [
+      "translate",
+      "opacity"
+    ],
+    "movingWithoutInput": 0,
+    "movingWithoutInputFurtherDown": [
+      {
+        "y": 900,
+        "moving": 3
+      }
+    ],
+    "scriptDrivenOnScroll": 1,
+    "infiniteLoops": 0,
+    "infiniteLoopsWithText": 0,
+    "pauseControl": false,
+    "steps": [
+      {
+        "y": 450,
+        "running": 5,
+        "scriptDriven": 0,
+        "idleMoving": null,
+        "sample": [
+          {
+            "target": "h1.hero-charge",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-intro",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-follow",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "figure.hero-photo",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "article.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          }
+        ]
+      },
+      {
+        "y": 900,
+        "running": 13,
+        "scriptDriven": 1,
+        "idleMoving": 3,
+        "sample": [
+          {
+            "target": "li.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+            "props": [
+              "opacity"
+            ],
+            "type": "CSSTransition"
+          },
+          {
+            "target": "li.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+            "props": [
+              "translate"
+            ],
+            "type": "CSSTransition"
+          },
+          {
+            "target": "li.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+            "props": [
+              "opacity"
+            ],
+            "type": "CSSTransition"
+          },
+          {
+            "target": "li.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+            "props": [
+              "translate"
+            ],
+            "type": "CSSTransition"
+          },
+          {
+            "target": "li.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+            "props": [
+              "opacity"
+            ],
+            "type": "CSSTransition"
+          },
+          {
+            "target": "li.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+            "props": [
+              "translate"
+            ],
+            "type": "CSSTransition"
+          }
+        ]
+      },
+      {
+        "y": 1350,
+        "running": 5,
+        "scriptDriven": 0,
+        "idleMoving": null,
+        "sample": [
+          {
+            "target": "h1.hero-charge",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-intro",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-follow",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "figure.hero-photo",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "article.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          }
+        ]
+      },
+      {
+        "y": 1800,
+        "running": 5,
+        "scriptDriven": 0,
+        "idleMoving": 0,
+        "sample": [
+          {
+            "target": "h1.hero-charge",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-intro",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-follow",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "figure.hero-photo",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "article.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          }
+        ]
+      },
+      {
+        "y": 2250,
+        "running": 5,
+        "scriptDriven": 0,
+        "idleMoving": null,
+        "sample": [
+          {
+            "target": "h1.hero-charge",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-intro",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-follow",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "figure.hero-photo",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "article.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          }
+        ]
+      },
+      {
+        "y": 2700,
+        "running": 5,
+        "scriptDriven": 0,
+        "idleMoving": 0,
+        "sample": [
+          {
+            "target": "h1.hero-charge",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-intro",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-follow",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "figure.hero-photo",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "article.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          }
+        ]
+      },
+      {
+        "y": 3150,
+        "running": 5,
+        "scriptDriven": 0,
+        "idleMoving": null,
+        "sample": [
+          {
+            "target": "h1.hero-charge",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-intro",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-follow",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "figure.hero-photo",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "article.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          }
+        ]
+      },
+      {
+        "y": 3600,
+        "running": 5,
+        "scriptDriven": 0,
+        "idleMoving": 0,
+        "sample": [
+          {
+            "target": "h1.hero-charge",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-intro",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-follow",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "figure.hero-photo",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "article.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          }
+        ]
+      },
+      {
+        "y": 4050,
+        "running": 5,
+        "scriptDriven": 0,
+        "idleMoving": null,
+        "sample": [
+          {
+            "target": "h1.hero-charge",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-intro",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-follow",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "figure.hero-photo",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "article.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          }
+        ]
+      },
+      {
+        "y": 4500,
+        "running": 5,
+        "scriptDriven": 0,
+        "idleMoving": 0,
+        "sample": [
+          {
+            "target": "h1.hero-charge",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-intro",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "div.hero-follow",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "figure.hero-photo",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          },
+          {
+            "target": "article.sheet",
+            "hasText": true,
+            "duration": 600,
+            "iterations": 1,
+            "easing": "linear",
+            "props": [
+              "translate",
+              "opacity"
+            ],
+            "type": "CSSAnimation"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothness": {
+    "page": {
+      "loadFailed": false,
+      "cpuSlowdown": 1,
+      "scrolledMs": 5936,
+      "frames": 354,
+      "fps": 59.6,
+      "medianMs": 16.7,
+      "p95Ms": 16.7,
+      "maxMs": 33,
+      "longFrames": 0,
+      "droppedShare": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "scriptBlockedShare": 0,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "baseline": {
+      "loadFailed": false,
+      "cpuSlowdown": 1,
+      "scrolledMs": 1737,
+      "frames": 104,
+      "fps": 59.9,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "maxMs": 17,
+      "longFrames": 0,
+      "droppedShare": 0,
+      "longTasks": 0,
+      "longTaskMs": 0,
+      "scriptBlockedShare": 0,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "longFramesOverBaseline": 0,
+    "p95OverBaseline": -0.1
+  },
+  "reducedMotion": {
+    "movingWithoutInput": 0,
+    "movingOnScroll": 0,
+    "idleNavigation": null,
+    "loadFailed": false
+  },
+  "idleRunLoadFailed": false,
+  "idleNavigation": null
+}

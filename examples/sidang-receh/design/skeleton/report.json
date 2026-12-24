@@ -1,0 +1,348 @@
+{
+  "target": ".design/skeleton.html",
+  "time": "2026-12-24T08:28:59.747Z",
+  "rules": {
+    "purple-gradient": "warn",
+    "gradient": "info",
+    "glass": "info",
+    "system-font-only": "warn",
+    "too-many-font-sizes": "warn",
+    "too-many-colours": "warn",
+    "shadow-on-everything": "warn",
+    "icon-card-row": "warn",
+    "centred-hero-two-ctas": "warn",
+    "emoji": "warn",
+    "kit-sample": "fail",
+    "table-numbers-align": "warn",
+    "table-checkbox-align": "warn",
+    "table-checkbox-target": "warn",
+    "table-truncation": "warn",
+    "table-bulk-actions": "warn",
+    "table-sticky-columns": "info"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "pageHeight": 5138,
+      "findings": [
+        {
+          "severity": "WARN",
+          "rule": "system-font-only",
+          "message": "Only a default typeface carries the page (system-ui)"
+        },
+        {
+          "severity": "WARN",
+          "rule": "headline-lines",
+          "message": "h2 runs to 4 lines",
+          "sample": [
+            "<h2> \"How a case goes\""
+          ]
+        },
+        {
+          "severity": "WARN",
+          "rule": "console-errors",
+          "message": "1 console or page errors",
+          "sample": [
+            "Failed to load resource: the server responded with a status of 404 (Not Found)"
+          ]
+        }
+      ],
+      "inventory": {
+        "families": [
+          {
+            "family": "system-ui",
+            "share": 100
+          }
+        ],
+        "typefaces": [
+          {
+            "family": "system ui",
+            "share": 100
+          }
+        ],
+        "fontSizes": [
+          158,
+          130,
+          86,
+          42,
+          17,
+          13
+        ],
+        "textColours": [
+          "#111111",
+          "#333333",
+          "#ffffff"
+        ],
+        "backgroundColours": [
+          "#bbbbbb",
+          "#ffffff",
+          "#222222",
+          "#dddddd",
+          "#cc3333"
+        ],
+        "chromaticColours": 1,
+        "colourFamilies": 1,
+        "spacing": {
+          "distinct": 8,
+          "offScale": 1,
+          "values": [
+            16,
+            24,
+            40,
+            41.5,
+            48,
+            64,
+            96,
+            160
+          ]
+        },
+        "radii": [],
+        "shadows": 0,
+        "gradients": 0,
+        "backdropBlur": 0,
+        "transitions": 0,
+        "animatedElements": 0,
+        "cls": 0
+      },
+      "screenshots": [
+        ".design/skeleton/desktop-fold.png",
+        ".design/skeleton/desktop-page-01.png",
+        ".design/skeleton/desktop-page-02.png",
+        ".design/skeleton/desktop-page-03.png",
+        ".design/skeleton/desktop-page-04.png",
+        ".design/skeleton/desktop-page-05.png",
+        ".design/skeleton/desktop-page-06.png"
+      ]
+    },
+    "tablet": {
+      "width": 768,
+      "pageHeight": 3887,
+      "findings": [
+        {
+          "severity": "WARN",
+          "rule": "system-font-only",
+          "message": "Only a default typeface carries the page (system-ui)"
+        },
+        {
+          "severity": "WARN",
+          "rule": "fixed-cover",
+          "message": "1 fixed or sticky element(s) that are not a bar cover part of every screen; make it a slim bar or let it scroll away",
+          "sample": [
+            "197x132 (13% of the screen height) <div> \"gavel\""
+          ]
+        }
+      ],
+      "inventory": {
+        "families": [
+          {
+            "family": "system-ui",
+            "share": 100
+          }
+        ],
+        "typefaces": [
+          {
+            "family": "system ui",
+            "share": 100
+          }
+        ],
+        "fontSizes": [
+          84,
+          69,
+          46,
+          42,
+          17,
+          13
+        ],
+        "textColours": [
+          "#111111",
+          "#333333",
+          "#ffffff"
+        ],
+        "backgroundColours": [
+          "#bbbbbb",
+          "#ffffff",
+          "#222222",
+          "#dddddd",
+          "#cc3333"
+        ],
+        "chromaticColours": 1,
+        "colourFamilies": 1,
+        "spacing": {
+          "distinct": 8,
+          "offScale": 1,
+          "values": [
+            16,
+            24,
+            40,
+            41.5,
+            48,
+            64,
+            96,
+            160
+          ]
+        },
+        "radii": [],
+        "shadows": 0,
+        "gradients": 0,
+        "backdropBlur": 0,
+        "transitions": 0,
+        "animatedElements": 0,
+        "cls": 0
+      },
+      "screenshots": [
+        ".design/skeleton/tablet-fold.png",
+        ".design/skeleton/tablet-page-01.png",
+        ".design/skeleton/tablet-page-02.png",
+        ".design/skeleton/tablet-page-03.png",
+        ".design/skeleton/tablet-page-04.png"
+      ]
+    },
+    "mobile": {
+      "width": 390,
+      "pageHeight": 4527,
+      "findings": [
+        {
+          "severity": "WARN",
+          "rule": "system-font-only",
+          "message": "Only a default typeface carries the page (system-ui)"
+        },
+        {
+          "severity": "WARN",
+          "rule": "fixed-cover",
+          "message": "1 fixed or sticky element(s) that are not a bar cover part of every screen; make it a slim bar or let it scroll away",
+          "sample": [
+            "350x233 (28% of the screen height) <div> \"gavel\""
+          ]
+        }
+      ],
+      "inventory": {
+        "families": [
+          {
+            "family": "system-ui",
+            "share": 100
+          }
+        ],
+        "typefaces": [
+          {
+            "family": "system ui",
+            "share": 100
+          }
+        ],
+        "fontSizes": [
+          54,
+          42,
+          38,
+          35,
+          17,
+          13
+        ],
+        "textColours": [
+          "#111111",
+          "#333333",
+          "#ffffff"
+        ],
+        "backgroundColours": [
+          "#bbbbbb",
+          "#ffffff",
+          "#222222",
+          "#dddddd",
+          "#cc3333"
+        ],
+        "chromaticColours": 1,
+        "colourFamilies": 1,
+        "spacing": {
+          "distinct": 8,
+          "offScale": 1,
+          "values": [
+            12,
+            16,
+            20,
+            24,
+            40,
+            41.5,
+            48,
+            64
+          ]
+        },
+        "radii": [],
+        "shadows": 0,
+        "gradients": 0,
+        "backdropBlur": 0,
+        "transitions": 0,
+        "animatedElements": 0,
+        "cls": 0
+      },
+      "screenshots": [
+        ".design/skeleton/mobile-fold.png",
+        ".design/skeleton/mobile-page-01.png",
+        ".design/skeleton/mobile-page-02.png",
+        ".design/skeleton/mobile-page-03.png",
+        ".design/skeleton/mobile-page-04.png",
+        ".design/skeleton/mobile-page-05.png",
+        ".design/skeleton/mobile-page-06.png"
+      ]
+    }
+  },
+  "checks": {
+    "reducedMotion": {
+      "findings": [],
+      "screenshot": ".design/skeleton/reduced-motion-fold.png"
+    },
+    "noJavaScript": {
+      "findings": [],
+      "withJs": 1019,
+      "withoutJs": 1019
+    }
+  },
+  "summary": {
+    "fail": 0,
+    "warn": 4
+  },
+  "url": "http://127.0.0.1:45011/.design/skeleton.html",
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "system-font-only",
+      "message": "Only a default typeface carries the page (system-ui)",
+      "where": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "headline-lines",
+      "message": "h2 runs to 4 lines",
+      "sample": [
+        "<h2> \"How a case goes\""
+      ],
+      "where": [
+        "desktop"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "console-errors",
+      "message": "1 console or page errors",
+      "sample": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "where": [
+        "desktop"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "fixed-cover",
+      "message": "1 fixed or sticky element(s) that are not a bar cover part of every screen; make it a slim bar or let it scroll away",
+      "sample": [
+        "197x132 (13% of the screen height) <div> \"gavel\""
+      ],
+      "where": [
+        "tablet",
+        "mobile"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "target": "index.html",
+  "time": "2026-12-24T09:05:48.113Z",
+  "brief": ".design/brief.md",
+  "dials": {
+    "layout": "wild",
+    "brand": "strong",
+    "type": "page"
+  },
+  "floors": {
+    "words": 300,
+    "sections": 7,
+    "navLinks": 3,
+    "interactions": 2,
+    "shapeShare": 0.6,
+    "layouts": 4,
+    "repeatRun": 2,
+    "brandShare": 0.7,
+    "picturesPerSection": 0.5,
+    "facts": 6,
+    "composedShare": {
+      "grid": 0,
+      "composed": 0.4,
+      "wild": 0.6
+    },
+    "brandShareBasic": 0.4
+  },
+  "measured": {
+    "words": 728,
+    "navLinks": 5,
+    "hasNav": true,
+    "hasFooter": true,
+    "footerWords": 16,
+    "interactions": {
+      "disclosure": 6,
+      "tabs": 0,
+      "range": 0,
+      "form": 4,
+      "carousel": 0,
+      "reveal": 5,
+      "map": 0,
+      "media": 0
+    },
+    "kinds": [
+      "open-close",
+      "fill-in",
+      "reveal",
+      "scroll"
+    ],
+    "sections": [
+      {
+        "top": 72,
+        "height": 1009,
+        "heading": "HE ATE 5.\nNGAKU 3.",
+        "cues": [
+          "turned element",
+          "cut shape",
+          "overlapping layers"
+        ],
+        "composed": [
+          "overlap",
+          "turned",
+          "type over picture"
+        ],
+        "pictures": 1,
+        "layout": "4col·left·pic",
+        "ground": false,
+        "brand": [
+          "evidence-tag",
+          "wrapper"
+        ]
+      },
+      {
+        "top": 1081,
+        "height": 1352,
+        "heading": "FOUR STEPS FROM ARGUMENT TO SENTENCE",
+        "cues": [
+          "turned element",
+          "cut shape"
+        ],
+        "composed": [
+          "turned"
+        ],
+        "pictures": 1,
+        "layout": "3col·left·pic",
+        "ground": false,
+        "brand": [
+          "evidence-tag",
+          "wrapper"
+        ]
+      },
+      {
+        "top": 2433,
+        "height": 1316,
+        "heading": "DEMO DOCKET: THREE OPEN CASES",
+        "cues": [
+          "cut shape",
+          "turned element"
+        ],
+        "composed": [
+          "turned",
+          "scale contrast",
+          "staggered"
+        ],
+        "pictures": 2,
+        "layout": "4col·left·pic",
+        "ground": false,
+        "brand": [
+          "wrapper",
+          "evidence-tag"
+        ]
+      },
+      {
+        "top": 3749,
+        "height": 1193,
+        "heading": "YESTERDAY’S VERDICT",
+        "cues": [
+          "turned element",
+          "cut shape",
+          "overlapping layers"
+        ],
+        "composed": [
+          "overlap",
+          "turned"
+        ],
+        "pictures": 1,
+        "layout": "4col·left·pic",
+        "ground": true,
+        "brand": [
+          "evidence-tag",
+          "wrapper",
+          "stamp"
+        ]
+      },
+      {
+        "top": 4943,
+        "height": 1061,
+        "heading": "THE SENTENCE MENU",
+        "cues": [
+          "turned element",
+          "breaks its section"
+        ],
+        "composed": [
+          "leaves its frame",
+          "turned"
+        ],
+        "pictures": 1,
+        "layout": "2col·left·pic",
+        "ground": true,
+        "brand": [
+          "stamp",
+          "evidence-tag"
+        ]
+      },
+      {
+        "top": 6003,
+        "height": 858,
+        "heading": "COURT RULES",
+        "cues": [],
+        "composed": [],
+        "pictures": 0,
+        "layout": "2col·left·text",
+        "ground": false,
+        "brand": [
+          "stamp"
+        ]
+      },
+      {
+        "top": 6862,
+        "height": 1297,
+        "heading": "GOT A CASE? FILE IT.",
+        "cues": [
+          "cut shape"
+        ],
+        "composed": [],
+        "pictures": 0,
+        "layout": "3col·left·text",
+        "ground": true,
+        "brand": [
+          "wrapper"
+        ]
+      }
+    ],
+    "facts": [
+      "price",
+      "platform",
+      "verdict",
+      "filing",
+      "sentences",
+      "jury",
+      "privacy",
+      "contact"
+    ],
+    "height": 8402
+  },
+  "rows": [
+    {
+      "id": "content",
+      "name": "Enough content to be a real page",
+      "got": "728 words, 7 sections, navigation with 5 links, footer with 16 words",
+      "floor": "300+ words, 7+ sections, navigation with 3+ links, a footer with contact",
+      "ok": true,
+      "fix": "Add the sections a visitor expects from this kind of business (what it is, the offer in full, how it works, the place and hours, the people, proof, questions, contact), a navigation bar and a footer with contact and hours",
+      "source": "owner 2: \"content terlalu sedikit sehingga nampak seperti lo fidelity\""
+    },
+    {
+      "id": "facts",
+      "name": "The facts a visitor needs",
+      "got": "8 of 8 facts on the page; 8 listed",
+      "floor": "6+ facts listed, every one with a value on the page (data-fact)",
+      "ok": true,
+      "fix": "Put each missing fact where a visitor looks for it (hours and address near the action and in the footer; facilities in their own section) and mark it data-fact=\"<id>\"",
+      "source": "owner 5"
+    },
+    {
+      "id": "interaction",
+      "name": "Something to operate",
+      "got": "4 kind(s): open-close, fill-in, reveal, scroll",
+      "floor": "2+ kinds of interaction with a purpose, one of them operated by the visitor (not only scroll)",
+      "ok": true,
+      "fix": "Add interactions from the subject (motion.mjs list, kit.mjs list): a schedule or price the visitor sets, a card that reveals the result, steps that build on scroll; each with its purpose in the spec",
+      "source": "owner 3: \"tidak ada interaksi experience\""
+    },
+    {
+      "id": "shape",
+      "name": "Shape and depth, not flat rectangles",
+      "got": "6 of 7 sections have a shape or depth cue (turned element, cut shape, overlapping layers, breaks its section)",
+      "floor": "60% of sections with at least one: a round, arched or cut shape, a turned element, overlapping layers, something that breaks its frame, a drawing (a shadow on a rectangle does not count)",
+      "ok": true,
+      "fix": "Use the brand kit's shape language in every section: frames that are not rectangles, pictures that overlap or leave their frame, layers, a drawn object; rectangles in a row are the failure",
+      "source": "owner 1: \"semua element terasa flat, permainan rectangle tidak menarik\""
+    },
+    {
+      "id": "layout",
+      "name": "A layout that changes",
+      "got": "5 different section layouts in 7 sections; the same layout up to 2 times in a row",
+      "floor": "4+ different layouts, the same one at most 2 times in a row",
+      "ok": true,
+      "fix": "Give each section its own composition (split, full-bleed picture, list beside a sticky picture, statement, grid, table): change the columns, the alignment, the ground and where the picture sits",
+      "source": "owner 4: \"layout terasa flat dan monoton\""
+    },
+    {
+      "id": "composition",
+      "name": "Composed, not only rows and columns",
+      "got": "5 of 7 sections are composed (overlap, turned, type over picture, scale contrast, staggered, leaves its frame); layout dial \"wild\"",
+      "floor": "60% of sections with at least one: pictures at clearly different scales, staggered pictures, overlap, something that leaves its frame, a turned element, large type over a picture, a pinned or sideways chapter",
+      "ok": true,
+      "fix": "Rebuild sections with the compositions of rules/composition.md (scale-scatter, offset-pair, type-over-picture, window-open, checker-fields, stepped-drift…): equal cards in a row are the generic layout the owner rejected",
+      "source": "owner 2026-11-16: \"terpaku pada aturan row column… harus lebih wild secara layout\""
+    },
+    {
+      "id": "brand",
+      "name": "The brand in every section",
+      "got": "7 of 7 sections carry a brand element (data-brand: evidence-tag, wrapper, stamp); brand dial \"strong\"",
+      "floor": "70% of sections carry an element of the brand kit, marked data-brand=\"<element>\"",
+      "ok": true,
+      "fix": "Carry the brand kit's hero and supporting elements into every section, the price, the questions and the footer included, and mark each use data-brand=\"<element name>\" (brand/method.md → Rules of use)",
+      "source": "owner 4: \"saya tidak mendapatkan esensi brand\""
+    },
+    {
+      "id": "pictures",
+      "name": "Pictures down the page",
+      "got": "6 picture(s) in 7 sections",
+      "floor": "at least one picture for every two sections (photographs, drawings or designed placeholders)",
+      "ok": true,
+      "fix": "Add pictures by the path chosen at the brief (rules/illustration.md): photographs that pass the quality bar, designed placeholders (placeholder.mjs), drawings of the subject",
+      "source": "owner 2026-11-12: \"perbedaan besar ketika ada image or not\""
+    }
+  ],
+  "missed": 0
+}

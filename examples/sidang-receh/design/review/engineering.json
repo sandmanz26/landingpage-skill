@@ -1,0 +1,125 @@
+{
+  "reviewer": "head-of-engineering",
+  "kind": "ai",
+  "independent": true,
+  "time": "2026-12-24T09:00:00Z",
+  "verdict": "fix",
+  "stack": "static HTML + CSS + vanilla JS (no component library)",
+  "budget": {
+    "target": "≤ 1,000 KB first load, images ≤ 130 KB each, JS ≤ 12 KB",
+    "measured": "748 KB all files (html 19.4, css 24.1, js 5.5, fonts 106.2, images 592.9, favicon 0.3); eager first load ≈ 280 KB (5 of 6 images are loading=lazy); largest image 124.4 KB (exhibit-gorengan.webp, 127,362 B); JS 5.5 KB",
+    "ok": true
+  },
+  "findings": [
+    {
+      "id": "ENG1",
+      "severity": "major",
+      "area": "tokens",
+      "where": "styles.css:6",
+      "issue": "--paper-2 is #F7F4EC in the code but #E4DFD3 in spec.md → Tokens; the sheet, .btn-paper and the sentence-photo border all render a colour the spec does not have (spec and code disagree on the source of truth)",
+      "fix": "Decide which value is meant; set the same value in spec.md → Tokens and :root (and log the decision if the lighter sheet was chosen at build)",
+      "status": "fixed"
+    },
+    {
+      "id": "ENG2",
+      "severity": "major",
+      "area": "tokens",
+      "where": "styles.css:131,177 (#fff), 192,294 (#CFC9BB), 222 (#FF6A55), 68-70,127,231 (rgba ink and grease alphas); index.html:24 (fill=\"#2F6B2A\")",
+      "issue": "Spec says 'tokens only', yet 6 hard-coded colours sit outside :root, including an off-palette red #FF6A55 for the first verdict on the dark ground and #CFC9BB written twice",
+      "fix": "Add --white (or --field), --paper-dim:#CFC9BB, --red-on-ink:#FF6A55, --ink-a25/--ink-a35 (or color-mix(in srgb, var(--ink) 25%, transparent)), list them in spec.md → Tokens, and use fill=\"var(--green)\" or currentColor-style class in the SVG symbol",
+      "status": "fixed"
+    },
+    {
+      "id": "ENG3",
+      "severity": "minor",
+      "area": "a11y-code",
+      "where": "index.html:266, app.js:88",
+      "issue": "The character counter is aria-live=polite and is rewritten on every keystroke, so a screen reader announces '279 characters left', '278…' while the user types",
+      "fix": "Drop aria-live from #f-count, link it with aria-describedby on #f-charge, and announce only at thresholds (e.g. 20 left and 0) through a separate live region",
+      "status": "fixed"
+    },
+    {
+      "id": "ENG4",
+      "severity": "minor",
+      "area": "a11y-code",
+      "where": "app.js:80, index.html:274",
+      "issue": "Ticking a third chip in the filing form is silently undone: limit() is called without a message, so keyboard and screen-reader users get no reason why the box will not stay checked (the menu above does say it)",
+      "fix": "Pass a say callback that writes 'Two sentences at most. Untick one first.' into .form-msg (already aria-live)",
+      "status": "fixed"
+    },
+    {
+      "id": "ENG5",
+      "severity": "minor",
+      "area": "a11y-code",
+      "where": "index.html:73,261,265; app.js:42-50,89-98",
+      "issue": "Errors are shown in a live region and focus moves, but the invalid field gets no aria-invalid and the message is not tied to it with aria-describedby, so on re-focus the field reads without its error",
+      "fix": "Set aria-invalid=\"true\" and aria-describedby pointing to .notify-msg / .form-msg (give them ids) on the missing field; clear both when fixed",
+      "status": "fixed"
+    },
+    {
+      "id": "ENG6",
+      "severity": "minor",
+      "area": "a11y-code",
+      "where": "index.html:158",
+      "issue": "aria-label on a plain <div class=\"chat\"> (no role) is ignored by most screen readers (ARIA 1.2 prohibits naming generic), so 'Evidence: the chat' is never heard",
+      "fix": "role=\"group\" on the div, or make it a <figure> with a visually-hidden <figcaption>",
+      "status": "fixed"
+    },
+    {
+      "id": "ENG7",
+      "severity": "minor",
+      "area": "a11y-code",
+      "where": "styles.css:48,200,259,358",
+      "issue": "Reduced motion is handled for entrances, stamps, tally and scroll, but the phone bar slide-in (translateY 110%), the FAQ '+' rotation and the button press translate still animate under prefers-reduced-motion: reduce",
+      "fix": "Add to the existing reduce block: .phone-bar, summary::after, .btn, .stamp-btn { transition-duration: 0s } (or opacity only for the bar)",
+      "status": "fixed"
+    },
+    {
+      "id": "ENG8",
+      "severity": "minor",
+      "area": "security",
+      "where": "index.html:70,258",
+      "issue": "Both forms have no action/method; without JS (script fails or is blocked) they submit by GET to the same URL and put the email/WhatsApp number and the case text in the address bar, history and server logs",
+      "fix": "Add method=\"post\" and an action (or action=\"#\" with a no-JS note) until the real endpoint exists",
+      "status": "fixed"
+    },
+    {
+      "id": "ENG9",
+      "severity": "minor",
+      "area": "performance",
+      "where": "index.html:51,86,123,141,180,228; styles.css:2-3",
+      "issue": "One 895-900 px source per picture, no srcset/sizes: a phone that shows the hero photo at ~290 CSS px still downloads 124 KB; the hero h1 font (Anton, 18 KB) is not preloaded, so the LCP headline swaps late",
+      "fix": "Export 480 w variants and add srcset/sizes (≈ -40% image bytes on phones); <link rel=\"preload\" href=\"fonts/anton-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>",
+      "status": "open"
+    },
+    {
+      "id": "ENG10",
+      "severity": "minor",
+      "area": "maintainability",
+      "where": "styles.css:328,339,338+341,345+352,147; app.js:12,23",
+      "issue": "Phone layout depends on '.grid > * { grid-column/grid-row !important }' then another !important on .hero-photo; .step and .case-small are each declared twice in the same media block; .step:nth-child(1) comes after 2-4; the inner 'const bar' (tally) shadows the outer 'bar' (phone bar); 1440px is written 3 times; stamp-land timing (420/460 ms, cubic-bezier(.2,.9,.3,1.25)) is repeated 3 times instead of tokens; .stamp-btn uses 1.0625rem instead of var(--step-0); .logo 1.3rem is off-scale; data-progress=\"through\" on .how is read by no CSS or JS",
+      "fix": "Merge the duplicate rules, add --max:1440px, --dur-stamp and --ease-stamp, rename the inner bar to tallyBar, use var(--step-0)/var(--step-1), and drop or wire data-progress",
+      "status": "open"
+    },
+    {
+      "id": "ENG11",
+      "severity": "minor",
+      "area": "responsive",
+      "where": "styles.css:331,356",
+      "issue": "On phones the header nav is display:none and the phone bar stays hidden until the hero case has scrolled away, so the first screen has no 'File a case' link at all (the one action in the brief); no fixed widths break reflow otherwise",
+      "fix": "Keep the header 'File a case' button visible on phones (only hide the text links), or add a text link to #file in .hero-note",
+      "status": "fixed"
+    }
+  ],
+  "keep": [
+    "Semantic skeleton is right: header/nav(aria-label)/main/section(aria-labelledby)/article/footer, one h1, h2 per section, h3 inside, ol for steps, fieldset+legend for both checkbox groups, details/summary for the FAQ",
+    "Every input has a real <label for>; vote pairs are role=group with a name and aria-pressed; the reveal button has aria-expanded + aria-controls and the closed panel is visibility:hidden (not focusable)",
+    "Visible focus is defined (3 px red outline, offset 3) for buttons, inputs, summary, nav links and the hidden-checkbox labels via :focus-within; the red outline stays ≥ 3:1 on paper and on ink",
+    "Every image has width/height, a descriptive alt and data-generated; only the hero image is eager with fetchpriority=high, the rest are lazy",
+    "Fonts are self-hosted woff2 with font-display:swap; no third-party request, no tracker, no CDN",
+    "JS is 5.5 KB, deferred, IIFE-scoped, degrades without IntersectionObserver, and makes no network call",
+    "Security basics clean: no secrets or keys, no target=_blank, no external URLs, only a mailto link; textContent everywhere (no innerHTML)",
+    "Layout uses a 12→4 column grid with minmax(0,1fr), percentages and clamp() type; no fixed pixel widths that block reflow"
+  ],
+  "method": "Read brief.md, spec.md (Tokens, Council), inspect/report.json (summary, findings), council.md → The engineering review; read index.html, styles.css, app.js in full; listed file sizes with ls -l (KB = 1024 B); grepped styles.css for hex/rgba and rem/px/ms literals, the HTML for fill colours, and all sources for target=_blank, key/secret/token strings and URLs. Not verified: rendering, contrast measured only by hand for the focus outline (red on ink ≈ 3.2:1), real screen-reader output, no-JS behaviour (reasoned from markup), transfer sizes over the network (compression not measured), fonts/ and img/ contents beyond their sizes."
+}

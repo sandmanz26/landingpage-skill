@@ -1,0 +1,563 @@
+{
+  "target": "index.html",
+  "time": "2026-12-24T09:04:32.077Z",
+  "rules": {
+    "purple-gradient": "warn",
+    "gradient": "info",
+    "glass": "info",
+    "system-font-only": "warn",
+    "too-many-font-sizes": "warn",
+    "too-many-colours": "warn",
+    "shadow-on-everything": "warn",
+    "icon-card-row": "warn",
+    "centred-hero-two-ctas": "warn",
+    "emoji": "warn",
+    "kit-sample": "fail",
+    "table-numbers-align": "warn",
+    "table-checkbox-align": "warn",
+    "table-checkbox-target": "warn",
+    "table-truncation": "warn",
+    "table-bulk-actions": "warn",
+    "table-sticky-columns": "info"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "pageHeight": 8402,
+      "findings": [
+        {
+          "severity": "INFO",
+          "rule": "placeholder-logo",
+          "message": "2 placeholder wordmark(s): list them in the deliver report as a placeholder to replace with a designer's logo",
+          "sample": [
+            "<a> \"Sidang Receh\"",
+            "<a> \"Sidang Receh\""
+          ]
+        },
+        {
+          "severity": "INFO",
+          "rule": "sample-ui",
+          "message": "5 element(s) carry sample data (data-sample): list them in the deliver report as sample UI to replace with the real product",
+          "sample": [
+            "<article> \"Case 0412 Rp4.500 on trial The people v. @bakwan.b\"",
+            "<article> \"Exhibit B Case 0409 · The people v. @cable.keeper \"",
+            "<article> \"Exhibit C Case 0410 · “I only took a sip” One es t\""
+          ]
+        },
+        {
+          "severity": "INFO",
+          "rule": "generated-image",
+          "message": "6 AI-generated draft picture(s) (data-generated): say so in the deliver report and replace them before launch",
+          "sample": [
+            "Exhibit A: a sheet of oily newspaper with five round grease stains, crumbs and one green chili, but no snacks left",
+            "A worn wok spatula lying across a wooden judge's sound block, used as a gavel",
+            "Exhibit B: a frayed white phone charger with a brown evidence tag",
+            "Exhibit C: a half-drunk glass of iced sweet tea with two straws",
+            "Exhibit D: a box of martabak manis cut into pieces with chocolate and peanut filling, one piece missing, a yellow evidence marker in the gap"
+          ]
+        },
+        {
+          "severity": "INFO",
+          "rule": "gradient",
+          "message": "12 gradient backgrounds"
+        },
+        {
+          "severity": "WARN",
+          "rule": "shadow-on-everything",
+          "message": "8 boxes carry a drop shadow"
+        }
+      ],
+      "inventory": {
+        "families": [
+          {
+            "family": "Archivo",
+            "share": 84
+          },
+          {
+            "family": "Anton",
+            "share": 16
+          }
+        ],
+        "typefaces": [
+          {
+            "family": "archivo",
+            "share": 84
+          },
+          {
+            "family": "anton",
+            "share": 16
+          }
+        ],
+        "fontSizes": [
+          166,
+          92,
+          63,
+          36,
+          23,
+          17,
+          14
+        ],
+        "textColours": [
+          "#17150f",
+          "#eeebe3",
+          "#4a463d",
+          "#a51e13",
+          "#ff6a55",
+          "#cfc9bb",
+          "#c8261a",
+          "#f6d323"
+        ],
+        "backgroundColours": [
+          "#17150f",
+          "#eeebe3",
+          "#ffffff",
+          "#f6d323",
+          "#f7f4ec",
+          "#c8261a"
+        ],
+        "chromaticColours": 5,
+        "colourFamilies": 2,
+        "spacing": {
+          "distinct": 19,
+          "offScale": 10,
+          "values": [
+            2,
+            3,
+            4,
+            6,
+            6.5,
+            8,
+            10,
+            11.5,
+            12,
+            13,
+            14,
+            16,
+            22,
+            24,
+            32,
+            40,
+            64,
+            66.5,
+            128
+          ]
+        },
+        "radii": [
+          "999px",
+          "50%",
+          "18px"
+        ],
+        "shadows": 8,
+        "gradients": 12,
+        "backdropBlur": 0,
+        "transitions": 34,
+        "animatedElements": 9,
+        "cls": 0
+      },
+      "screenshots": [
+        ".design/inspect/desktop-fold.png",
+        ".design/inspect/desktop-page-01.png",
+        ".design/inspect/desktop-page-02.png",
+        ".design/inspect/desktop-page-03.png",
+        ".design/inspect/desktop-page-04.png",
+        ".design/inspect/desktop-page-05.png",
+        ".design/inspect/desktop-page-06.png",
+        ".design/inspect/desktop-page-07.png",
+        ".design/inspect/desktop-page-08.png",
+        ".design/inspect/desktop-page-09.png",
+        ".design/inspect/desktop-page-10.png"
+      ]
+    },
+    "tablet": {
+      "width": 768,
+      "pageHeight": 8698,
+      "findings": [
+        {
+          "severity": "INFO",
+          "rule": "placeholder-logo",
+          "message": "2 placeholder wordmark(s): list them in the deliver report as a placeholder to replace with a designer's logo",
+          "sample": [
+            "<a> \"Sidang Receh\"",
+            "<a> \"Sidang Receh\""
+          ]
+        },
+        {
+          "severity": "INFO",
+          "rule": "sample-ui",
+          "message": "5 element(s) carry sample data (data-sample): list them in the deliver report as sample UI to replace with the real product",
+          "sample": [
+            "<article> \"Case 0412 Rp4.500 on trial The people v. @bakwan.b\"",
+            "<article> \"Exhibit B Case 0409 · The people v. @cable.keeper \"",
+            "<article> \"Exhibit C Case 0410 · “I only took a sip” One es t\""
+          ]
+        },
+        {
+          "severity": "INFO",
+          "rule": "generated-image",
+          "message": "6 AI-generated draft picture(s) (data-generated): say so in the deliver report and replace them before launch",
+          "sample": [
+            "Exhibit A: a sheet of oily newspaper with five round grease stains, crumbs and one green chili, but no snacks left",
+            "A worn wok spatula lying across a wooden judge's sound block, used as a gavel",
+            "Exhibit B: a frayed white phone charger with a brown evidence tag",
+            "Exhibit C: a half-drunk glass of iced sweet tea with two straws",
+            "Exhibit D: a box of martabak manis cut into pieces with chocolate and peanut filling, one piece missing, a yellow evidence marker in the gap"
+          ]
+        },
+        {
+          "severity": "INFO",
+          "rule": "gradient",
+          "message": "12 gradient backgrounds"
+        },
+        {
+          "severity": "WARN",
+          "rule": "shadow-on-everything",
+          "message": "8 boxes carry a drop shadow"
+        }
+      ],
+      "inventory": {
+        "families": [
+          {
+            "family": "Archivo",
+            "share": 84
+          },
+          {
+            "family": "Anton",
+            "share": 16
+          }
+        ],
+        "typefaces": [
+          {
+            "family": "archivo",
+            "share": 84
+          },
+          {
+            "family": "anton",
+            "share": 16
+          }
+        ],
+        "fontSizes": [
+          88,
+          49,
+          34,
+          26,
+          20,
+          17,
+          14
+        ],
+        "textColours": [
+          "#17150f",
+          "#eeebe3",
+          "#4a463d",
+          "#a51e13",
+          "#ff6a55",
+          "#cfc9bb",
+          "#c8261a",
+          "#f6d323"
+        ],
+        "backgroundColours": [
+          "#17150f",
+          "#eeebe3",
+          "#ffffff",
+          "#f6d323",
+          "#f7f4ec",
+          "#c8261a"
+        ],
+        "chromaticColours": 5,
+        "colourFamilies": 2,
+        "spacing": {
+          "distinct": 19,
+          "offScale": 10,
+          "values": [
+            2,
+            3,
+            3.5,
+            4,
+            5.5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            14,
+            16,
+            22,
+            24,
+            32,
+            35.5,
+            40,
+            64,
+            128
+          ]
+        },
+        "radii": [
+          "999px",
+          "50%",
+          "18px"
+        ],
+        "shadows": 8,
+        "gradients": 12,
+        "backdropBlur": 0,
+        "transitions": 31,
+        "animatedElements": 9,
+        "cls": 0
+      },
+      "screenshots": [
+        ".design/inspect/tablet-fold.png",
+        ".design/inspect/tablet-page-01.png",
+        ".design/inspect/tablet-page-02.png",
+        ".design/inspect/tablet-page-03.png",
+        ".design/inspect/tablet-page-04.png",
+        ".design/inspect/tablet-page-05.png",
+        ".design/inspect/tablet-page-06.png",
+        ".design/inspect/tablet-page-07.png",
+        ".design/inspect/tablet-page-08.png",
+        ".design/inspect/tablet-page-09.png"
+      ]
+    },
+    "mobile": {
+      "width": 390,
+      "pageHeight": 10674,
+      "findings": [
+        {
+          "severity": "INFO",
+          "rule": "placeholder-logo",
+          "message": "2 placeholder wordmark(s): list them in the deliver report as a placeholder to replace with a designer's logo",
+          "sample": [
+            "<a> \"Sidang Receh\"",
+            "<a> \"Sidang Receh\""
+          ]
+        },
+        {
+          "severity": "INFO",
+          "rule": "sample-ui",
+          "message": "5 element(s) carry sample data (data-sample): list them in the deliver report as sample UI to replace with the real product",
+          "sample": [
+            "<article> \"Case 0412 Rp4.500 on trial The people v. @bakwan.b\"",
+            "<article> \"Exhibit B Case 0409 · The people v. @cable.keeper \"",
+            "<article> \"Exhibit C Case 0410 · “I only took a sip” One es t\""
+          ]
+        },
+        {
+          "severity": "INFO",
+          "rule": "generated-image",
+          "message": "6 AI-generated draft picture(s) (data-generated): say so in the deliver report and replace them before launch",
+          "sample": [
+            "Exhibit A: a sheet of oily newspaper with five round grease stains, crumbs and one green chili, but no snacks left",
+            "A worn wok spatula lying across a wooden judge's sound block, used as a gavel",
+            "Exhibit B: a frayed white phone charger with a brown evidence tag",
+            "Exhibit C: a half-drunk glass of iced sweet tea with two straws",
+            "Exhibit D: a box of martabak manis cut into pieces with chocolate and peanut filling, one piece missing, a yellow evidence marker in the gap"
+          ]
+        },
+        {
+          "severity": "INFO",
+          "rule": "gradient",
+          "message": "12 gradient backgrounds"
+        },
+        {
+          "severity": "WARN",
+          "rule": "shadow-on-everything",
+          "message": "7 boxes carry a drop shadow"
+        }
+      ],
+      "inventory": {
+        "families": [
+          {
+            "family": "Archivo",
+            "share": 84
+          },
+          {
+            "family": "Anton",
+            "share": 16
+          }
+        ],
+        "typefaces": [
+          {
+            "family": "archivo",
+            "share": 84
+          },
+          {
+            "family": "anton",
+            "share": 16
+          }
+        ],
+        "fontSizes": [
+          58,
+          42,
+          32,
+          26,
+          21,
+          20,
+          17,
+          14
+        ],
+        "textColours": [
+          "#17150f",
+          "#eeebe3",
+          "#4a463d",
+          "#a51e13",
+          "#ff6a55",
+          "#cfc9bb",
+          "#c8261a",
+          "#f6d323"
+        ],
+        "backgroundColours": [
+          "#17150f",
+          "#eeebe3",
+          "#ffffff",
+          "#f6d323",
+          "#f7f4ec",
+          "#c8261a"
+        ],
+        "chromaticColours": 5,
+        "colourFamilies": 2,
+        "spacing": {
+          "distinct": 22,
+          "offScale": 10,
+          "values": [
+            2,
+            2.5,
+            3,
+            3.5,
+            4,
+            4.5,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            20,
+            22,
+            24,
+            32,
+            33.5,
+            40,
+            64,
+            76,
+            80,
+            96
+          ]
+        },
+        "radii": [
+          "999px",
+          "50%",
+          "18px"
+        ],
+        "shadows": 8,
+        "gradients": 12,
+        "backdropBlur": 0,
+        "transitions": 30,
+        "animatedElements": 10,
+        "cls": 0.024
+      },
+      "screenshots": [
+        ".design/inspect/mobile-fold.png",
+        ".design/inspect/mobile-page-01.png",
+        ".design/inspect/mobile-page-02.png",
+        ".design/inspect/mobile-page-03.png",
+        ".design/inspect/mobile-page-04.png",
+        ".design/inspect/mobile-page-05.png",
+        ".design/inspect/mobile-page-06.png",
+        ".design/inspect/mobile-page-07.png",
+        ".design/inspect/mobile-page-08.png",
+        ".design/inspect/mobile-page-09.png",
+        ".design/inspect/mobile-page-10.png",
+        ".design/inspect/mobile-page-11.png",
+        ".design/inspect/mobile-page-12.png",
+        ".design/inspect/mobile-page-13.png"
+      ]
+    }
+  },
+  "checks": {
+    "reducedMotion": {
+      "findings": [],
+      "screenshot": ".design/inspect/reduced-motion-fold.png"
+    },
+    "noJavaScript": {
+      "findings": [],
+      "withJs": 4336,
+      "withoutJs": 4480
+    }
+  },
+  "summary": {
+    "fail": 0,
+    "warn": 2
+  },
+  "url": "http://127.0.0.1:46149/index.html",
+  "findings": [
+    {
+      "severity": "INFO",
+      "rule": "placeholder-logo",
+      "message": "2 placeholder wordmark(s): list them in the deliver report as a placeholder to replace with a designer's logo",
+      "sample": [
+        "<a> \"Sidang Receh\"",
+        "<a> \"Sidang Receh\""
+      ],
+      "where": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "sample-ui",
+      "message": "5 element(s) carry sample data (data-sample): list them in the deliver report as sample UI to replace with the real product",
+      "sample": [
+        "<article> \"Case 0412 Rp4.500 on trial The people v. @bakwan.b\"",
+        "<article> \"Exhibit B Case 0409 · The people v. @cable.keeper \"",
+        "<article> \"Exhibit C Case 0410 · “I only took a sip” One es t\""
+      ],
+      "where": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "generated-image",
+      "message": "6 AI-generated draft picture(s) (data-generated): say so in the deliver report and replace them before launch",
+      "sample": [
+        "Exhibit A: a sheet of oily newspaper with five round grease stains, crumbs and one green chili, but no snacks left",
+        "A worn wok spatula lying across a wooden judge's sound block, used as a gavel",
+        "Exhibit B: a frayed white phone charger with a brown evidence tag",
+        "Exhibit C: a half-drunk glass of iced sweet tea with two straws",
+        "Exhibit D: a box of martabak manis cut into pieces with chocolate and peanut filling, one piece missing, a yellow evidence marker in the gap"
+      ],
+      "where": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ]
+    },
+    {
+      "severity": "INFO",
+      "rule": "gradient",
+      "message": "12 gradient backgrounds",
+      "where": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "shadow-on-everything",
+      "message": "8 boxes carry a drop shadow",
+      "where": [
+        "desktop",
+        "tablet"
+      ]
+    },
+    {
+      "severity": "WARN",
+      "rule": "shadow-on-everything",
+      "message": "7 boxes carry a drop shadow",
+      "where": [
+        "mobile"
+      ]
+    }
+  ]
+}

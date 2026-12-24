@@ -1,0 +1,48 @@
+{
+  "juror": "verifier",
+  "kind": "ai",
+  "method": "Round-2 check from the inspect pack only: digest.md, desktop-fold.png, mobile-fold.png, sheet-desktop.png, sheet-mobile.png, plus two static captures (verdict-open.png after 'Stamp the verdict', form-sent.png after 'Send the summons'). Code not seen. Motion of the stamp (the slam) and the hero card after a vote were not captured, so both are unverified.",
+  "checks": [
+    {
+      "problem": 1,
+      "verdict": "partly",
+      "evidence": "verdict-open.png: a rough, distressed red 'GUILTY AS FRIED' stamp, rotated, now crosses the case card. That part is fixed: it no longer reads as a clean label. But it is a thin outline at low opacity, about 470px on a 540px card, and it sits right on the title 'THE LAST PIECE OF MARTABAK' and the charge line, so neither the stamp nor the title reads cleanly. It looks like a watermark, not a slam. The slam motion is unverified (static capture). The vote stamp is unverified too: the digest only lists the text 'VOTED' on each case, and there is no capture of the hero after a vote."
+    },
+    {
+      "problem": 2,
+      "verdict": "fixed (copy contradiction); placement weak",
+      "evidence": "Digest text below the vote buttons: 'Came through a friend's link? Your vote sits in the friends' gallery: shown, not counted. Strangers decide. Judge a stranger's case.' This now matches the rule 'Strangers judge. Friends sit in the gallery.' and gives the visitor somewhere to go next. But the fold still says 'Take a seat. Your verdict?', and the gallery note falls below the fold: the desktop fold cuts it off mid-line, and on mobile it is on page-02. So a link visitor votes first and learns afterwards that the vote doesn't count."
+    },
+    {
+      "problem": 3,
+      "verdict": "partly",
+      "evidence": "Reassurance was added: 'One message, then nothing else. Or keep this page open: the verdict appears right here.' with a 'WhatsApp number or email' field (mobile-page-02). It is still below the fold (13% on desktop; second screen on mobile). The growth loop was added: form-sent.png shows a 'SUMMONS READY' stamp, an honest 'Demo: nothing was sent' line, and 'Copy the summons link' / 'Send on WhatsApp'. But sheet-mobile page-13 and sheet-desktop page-10 show those share buttons before the summons is sent, and in form-sent.png the SUMMONS READY stamp lies over the right end of the nickname input."
+    }
+  ],
+  "scores": {
+    "craft": 6,
+    "distinctiveness": 8,
+    "business": 7,
+    "customer": 7
+  },
+  "reasons": {
+    "craft": "Gains: torn-paper card edges with faint ruled lines (closer to wrapper paper), and the stamp now has ink texture. Collisions remain: the verdict stamp sits on its title, the summons stamp sits on an input, and the translucent beige circles are still there and still overlap text (hero card over '@BAKWAN.BOY', the verdict card, the form). The empty patch under the hero paragraph on desktop is still there (left column, below about y=650). The inspector warns that 14 boxes carry drop shadows. Still 6.",
+    "distinctiveness": "The rough red stamp is now the signature device and suits the court idea. Together with the yellow '5/3' highlight, the photographed food exhibits, the black verdict band and the yellow sentence menu, the page could not be mistaken for a template. Up from 7.",
+    "business": "Both levers now exist: notify with reassurance, and share after filing on WhatsApp or by copying the link. They are weakened by placement (notify below the fold) and by share buttons that show before there is anything to share. The sticky mobile bar 'Vote on a case / File a case' helps. Held at 7.",
+    "customer": "The contradiction for link visitors is now stated honestly and resolved, with a redirect to strangers' cases. The 'Demo: nothing was sent' line is honest. But the first-screen line still invites a vote that will not count, and the explanation comes after the vote. Held at 7."
+  },
+  "problems": [
+    "The stamp, the payoff, still fights the type. In verdict-open.png the thin, translucent 'GUILTY AS FRIED' outline lies on the case title, so neither reads. In form-sent.png 'SUMMONS READY' covers the nickname input. Make the stamp solid ink, heavier and larger (about 60-70% of card width, higher opacity), and land it on a cleared zone or knock the title back to about 40% under it. Then capture the hero after a vote to prove the same stamp lands there (currently unverified).",
+    "The link visitor learns the rules after acting. The fold says 'Take a seat. Your verdict?', while 'friends' gallery: shown, not counted' and 'Notify me' sit below the fold on both viewports. Rewrite the line above the buttons to say the gallery role up front (e.g. 'You're in the gallery. Show your side; strangers decide.'). After a vote, put a one-tap notify (WhatsApp) right under the result bar instead of a separate block further down.",
+    "Leftover craft from round 1, still visible: (a) the translucent beige circles on the hero card, verdict card and form still read as placeholders and overlap text; remove them or make them clearly grease and keep them off text. (b) The empty patch under the hero paragraph on desktop; fill it with the court strip or move the case card up. (c) 'Copy the summons link' / 'Send on WhatsApp' show before sending; hide them until the summons is ready. (d) Cut the drop shadows from 14 boxes to the few that are meant to lift (the inspector warning)."
+  ],
+  "keep": [
+    "The 'HE ATE 5. NGAKU 3.' headline with the yellow number blocks",
+    "The photographed food exhibits with yellow EXHIBIT tags",
+    "The rough red stamp as the signature device, extended to SUMMONS READY",
+    "The friends' gallery rule and 'Judge a stranger's case' redirect",
+    "The 'Demo: nothing was sent' honesty after filing, and the WhatsApp share",
+    "The black verdict band and yellow sentence menu as section rhythm",
+    "The sticky mobile bar 'Vote on a case / File a case'"
+  ]
+}

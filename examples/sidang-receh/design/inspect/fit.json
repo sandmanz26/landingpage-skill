@@ -1,0 +1,38 @@
+{
+  "targets": ".design/targets.json",
+  "rows": [
+    {
+      "dial": "colour",
+      "want": "bold: 4+ flat colour families with roles",
+      "got": "2 colour families (5 values), 12 gradients",
+      "ok": false,
+      "why": "team Prefer: bold flat colour"
+    },
+    {
+      "dial": "type",
+      "want": "display ÷ body ≥ 10",
+      "got": "166/23px = ×7.2",
+      "ok": false
+    },
+    {
+      "dial": "imagery",
+      "want": "photo",
+      "got": "16 photos, 0 illustrations, 0 videos",
+      "ok": true
+    },
+    {
+      "dial": "motion",
+      "want": "story",
+      "got": "no library, 0 sticky panels, up to 3 moving on scroll",
+      "ok": true
+    },
+    {
+      "dial": "always",
+      "want": "a price near the main action",
+      "got": "Rp4.500, Rp100.000,",
+      "ok": true,
+      "why": "team Always rule"
+    }
+  ],
+  "missed": 2
+}

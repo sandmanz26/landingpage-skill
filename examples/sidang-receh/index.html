@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidang Receh: the small-change court</title>
+<meta name="description" content="File a case too small for anywhere else. Strangers sit as the jury, the loser serves a silly sentence. Free, in the browser. Not a real court.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="seal" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="94" fill="none" stroke="currentColor" stroke-width="6"/>
+      <circle cx="100" cy="100" r="66" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path id="ring" d="M100 100 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0" fill="none"/>
+      <text font-family="Anton, Impact, sans-serif" font-size="19" letter-spacing="3.2" fill="currentColor"><textPath href="#ring">SIDANG RECEH · THE SMALL-CHANGE COURT ·</textPath></text>
+      <g transform="rotate(-28 100 100)">
+        <rect x="84" y="52" width="32" height="40" rx="6" fill="currentColor"/>
+        <rect x="96" y="92" width="8" height="54" rx="4" fill="currentColor"/>
+      </g>
+      <path d="M118 132c10-4 18-14 20-28 1-4 6-4 6 0-1 18-12 32-26 34-4 1-5-4 0-6z" style="fill: var(--green)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <a class="logo" href="#top" data-placeholder-logo data-brand="seal" aria-label="Sidang Receh, home">
+    <svg class="logo-seal" aria-hidden="true"><use href="#seal"/></svg>
+    <span>Sidang Receh</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#docket">The docket</a>
+    <a href="#how">How it works</a>
+    <a href="#sentences">Sentences</a>
+    <a href="#rules">Rules</a>
+    <a class="btn btn-ink nav-file" href="#file">File a case</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 1. Hero: the open case -->
+  <section class="hero grid" aria-labelledby="charge" data-brand="wrapper">
+    <h1 id="charge" class="hero-charge m-e1"><span>He ate <mark>5</mark>.</span> <span>Ngaku <mark>3</mark>.</span></h1>
+    <div class="hero-intro m-e2">
+      <p class="hero-sub">Sidang Receh is the small-change court. You bring a case too small for anywhere else, strangers sit as the jury, and the loser serves a silly sentence.</p>
+      <p class="hero-note"><span data-fact="price">Free to vote and to file.</span> <span data-fact="platform">No app, it runs in your phone’s browser.</span> Not a real court, not legal advice.</p>
+    </div>
+
+    <div class="hero-follow m-e3">
+      <p class="clock" data-fact="verdict">Verdict in <b>14:22:05</b> <span class="demo">demo clock · the jury sits 24 hours</span></p>
+      <form class="notify" id="notify" method="post" action="#notify" novalidate>
+        <label for="notify-to">Get the verdict when the stamp comes down</label>
+        <p class="notify-hint" id="notify-hint">One message, then nothing else. Or keep this page open: the verdict appears right here.</p>
+        <div class="notify-row">
+          <input id="notify-to" name="to" type="text" inputmode="email" autocomplete="email" placeholder="WhatsApp number or email" aria-describedby="notify-hint" required>
+          <button class="btn btn-ink" type="submit">Notify me</button>
+        </div>
+        <p class="notify-msg" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <figure class="hero-photo m-e4 tilt-b" data-brand="evidence-tag">
+      <img src="img/exhibit-gorengan.webp" width="895" height="1120" alt="Exhibit A: a sheet of oily newspaper with five round grease stains, crumbs and one green chili, but no snacks left" data-generated fetchpriority="high">
+      <figcaption class="tag">Exhibit A · five grease rings</figcaption>
+    </figure>
+
+    <article class="sheet hero-case m-e3" data-sample aria-labelledby="case-0412">
+      <p class="case-no"><span>Case 0412</span> <span class="stakes">Rp4.500 on trial</span></p>
+      <h2 id="case-0412" class="case-title">The people v. @bakwan.boy</h2>
+      <p><strong>The charge:</strong> took five gorengan from the shared plate, paid for three.</p>
+      <p class="his-side"><strong>His side:</strong> “Two were tahu isi. Tahu isi doesn’t count.”</p>
+      <div class="vote" data-case="0412" data-interaction="vote" data-guilty="11" data-innocent="4">
+        <p class="vote-q" id="vote-q-0412">Take a seat. Your verdict?</p>
+        <p class="gallery-note">Here from a friend’s link? You sit in the friends’ gallery: your vote shows, strangers decide. <a href="#docket">Judge a stranger’s case</a></p>
+        <div class="vote-buttons" role="group" aria-labelledby="vote-q-0412">
+          <button class="btn btn-red" type="button" aria-pressed="false" data-vote="guilty">Guilty as fried</button>
+          <button class="btn btn-paper" type="button" aria-pressed="false" data-vote="innocent">Not guilty</button>
+        </div>
+        <div class="tally" aria-hidden="true"><span class="tally-g"></span></div>
+        <p class="tally-text" aria-live="polite"><span class="n-g">11</span> guilty · <span class="n-i">4</span> not guilty <span class="demo">demo count, only your vote moves it</span></p>
+        <span class="stamp stamp-voted" aria-hidden="true">Voted</span>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- 2. How a case goes -->
+  <section class="how grid" id="how" aria-labelledby="how-h" data-progress="through">
+    <figure class="how-photo tilt-a" data-brand="evidence-tag">
+      <img src="img/gavel-spatula.webp" width="900" height="600" loading="lazy" alt="A worn wok spatula lying across a wooden judge's sound block, used as a gavel" data-generated>
+      <figcaption class="tag">The court’s gavel</figcaption>
+    </figure>
+    <h2 id="how-h" class="h2 how-h">Four steps from argument to sentence</h2>
+    <ol class="steps" data-enter="rise">
+      <li class="sheet step" style="--i:0" data-brand="wrapper">
+        <span class="coin" aria-hidden="true">1</span>
+        <h3>The summons</h3>
+        <p>You file the charge and pick the sentence. Your friend gets a summons link with both and accepts it. No accept, no case: nothing goes public before they agree to be judged.</p>
+      </li>
+      <li class="sheet step" style="--i:1" data-fact="filing">
+        <span class="coin" aria-hidden="true">2</span>
+        <h3>Both sides</h3>
+        <p>You write the charge, 280 characters. They write their side, 280 characters. Evidence is one photo of an object, never a face.</p>
+      </li>
+      <li class="sheet step" style="--i:2">
+        <span class="coin" aria-hidden="true">3</span>
+        <h3>The jury sits</h3>
+        <p>Strangers vote for 24 hours. Fewer than 15 votes and the case is adjourned for one more day, then dismissed.</p>
+      </li>
+      <li class="sheet step" style="--i:3">
+        <span class="coin" aria-hidden="true">4</span>
+        <h3>Verdict and sentence</h3>
+        <p>The stamp comes down. The loser serves the sentence on the summons, within a week.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 3. Demo docket -->
+  <section class="docket grid" id="docket" aria-labelledby="docket-h">
+    <div class="docket-head">
+      <h2 id="docket-h" class="h2">Demo docket: three open cases</h2>
+      <p>Sample cases. Only your vote moves a count, and only on this page.</p>
+    </div>
+
+    <article class="sheet case case-big" data-sample data-brand="wrapper" aria-labelledby="c0409">
+      <figure class="case-photo">
+        <img src="img/exhibit-charger.webp" width="895" height="1120" loading="lazy" alt="Exhibit B: a frayed white phone charger with a brown evidence tag" data-generated>
+        <figcaption class="tag" data-brand="evidence-tag">Exhibit B</figcaption>
+      </figure>
+      <p class="case-no">Case 0409 · The people v. @cable.keeper</p>
+      <h3 id="c0409" class="case-title">Borrowed the charger in March. Still “borrowing”.</h3>
+      <div class="vote" data-case="0409" data-interaction="vote" data-guilty="23" data-innocent="2">
+        <div class="vote-buttons" role="group" aria-label="Your verdict on case 0409">
+          <button class="btn btn-red" type="button" aria-pressed="false" data-vote="guilty">Guilty as fried</button>
+          <button class="btn btn-paper" type="button" aria-pressed="false" data-vote="innocent">Not guilty</button>
+        </div>
+        <p class="tally-text" aria-live="polite"><span class="n-g">23</span> guilty · <span class="n-i">2</span> not guilty <span class="demo">demo</span></p>
+        <p class="clock clock-s">Verdict in <b>08:47:19</b> <span class="demo">demo clock</span></p>
+        <span class="stamp stamp-voted" aria-hidden="true">Voted</span>
+      </div>
+    </article>
+
+    <article class="sheet case case-mid tilt-b" data-sample aria-labelledby="c0410">
+      <figure class="case-photo">
+        <img src="img/exhibit-esteh.webp" width="895" height="1120" loading="lazy" alt="Exhibit C: a half-drunk glass of iced sweet tea with two straws" data-generated>
+        <figcaption class="tag" data-brand="evidence-tag">Exhibit C</figcaption>
+      </figure>
+      <p class="case-no">Case 0410 · “I only took a sip”</p>
+      <h3 id="c0410" class="case-title">One es teh. Two straws.</h3>
+      <div class="vote" data-case="0410" data-interaction="vote" data-guilty="9" data-innocent="8">
+        <div class="vote-buttons" role="group" aria-label="Your verdict on case 0410">
+          <button class="btn btn-red" type="button" aria-pressed="false" data-vote="guilty">Guilty as fried</button>
+          <button class="btn btn-paper" type="button" aria-pressed="false" data-vote="innocent">Not guilty</button>
+        </div>
+        <p class="tally-text" aria-live="polite"><span class="n-g">9</span> guilty · <span class="n-i">8</span> not guilty <span class="demo">demo</span></p>
+        <p class="clock clock-s">Verdict in <b>03:10:44</b> <span class="demo">demo clock</span></p>
+        <span class="stamp stamp-voted" aria-hidden="true">Voted</span>
+      </div>
+    </article>
+
+    <article class="sheet case case-small tilt-a" data-sample aria-labelledby="c0411">
+      <div class="chat" role="group" aria-label="Evidence: the chat">
+        <p class="bubble bubble-them">otw <time>18.02</time></p>
+        <p class="bubble bubble-me">where are you?? <time>18.52</time></p>
+      </div>
+      <p class="case-no">Case 0411 · No exhibit, only the chat</p>
+      <h3 id="c0411" class="case-title">Said “otw” 50 minutes ago.</h3>
+      <div class="vote" data-case="0411" data-interaction="vote" data-guilty="31" data-innocent="6">
+        <div class="vote-buttons" role="group" aria-label="Your verdict on case 0411">
+          <button class="btn btn-red" type="button" aria-pressed="false" data-vote="guilty">Guilty as fried</button>
+          <button class="btn btn-paper" type="button" aria-pressed="false" data-vote="innocent">Not guilty</button>
+        </div>
+        <p class="tally-text" aria-live="polite"><span class="n-g">31</span> guilty · <span class="n-i">6</span> not guilty <span class="demo">demo</span></p>
+        <p class="clock clock-s">Verdict in 21:05:30 <span class="demo">demo clock</span></p>
+        <span class="stamp stamp-voted" aria-hidden="true">Voted</span>
+      </div>
+    </article>
+  </section>
+
+  <!-- 4. Yesterday's verdict -->
+  <section class="verdict grid" id="verdict" aria-labelledby="verdict-h">
+    <h2 id="verdict-h" class="h2 verdict-h">Yesterday’s verdict</h2>
+    <figure class="verdict-photo tilt-a" data-brand="evidence-tag">
+      <img src="img/exhibit-martabak.webp" width="900" height="900" loading="lazy" alt="Exhibit D: a box of martabak manis cut into pieces with chocolate and peanut filling, one piece missing, a yellow evidence marker in the gap" data-generated>
+      <figcaption class="tag">Exhibit D · one piece missing</figcaption>
+    </figure>
+    <article class="sheet verdict-case" data-sample data-brand="wrapper" aria-labelledby="c0398">
+      <p class="case-no">Case 0398 · closed yesterday</p>
+      <h3 id="c0398" class="case-title">The last piece of martabak</h3>
+      <p><strong>The charge:</strong> took the last piece while everyone was “still deciding”.</p>
+      <button class="stamp-btn" type="button" aria-expanded="false" aria-controls="ruling" data-interaction="reveal">
+        <svg aria-hidden="true"><use href="#seal"/></svg>
+        <span>Stamp the verdict</span>
+      </button>
+      <div class="ruling" id="ruling">
+        <div>
+          <span class="stamp stamp-slam" aria-hidden="true">Guilty as fried</span>
+          <p class="ruling-verdict" data-brand="stamp"><strong>Verdict:</strong> guilty as fried.</p>
+          <p class="ruling-text"><b>41 votes to 9</b> <span class="demo">sample case</span></p>
+          <p class="ruling-text"><strong>Sentence:</strong> buys a whole new martabak for the group by Friday.</p>
+        </div>
+      </div>
+    </article>
+    <div class="verdicts">
+      <h3 class="small-h">Four verdicts the court can give</h3>
+      <ul class="verdict-list">
+        <li><span>Guilty as fried</span> <small>the charge stands</small></li>
+        <li><span>Not guilty</span> <small>the charge falls</small></li>
+        <li><span>Both guilty</span> <small>everyone serves</small></li>
+        <li><span>Adjourned</span> <small>under 15 votes, one more day</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. The sentence menu -->
+  <section class="sentences" id="sentences" aria-labelledby="sentences-h">
+    <div class="grid">
+      <div class="menu-head">
+        <h2 id="sentences-h" class="h2">The sentence menu</h2>
+        <p data-fact="sentences">Pick up to two when you file. Every sentence is harmless, cheap and done within a week.</p>
+      </div>
+      <fieldset class="menu" data-brand="stamp">
+        <legend class="visually-hidden">Choose up to two sentences for your case</legend>
+        <label><input type="checkbox" name="menu" value="Buy the gorengan back"><span class="menu-line">Buy the gorengan back</span><small>Rp4.500 and up</small></label>
+        <label><input type="checkbox" name="menu" value="Carry the bags at the next trip"><span class="menu-line">Carry the bags</span><small>at the next trip</small></label>
+        <label><input type="checkbox" name="menu" value="A private voice note: I was wrong"><span class="menu-line">“I was wrong”</span><small>a private voice note, 30 seconds, to you only</small></label>
+        <label><input type="checkbox" name="menu" value="Your playlist, next road trip"><span class="menu-line">Your playlist</span><small>next road trip, no skipping</small></label>
+        <label><input type="checkbox" name="menu" value="Pay the parking"><span class="menu-line">Pay the parking</span><small>once</small></label>
+        <label><input type="checkbox" name="menu" value="Wash the group's mugs"><span class="menu-line">Wash the mugs</span><small>all of them</small></label>
+        <p class="menu-msg" aria-live="polite">Ticked sentences go straight into your filing.</p>
+      </fieldset>
+      <figure class="sentence-photo tilt-b" data-brand="evidence-tag">
+        <img src="img/sentence-bag.webp" width="895" height="1120" loading="lazy" alt="A brown paper bag of fried snacks closed with a red rubber band and a blank slip" data-generated>
+        <figcaption class="tag">Sentence, served</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 6. Court rules -->
+  <section class="rules grid" id="rules" aria-labelledby="rules-h">
+    <div class="rules-list">
+      <h2 id="rules-h" class="h2">Court rules</h2>
+      <div class="rule" data-fact="jury"><h3>Strangers judge. Friends sit in the gallery.</h3><p>Votes from people who arrive through the case link are shown apart and do not count.</p></div>
+      <div class="rule" data-fact="privacy"><h3>Nicknames only.</h3><p>No real names, no phone numbers, no faces. Evidence is an object.</p></div>
+      <div class="rule"><h3>Nobody is tried without saying yes.</h3><p>The accused accepts the summons, or the case never goes public.</p></div>
+      <div class="rule"><h3>Petty only.</h3><p>Money above Rp100.000, relationships, school bullying and anything that hurts someone are refused.</p></div>
+      <div class="rule rule-stamped"><h3>Not a real court.</h3><p>Sidang Receh is a game between friends. It gives no legal advice and its verdicts bind nobody.</p><span class="stamp stamp-rule" aria-hidden="true" data-brand="stamp">Binds nobody</span></div>
+    </div>
+    <div class="faq">
+      <h3 class="small-h">Questions</h3>
+      <details><summary>Does it cost anything, or need an app?</summary><p>Filing and voting are free, and there is no app: it runs in your phone’s browser.</p></details>
+      <details><summary>How long does a case take?</summary><p>24 hours of voting, or one more day if fewer than 15 people vote.</p></details>
+      <details><summary>Can I take a case down?</summary><p>Yes, either side can withdraw it before the verdict.</p></details>
+      <details><summary>What language do cases use?</summary><p>Any. Most are written in Indonesian, English or both.</p></details>
+      <details><summary>What if my friend never accepts?</summary><p>The summons expires after 48 hours and nothing is published.</p></details>
+    </div>
+  </section>
+
+  <!-- 7. File a case -->
+  <section class="file" id="file" aria-labelledby="file-h">
+    <div class="grid">
+      <h2 id="file-h" class="file-h">Got a case? <span>File it.</span></h2>
+      <form class="sheet file-form" id="file-form" method="post" action="#file" novalidate data-brand="wrapper">
+        <div class="field">
+          <label for="f-who">The accused’s nickname</label>
+          <div class="at"><span aria-hidden="true">@</span><input id="f-who" name="who" type="text" autocomplete="off" placeholder="bakwan.boy" required maxlength="30"></div>
+        </div>
+        <div class="field">
+          <label for="f-charge">The charge</label>
+          <textarea id="f-charge" name="charge" rows="3" maxlength="280" required aria-describedby="f-count" placeholder="Ate five gorengan, paid for three."></textarea>
+          <p class="counter" id="f-count">280 characters left</p>
+          <p class="visually-hidden" id="f-count-live" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-stakes">What’s at stake <span class="opt">optional</span></label>
+          <input id="f-stakes" name="stakes" type="text" placeholder="Rp4.500">
+        </div>
+        <fieldset class="field">
+          <legend>The sentence, up to two</legend>
+          <div class="chips">
+            <label><input type="checkbox" name="sentence" value="Buy the gorengan back"><span>Buy the gorengan back</span></label>
+            <label><input type="checkbox" name="sentence" value="Carry the bags at the next trip"><span>Carry the bags</span></label>
+            <label><input type="checkbox" name="sentence" value="A private voice note: I was wrong"><span>“I was wrong” voice note</span></label>
+            <label><input type="checkbox" name="sentence" value="Your playlist, next road trip"><span>Your playlist</span></label>
+            <label><input type="checkbox" name="sentence" value="Pay the parking"><span>Pay the parking</span></label>
+            <label><input type="checkbox" name="sentence" value="Wash the group's mugs"><span>Wash the mugs</span></label>
+          </div>
+        </fieldset>
+        <div class="send-row">
+          <button class="btn btn-red btn-big" type="submit">Send the summons</button>
+          <span class="stamp stamp-sent" aria-hidden="true">Summons ready</span>
+        </div>
+        <p class="form-msg" aria-live="polite"></p>
+        <div class="share-wrap"><div class="share" role="group" aria-label="Send the summons to the accused">
+          <button class="btn btn-paper" type="button" data-share="copy">Copy the summons link</button>
+          <a class="btn btn-paper" data-share="wa" href="https://wa.me/?text=You%20have%20been%20summoned%20to%20Sidang%20Receh.%20Accept%20your%20case%3A%20sidangreceh.example%2Fs%2Fdemo" rel="noopener">Send on WhatsApp</a>
+        </div></div>
+        <p class="after">They have 48 hours to accept. You get the verdict link when the jury rises. Free, no account for your first case.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="grid">
+    <a class="logo foot-logo" href="#top" data-placeholder-logo aria-label="Sidang Receh, back to top"><svg class="logo-seal" aria-hidden="true"><use href="#seal"/></svg><span>Sidang Receh</span></a>
+    <p data-fact="contact">The clerk: <a href="mailto:clerk@sidangreceh.example">clerk@sidangreceh.example</a></p>
+    <p class="foot-note">Not a real court, not legal advice. A game between friends.</p>
+  </div>
+</footer>
+
+<nav class="phone-bar" aria-label="Quick actions">
+  <a class="btn btn-paper" href="#docket">Vote on a case</a>
+  <a class="btn btn-red" href="#file">File a case</a>
+</nav>
+
+<script src="app.js" defer></script>
+</body>
+</html>
