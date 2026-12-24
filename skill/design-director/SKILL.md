@@ -39,8 +39,8 @@ means three things at once: it serves the business, it answers the customer, and
 5. **The designer chooses; you propose.** Short gates: the brief, the strategy, the direction, and
    the final result.
 6. **The team's taste is data.** `team/taste.md` and the brand file outrank your own preferences. Brand elements come from `brand/method.md` (a kit from a `brand` run, or a short kit at the direction step).
-7. **Never judge the look from code, and never judge alone.** Judge screenshots. At standard effort and above a
-   jury of separate expert agents judges (`rubric/jury.md`), and designers' votes are combined with
+7. **Never judge the look from code, and never judge alone.** Judge screenshots. Above quick effort
+   independent agents judge (`rubric/jury.md`: one all-round juror at lean, a jury at standard and thorough), and designers' votes are combined with
    theirs; taste ties go to the humans, accessibility vetoes cannot be outvoted. The code is judged
    too, but on its own terms and by its own head: the engineering review (`rubric/council.md`).
 8. **Respect what exists.** In an existing project, change tokens and components, not page overrides.
@@ -88,13 +88,15 @@ means three things at once: it serves the business, it answers the customer, and
    numbers, a bulk-action bar on selection, sticky identifier and actions on wide tables, and the
    rest, each with its reason and when not.
 
-2. **Effort.** `quick` for a section or a small fix, `standard` for a page (default), `thorough` for a
+2. **Effort.** `quick` for a section or a small fix, `lean` for a page (default), `standard` when the
+   user asks for a fuller review or the page is a pitch, `thorough` for a
    pitch, a flagship page or a whole site (best-of-3 on every key section). Subagent budget per run
    (measure and log the real number in the deliver report):
 
    | Effort | Subagents | Budget |
    | --- | --- | --- |
    | quick | one critic (the five heads played by the main session, not independent) | about 70k |
+   | lean | the strategy roaster + **one all-round juror**; the main session does the element roast, the engineering review (`"independent": false`) and later rounds with the scripts | about 120-170k; **the whole run about 280-370k** (target ≤ 350k, the measured cost of taste-skill v2) |
    | standard | reason roaster + 2 combined jurors + 1 verifier per later round + 1 engineering reviewer | about 320-430k |
    | thorough | 4 head roasters + reason roaster + hero jury (2) + full look panel (5-6, grouped by head) + 1 engineering reviewer + 2 per later round | about 850k-1.15M |
 
@@ -102,7 +104,8 @@ means three things at once: it serves the business, it answers the customer, and
    **Not measured yet (estimates):** the engineering reviewer about 70-110k (53k fixed overhead plus
    the source files of one page); each extra head roaster at thorough about 60-80k (overhead plus
    brief, research and strategy). Measure both on the next real run and replace these numbers.
-   The main session comes on top. Run 2 (standard, before these limits) spent about 630k on
+   The main session comes on top (quick pages measured about 215-225k in all). Lean is estimated
+   from these parts, not measured yet: log the real total of the first lean run. Run 2 (standard, before these limits) spent about 630k on
    subagents alone; most of it was two five-juror panels.
 3. **Gate style.** `guided` (default): three direction cards. `quick`: one recommendation with a
    one-line reason and "continue?", for people who do not want to choose, or who have said

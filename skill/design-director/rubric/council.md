@@ -27,6 +27,7 @@ subagents that already run**, and only Engineering gets a subagent of its own at
 | Effort | Roast (plan) | Spec | After the gate | Look |
 | --- | --- | --- | --- | --- |
 | quick | The main session plays each head in turn, in one pass, in `roast.md` (one voice block per head); marked "not independent" | Main session writes `## Council` | Main session writes the engineering review with `"independent": false` | The one critic (`rubric/critic.md`) |
+| lean | As standard: the one roast subagent | Main session writes `## Council` | Main session writes the engineering review with `"independent": false` | The one all-round juror (`rubric/jury.md`) |
 | standard | The roast subagent (`roast/method.md`) speaks as **Business** (competitor's marketer, owner / money) and **Product** (the new voice), next to the sceptical customer and the senior art director (Creative) | Main session writes `## Council`; each head's line comes from that head's evidence | **One new subagent: the Head of Engineering code review** (brief below) | The two combined jurors: *visual-motion* = **Design + Creative**; *business-customer-story* = **Product + Business** (`rubric/jury.md`) |
 | thorough | Four subagents, one per head: Business, Product, Design, Creative (each attacks the plan from its own row above; same roast format, its voice only). Engineering does not roast a plan without code; its questions are answered at the spec | As standard | The engineering review subagent | The full panel, grouped by head (`rubric/jury.md` → The panel) |
 

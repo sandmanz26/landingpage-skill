@@ -85,7 +85,8 @@ answer, the proof, why they read on), and the subject inventory with the idea se
 Follow `roast/method.md`: a separate subagent attacks the strategy and storyline in five voices
 (the Business, Product and Creative heads among them; at thorough effort one subagent per head,
 `rubric/council.md`),
-writes a pre-mortem and lists contradictions with the research. Answer every point in the
+writes a pre-mortem and lists contradictions with the research. At lean effort it is the same one
+subagent as at standard. Answer every point in the
 **Response** section: accept and change the strategy, or reject with a reason.
 
 Then show the **strategy gate** (SKILL.md): the research summary, the strategy, and what the roast
@@ -365,7 +366,9 @@ jury.
 node <skill>/scripts/elements.mjs <path/to/index.html> --out .design/reason
 ```
 
-At standard and thorough effort a separate subagent roasts it from `elements.md`, the numbered
+At lean effort the main session roasts it in a separate pass that reads only the files below (not
+the code, not the spec's intentions) and marks `reason.md` "not independent". At standard and
+thorough effort a separate subagent roasts it from `elements.md`, the numbered
 pictures, the brief card, the customer's questions and the spec's Sections and Interactions tables
 (not the code). Each element gets its job (a customer question, the action that pays, proof, the
 product, the idea, orientation, or a requirement) and a verdict: keep, fix, merge or cut. "Looks
@@ -392,7 +395,9 @@ write that sentence in the report. The inspector's report includes the speed on 
 lazy first picture or a control with no visible focus is a FAIL. Re-run until there is no FAIL, then `done gate` (it refuses if
 the source changed after the last inspection).
 
-**Engineering review** (standard and thorough). Right after the gate, start the Head of
+**Engineering review** (standard and thorough; at lean the main session writes
+`.design/review/engineering.json` from the same brief with `"independent": false`, after `lint.mjs`).
+Right after the gate, start the Head of
 Engineering as a separate subagent with the brief in `rubric/council.md` → The engineering review
 (it may run while the jurors run: it reads code, they read screenshots). It writes
 `.design/review/engineering.json` with a verdict and its findings. Fix every blocking finding (mark
@@ -402,9 +407,10 @@ major ones or say why not there. At quick effort write the same file yourself wi
 
 ## 12. look
 
-At standard and thorough effort, the look is done by the **jury** (`rubric/jury.md`), sized by effort
-(`rubric/jury.md` → Panel size): at standard two combined jurors in round 1 and one verifier in later
-rounds; the full panel only at thorough or when the user asks. Each AI juror is
+Above quick effort the look is independent (`rubric/jury.md` → Panel size): at lean **one all-round
+juror** in round 1 and the main session in later rounds (inspect, fit, and each of the juror's top
+three checked on the new screenshots); at standard two combined jurors in round 1 and one verifier in
+later rounds; the full panel only at thorough or when the user asks. Each AI juror is
 a separate subagent that gets the evidence pack (run `evidence.mjs <file> --dir .design/inspect`
 after the gate's inspection: folds, contact sheets, `evidence.json`, `report.json`), the brief card, the customer
 profile and the five most important customer questions from the strategy, and the team anchors,
@@ -414,7 +420,7 @@ with `"kind": "shadow"`: `jury.mjs` counts it as the owner's proxy only while it
 `may-decide`, and as advice otherwise. Combine with `jury.mjs score .design/jury/<round>` and write the combined critique to
 `.design/critique.md`: the scores, the flagged disagreements, any veto, and the top three problems
 across all jurors. At quick effort one critic (`rubric/critic.md`) is enough. `done look` refuses at
-standard and thorough effort without at least two AI juror files in `.design/jury/<round>/`, without
+lean effort without one AI juror file, at standard without two, at thorough without five, in `.design/jury/<round>/`, without
 the engineering review (a verdict, no blocking finding left open or unanswered), and whenever the
 page changed after the last inspection.
 

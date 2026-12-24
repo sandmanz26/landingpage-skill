@@ -1,7 +1,7 @@
 # Handoff
 
 Read this first if you are a new session, a different model or a different AI tool picking up
-this project. It is kept up to date at every milestone. Last updated: **2026-12-23** (automated scanning, labels and the judge measured §5k; the shadow juror §5j; everything in English §5i; speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
+this project. It is kept up to date at every milestone. Last updated: **2026-12-24** (lean effort §5l; automated scanning, labels and the judge measured §5k; the shadow juror §5j; everything in English §5i; speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
 
 ## 0. Start here (written so a smaller model can continue)
 
@@ -116,7 +116,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014, 015 and 016 have none.
 Batch-016 also carries a lab speed block per site.
 
-**Tests.** `npm test`: 183 checks, all passing on 2026-12-23 (175 on 2026-12-22; +8 for labels, the gallery, the library search and anchor leaks) (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 185 checks, all passing on 2026-12-24 (183 on 2026-12-23; +2 for lean effort) (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -1268,7 +1268,27 @@ jurors themselves reported; `shadow.mjs brief` now takes anchors only from sites
 the brief's pairs and never from another page of a judged site (selftest). An upper bound
 (`team/taste.md` names some scores); `report.json` stays unset until the owner's Taste-pairs votes.
 
-## 6. Next steps, in order (2026-12-23)
+
+## 5l. 2026-12-24: lean effort, the default for a page (owner: "bagaimana mengurangi cost token" → "saya ingin angkanya setidaknya bisa seperti taste skill")
+
+Target: taste-skill v2's measured cost, at least 326k (WO) and 428k (catering), both lower bounds
+(it hit the usage limit). Where tokens went (measured): every subagent about 53k before it reads
+anything; jurors 59-94k each; reason roaster 93k; standard runs 5-6 subagents, so pages cost about
+600-900k; quick pages cost about 215-225k but are judged by themselves and came out plainer.
+
+**New effort `lean`, the default for every mode except section** (`progress.mjs init`): every step
+of standard, with only two independent subagents (the strategy roaster, and **one all-round juror**
+with all six criteria, the shadow juror beside it when calibrated). The main session does the
+element roast ("not independent"), the engineering review (`"independent": false`, after
+lint.mjs) and later look rounds (inspect, fit, the juror's top three checked on new screenshots).
+`done look` wants one AI juror at lean, two at standard, five at thorough (selftest). Estimated
+**280-370k a page** from measured parts, **not measured yet**: log the real total on the first lean
+run. Risk: one juror instead of two; standard stays one flag away. Documented in SKILL.md → Effort,
+modes/create.md (roast, reason, engineering, look), rubric/jury.md, rubric/council.md,
+roast/method.md, rubric/reason.md. Not done yet (more saving): smaller evidence pictures for the
+juror, a slimmer SKILL.md/create.md, a cheaper model for labellers after an agreement test.
+
+## 6. Next steps, in order (2026-12-24)
 
 **0. The owner's votes on the Taste pairs page → calibrate the shadow juror (§5j, §5k).** Still
 waiting (0 votes on 2026-12-23). The shadow juror v1 reached 73% on past scores; the votes decide

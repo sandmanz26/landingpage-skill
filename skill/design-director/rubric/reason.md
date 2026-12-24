@@ -20,7 +20,8 @@ and hints), one numbered picture per section (`desktop-S01.png` …) and the pho
 (`mobile-01.png` …). With variants, run it per variant (`--out .design/variants/v1/reason`) and write
 `variants/v1/reason.md`.
 
-**Who roasts.** At standard and thorough effort, a separate subagent that gets only: `elements.md`,
+**Who roasts.** At quick and lean effort, the main session in a separate pass that reads only the
+files below, marked "not independent". At standard and thorough effort, a separate subagent that gets only: `elements.md`,
 the section and phone pictures, the brief card, the customer's questions from the strategy (numbered
 Q1 …), and the spec's Sections and Interactions tables. Not the code, not your intentions: the
 builder defends its choices, a fresh reader does not. At quick effort you do it yourself, after a

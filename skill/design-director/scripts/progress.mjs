@@ -4,7 +4,7 @@
 // appended to .design/decisions.log.
 //
 //   node progress.mjs init --mode create|review|restyle|redesign|section|site|brand
-//                          [--effort quick|standard|thorough] [--gates guided|quick|autopilot]
+//                          [--effort quick|lean|standard|thorough] [--gates guided|quick|autopilot]
 //                          [--variants 1-3] [--choose jury|user]
 //   Several variants: build .design/variants/v1 … vN/index.html; the jury (choice.json) or the
 //   user (approve variant) picks the one to deliver.
@@ -43,6 +43,10 @@ const gateOf = (mode, step) => (FLOWS[mode].find((x) => x.split(':')[0] === step
 // skippable; quick effort runs them in their light form.
 const SKIPPABLE = {
   quick: ['skeleton', 'look', 'learn'],
+  // lean (the default for a page, owner 2026-12-24: "angkanya setidaknya bisa seperti taste skill"):
+  // every step of standard, with two independent subagents (the strategy roast, one all-round juror)
+  // and the rest done by the main session with the scripts (SKILL.md → Effort).
+  lean: ['learn'],
   standard: ['learn'],
   thorough: [],
 };
@@ -263,9 +267,9 @@ switch (cmd) {
     const mode = args.mode;
     if (!FLOWS[mode]) fail(`--mode must be one of ${Object.keys(FLOWS).join(', ')}`);
     if (fs.existsSync(STATE) && !args.force) fail('A run already exists here. Use `status`, `back <step>` to revise, or `init --force` to start over.');
-    const effort = args.effort || (mode === 'section' ? 'quick' : 'standard');
+    const effort = args.effort || (mode === 'section' ? 'quick' : 'lean');
     const gates = args.gates || 'guided';
-    if (!SKIPPABLE[effort]) fail('--effort must be quick, standard or thorough');
+    if (!SKIPPABLE[effort]) fail('--effort must be quick, lean, standard or thorough');
     if (!['guided', 'quick', 'autopilot'].includes(gates)) fail('--gates must be guided, quick or autopilot');
     fs.mkdirSync(DIR, { recursive: true });
     const variants = Number(args.variants || (effort === 'thorough' ? 3 : 1));
@@ -515,7 +519,7 @@ switch (cmd) {
     if (step === 'direction' && !fs.existsSync(path.join(DIR, 'targets.json')))
       fail('"direction" needs .design/targets.json: the visual dials the user chose (rules/visual-dials.md), or team/visual-defaults.json copied with the reason.');
     if (step === 'look') {
-      // At standard and thorough the look is a jury: at least two independent juror files.
+      // Above quick the look is independent: one all-round juror at lean, two at standard, five at thorough.
       const c = fs.existsSync(path.join(DIR, 'critique.md')) ? fs.readFileSync(path.join(DIR, 'critique.md'), 'utf8') : '';
       if (s.effort !== 'quick' && !/not independent|tidak independen/i.test(c)) {
         const jd = path.join(DIR, 'jury');
@@ -524,8 +528,8 @@ switch (cmd) {
               try { return JSON.parse(fs.readFileSync(path.join(jd, f), 'utf8')).kind === 'ai'; } catch { return false; }
             })
           : [];
-        const need = s.effort === 'thorough' ? 5 : 2;
-        if (jurors.length < need) fail(`At ${s.effort} effort the look is done by at least ${need === 2 ? 'two' : need} AI jurors (rubric/jury.md → Panel size): put their files in .design/jury/<round>/. Without subagents, say "not independent" in critique.md.`);
+        const need = { lean: 1, standard: 2, thorough: 5 }[s.effort] || 2;
+        if (jurors.length < need) fail(`At ${s.effort} effort the look is done by at least ${{ 1: 'one', 2: 'two' }[need] || need} AI juror${need > 1 ? 's' : ''} (rubric/jury.md → Panel size): put their files in .design/jury/<round>/. Without subagents, say "not independent" in critique.md.`);
       }
       if (s.effort !== 'quick') {
         // The Head of Engineering read the code after the gate, and nothing blocking is left unanswered.

@@ -216,6 +216,7 @@ const check = (name, ok, detail = '') => {
 {
   const p = (...a) => run('progress.mjs', a);
   p('init', '--mode', 'create');
+  check('progress starts a page at lean effort unless asked otherwise', /effort lean/.test(p('status').stdout));
   check('progress refuses a step out of order', p('done', 'research').status === 1);
   check('progress refuses a gate without approval', p('done', 'brief').status === 1);
   check('progress refuses self-approval outside autopilot', p('approve', 'brief', '--by', 'claude').status === 1);
@@ -562,6 +563,19 @@ const check = (name, ok, detail = '') => {
   p('done', 'gate');
   fs.writeFileSync(path.join(d, 'critique.md'), '# Critique');
   const noJury = p('done', 'look');
+  // lean effort (the default for a page): one independent all-round juror is enough, none is not
+  const setEffort = (e) => { const x = JSON.parse(fs.readFileSync(path.join(d, 'progress.json'), 'utf8')); x.effort = e; fs.writeFileSync(path.join(d, 'progress.json'), JSON.stringify(x)); };
+  setEffort('lean');
+  const leanNone = p('done', 'look');
+  fs.mkdirSync(path.join(d, 'jury', 'r1'), { recursive: true });
+  fs.writeFileSync(path.join(d, 'jury', 'r1', 'all-round.json'), JSON.stringify({ juror: 'all-round', kind: 'ai', refs: {} }));
+  const leanOne = p('done', 'look');
+  setEffort('standard');
+  const standardOne = p('done', 'look');
+  fs.unlinkSync(path.join(d, 'jury', 'r1', 'all-round.json'));
+  check('progress takes one all-round juror at lean effort and still wants two at standard',
+    leanNone.status !== 0 && /one AI juror/.test(leanNone.stderr) && !/AI juror/.test(leanOne.stderr) && /engineering/.test(leanOne.stderr) && /two AI jurors/.test(standardOne.stderr),
+    [leanNone, leanOne, standardOne].map((r) => r.stderr).join(' | '));
   fs.mkdirSync(path.join(d, 'jury', 'r1'), { recursive: true });
   for (const j of ['art', 'customer']) fs.writeFileSync(path.join(d, 'jury', 'r1', `${j}.json`), JSON.stringify({ juror: j, kind: 'ai', refs: {} }));
   // The Head of Engineering's code review (rubric/council.md): a verdict, and every blocking finding fixed or answered.

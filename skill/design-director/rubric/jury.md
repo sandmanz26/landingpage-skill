@@ -37,6 +37,7 @@ five-juror panels (hero best-of-3 and look). So the panel grows with the effort,
 | Effort | Look, round 1 | Later rounds (2-3) | Hero best-of-3 |
 | --- | --- | --- | --- |
 | quick | one critic with all six criteria (`rubric/critic.md`) | the same critic, top three only | no |
+| lean | **one all-round juror**: all six criteria (clarity, distinctiveness, craft, business, customer, story) in the jury format below, with the evidence pack; the shadow juror's verdict beside it when the team has one; the main session writes the engineering review (`"independent": false`) | the main session: inspect, fit, and the juror's top three checked on the new screenshots | no |
 | standard | **two combined jurors**: *visual-motion* = Design + Creative heads (art director + motion + accessibility: clarity, distinctiveness, craft) and *business-customer-story* = Product + Business heads (conversion + customer + story: business, customer, story); plus the engineering review on the code | **one verifier**: the previous top three and the new pack, scoring only the criteria the fixes touched | no (sketches at the direction gate choose the composition) |
 | thorough | the full panel above (five or six jurors, grouped by head), plus the engineering review | two combined jurors | yes, ranked by two combined jurors |
 

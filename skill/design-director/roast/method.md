@@ -31,7 +31,7 @@ speaking about the plan:
 | **The senior art director** | Creative (and Design) | Is the idea really this client's, or a category idea? Does the direction serve the story, or fight it? What is the cliché here? |
 
 **By effort** (`rubric/council.md` → Where they speak): quick, the main session plays the voices in
-one pass and says the roast was not independent; standard, the one roast subagent speaks all five;
+one pass and says the roast was not independent; lean and standard, the one roast subagent speaks all five;
 thorough, one subagent per head (Business, Product, Design, Creative), each writing its own points
 into the same `roast.md` table with its head in the Voice column. Engineering does not roast a plan
 without code; it signs off the stack and budget in the spec.
