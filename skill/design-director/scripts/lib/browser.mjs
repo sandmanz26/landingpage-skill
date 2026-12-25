@@ -71,6 +71,8 @@ export async function resolveTarget(target) {
     }
     if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
     if (!fs.existsSync(file)) {
+      // The browser asks for /favicon.ico by itself; a page without one is not broken.
+      if (urlPath === '/favicon.ico') { res.writeHead(204).end(); return; }
       res.writeHead(404).end('not found');
       return;
     }

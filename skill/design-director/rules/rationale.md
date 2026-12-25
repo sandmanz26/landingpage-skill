@@ -33,7 +33,7 @@ table. Small choices (one spacing value) do not need an entry.
 
 ## Where it shows
 
-- **At the gates** (SKILL.md, Gate formats): each recommendation already carries its one-line
+- **At the gates** (SKILL.md → Gates): each recommendation already carries its one-line
   reason; add the trade-off when the user is choosing between options.
 - **In the deliver report** (`.design/deliver.md`, `modes/create.md` step 13): a section
   `## Alasan desain` (or `## Design rationale`) with at least three key decisions. Write it as a

@@ -3,7 +3,8 @@
 // element on the page must name its job, or it goes. Models place UI they cannot explain; this
 // makes every piece visible and addressable by number.
 //
-//   node elements.mjs <url | file | folder> [--out .design/reason]
+//   node elements.mjs <url | file | folder> [--out .design/reason] [--force]
+//   (refuses to overwrite a numbering that .design/reason.md already cites: use --out .design/reason/after)
 //
 // Writes, in --out:
 //   elements.json   sections and numbered elements (E01 …): kind, what it says, size, flags
@@ -25,8 +26,14 @@ if (!target) {
   process.exit(2);
 }
 const out = path.resolve(args.out || '.design/reason');
+// The roast's verdicts cite this numbering: a second photograph of the fixed page goes to <out>/after.
+const cited = path.join(out, '..', 'reason.md');
+if (!args.force && fs.existsSync(path.join(out, 'elements.json')) && fs.existsSync(cited) && /^\|\s*E\d+\s*\|/m.test(fs.readFileSync(cited, 'utf8'))) {
+  console.error(`${path.relative(process.cwd(), cited)} already gives verdicts for the numbering in ${path.relative(process.cwd(), out)}: photograph the changed page with --out ${path.relative(process.cwd(), path.join(out, 'after'))} (or --force to start the roast over).`);
+  process.exit(1);
+}
 fs.mkdirSync(out, { recursive: true });
-for (const f of fs.readdirSync(out)) if (/^(desktop-S\d+(-\d+)?|mobile-\d+)\.png$/.test(f)) fs.unlinkSync(path.join(out, f));
+for (const f of fs.readdirSync(out)) if (/^(desktop-S\d+(-\d+)?|mobile-\d+|sheet-(desktop|mobile))\.png$/.test(f)) fs.unlinkSync(path.join(out, f));
 
 const readJson = (p) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {});
 const words = [...(readJson(path.join(here, '..', 'rules/lint-words.json')).copy || []), ...(readJson(path.join(here, '..', 'team/lint-words.json')).copy || [])].map((w) => w.pattern);
@@ -297,17 +304,28 @@ for (let y = 0, i = 1; y < phoneHeight && i <= 12; y += 2400, i++) {
   await page.screenshot({ path: file, fullPage: true, clip: { x: 0, y, width: 390, height: Math.min(2400, phoneHeight - y) } });
   phoneShots.push(path.basename(file));
 }
+// Two contact sheets, so the roaster reads two pictures instead of one per section (cost).
+async function sheet(files, columns, tileWidth, file) {
+  if (!files.length) return null;
+  const tiles = files.map((f) => `<figure style="margin:0"><img src="data:image/png;base64,${fs.readFileSync(path.join(out, f)).toString('base64')}" style="width:${tileWidth}px;display:block"><figcaption style="padding:2px 0">${f}</figcaption></figure>`).join('');
+  const p = await browser.newPage({ viewport: { width: columns * (tileWidth + 6) + 6, height: 400 } });
+  await p.setContent(`<body style="margin:0;background:#222;color:#fff;font:13px sans-serif"><div style="display:grid;grid-template-columns:repeat(${columns},${tileWidth}px);gap:6px;padding:6px;align-items:start">${tiles}</div></body>`, { waitUntil: 'load' });
+  await p.screenshot({ path: path.join(out, file), fullPage: true });
+  await p.close();
+  return file;
+}
+const sheets = { desktop: await sheet(shots, 2, 720, 'sheet-desktop.png'), phone: await sheet(phoneShots, 6, 240, 'sheet-mobile.png') };
 await browser.close();
 await close();
 
-const result = { url, time: new Date().toISOString(), title: data.title, pageHeight: data.pageHeight, sections: data.sections, elements: data.units, truncated: data.truncated, shots: { desktop: shots, phone: phoneShots } };
+const result = { url, time: new Date().toISOString(), title: data.title, pageHeight: data.pageHeight, sections: data.sections, elements: data.units, truncated: data.truncated, shots: { desktop: shots, phone: phoneShots }, sheets };
 fs.writeFileSync(path.join(out, 'elements.json'), JSON.stringify(result, null, 2));
 
 const esc = (s) => String(s || '').replace(/\|/g, '/');
 const md = [
   `# Elements: ${esc(data.title)}`,
   '',
-  `${data.units.length} elements in ${data.sections.length} sections${data.truncated ? ' (stopped at 150: the page has more)' : ''}. Pictures: ${shots.join(', ')}; phone: ${phoneShots.join(', ')}.`,
+  `${data.units.length} elements in ${data.sections.length} sections${data.truncated ? ' (stopped at 150: the page has more)' : ''}. Read first: sheet-desktop.png and sheet-mobile.png (every picture on two sheets); single pictures: ${shots.join(', ')}; phone: ${phoneShots.join(', ')}.`,
   'Fill the last three columns in `.design/reason.md` (rubric/reason.md). Flags are hints, not verdicts.',
   '',
   '| ID | Section | Kind | What it shows | Flags | Its job (for whom) | Lost without it | Verdict |',

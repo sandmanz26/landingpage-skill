@@ -1,7 +1,7 @@
 # Handoff
 
 Read this first if you are a new session, a different model or a different AI tool picking up
-this project. It is kept up to date at every milestone. Last updated: **2026-12-24** (first full standard run with the floor, composition and Higgsfield pictures: Sidang Receh §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
+this project. It is kept up to date at every milestone. Last updated: **2026-12-25** (skill slimmed and the Sidang Receh lessons applied §5i; first full standard run with the floor, composition and Higgsfield pictures: Sidang Receh §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
 
 ## 0. Start here (written so a smaller model can continue)
 
@@ -108,7 +108,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 (sidebar, modal, table, login), mobile choice patterns, 12 motion recipes linked to 17 reference
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014 and 015 have none.
 
-**Tests.** `npm test`: 147 checks, all passing on 2026-11-16. One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 151 checks, all passing on 2026-12-25. One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -1103,9 +1103,37 @@ find` shows their patterns and motion but no palette or type numbers.
 
 **Not verified:** owner's judgement; any human vote; the slam animation and sheet thud in a juror's eyes (only stills); legal points (UU ITE, state symbols) beyond the roast's reasoning; non-Indonesian visitors; the licence of the generated pictures for production use.
 
-## 6. Next steps, in order (2026-11-16; see §5h for 2026-12-24)
+## 5i. 2026-12-25: lessons applied, SKILL.md and create.md slimmed
 
-**0 (2026-12-24). Show the owner Sidang Receh** (`examples/sidang-receh/index.html`) and ask for their score (visual, ship) and reasons; ideally blind next to a no-skill version of the same brief. Then turn §5h lessons 1-5 into skill changes.
+Owner: "sempurnakan skill lagi dan rampingkan, optimalisasi lagi".
+
+**Slimmed (no rule removed; each detail kept in its owning module):** `SKILL.md` 27.8 KB → 13.6 KB
+(principles one line each, one gates section, shorter Files and Scripts tables); `modes/create.md`
+26.5 KB → about 12.4 KB (the brief and spec templates compacted, the steps point to their modules).
+One detail that lived only in create.md moved to its module: Unsplash hotlinking on a live site →
+`rules/illustration.md`.
+
+**Lessons from §5h applied, each with a selftest:**
+1. `elements.mjs` refuses to overwrite a numbering that `.design/reason.md` already cites (fixed page → `--out .design/reason/after`, `--force` restarts the roast); `rubric/reason.md` says so.
+2. `progress.mjs done reason` reads verdicts only above `## Response`; the Response may be a table in any order.
+3. `lint.mjs` (pattern in `rules/lint-words.json`) warns about a CSS mask loaded from a file: it vanishes when the page is opened from disk.
+4. `motion/recipes.json` chapter-ground: "not when" a section's text must stay readable while the ground fades.
+5. `inspect.mjs` records `bodySize` (the size carrying the most running text, 12-24px); `style.mjs`, and so `fit.mjs`, use it for the type ratio. Old reports keep the old guess.
+
+**Optimised (cost):**
+- `elements.mjs` writes `sheet-desktop.png` and `sheet-mobile.png`; the reason roaster reads two sheets instead of one picture per section, at most 6 tool calls (was 8, and the Sidang Receh roaster used 17 calls and 125k). Not yet measured on a run.
+- The verifier round is skipped when the latest round has no veto and no score under 6 (`rubric/jury.md`); `progress.mjs done look` now refuses when one is owed (up to three rounds).
+- Effort budgets in SKILL.md updated to measured numbers: standard about 500-650k (626k measured), thorough 1.1-1.4M (estimate).
+- Autopilot gates named for "simulasikan" / "generate saja".
+- Inspector server answers the browser's own `/favicon.ico` request with 204: the kit-demo check failed on 2026-12-25 with `console-errors` (a 404 for favicon.ico, confirmed by logging), not the known `layout-shift` flake.
+
+**Tests:** `npm test` 151 checks, all passed on 2026-12-25 (147 + 4 new: mask lint, body size, elements refusal, verifier round; the reason test also checks the two sheets and a Response table).
+
+**Not verified:** the token saving of the two-sheet brief and of skipping the verifier (needs a run); labels on the sheets are small at 720px tiles (the roaster may open a single picture).
+
+## 6. Next steps, in order (2026-11-16; see §5h for 2026-12-24 and §5i for 2026-12-25)
+
+**0 (2026-12-24). Show the owner Sidang Receh** (`examples/sidang-receh/index.html`) and ask for their score (visual, ship) and reasons; ideally blind next to a no-skill version of the same brief. §5h lessons 1-5 were applied on 2026-12-25 (§5i); the next run measures what the two-sheet reason brief and the verifier skip save.
 
 **1. Prove the new rules on one page (the most important open job).** Partly done 2026-12-24 with a new brief (Sidang Receh, §5h), not the yoga rebuild; the owner has not judged it yet. Rebuild one blind-test brief
 (suggested: yoga "Napas Pagi", prompt in `examples/slop-test/prompts.md`) with the current skill at

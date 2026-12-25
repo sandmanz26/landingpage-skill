@@ -344,7 +344,9 @@ switch (cmd) {
         const ids = JSON.parse(fs.readFileSync(ej, 'utf8')).elements.map((e) => e.id);
         const text = fs.readFileSync(rm, 'utf8');
         const rows = new Map();
-        for (const line of text.split('\n')) {
+        // Verdicts live in the table above "## Response"; rows in the Response are the builder's notes.
+        const verdictPart = text.split(/^##\s*(Response|Tanggapan)\b/m)[0];
+        for (const line of verdictPart.split('\n')) {
           const m = line.match(/^\|\s*(E\d+)\s*\|/);
           if (!m) continue;
           const cells = line.split('|').map((c) => c.trim()).filter(Boolean);
@@ -447,7 +449,7 @@ switch (cmd) {
       const dm = readDesign('deliver.md');
       if (!dm) fail('Write the deliver package to .design/deliver.md first (modes/create.md step 13).');
       const better = section(dm, 'Supaya lebih bagus');
-      if (!better) fail('.design/deliver.md needs a "## Supaya lebih bagus" section: at most five things the user can supply or decide, each with what it would change (SKILL.md, final gate).');
+      if (!better) fail('.design/deliver.md needs a "## Supaya lebih bagus" section: at most five things the user can supply or decide, each with what it would change (modes/create.md step 13).');
       const msg = lineValue(section(readDesign('spec.md'), 'Motion spec|Spesifikasi gerak'), 'Message|Pesan');
       if (msg && NONE_FOUND.test(msg) && !/motion|animasi|gerak/i.test(better))
         fail('The motion spec found no message to move: offer the signature motion to the user in .design/deliver.md "## Supaya lebih bagus" (motion/functions.md).');
@@ -525,6 +527,19 @@ switch (cmd) {
           : [];
         const need = s.effort === 'thorough' ? 5 : 2;
         if (jurors.length < need) fail(`At ${s.effort} effort the look is done by at least ${need === 2 ? 'two' : need} AI jurors (rubric/jury.md → Panel size): put their files in .design/jury/<round>/. Without subagents, say "not independent" in critique.md.`);
+        // A later round may be skipped only when the latest round has no veto and no score under 6.
+        const rounds = fs.existsSync(jd) ? fs.readdirSync(jd).filter((r) => fs.statSync(path.join(jd, r)).isDirectory()).sort() : [];
+        const last = rounds[rounds.length - 1];
+        if (last && rounds.length < 3) {
+          const low = [];
+          for (const f of fs.readdirSync(path.join(jd, last)).filter((x) => x.endsWith('.json'))) {
+            let j; try { j = JSON.parse(fs.readFileSync(path.join(jd, last, f), 'utf8')); } catch { continue; }
+            if (j.kind !== 'ai') continue;
+            if (j.veto) low.push(`${j.juror || f}: veto`);
+            for (const [k, v] of Object.entries(j.scores || {})) if (typeof v === 'number' && v < 6) low.push(`${j.juror || f}: ${k} ${v}`);
+          }
+          if (low.length) fail(`Jury round "${last}" has ${low.join(', ')}: fix it and run the verifier in a new round (rubric/jury.md → Skip the later round), up to three rounds.`);
+        }
       }
       if (s.effort !== 'quick') {
         // The Head of Engineering read the code after the gate, and nothing blocking is left unanswered.

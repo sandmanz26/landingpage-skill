@@ -57,7 +57,7 @@ If no message worth moving is found (the promise has nothing to show in motion, 
 an effect), **do not invent motion**. Write `Message: none found` and `Offered to the user: <one
 signature motion that could carry the message, and what it would need>`, keep feedback, entrance
 and state transitions, and put the option in the deliver report under **"Supaya lebih bagus"**
-(SKILL.md, final gate). Owner: "kalau kamu merasa belum menemukan message untuk dibuatkan motion
+(modes/create.md step 13). Owner: "kalau kamu merasa belum menemukan message untuk dibuatkan motion
 kamu bisa sampaikan ke user di akhir sebagai opsi".
 
 ## Transitions are required (owner's requirement 1, 2026-11-06)

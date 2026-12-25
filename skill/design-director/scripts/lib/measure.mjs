@@ -705,6 +705,8 @@ export function measure({ rules, viewport }) {
       families,
       typefaces,
       fontSizes,
+      // The body size is the size carrying the most characters between 12 and 24px (not a lead line).
+      bodySize: [...sizes.entries()].filter(([px]) => px >= 12 && px <= 24).sort((x, y) => y[1] - x[1])[0]?.[0] ?? null,
       textColours: [...textColours],
       backgroundColours: [...backgroundColours],
       chromaticColours: chromatic.size,

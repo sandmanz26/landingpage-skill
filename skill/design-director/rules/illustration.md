@@ -40,7 +40,7 @@ as long as rule 3 holds.
 (`UNSPLASH_ACCESS_KEY`, `PEXELS_API_KEY`, `PIXABAY_API_KEY`); Openverse and Wikimedia Commons
 always run. Search the subject's world, not the category: "tennis ball on clay court", "coach with
 walkie-talkie at a wedding venue", not "happy people". Avoid posed stock smiles. Credits go to the
-footer (`photos.mjs credits --html`). Pixabay pictures are downloaded, never hotlinked (its terms).
+footer (`photos.mjs credits --html`). Pixabay pictures are downloaded, never hotlinked (its terms). Unsplash photographs on a live site are hotlinked from their Unsplash URL, as the Unsplash API guidelines ask; downloaded copies are for offline previews only.
 
 Measured 2026-11-12: without a key, Openverse answers but its pictures are mostly snapshots
 (a yoga search returned one class photographed five times); expect to use few of them. Pexels and

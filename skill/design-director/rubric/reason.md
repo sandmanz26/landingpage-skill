@@ -31,10 +31,11 @@ independent.
 
 ```text
 You are the reason roaster (rubric/reason.md). Files: <.design>/reason/elements.md,
-<.design>/reason/desktop-S*.png, <.design>/reason/mobile-*.png, <.design>/brief.md,
-<.design>/spec.md (Sections and Interactions only), the customer questions Q1… from strategy.md.
-Turn 1, in parallel: elements.md, brief.md, spec.md, strategy.md and every desktop-S*.png.
-Turn 2: the mobile pictures. No browser, no code. At most 8 tool calls in total.
+<.design>/reason/sheet-desktop.png and sheet-mobile.png (every numbered picture on two sheets),
+<.design>/brief.md, <.design>/spec.md (Sections and Interactions only), the customer questions Q1…
+from strategy.md. Turn 1, in parallel: elements.md, brief.md, spec.md, strategy.md and both sheets.
+Open a single desktop-S*.png or mobile-*.png only to read a label the sheet makes too small, and
+name it. No browser, no code. At most 6 tool calls in total.
 Write <.design>/reason.md in the format of rubric/reason.md: one row per element ID, then the Page
 section. Leave Response empty: the builder writes it. Reply in five lines: counts of keep, fix,
 merge and cut, and the three cuts or fixes that matter most.
@@ -122,9 +123,12 @@ First screen: … Order: … Spec against page: … The same job twice: …
 
 Every element ID from `elements.md` has a row with a verdict; `progress.mjs done reason` refuses
 otherwise. When any verdict is fix, merge or cut, the **Response** names each of those IDs with what
-was done, or why it stays after all. After cutting, photograph the page again
-(`elements.mjs <page> --out .design/reason/after`): `done reason` compares the two and refuses while
-a cut element is still on the page. Then the gate inspects the changed page.
+was done, or why it stays after all. The verdicts are read from the
+Elements table only; the Response may be a list or a table in any order. After cutting, photograph
+the page again into `after/` (`elements.mjs <page> --out .design/reason/after`), never into
+`.design/reason` itself: that numbering is what the verdicts cite, and `elements.mjs` refuses to
+overwrite it once `reason.md` has verdicts (`--force` starts the roast over). `done reason` compares
+the two and refuses while a cut element is still on the page. Then the gate inspects the changed page.
 
 ## What this roast does not do
 

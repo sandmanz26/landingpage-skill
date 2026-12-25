@@ -155,7 +155,7 @@
    "function": "Orientation",
    "shows": "The whole page changes its ground colour when the story turns.",
    "carries": "A turn in the storyline (problem → answer, day → night, before → after). One or two per page.",
-   "not_when": "A new colour for every section with no turn in the story; any ground that breaks text contrast (check both grounds).",
+   "not_when": "A new colour for every section with no turn in the story; any ground that breaks text contrast (check both grounds). Not for a section whose text must stay readable while the ground is still fading (a screenshot or a slow scroll catches a grey mid-tone with low contrast): give that section its own ground instead (Sidang Receh, 2026-12-24).",
    "trigger": "the chapter passes the middle of the screen (both directions)",
    "timing": "600 ms, linear",
    "technique": "IntersectionObserver sets body[data-ground]; the tokens --ground and --ink change, background-color and color transition (paint only, no layout)",

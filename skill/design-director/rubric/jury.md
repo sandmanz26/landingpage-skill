@@ -40,7 +40,11 @@ five-juror panels (hero best-of-3 and look). So the panel grows with the effort,
 | standard | **two combined jurors**: *visual-motion* = Design + Creative heads (art director + motion + accessibility: clarity, distinctiveness, craft) and *business-customer-story* = Product + Business heads (conversion + customer + story: business, customer, story); plus the engineering review on the code | **one verifier**: the previous top three and the new pack, scoring only the criteria the fixes touched | no (sketches at the direction gate choose the composition) |
 | thorough | the full panel above (five or six jurors, grouped by head), plus the engineering review | two combined jurors | yes, ranked by two combined jurors |
 
-The engineering reviewer is estimated at 70-110k (not measured yet; `rubric/council.md`).
+The engineering reviewer measured 113k on Sidang Receh (2026-12-24; jurors 94k and 97k, verifier 92k).
+**Skip the later round** when round 1 has no veto and no criterion under 6 and the fixes are of the
+kind the builder can check against the inspector and screenshots: say in the critique that the fixes
+were checked by the builder, not by an independent juror. A veto or a criterion under 6 always gets
+the verifier.
 Every juror follows the reading order below and stays under 10 tool calls; a juror over budget is
 reported in the critique with its token count.
 

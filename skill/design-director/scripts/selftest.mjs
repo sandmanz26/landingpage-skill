@@ -37,6 +37,10 @@ const check = (name, ok, detail = '') => {
   check('lint flags stock copy', /supercharge/i.test(r.stdout) && /seamless/i.test(r.stdout), r.stdout);
   const c = run('lint.mjs', [path.join(fixtures, 'clean.html')]);
   check('lint passes the clean page', c.status === 0, c.stdout + c.stderr);
+  const css = path.join(tmp, 'masks.css');
+  fs.writeFileSync(css, '.a { mask-image: url(img/ink.svg); }\n.b { mask-image: url("data:image/svg+xml,%3Csvg%3E"); }\n');
+  const m = run('lint.mjs', [css]);
+  check('lint warns about a mask loaded from a file (it vanishes when the page is opened from disk), not about an inlined one', /masks\.css:1 .*opened from disk/.test(m.stdout) && !/masks\.css:2/.test(m.stdout), m.stdout);
 }
 
 // inspect
@@ -188,6 +192,8 @@ const check = (name, ok, detail = '') => {
   const st = run('style.mjs', [dir]);
   const card = fs.existsSync(path.join(dir, 'style.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'style.json'), 'utf8')) : null;
   check('style reads a style card with tags and a do-not-copy list', !!card && Array.isArray(card.tags) && card.doNotCopy.some((d) => /contrast/.test(d)) && card.type.body > 0, st.stdout + st.stderr);
+  const inv = JSON.parse(fs.readFileSync(path.join(dir, 'report.json'), 'utf8')).viewports.desktop.inventory;
+  check('the body size is the size carrying the most running text, and the style card uses it', inv.bodySize >= 12 && inv.bodySize <= 24 && !!card && card.type.body === inv.bodySize, JSON.stringify({ bodySize: inv.bodySize, body: card && card.type.body }));
 }
 
 // fit: the built page against the visual dials
@@ -372,7 +378,7 @@ const check = (name, ok, detail = '') => {
   const ej = path.join(d, 'reason', 'elements.json');
   const els = fs.existsSync(ej) ? JSON.parse(fs.readFileSync(ej, 'utf8')).elements : [];
   const flags = new Set(els.flatMap((x) => x.flags));
-  check('elements numbers the page and photographs each section', e.status === 0 && els.length >= 10 && fs.existsSync(path.join(d, 'reason', 'desktop-S01.png')) && fs.existsSync(path.join(d, 'reason', 'mobile-01.png')), e.stdout + e.stderr);
+  check('elements numbers the page and photographs each section', e.status === 0 && els.length >= 10 && fs.existsSync(path.join(d, 'reason', 'desktop-S01.png')) && fs.existsSync(path.join(d, 'reason', 'mobile-01.png')) && fs.existsSync(path.join(d, 'reason', 'sheet-desktop.png')) && fs.existsSync(path.join(d, 'reason', 'sheet-mobile.png')), e.stdout + e.stderr);
   check('elements flags template filler (emoji, twin cards, generic copy, unsourced numbers, eyebrows)', ['emoji', 'same-as-siblings', 'generic-copy', 'number-claim', 'eyebrow'].every((f) => flags.has(f)), [...flags].join(', '));
   const p = (...a) => run('progress.mjs', a, proj);
   p('init', '--mode', 'section', '--effort', 'quick', '--gates', 'quick');
@@ -390,7 +396,8 @@ const check = (name, ok, detail = '') => {
   const cutIds = els.filter((x) => x.flags.includes('emoji')).map((x) => x.id);
   fs.writeFileSync(path.join(d, 'reason.md'), `# Reason\n${rows((x) => (x.flags.includes('emoji') ? 'cut' : 'keep'))}\n## Response\n- emoji cards cut`);
   const vague = p('done', 'reason');
-  fs.writeFileSync(path.join(d, 'reason.md'), `# Reason\n${rows((x) => (x.flags.includes('emoji') ? 'cut' : 'keep'))}\n## Response\n- ${cutIds.join(', ')} cut`);
+  // The Response may be a table whose rows start with the element id and end with a note, not a verdict.
+  fs.writeFileSync(path.join(d, 'reason.md'), `# Reason\n${rows((x) => (x.flags.includes('emoji') ? 'cut' : 'keep'))}\n## Response\n| # | Decision | What changed |\n${cutIds.map((id) => `| ${id} | cut | the emoji card is gone |`).join('\n')}`);
   const notPhotographed = p('done', 'reason');
   fs.mkdirSync(path.join(d, 'reason', 'after'), { recursive: true });
   fs.copyFileSync(ej, path.join(d, 'reason', 'after', 'elements.json'));
@@ -399,6 +406,8 @@ const check = (name, ok, detail = '') => {
   const ok = p('done', 'reason');
   check('progress wants a verdict for every element, and a response to every cut', partial.status !== 0 && /E01/.test(partial.stderr) && noResponse.status !== 0 && vague.status !== 0 && ok.status === 0, partial.stderr + noResponse.stderr + vague.stderr + ok.stderr);
   check('progress checks on a new photograph that cut elements are gone', notPhotographed.status !== 0 && stillThere.status !== 0 && /still on the page/.test(stillThere.stderr), notPhotographed.stderr + stillThere.stderr);
+  const again = run('elements.mjs', [path.join(fixtures, 'slop.html'), '--out', path.join(d, 'reason')], proj);
+  check('elements refuses to overwrite the numbering the roast cites and points to reason/after', again.status === 1 && /reason\/after/.test(again.stderr) && JSON.parse(fs.readFileSync(ej, 'utf8')).elements.length === els.length, again.stdout + again.stderr);
   // look at standard effort: two AI jurors, and an inspection newer than the page
   const st = JSON.parse(fs.readFileSync(path.join(d, 'progress.json'), 'utf8'));
   st.effort = 'standard';
@@ -435,7 +444,13 @@ const check = (name, ok, detail = '') => {
   fs.writeFileSync(path.join(d, 'critique.md'), '# Critique\n## Fit\nWe like it.');
   const vagueFit = p('done', 'look');
   fs.writeFileSync(path.join(d, 'critique.md'), '# Critique\n## Fit\n- colour: the brand book allows two colours only.');
+  // A score under 6 in the latest round needs a verifier round; a clean round 1 may skip it.
+  fs.writeFileSync(path.join(d, 'jury', 'r1', 'art.json'), JSON.stringify({ juror: 'art', kind: 'ai', scores: { craft: 5, clarity: 8 } }));
+  const lowRound = p('done', 'look');
+  fs.mkdirSync(path.join(d, 'jury', 'r2'), { recursive: true });
+  fs.writeFileSync(path.join(d, 'jury', 'r2', 'verifier.json'), JSON.stringify({ juror: 'verifier', kind: 'ai', scores: { craft: 7 } }));
   const looked = p('done', 'look');
+  check('progress wants a verifier round after a score under 6 or a veto, and lets a clean round pass', lowRound.status !== 0 && /craft 5/.test(lowRound.stderr) && /verifier/.test(lowRound.stderr) && looked.status === 0, lowRound.stderr + looked.stderr);
   check('progress wants every missed dial explained by name', vagueFit.status !== 0 && /colour/.test(vagueFit.stderr), vagueFit.stderr);
   check('progress wants two AI jurors and a fresh inspection before the look is done', noJury.status !== 0 && /two AI jurors/.test(noJury.stderr) && stale.status !== 0 && /inspect again/.test(stale.stderr) && looked.status === 0, noJury.stderr + stale.stderr + looked.stderr);
 }

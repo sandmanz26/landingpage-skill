@@ -48,7 +48,8 @@ const lum = (hex) => {
   return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
 };
 const sizes = [...desk.fontSizes].sort((a, b) => b - a);
-const body = sizes.includes(16) ? 16 : sizes.includes(18) ? 18 : sizes[Math.floor(sizes.length * 0.6)] || 16;
+// Newer reports measure the body size (the size carrying the most running text); older ones guess.
+const body = desk.bodySize || (sizes.includes(16) ? 16 : sizes.includes(18) ? 18 : sizes[Math.floor(sizes.length * 0.6)] || 16);
 const display = sizes[0] || body;
 const radiiPx = desk.radii.map((r) => parseFloat(r)).filter((n) => !Number.isNaN(n));
 const firstBg = desk.backgroundColours.find((c) => /^#[0-9a-f]{6}$/i.test(c));

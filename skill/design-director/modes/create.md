@@ -1,455 +1,222 @@
 # Mode: create
 
 A new page. Steps: brief → research → strategy → roast → direction → skeleton → spec → copy → build →
-reason → gate → look → deliver → learn. Run `progress.mjs check <step>` before each and `done <step>` after.
-Research and roast always run; the user never has to ask for them.
+reason → gate → look → deliver → learn. `progress.mjs check <step>` before each, `done <step>` after.
+Research and roast always run.
 
 ## 1. brief (gate)
 
-Read the request and the project. Find out what is real:
-
-- the subject, the audience and their situation when they open the page;
-- the one action the page must get (book, buy, sign up, chat on WhatsApp);
-- the real content: services or products, prices, hours, address, numbers, quotes;
-- **the imagery that truly exists**: their photos, product shots, a real interface, an image tool
-  you can call, or nothing; ask for photos, product UI and brand assets as in
-  `rules/brief-interview.md` → Materials, and say at once when pictures will be drawn or dummies;
-- brand constraints (colours, fonts, logo) and the stack (`rules/stack.md`; an admin panel or
-  dashboard with no agreed library uses shadcn/ui, and the user is told why);
-- **materials to research from**: existing copy, the old site, brochures, chat exports, reviews,
-  sales notes. Ask for them once if none were given; they are the best source of the customer's
-  real voice.
+Find out what is real: the subject, the audience and their situation, the one action, the real
+content (offer, prices, hours, place, numbers, quotes), the pictures that truly exist (or an image
+tool), brand limits, the stack (`rules/stack.md`), and materials to research from (old site, chats,
+reviews). Ask in one guiding message (`rules/brief-interview.md`); skip what the request answers.
 
 Write `.design/brief.md`:
 
 ```markdown
 # Brief: <name>
-- What: <one sentence>
-- For: <who, and their situation>
-- One action: <the CTA>
-- Real content: <what we have>
-- Brand: <fixed colours/fonts, or "free">
-- Avoid: <what the user or the brand rules out>
-- Stack: <static HTML / Next / Astro / ...>
-- Component library: <only for an admin panel, dashboard or back office: shadcn/ui default or the agreed one (rules/stack.md)>
+- What · For (who, their situation) · One action · Real content · Brand · Avoid · Stack
+- Component library: <admin, dashboard, back office only (rules/stack.md)>
 - My reading: <one line on anything unclear>
 
 ## Product
-- Vision: <what the product is for>
-- User and outcome: <who, and what is different for them after>
-- Metric: <the one number that shows it works>
-- Scope: in <…> · out <…>
-- Patterns: <existing names, flows, components to match, or "n/a: new product">
+- Vision · User and outcome · Metric · Scope: in … · out … · Patterns (or "n/a: new product")
 
 ## Visitor facts
 | Fact | Value | On the page |
-| Hours | ... | ... |
-(6+ rows: what a visitor of this kind of business must find; rules/floor.md → Facts)
+(6+ rows: what a visitor of this business must find; rules/floor.md → Facts)
 
 ## Materials
 | Material | What exists | Plan |
-| Photos | ... | ... |
-| Product UI | ... or n/a | ... |
-| Brand assets | ... | ... |
-| Image tool | ... | ... |
-| Research materials | ... or "none yet" | ... |
+(Photos · Product UI · Brand assets · Image tool · Research materials)
 ```
 
-`done brief` refuses without `## Visitor facts` (6+ rows, `rules/floor.md`), without the `## Materials` section (format and plans:
-`rules/brief-interview.md` → Materials) and without the Head of Product's part: vision, outcome,
-metric and scope (`rubric/council.md` → The product question; "percayakan ke AI" gives an
-`(AI proposal)`).
+`done brief` refuses without `## Visitor facts` (6+ rows), `## Materials` and the Product part
+(vision, outcome, metric, scope; "percayakan ke AI" gives an `(AI proposal)`). Show the brief gate
+(SKILL.md), at most five blocking questions, then `approve brief --note "…"`, `done brief`.
 
-Before writing it, guide the user in one message (`rules/brief-interview.md`): who and what for,
-1–3 liked sites and 1 disliked (capture them and run `dials.mjs suggest`), three feeling words,
-what exists, what is ruled out; skip what the request already answers.
+## 2. research · 3. strategy · 4. roast (strategy gate)
 
-Show it as the brief gate (SKILL.md). Ask only blocking questions, five at most. After the user
-answers: `approve brief --note "..."`, then `done brief`.
-
-## 2. research
-
-Follow `research/method.md`: the business, 3–6 competitors and the category clichés, the customers
-in their own words and their awareness level, the proof available and missing. Write
-`.design/research.md`; every finding says what it changes in the design.
-
-## 3. strategy
-
-Follow `strategy/method.md`: business canvas, customer profile, message house, the storyline chosen
-from the awareness level (one beat per section: the question the customer has at that point, the
-answer, the proof, why they read on), and the subject inventory with the idea sentence. Write
-`.design/strategy.md`, citing research findings by number.
-
-## 4. roast (strategy gate)
-
-Follow `roast/method.md`: a separate subagent attacks the strategy and storyline in five voices
-(the Business, Product and Creative heads among them; at thorough effort one subagent per head,
-`rubric/council.md`),
-writes a pre-mortem and lists contradictions with the research. Answer every point in the
-**Response** section: accept and change the strategy, or reject with a reason.
-
-Then show the **strategy gate** (SKILL.md): the research summary, the strategy, and what the roast
-changed. After the user answers: `approve strategy --note "..."`, then `done roast`.
+- Research: `research/method.md` → `.design/research.md`; every finding says what it changes.
+- Strategy: `strategy/method.md` → `.design/strategy.md`: canvas, customer, message house, the
+  storyline from the awareness level (one beat per section), the subject inventory and idea
+  sentence, citing research by number.
+- Roast: a separate subagent (`roast/method.md`; one per head at thorough) attacks strategy and
+  storyline; answer every point in **Response**. Show the strategy gate, then `approve strategy`,
+  `done roast`.
 
 ## 5. direction (gate)
-
-Deal directions:
 
 ```bash
 node <skill>/scripts/draw.mjs --sector <sector> [--tone <tone>] [--have <assets>] --options 3 --brief "<one line>"
 ```
 
-`--list sectors` shows the sectors; `--have` lists only assets that really exist (`photography`,
-`product-photo`, `product-ui`, `illustration`, `video`). Read the three files it writes in
-`.design/directions/`.
+`--have` lists only assets that exist. For each of the three cards write the idea sentence ("On
+this page, **[something of the subject]** becomes **[the device]**"), how it serves the storyline,
+and the competitor test (put the nearest competitor's name in the sentence; if it still works, find
+another item). Redraw (`--exclude <ids>`) only for a stated reason.
 
-For each direction write the **idea sentence**, both blanks filled from the inventory in the
-strategy, and say how the direction serves the storyline (a direction that fights the story loses,
-however beautiful):
+**References.** `library.mjs find <business and customer words> --tags <the direction's tags>`
+gives the closest judged references with their style cards. Each plays one role
+(`rules/copyright.md`). Adapt without asking when the role is structure, rhythm, a pattern or a
+motion; ask (one question, options, your recommendation first) when the role is visual and the brand
+says otherwise, when the style needs what the client lacks, when two references disagree, or when a
+reference carries a tag the team forbids. At quick effort and autopilot adapt and log. Never carry
+over `doNotCopy`, vetoed or `patternOnly` items.
 
-> On this page, **[something that belongs to the subject]** becomes **[the device the direction calls for]**.
+**Brand kit.** Read `.design/brand-kit.json` if a brand run made one; otherwise write a short kit to
+`.design/brand-kit.md` (`brand/method.md` §8: one hero element, two supporting), or in autopilot log
+`progress.mjs log "brand-kit default: …"`. `done direction` refuses without one.
 
-Apply the **competitor test**: put the nearest real competitor in the sentence. If it still works,
-the idea belongs to the category, not to this client; find another item from the inventory.
-
-When the team library holds references (`library/index.json`), attach to each card the 2–3 closest
-references with the role each one plays (see `rules/copyright.md`), and read their style first.
-
-### Stored references: read the style, then adapt or ask
-
-1. `node <skill>/scripts/library.mjs find <business type and customer words> --tags <the
-   direction's tags>` lists the closest references with their style card (tags, type, palette,
-   shape, motion), patterns, verdicts and a do-not-copy list.
-2. Each reference plays one role (`rules/copyright.md`). Read its style card for that role only.
-3. **Adapt without asking** when the role is structure, rhythm, a pattern or a motion device:
-   rebuild it in the client's fonts and colours, and write the mapping in the spec ("Swehl's
-   colour chapters → the brand's four colours, one per pillar").
-4. **Ask the user** (one question, options, your recommendation first) when the reference's style
-   and the client pull apart in a way the client would notice:
-   - the role is visual (palette, type, shape) and the brand sets something else (the reference is
-     flat and many-coloured, the brand is two muted colours);
-   - the style needs what the client lacks (photography, an illustrator, a display-font licence);
-   - two chosen references disagree (`expressive-type` against `quiet-type`);
-   - the reference carries a tag the team rules forbid or condition (`ignores-reduced-motion`,
-     `pop-up-on-load`, `endless-motion`): say what you will change.
-
-   > Referensi Swehl memakai 6 warna datar, satu per bab; brand Anda dua warna kalem.
-   > A) Pakai struktur bab berwarna dengan dua warna brand + tint-nya (rekomendasi: cerita tetap
-   > terbaca, brand tetap utuh) · B) Tambah satu warna aksen hanya untuk bab · C) Tidak pakai bab berwarna
-
-   At quick effort and in autopilot, adapt to the brand without asking and log the choice.
-5. Never carry over anything in `doNotCopy`, under a veto, or from an entry marked `patternOnly`
-   (those are used through their tags only).
-
-Admin panels and app screens (`modes/app-screen.md`): ask the style-variation question here and
-let the user pick from `.design/options/admin-options.html` (`admin/method.md` §4); in an admin run
-that page is the picture the user chooses from, in place of the first-screen sketches.
-
-With guided gates, build each direction's first screen as a quick sketch
-(`.design/directions/sketch-a.html` …: real headline, action, dial values, the main picture idea)
-and show them side by side with `compare.mjs` so the user chooses from pictures, not descriptions.
-Start the dials from `.design/targets.suggested.json` when the user sent sites they like.
-
-Show the direction gate (SKILL.md) with the visual dials (`rules/visual-dials.md`). Recommend the
-direction whose device carries something only this client has, not the most familiar one, and set
-the dials from the team's taste (`team/visual-defaults.json`) unless the brief or the brand says
-otherwise; a recommendation that turns a dial away from the team's taste says why. After the user
-chooses: write `.design/targets.json` (the dials with the user's words), the choice (or the mix)
-with `progress.mjs log`, `approve direction --note "..."`, `done direction`.
-
-### Brand kit (before the gate)
-
-The page's brand elements are decided here, not invented during the build (`brand/method.md`):
-
-- If `.design/brand-kit.json` exists (from a `brand` run, `modes/brand.md`), read it and
-  `.design/brand-kit.md`: use its colours, fonts, radii, motion, hero and supporting elements in
-  every direction; a direction that needs other elements says so at the gate.
-- If not, write a **short kit** to `.design/brand-kit.md` with `brand/method.md` (§8 headings,
-  one hero element, two supporting, from the strategy's subject inventory).
-- With `--gates autopilot` a logged default is allowed instead:
-  `progress.mjs log "brand-kit default: <hero element; supporting elements>"`.
-
-`done direction` refuses without one of these.
-
-Redraw (`draw.mjs` again with `--exclude <ids>`) only for a reason you can state: it needs an asset
-that does not exist, it contradicts the brand, or the user rejected all three.
+Admin screens: the style-variation question and `adminoptions.mjs` (`admin/method.md` §4). Guided
+gates: a first-screen sketch per direction (`.design/directions/sketch-a.html` …) shown with
+`compare.mjs`. Show the direction gate with the dials (`rules/visual-dials.md`, starting from
+`team/visual-defaults.json` or `.design/targets.suggested.json`); recommend the direction whose
+device only this client has. Then `.design/targets.json`, `progress.mjs log` the choice,
+`approve direction`, `done direction`.
 
 ## 6. skeleton
 
-Before any styling, check the structure. Build `.design/skeleton.html`: grey boxes for pictures,
-the real headline and real copy lengths, one section per storyline beat, composed as the direction
-says.
-Inspect it (`inspect.mjs .design/skeleton.html --out .design/skeleton`) and look at the desktop and
-mobile screenshots for:
-
-- one grid, equal outer margins; asymmetry lives inside the grid;
-- a named composition per section from `rules/composition.md` (scale-scatter, offset-pair,
-  type-over-picture, checker-fields, window-open, chapter-cover, statement-band… or split, list,
-  grid): never the same twice in a row, nor three times on the page; by the layout dial, 40% of
-  sections (60% when `wild`) use a move that leaves rows and columns;
-- a clear rhythm: the gap between sections larger than any gap inside one; at least one dense and
-  one airy section;
-- the phone as its own composition: order, crops and headline breaks planned;
-- **extreme content**: the longest real headline, 3 vs 7 items in a list, a missing picture,
-  Indonesian text (usually longer than English).
-
-Fix the skeleton, not the styled page. In `guided` gates, show the skeleton screenshots with the
-direction choice or right after it. (Quick effort may skip this step with a reason.)
+`.design/skeleton.html`: grey boxes, real headlines and copy lengths, one section per beat, composed
+as the direction says. `inspect.mjs .design/skeleton.html --out .design/skeleton`, then check at
+desktop and phone: one grid with equal margins; a named composition per section
+(`rules/composition.md`), never the same twice in a row, and by the layout dial 40% (60% when
+`wild`) leaving rows and columns; gaps between sections larger than inside; one dense and one airy
+section; the phone composed on its own; extreme content (longest headline, 3 vs 7 items, a missing
+picture, longer Indonesian text). Fix here, not on the styled page. Write what you saw in
+`.design/skeleton.md`. Quick effort may skip with a reason.
 
 ## 7. spec
 
-Write `.design/spec.md`. Code may only use what is in it.
+`.design/spec.md`; code may use only what is in it.
 
 ```markdown
 # Spec: <name> (v1)
-Idea: On this page, ... becomes ...
-Direction: <id> (+ mix notes)
-
+Idea: … · Direction: <id> (+ mix)
 ## Decisions
-| Decision | Choice | Value |
-| Type personality | ... | headings <font>, body <font> |
-| Type hierarchy | ratio ... | H1 clamp(...), body ...px |
-| Colour | strategy | ground #..., ink #..., accent #... on max ...% |
-| Layout | ... | grid, margins |
-| Density | ... | section gap ...px desktop / ...px phone |
-| Hero | ... | ... |
-| Imagery | source per tier (see below) | ratios, treatment |
-| Shape | radius ... | |
-| Depth | ... | |
-| Motion | functions used | see motion spec |
-| Copy voice | ... | headline max ... words, sapaan Anda/kamu |
-| Signature move | one thing | |
-
+| Decision | Choice | Value |   (type personality and hierarchy, colour, layout, density, hero,
+                                  imagery, shape, depth, motion, copy voice, signature move)
 ## Tokens
-:root { --ground: ...; --ink: ...; --accent: ...; --font-display: ...; --step-0 ... --step-5; --space-1 ... }
-
+:root { … }
 ## Sections (from the storyline)
 | # | Customer asks | Answer | Proof | Composition | Content | Picture |
-
 ## References and their roles
-| Decision | From | Their style (style card) | Mapped to this client / asked |
-
+| Decision | From | Their style | Mapped to this client / asked |
 ## Interactions
-| Element | Visitor does | They see or get | Purpose: the customer question it answers | Phone and keyboard |
-(every hover, click-to-reveal, slider, flip, map or play on the page; a page needs at least two
-kinds, one operated by the visitor: rules/floor.md.
-A row with no purpose is cut, not built. motion/functions.md → Interactions)
-
+| Element | Visitor does | They see or get | Purpose: the customer question | Phone and keyboard |
 ## Motion spec
-(motion/functions.md: Message and Signature motion, or "Message: none found" with "Offered to the
-user"; Recipes (ids from `motion.mjs list`, or "custom: …"); Entrance; State transitions; Loops.
-`done spec` checks these lines)
-
 ## Not on this page
-<project-specific bans, from the brand, taste and the user>
-
+## Imagery plan
+| Picture | Shows | Source | Section |
 ## Council
-(rubric/council.md → The spec sign-off: one or two lines each, signed against that head's evidence)
-- Product: vision …; outcome …; metric …; scope in … / out …
-- Business: <the market point> (research #n); action that pays …
-- Design: <grid, type ratio, what leads>
-- Creative: <the idea's device>; signature …; brand elements …
-- Engineering: stack …; component library …; budget ≤ … KB first load, images ≤ … KB, JS ≤ … KB; tokens only
+- Product · Business · Design · Creative · Engineering (budget in KB)
 ```
 
-`done spec` refuses without `## Council` naming all five heads, a metric on the Product line and a
-budget in KB or MB on the Engineering line.
-
-Check `rules/defaults.md`: if a choice in the table is one of the AI defaults, either change it or
-write the reason it is right here. Colours: avoid the cream-and-terracotta "assistant palette" and
-violet or indigo accents unless the brand owns them.
-
-Imagery, by the path chosen at the brief (`rules/illustration.md`): the client's own → licensed
-photographs of the subject's world found with `photos.mjs` (Openverse and Wikimedia Commons with no
-key; Unsplash, Pexels, Pixabay with a free key; look at the `--sheet` before choosing, credits
-recorded) → generated (a connected image tool, or the free draft of `photos.mjs generate`, marked
-`data-generated`) → designed placeholders (`placeholder.mjs`, marked `data-placeholder-image`) and
-drawing in code from the subject itself → type and colour alone, only when the `imagery` dial says
-`type`. Every found or generated picture passes the quality bar of `rules/illustration.md` (right
-subject, no artefacts, one set with the others, honest) or its shot gets a designed placeholder: a
-weak picture is worse than a good placeholder. On a live site, Unsplash photographs are hotlinked from their Unsplash
-URL as the Unsplash API guidelines ask; copies are only for offline previews. Never present a found or generated picture as the client's own
-product, room, dish or team. Write an **imagery plan** in the spec: every picture on the page, what
-it shows, where it comes from, and the shot list for the client.
+- `done spec` refuses without `## Council` naming five heads, a metric on Product and a budget in KB
+  or MB on Engineering (`rubric/council.md`), without an Interactions table whose every row
+  names its customer question (`motion/functions.md`; the floor wants two kinds, one operated by the
+  visitor), and without a Motion spec (Message or "none found" with "Offered to the user", Recipes,
+  Entrance, State transitions).
+- An AI default from `rules/defaults.md` stays only with its reason written here.
+- Imagery follows the path chosen at the brief (`rules/illustration.md`); every found or generated
+  picture passes the quality bar or its shot gets a designed placeholder; never present one as the
+  client's own.
 
 ## 8. copy
 
-Follow `copy/method.md`: write `.design/voice.md` first (the reader, framed from the customer
-voice; the voice as "X, not Y"; the glossary), then `.design/copy.md`, then run
-`copycheck.mjs .design/copy.md --voice .design/voice.md` and the three reader tests (skim,
-explain-back, visitor walk). `done copy` refuses without the three voice sections, with a
-copycheck FAIL, or without "## Reader tests" holding a "Visitor walk" of five rows.
-The whole page is text before markup:
-
-- every headline fits two lines at every width (about 32 characters is safe at a confident size);
-- one supporting sentence right under the headline, saying plainly what this is;
-- one primary action, named for what it does, on the first screen;
-- every section the visitor came for is complete: the whole menu with prices, every room, the full
-  price with what it includes;
-- Bahasa Indonesia follows `rules/copy-id.md`;
-- `[SAMPLE]` on any filled gap; no invented proof.
+`copy/method.md`: `.design/voice.md` (Reader, Voice, Glossary), then `.design/copy.md`, then
+`copycheck.mjs .design/copy.md --voice .design/voice.md` and "## Reader tests" (skim, explain-back,
+a visitor walk of five rows or more). Headlines fit two lines; one plain sentence under the headline;
+one primary action on the first screen named for what it does; every section the visitor came for
+complete; `rules/copy-id.md` for Indonesian; `[SAMPLE]` on filled gaps; no invented proof.
 
 ## 9. build
 
-Order: tokens → hero → sections → pictures → states (hover, focus, error, empty) → motion.
+Tokens → hero → sections → pictures → states → motion.
 
-- Tokens become CSS custom properties (or the Tailwind theme / component-library theme of the
-  stack). Everything downstream uses tokens only.
-- **Hero best-of-3** (thorough effort only; at standard the sketches at the direction gate already
-  chose the composition): build three hero variants that differ in
-  composition, not just colour, as `.design/variants/hero-a.html`, `-b`, `-c`. Screenshot each
-  (`inspect.mjs <file> --out .design/variants/<x> --quiet`), then put them before the jury
-  (`rubric/jury.md`): each AI juror ranks them, designers may add their ranking, and
-  `jury.mjs rank` picks the winner. Keep the winner, log why.
-- **Start from the kit** where a section of the spec answers the same customer question as a kit
-  section (`kit.mjs list`, then `kit.mjs get <names> --out .design/kit`): set the tokens from the
-  spec, replace every word and picture (the inspector fails leftover `data-kit-sample`), and change
-  the structure where the spec or the direction asks. The kit gives the tested floor (contrast, tap
-  targets, reduced motion, touch paths); the direction and the idea still have to come from this
-  client (`kit/README.md`).
-- Build to the floor from the start (`rules/floor.md`): mark every visitor fact `data-fact="<id>"`
-  and every use of a brand-kit element `data-brand="<element>"`; give each section its own
-  composition and a shape from the kit; at least two interactions from the spec.
-- Each section from its row in the spec. Carry the idea into every section, pricing, FAQ and footer
-  included; the usual failure is a distinctive first screen followed by stock blocks.
-- Sticky and fixed elements: give each sticky panel its own wrapper (the part of the page it belongs
-  to), or it stays stuck over the sections that follow. Check it in the scrolled screenshots, not the
-  first screen.
-- Motion last, from the motion spec (`motion/functions.md`): `motion.mjs get <the recipes on the
-  Recipes line> --out .design/motion`, mapped to the spec's tokens and to this client's subject;
-  the entrance and every state transition with their reduced-motion versions, then the signature
-  motion if a message was found.
-- **No product UI from the client:** the mock or the labelled placeholder the user chose at the
-  brief (`rules/brief-interview.md` → Materials); every sample element carries `data-sample`
-  (`inspect.mjs` reports INFO `sample-ui`).
-- **No logo from the client:** set a placeholder wordmark (`brand/method.md` §9): the name in the
-  display face, optionally one shape from the shape language, marked `data-placeholder-logo`
-  (`inspect.mjs` reports it as INFO `placeholder-logo`).
+- Tokens become custom properties (or the stack's theme); everything downstream uses tokens only.
+- **Kit first** where a spec section answers the same question as a kit section (`kit.mjs list`,
+  `get <names> --out .design/kit`): replace every word and picture (the inspector fails leftover
+  `data-kit-sample`) and change what the direction asks (`kit/README.md`).
+- **The floor from the start** (`rules/floor.md`): `data-fact="<id>"` on every visitor fact,
+  `data-brand="<element>"` on every brand-kit use, a composition and a shape per section, two
+  interactions from the spec. Carry the idea into pricing, questions and footer too.
+- Sticky panels get their own wrapper; check them in the scrolled screenshots.
+- Motion last: `motion.mjs get <Recipes> --out .design/motion`, mapped to the spec's tokens and
+  subject, with reduced-motion versions.
+- No product UI: the mock or labelled placeholder chosen at the brief, `data-sample` on every
+  sample element. No logo: a placeholder wordmark `data-placeholder-logo` (`brand/method.md` §9).
+- Pages are also opened from disk: inline CSS masks as data URIs (`lint.mjs` warns).
+- **Hero best-of-3 at thorough only**: three heroes that differ in composition
+  (`.design/variants/hero-a.html` …), ranked by the jury (`jury.mjs rank`).
 
-## Variants (when the run makes 2–3)
-
-Each variant is a whole page in `.design/variants/v<n>/index.html`, built from the same research,
-strategy, copy and dials. They differ where the choice matters most: another direction from the
-deal, or another composition of the same direction (as the hero best-of-3, but for the whole page).
-Never make variants that differ only in colour. Inspect each (`inspect.mjs .design/variants/v<n>/index.html
---out .design/variants/v<n>/inspect`) and run `fit.mjs` on each; every one passes the gate.
-
-- **User chooses:** `compare.mjs .design/variants/v1/index.html … --labels "<direction names>"`
-  (add `--blind` to hide the names), show it, wait for the answer, `approve variant --note "..."`.
-- **Jury chooses:** two jurors (art director and customer researcher) rank them from their evidence
-  packs (`jury.mjs rank`); the winner is delivered, the others are listed as alternatives.
-
-Write `.design/variants/choice.json` `{ "winner": "v2", "by": "user|jury", "why": "..." }`, copy
-the winner to the page's real location, and continue with the look on that one.
+**Variants (2-3 whole pages).** `.design/variants/v<n>/index.html`, same research, copy and dials,
+different direction or composition (never only colour), each inspected and fit-checked. The user
+chooses on `compare.mjs` (`approve variant`) or two jurors rank them; write
+`.design/variants/choice.json` and continue with the winner.
 
 ## 10. reason
-
-The built page is photographed with every element numbered, and every element must say what it
-is for (`rubric/reason.md`). Models place UI because pages like this usually have it: icon cards,
-stat rows, badges, blobs, marquees, eyebrow labels. This step finds them before the gate and the
-jury.
 
 ```bash
 node <skill>/scripts/elements.mjs <path/to/index.html> --out .design/reason
 ```
 
-At standard and thorough effort a separate subagent roasts it from `elements.md`, the numbered
-pictures, the brief card, the customer's questions and the spec's Sections and Interactions tables
-(not the code). Each element gets its job (a customer question, the action that pays, proof, the
-product, the idea, orientation, or a requirement) and a verdict: keep, fix, merge or cut. "Looks
-nice" is not a job. Do every fix, merge and cut, write the **Response** in `.design/reason.md`, then
-`done reason` (it refuses while an element has no verdict). With variants, run it for each variant
-(`variants/vN/reason/`, `variants/vN/reason.md`).
+A separate subagent at standard and thorough (`rubric/reason.md`) gives every element a job and a
+verdict from `elements.md`, the two contact sheets, the brief card, the customer questions and the
+spec's Sections and Interactions. Do every fix, merge and cut, write the Response, photograph the
+fixed page with `--out .design/reason/after`, then `done reason`.
 
 ## 11. gate
 
 ```bash
-node <skill>/scripts/lint.mjs <source files or folder>
-node <skill>/scripts/inspect.mjs <url or path/to/index.html>
+node <skill>/scripts/lint.mjs <source>
+node <skill>/scripts/inspect.mjs <path/to/index.html>
+node <skill>/scripts/floor.mjs <path/to/index.html>
 ```
 
-Then measure the floor (`rules/floor.md`): `node <skill>/scripts/floor.mjs <path/to/index.html>`.
-Fix every miss (more sections and facts, an interaction with a purpose, the kit's shapes, a layout
-that changes, the brand element in the section, a picture), or write its reason in
-`.design/floor.md`. `done gate` refuses while a miss has neither.
+Fix every FAIL; a WARN stays only with a one-sentence defence for the report. Fix every floor miss or
+answer it in `.design/floor.md`. `done gate` refuses while a miss is unanswered or the source changed
+after the inspection.
 
-Fix every FAIL. Treat each WARN as wrong unless you can defend it to a designer in one sentence;
-write that sentence in the report. Re-run until there is no FAIL, then `done gate` (it refuses if
-the source changed after the last inspection).
-
-**Engineering review** (standard and thorough). Right after the gate, start the Head of
-Engineering as a separate subagent with the brief in `rubric/council.md` → The engineering review
-(it may run while the jurors run: it reads code, they read screenshots). It writes
-`.design/review/engineering.json` with a verdict and its findings. Fix every blocking finding (mark
-it `"status": "fixed"`) or answer it by id in `.design/critique.md` → `## Engineering`; fix the
-major ones or say why not there. At quick effort write the same file yourself with
-`"independent": false` (optional).
+**Engineering review** (standard, thorough): right after the gate a separate subagent reviews the
+code (`rubric/council.md`) and writes `.design/review/engineering.json`. Fix every blocking finding
+(`"status": "fixed"`) or answer it by id in `.design/critique.md` → `## Engineering`. At quick
+effort write it yourself with `"independent": false` (optional).
 
 ## 12. look
 
-At standard and thorough effort, the look is done by the **jury** (`rubric/jury.md`), sized by effort
-(`rubric/jury.md` → Panel size): at standard two combined jurors in round 1 and one verifier in later
-rounds; the full panel only at thorough or when the user asks. Each AI juror is
-a separate subagent that gets the evidence pack (run `evidence.mjs <file> --dir .design/inspect`
-after the gate's inspection: folds, contact sheets, `evidence.json`, `report.json`), the brief card, the customer
-profile and the five most important customer questions from the strategy, and the team anchors,
-and nothing else (not the code, not your intentions). Designers may add their votes in the same
-folder. Combine with `jury.mjs score .design/jury/<round>` and write the combined critique to
-`.design/critique.md`: the scores, the flagged disagreements, any veto, and the top three problems
-across all jurors. At quick effort one critic (`rubric/critic.md`) is enough. `done look` refuses at
-standard and thorough effort without at least two AI juror files in `.design/jury/<round>/`, without
-the engineering review (a verdict, no blocking finding left open or unanswered), and whenever the
-page changed after the last inspection.
-
-Before the jurors, run `fit.mjs .design/inspect --targets .design/targets.json` and give its result
-to the jurors with the evidence pack. Every missed target is fixed, or `.design/critique.md` gets a
-**Fit** section with the reason it stays (the user's later instruction, a brand rule, a measured
-problem the target would cause).
-
-Fix the top three problems (every veto first), inspect again, look again. At most three rounds
-(one at quick effort).
-
-If subagents are unavailable, do the look in a separate step that reads only the screenshots and
-the rubric, and say in the report that the critique was not independent.
+`evidence.mjs <page> --dir .design/inspect`, `fit.mjs .design/inspect --targets .design/targets.json`,
+then the jury sized by effort (`rubric/jury.md`): at standard two combined jurors, each a separate
+subagent with only the evidence pack, the brief card, the customer profile and five questions, the
+team anchors and the fit result. Combine with `jury.mjs score .design/jury/<round>` into
+`.design/critique.md` (scores, disagreements, vetoes, top three problems). Every missed dial is fixed
+or explained in `## Fit`. Fix the top three (vetoes first), inspect again; a verifier round follows
+when the latest round has a veto or a score under 6 (otherwise it may be skipped and the critique
+says the fixes were checked by the builder). At most three rounds. `done look` refuses without the
+jurors, the engineering review, a fresh inspection, or a verifier round owed. Without subagents,
+look in a separate step from screenshots only and write "not independent".
 
 ## 13. deliver (gate)
 
-Write the package to `.design/deliver.md` and show it:
+`.design/deliver.md`, shown to the user:
 
-- **the research report** (`.design/research.md`): the findings that changed the design, the
-  competitors and category clichés, the customer's questions in their words, the sources;
-- **"## Alasan desain"** (`rules/rationale.md`): at least three key decisions (storyline, idea,
-  direction, key sections, the component library, table rules from `admin/table.md`), each with its
-  UX reason, its trade-off or "kapan tidak", and its source (a research finding, a roast point, a
-  rule id, or a dated link), in neutral words, and where it helps the head behind it (Produk,
-  Bisnis, Desain, Kreatif, Engineering: `rubric/council.md`);
-- the engineering review: verdict, the budget as measured, and any finding left open;
-- what was built and where (files, how to open it);
-- desktop and phone screenshots of the final version;
-- the direction (id, seed), the idea sentence, and any redraws or mixes with reasons;
-- the critic's final scores, the five-questions test, and what still falls short;
-- the hypotheses to test after launch, with the metric for each;
-- the placeholder wordmark, if one was used: "placeholder, replace with a designer's logo";
-- every `[SAMPLE]` item to replace, every found picture with its credit, every picture that stands
-  in for photography;
-- **stand-in pictures**: say plainly which pictures are found photographs (with credits),
-  AI-generated drafts (`generated-image` INFO), designed placeholders (`placeholder-image` INFO) or
-  drawings, with the shot list (`rules/illustration.md`);
-- **sample UI**: every `data-sample` mock (the `sample-ui` INFO from `inspect.mjs`) or labelled
-  product-UI placeholder, with what to send to replace it;
-- WARNs kept, each with its one-sentence defence;
-- the fit against the dials (`fit.mjs`), and **Supaya lebih bagus**: at most five things the user
-  can supply or decide to lift the result, each with what it would change (SKILL.md, final gate);
-  when the motion spec says `Message: none found`, the motion offered to the user is one of them.
+- the research findings that changed the design, competitors and clichés, the customer's questions,
+  sources;
+- **"## Alasan desain"**: three or more key decisions, each with its UX reason, trade-off ("kapan
+  tidak") and source, and the head behind it where it helps (`rules/rationale.md`);
+- the engineering verdict, the measured budget and open findings;
+- what was built and how to open it; desktop and phone screenshots (copied to
+  `.design/snapshots/<date>-v<n>/`); direction, idea, redraws and mixes;
+- the jury's scores, the five-questions test, what still falls short, hypotheses with their metric;
+- what to replace: the placeholder wordmark, every `[SAMPLE]` and `data-sample`, every stand-in
+  picture named as found (with credit), AI-generated (`data-generated`, replaced before launch),
+  placeholder or drawing, with the shot list;
+- WARNs kept with their defence, the fit against the dials, the subagent tokens measured;
+- **"## Supaya lebih bagus"**: at most five things the user can supply or decide, each with what it
+  changes (the offered motion when the spec found no message).
 
-`done deliver` refuses without `.design/deliver.md` and its "Supaya lebih bagus" section, without
-"Alasan desain" holding three decisions that each name a trade-off, without
-the motion option when no message was found, without the AI-generated drafts named when the brief planned them, without the shot list when the brief planned dummy, placeholder or
-drawn pictures, and without the sample UI when it planned a mock.
-
-Copy the final screenshots to `.design/snapshots/<date>-v<n>/`. After the user approves:
-`approve final`, `done deliver`.
+`done deliver` checks these sections. After the user approves: `approve final`, `done deliver`.
 
 ## 14. learn
 
-See SKILL.md. Standard effort may skip with a reason when the user gave no feedback.
+SKILL.md → Learning. Standard effort may skip with a reason when the user gave no feedback.
