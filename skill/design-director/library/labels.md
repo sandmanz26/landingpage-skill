@@ -71,7 +71,9 @@ score; it may sort by the owner's score where one exists.
 2. `read.mjs` and `speed.mjs` per site (no tokens).
 3. `label.mjs measure <id>` writes the facts and a small first-screen picture (`first.webp`, kept in
    the repo; the frames are local only, `.gitignore`).
-4. `label.mjs brief <ids>` → one labeller subagent per 8-10 sites, with the brief below → it writes
+4. `label.mjs brief <ids>` → one labeller subagent per 12 sites (measured on batch-019 with `cost.mjs`:
+   each labeller starts at 66k tokens before it reads anything, 52% of the batch; 6 labellers of 8 sites
+   peaked at 119-132k, so 4 of 12 save about 130k and peak near 160k), with the brief below → it writes
    `labels.json` description for each → `label.mjs check` refuses a value outside the vocabulary or
    a label without evidence.
 5. `library.mjs build`.

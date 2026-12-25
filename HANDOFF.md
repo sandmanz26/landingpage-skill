@@ -116,7 +116,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014, 015 and 016 have none.
 Batch-016 also carries a lab speed block per site.
 
-**Tests.** `npm test`: 185 checks, all passing on 2026-12-24 (183 on 2026-12-23; +2 for lean effort) (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 187 checks, all passing on 2026-12-25 (185 on 2026-12-24; +2 for cost.mjs and the deliver Cost section) (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -1287,6 +1287,22 @@ run. Risk: one juror instead of two; standard stays one flag away. Documented in
 modes/create.md (roast, reason, engineering, look), rubric/jury.md, rubric/council.md,
 roast/method.md, rubric/reason.md. Not done yet (more saving): smaller evidence pictures for the
 juror, a slimmer SKILL.md/create.md, a cheaper model for labellers after an agreement test.
+
+**Measured costs (2026-12-25, owner: "coba lakukan improvement lagi").** Checked before cutting:
+- The juror's evidence pack is about 8k tokens of pictures (7 images, the WO page): smaller pictures
+  would save little, so they were not changed.
+- **`scripts/cost.mjs`** reads the Claude Code transcripts (main session and every subagent, each
+  message id once, the run window from `.design/progress.json`) and reports per agent: calls, base
+  context, peak context, output and dollars at assumed prices ($4/$20 per M; cache read 0.1x, writes
+  1.25x/2x). `done deliver` now wants `## Cost` in deliver.md: a number, or "not measured" with the
+  reason (selftest). Earlier notes' "tokens" = an agent's peak context.
+- Measured on this session: **a subagent starts at 66k tokens** (system prompt and tools of this
+  environment) before it reads anything; the main session started at about 80k. Batch-019's six
+  labellers peaked at 119-132k; 396k of their 761k (52%) was that base; about $10.6 for 48 sites.
+  So `library/labels.md` now uses one labeller per 12 sites (saves about 130k a batch).
+- The skill's docs a create run may read add up to about 200 KB (about 50k tokens); SKILL.md is
+  32 KB, half of it the Files and Scripts tables. Not trimmed yet: about 1% of a run, and the
+  owner's rule keeps those tables in SKILL.md.
 
 ## 6. Next steps, in order (2026-12-24)
 

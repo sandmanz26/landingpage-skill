@@ -185,6 +185,25 @@ const check = (name, ok, detail = '') => {
     b.stderr + f1.stdout + f2.stdout);
 }
 
+// cost.mjs: a run's tokens and dollars from the transcripts, each message counted once
+{
+  const d = path.join(tmp, 'cost');
+  const sess = path.join(d, 'sess.jsonl');
+  fs.mkdirSync(path.join(d, 'sess', 'subagents'), { recursive: true });
+  const msg = (id, t, inp, write, read, out) => JSON.stringify({ timestamp: t, message: { id, model: 'm', usage: { input_tokens: inp, cache_creation_input_tokens: write, cache_read_input_tokens: read, output_tokens: out, cache_creation: { ephemeral_1h_input_tokens: write } } } });
+  fs.writeFileSync(sess, [msg('a', '2026-01-01T00:00:00Z', 10, 1000, 0, 100), msg('b', '2026-01-02T00:00:00Z', 10, 0, 50000, 200), msg('b', '2026-01-02T00:00:00Z', 10, 0, 50000, 200), msg('c', '2026-01-02T01:00:00Z', 10, 100, 60000, 300)].join('\n'));
+  fs.writeFileSync(path.join(d, 'sess', 'subagents', 'agent-x.jsonl'), [msg('s1', '2026-01-02T00:30:00Z', 0, 66000, 0, 50), msg('s2', '2026-01-02T00:40:00Z', 0, 4000, 66000, 900)].join('\n'));
+  fs.writeFileSync(path.join(d, 'sess', 'subagents', 'agent-x.meta.json'), JSON.stringify({ description: 'Juror' }));
+  const out = path.join(d, 'cost.json');
+  const r = run('cost.mjs', ['--session', sess, '--since', '2026-01-02T00:00:00Z', '--out', out]);
+  const c = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, 'utf8')) : { agents: [], total: {} };
+  const main = c.agents.find((a) => a.name === 'main session') || {};
+  const juror = c.agents.find((a) => a.name === 'Juror') || {};
+  check('cost.mjs counts each message once, keeps the run window, and reads subagents by name',
+    r.status === 0 && main.calls === 2 && main.output === 500 && main.base === 50010 && juror.base === 66000 && juror.peak === 70900 && c.total.subagents === 1 && c.total.dollars > 0,
+    r.stderr + JSON.stringify(c.total) + JSON.stringify(main));
+}
+
 // shadow brief: anchors never name a site that is judged anywhere in the same brief (no leaked answers)
 {
   const lib = JSON.parse(fs.readFileSync(path.join(skill, 'library/index.json'), 'utf8')).entries.filter((e) => e.scores && (e.scores.ownerVisual ?? e.scores.ownerOverall) != null);
@@ -806,7 +825,14 @@ const check = (name, ok, detail = '') => {
   fs.appendFileSync(path.join(d, 'deliver.md'), '## Design rationale\n| Decision | UX reason | Trade-off / when not | Source |\n| --- | --- | --- | --- |\n| Price in the first screen | Buyers ask the price first | Wrong when the price is per project | R2 |\n| Real kitchen photographs | Proof the visitor can see | Needs a photo session | R1 |\n- **One main button**: the one action that pays (strategy)\n');
   const twoEntries = p('done', 'deliver');
   fs.appendFileSync(path.join(d, 'deliver.md'), '- **Numbers right-aligned in the table**: units line up, easy to compare · Trade-off: order numbers stay left-aligned · Source: admin/table.md T10\n');
+  const noCost = p('done', 'deliver');
+  fs.appendFileSync(path.join(d, 'deliver.md'), '## Cost\nWe kept it cheap.\n');
+  const vagueCost = p('done', 'deliver');
+  fs.appendFileSync(path.join(d, 'deliver.md'), 'cost.mjs: main session 214k, 2 subagents 251k, about $3.10.\n');
   const delivered = p('done', 'deliver');
+  check('progress wants a "## Cost" section in deliver.md with measured tokens or the reason it was not measured',
+    noCost.status !== 0 && /## Cost/.test(noCost.stderr) && vagueCost.status !== 0 && /no number/.test(vagueCost.stderr) && delivered.status === 0,
+    [noCost, vagueCost, delivered].map((r) => r.stderr).join(' | '));
   check('progress wants deliver.md with the motion offer, the shot list for dummy pictures and the sample UI', [noReport, noMotionOffer, noShots, noSampleUi].every((r) => r.status !== 0) && /deliver\.md/.test(noReport.stderr) && /signature motion/.test(noMotionOffer.stderr) && /shot list/.test(noShots.stderr) && /sample UI/.test(noSampleUi.stderr) && delivered.status === 0, [noReport, noMotionOffer, noShots, noSampleUi, delivered].map((r) => r.stderr).join(' | '));
   check('progress wants "## Design rationale" in deliver.md with at least three key decisions, each with its reason and trade-off (rules/rationale.md)',
     noRationale.status !== 0 && /Design rationale/.test(noRationale.stderr) && twoEntries.status !== 0 && /has 2 decision/.test(twoEntries.stderr) && delivered.status === 0,
@@ -985,7 +1011,7 @@ const check = (name, ok, detail = '') => {
   p('approve', 'final');
   fs.writeFileSync(path.join(d, 'deliver.md'), '# Deliver\n## Supaya lebih bagus\n1. Kirim foto studio asli.\n## Pictures\nShot list: studio at 06.30, the mats rolled.\n## Alasan desain\n- **Harga di layar pertama**: pembeli bertanya harga dulu · Trade-off: kurang cocok bila harga per proyek\n- **Satu aksi**: tidak membagi perhatian · Trade-off: pengunjung yang belum siap tidak punya langkah kecil\n- **Jam di judul**: menjawab "kapan" · Trade-off: jadwal berubah berarti judul berubah\n');
   const noAi = p('done', 'deliver');
-  fs.appendFileSync(path.join(d, 'deliver.md'), '## Gambar AI\nDua gambar adalah draf buatan AI (data-generated); ganti sebelum tayang.\n');
+  fs.appendFileSync(path.join(d, 'deliver.md'), '## Gambar AI\nDua gambar adalah draf buatan AI (data-generated); ganti sebelum tayang.\n## Biaya\nTidak terukur: tidak ada transkrip.\n');
   const withAi = p('done', 'deliver');
   check('progress wants the deliver report to name AI-generated draft pictures when the brief planned them (Indonesian headings of earlier runs still count)',
     noAi.status !== 0 && /AI-generated draft pictures/.test(noAi.stderr) && withAi.status === 0, noAi.stderr + ' | ' + withAi.stderr);

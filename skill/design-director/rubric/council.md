@@ -21,7 +21,7 @@ Taste is never a veto. A veto is answered by fixing it or by the user's explicit
 
 ## Where they speak, by effort (cost)
 
-A subagent costs about 53k tokens before it reads anything. So the heads are **roles inside the
+A subagent costs about 53-66k tokens before it reads anything (66k measured by `cost.mjs` on 2026-12-23). So the heads are **roles inside the
 subagents that already run**, and only Engineering gets a subagent of its own at standard effort.
 
 | Effort | Roast (plan) | Spec | After the gate | Look |

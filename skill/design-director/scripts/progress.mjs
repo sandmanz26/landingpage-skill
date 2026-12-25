@@ -468,6 +468,12 @@ switch (cmd) {
       // Every key decision is explained with its reason and its cost, so the user can defend it (rules/rationale.md).
       const n = rationaleEntries(readDesign('deliver.md'));
       if (n === null) fail('.design/deliver.md needs a "## Design rationale" section: at least three key decisions, each with its UX reason, its trade-off and a source where there is one (rules/rationale.md).');
+      // What the run cost, measured (cost.mjs) or said plainly why not: the budget in SKILL.md → Effort is checked against it.
+      if (n >= 3) {
+        const cost = section(readDesign('deliver.md'), 'Cost|Biaya');
+        if (!cost) fail('.design/deliver.md needs a "## Cost" section: the run\'s tokens and dollars from `node <skill>/scripts/cost.mjs --out .design/cost.json` (agents, subagents, the sum), or "not measured" with the reason (SKILL.md → Effort).');
+        if (!/\d+(\.\d+)?\s*k\b|\d[\d,.]*\s*tokens|\$\s*\d|not measured|tidak terukur/i.test(cost)) fail('.design/deliver.md "## Cost" gives no number: write the tokens (e.g. "312k") and dollars from cost.mjs, or "not measured" with the reason.');
+      }
       if (n < 3) fail(`.design/deliver.md "## Design rationale" has ${n} decision(s) with a trade-off: list at least three key decisions, each with its UX reason and its trade-off (a table row Decision | UX reason | Trade-off | Source, or a bullet with "Trade-off:") (rules/rationale.md).`);
     }
     if (step === 'brand-directions') {

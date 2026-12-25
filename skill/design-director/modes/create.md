@@ -461,13 +461,17 @@ Write the package to `.design/deliver.md` and show it:
 - **sample UI**: every `data-sample` mock (the `sample-ui` INFO from `inspect.mjs`) or labelled
   product-UI placeholder, with what to send to replace it;
 - WARNs kept, each with its one-sentence defence;
+- **"## Cost"**: `node <skill>/scripts/cost.mjs --out .design/cost.json` (the run since `init`): the
+  tokens per agent and in all, and the dollars, against the budget of the effort (SKILL.md →
+  Effort); where there is no transcript, "not measured" with the reason;
 - the fit against the dials (`fit.mjs`), and **How to make it better**: at most five things the user
   can supply or decide to lift the result, each with what it would change (SKILL.md, final gate);
   when the motion spec says `Message: none found`, the motion offered to the user is one of them.
 
 `done deliver` refuses without `.design/deliver.md` and its "How to make it better" section, without
 "Design rationale" holding three decisions that each name a trade-off, without
-the motion option when no message was found, without the AI-generated drafts named when the brief planned them, without the shot list when the brief planned dummy, placeholder or
+the motion option when no message was found, without "## Cost" (a number, or "not measured" with
+the reason), without the AI-generated drafts named when the brief planned them, without the shot list when the brief planned dummy, placeholder or
 drawn pictures, and without the sample UI when it planned a mock.
 
 Copy the final screenshots to `.design/snapshots/<date>-v<n>/`. After the user approves:

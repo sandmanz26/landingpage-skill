@@ -101,11 +101,12 @@ means three things at once: it serves the business, it answers the customer, and
    | thorough | 4 head roasters + reason roaster + hero jury (2) + full look panel (5-6, grouped by head) + 1 engineering reviewer + 2 per later round | about 850k-1.15M |
 
    Measured parts: reason roaster 93k (WO run-2 page, 67 elements, 9 calls); jurors 59-94k each.
-   **Not measured yet (estimates):** the engineering reviewer about 70-110k (53k fixed overhead plus
+   **Not measured yet (estimates):** the engineering reviewer about 70-110k (53-66k fixed overhead plus
    the source files of one page); each extra head roaster at thorough about 60-80k (overhead plus
    brief, research and strategy). Measure both on the next real run and replace these numbers.
    The main session comes on top (quick pages measured about 215-225k in all). Lean is estimated
-   from these parts, not measured yet: log the real total of the first lean run. Run 2 (standard, before these limits) spent about 630k on
+   from these parts, not measured yet. Every run measures itself: `cost.mjs` reads the transcripts
+   and the deliver report's `## Cost` gives the number (step 13). Run 2 (standard, before these limits) spent about 630k on
    subagents alone; most of it was two five-juror panels.
 3. **Gate style.** `guided` (default): three direction cards. `quick`: one recommendation with a
    one-line reason and "continue?", for people who do not want to choose, or who have said
@@ -284,6 +285,7 @@ as a diff with the source (`project, date, who`). Apply only what the user appro
 | `style.mjs <dir>` | Style card of a captured reference: palette, type, shape, motion, tags, do-not-copy |
 | `library.mjs build` / `groups` / `find <words> --tags a,b --label k=v --not k=v` | Builds `library/index.json` from judged batches, grouping every reference by sector and by style on its own; finds the closest references with their style; `--label` and `--not` filter on the labels of `library/labels.md` |
 | `gallery.mjs cssda [--list winners\|nominees] [--pages 1-10]` | Candidate references from CSS Design Awards: the site's link and the gallery's facts (award, date, category, tags, judges' UI/UX/innovation), one request every 3 s after robots.txt; a bot check stops it (Awwwards, Land-book and Godly were checked and are not collected) |
+| `cost.mjs [--since run] [--out .design/cost.json]` | What the run cost, read from the Claude Code transcripts: per agent (main session, each subagent) its calls, base context (paid before it reads anything), peak context, output and dollars at assumed prices; the deliver report's `## Cost` |
 | `label.mjs pick <sources> [--n 40]` / `batch <picked> --batch NNN` / `measure <ids>` / `brief <ids>` / `check <ids>` | Labels (`library/labels.md`): a balanced batch from gallery candidates, measured facts (entrance, length, weight, WebGL, pinned, sideways, parallax) and `first.webp`, the labeller's input, and the vocabulary-and-evidence check |
 | `smooth.mjs <url> [--dir d] [--cpu 4]` | Scroll stutter against a plain page on the same machine |
 | `jury.mjs score / rank <dir>` | Combines AI and human jurors: blended scores, disagreements, vetoes, best-of-N winner; a `"kind": "shadow"` juror counts as the owner's proxy only while its calibration says `may-decide` |
