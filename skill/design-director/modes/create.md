@@ -71,7 +71,11 @@ answers: `approve brief --note "..."`, then `done brief`.
 
 Follow `research/method.md`: the business, 3–6 competitors and the category clichés, the customers
 in their own words and their awareness level, the proof available and missing. Write
-`.design/research.md`; every finding says what it changes in the design.
+`.design/research.md`; every finding says what it changes in the design. `done research` checks the
+depth of the effort (`research/method.md` → Effort): at least three findings typed Fact, Inference or
+Assumption with what each changes, three competitors, three customer questions in their words, and
+3 / 5 / 5 / 8 sources at quick / lean / standard / thorough; "Web access: no" in the header line
+lowers it to what the user gave, with the findings marked as assumptions.
 
 ## 3. strategy
 
@@ -305,6 +309,13 @@ Order: tokens → hero → sections → pictures → states (hover, focus, error
   decoding="async"` with its size; found or generated photographs resized with `photos.mjs fit`
   (WebP at the widths shown, the `srcset` to paste); fonts in WOFF2, two families at most; scripts
   `defer`. `speed.mjs <page>` gives the speed alone in about ten seconds while you build.
+- **Accessibility and the head from the first line** (`rules/objective.md` → Accessibility, WCAG 2.2
+  AA): `<html lang>` in the copy's language; `<title>`, `meta description`, `og:title` and a
+  1200×630 `og:image` (the link shared on WhatsApp); a `<label>` for every field; visible text or
+  `aria-label` on every icon-only link or button (the WhatsApp button too); heading levels in order,
+  styled freely; `html { scroll-padding-top / bottom }` the height of any fixed or sticky layer
+  (header, floating WhatsApp button, cookie bar) so a focused control is never under it; nothing
+  wider than 320 px; a pause control for anything that loops longer than 5 s.
 
 - Tokens become CSS custom properties (or the Tailwind theme / component-library theme of the
   stack). Everything downstream uses tokens only.

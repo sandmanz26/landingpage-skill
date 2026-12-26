@@ -1,7 +1,7 @@
 # Handoff
 
 Read this first if you are a new session, a different model or a different AI tool picking up
-this project. It is kept up to date at every milestone. Last updated: **2026-12-24** (lean effort §5l; automated scanning, labels and the judge measured §5k; the shadow juror §5j; everything in English §5i; speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
+this project. It is kept up to date at every milestone. Last updated: **2026-12-26** (standards, WCAG 2.2 checks, research depth, logic fixes §5m; lean effort §5l; automated scanning, labels and the judge measured §5k; the shadow juror §5j; everything in English §5i; speed, design fundamentals, batch-016 §5h; start here §0; the state on one page §0b; batch-015, composition and dials §5g; the floor from the owner's five reasons §5f; motion recipes, fast reader, batch-014, blind verdict §5e; pictures and batch-013 §5d; skill audit §5c; slop blind test sent; Fable 5.2 advice; plan to move to the owner's machine for ~15k mobile screens: see §5b and §6).
 
 ## 0. Start here (written so a smaller model can continue)
 
@@ -116,7 +116,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014, 015 and 016 have none.
 Batch-016 also carries a lab speed block per site.
 
-**Tests.** `npm test`: 187 checks, all passing on 2026-12-25 (185 on 2026-12-24; +2 for cost.mjs and the deliver Cost section) (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 200 checks, all passing on 2026-12-26 (187 on 2026-12-25; +13 for the WCAG 2.2 checks, research depth, approval order and named layout shifts; the kit demo's shift is intermittent, §5m) (147 on 2026-11-16; +22 for speed, photos fit and the fundamentals). One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -1304,7 +1304,49 @@ juror, a slimmer SKILL.md/create.md, a cheaper model for labellers after an agre
   32 KB, half of it the Files and Scripts tables. Not trimmed yet: about 1% of a run, and the
   owner's rule keeps those tables in SKILL.md.
 
-## 6. Next steps, in order (2026-12-24)
+
+## 5m. 2026-12-26: standards researched, WCAG 2.2 checks, research depth, two logic fixes (owner: "sempurnakan lagi … lebih banyak research dan improve standard yang kita punya. Perbaiki logic nya kalau perlu")
+
+**Research (web, 2026-12-26; sources in the chat and in `rules/objective.md`).**
+- WCAG 2.2 (W3C Recommendation, 5 Oct 2023) is current; the European Accessibility Act applies since
+  28 June 2025 through EN 301 549 (WCAG 2.1 AA, moving to 2.2): the skill builds to WCAG 2.2 AA.
+- Core Web Vitals unchanged (LCP 2.5 s, INP 200 ms, CLS 0.1 at p75); one blog claims a March 2026
+  tightening: not confirmed, ignored. The inspector's LCP and CLS thresholds already match.
+- NN/g eye tracking (2018, the latest found): 57% of viewing time above the fold, 74% in the first
+  two screens. Indonesia's median mobile download about 40-50 Mbps in 2025 (Ookla via press): the
+  lab's slow 4G is deliberately pessimistic (the long tail).
+
+**Audit: what the inspector did not check** → new checks (`lib/measure.mjs` → `pageAudit`,
+`focusObscured`; `inspect.mjs` blocks for 2.4.11 and 320 px; fixture `evals/fixtures/a11y.html`,
+each broken once; the clean page passes): FAIL `page-lang` (3.1.1), `page-title` (2.4.2),
+`viewport-meta` (also zoom forbidden), `control-name` (4.1.2, 2.4.4), `field-label` (1.3.1, 3.3.2),
+`focus-obscured` (2.4.11: 40 Tab stops; a floating WhatsApp button or cookie bar over a focused
+link), `reflow-320` (1.4.10); WARN `heading-order`, `moving-content` (2.2.2), `share-preview` (meta
+description, og:title, og:image: the WhatsApp link preview). Documented in `rules/objective.md` →
+Accessibility; the build defaults that prevent them in `modes/create.md` step 9; the kit and motion
+demos got their share tags. Not measured (by eye): 1.4.12, 1.4.11, 1.4.4 resize, 2.5.7, 3.3.1/3.2.6.
+
+**Research depth enforced** (`done research`, `research/method.md` → Effort): three findings typed
+Fact/Inference/Assumption with what each changes, three competitors, three customer questions, and
+3 / 5 / 5 / 8 sources at quick / lean / standard / thorough; "Web access: no" lowers it. Before, three
+rows in Sources passed.
+
+**Logic fixes in `progress.mjs`.**
+- Juror files: progress dropped any file whose name contained "_", "summary" or "owner", while
+  `jury.mjs` scores every file but summary*/_*. A juror saved as `visual_motion.json` was scored but
+  blocked the look as "missing". Now the same rule as jury.mjs (selftest).
+- `approve <gate>` refuses until the steps before the gate are done and its file exists (approving
+  "final" before the look, or the brief before brief.md, approved nothing). Four selftests approved
+  the brief before writing it; they now write it first.
+- Layout shift findings now name the elements that moved (`<p.lead> 0.199`), so a builder knows
+  what to size (selftest with a late banner).
+
+**Open: an intermittent shift on the kit demo.** In 2 of 3 full selftest runs on 2026-12-26 the kit
+demo measured CLS 0.202 at 390 px (WARN, failing "the kit demo passes with no findings"); it never
+appeared when inspected alone (5 runs, also from the selftest's folder, and with the CPU slowed 4x).
+The third full run passed (200 of 200). Cause not found; the next failure will name the element.
+
+## 6. Next steps, in order (2026-12-26)
 
 **0. The owner's votes on the Taste pairs page → calibrate the shadow juror (§5j, §5k).** Still
 waiting (0 votes on 2026-12-23). The shadow juror v1 reached 73% on past scores; the votes decide

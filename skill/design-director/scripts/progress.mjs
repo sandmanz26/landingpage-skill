@@ -300,6 +300,13 @@ switch (cmd) {
     const gate = arg;
     const variantGate = gate === 'variant' && (s.variants || 1) > 1;
     if (!variantGate && !stepsOf(s.mode).some((p) => gateOf(s.mode, p) === gate)) fail(`Mode ${s.mode} has no gate "${gate}". Its gates: ${[...new Set(stepsOf(s.mode).map((p) => gateOf(s.mode, p)).filter(Boolean))].join(', ')}`);
+    if (!variantGate) {
+      // A gate approves something shown: the steps before it are done and its file exists.
+      const at = stepsOf(s.mode).find((p) => gateOf(s.mode, p) === gate);
+      const before = blockers(s, at);
+      if (before.length) fail(`Nothing to approve yet: the ${gate} gate (step "${at}") comes after ${before.join('; ')}.`);
+      if (EVIDENCE[at] && !fs.existsSync(path.join(DIR, EVIDENCE[at]))) fail(`Nothing to approve yet: .design/${EVIDENCE[at]} does not exist. Write it, show it, then approve ${gate}.`);
+    }
     const by = args.by || (s.gates === 'autopilot' ? 'claude' : 'user');
     if (by === 'claude' && s.gates !== 'autopilot') fail('Only the user approves a gate unless the run uses --gates autopilot.');
     s.approvals[gate] = { by, at: now(), note: args.note || '' };
@@ -333,7 +340,19 @@ switch (cmd) {
       const r = fs.readFileSync(path.join(DIR, 'research.md'), 'utf8');
       if (!/##\s*(Sources|Sumber)/i.test(r)) fail('research.md needs a "## Sources" section listing what was read, with dates.');
       const srcs = tableRows(r, 'Sources|Sumber').filter((c) => (c[1] || '').length >= 4);
-      if (srcs.length < 3) fail(`research.md lists ${srcs.length} source(s): read at least three (the user's materials, competitors, customer voice) and list each in the Sources table.`);
+      // research/method.md → Effort: the depth is checked, not only the count. Without web access the
+      // report says so, and its findings are assumptions with the questions that would settle them.
+      const noWeb = /web access:\s*(no|tidak)/i.test(r);
+      const needSources = noWeb ? 1 : ({ quick: 3, lean: 5, standard: 5, thorough: 8 }[s.effort] || 3);
+      if (srcs.length < needSources) fail(`research.md lists ${srcs.length} source(s): at ${s.effort} effort read at least ${needSources} (the user's materials, the competitors, customer voice) and list each in the Sources table (research/method.md → Effort).`);
+      const found = tableRows(r, 'What changes the design|Yang mengubah desain').filter((c) => /^(fact|inference|assumption|fakta|inferensi|asumsi)/i.test(c[2] || '') && (c[4] || '').length >= 4);
+      if (found.length < 3) fail(`research.md "## What changes the design" has ${found.length} finding(s) typed Fact, Inference or Assumption with what each changes: list at least three (| # | Finding | Type | Evidence | What it changes |, research/method.md).`);
+      if (!noWeb) {
+        const rivals = tableRows(r, 'Competitors|Kompetitor').filter((c) => c[0] && !/^(competitor|kompetitor|pesaing)$/i.test(c[0]));
+        if (rivals.length < 3) fail(`research.md "## Competitors" has ${rivals.length} row(s): compare at least three alternatives a customer would really weigh (promise, offer, structure, proof, conventions), or write "Web access: no" in the header line.`);
+        const asks = tableRows(r, 'Customers|Pelanggan').filter((c) => (c[1] || '').length >= 3);
+        if (asks.length < 3) fail(`research.md "## Customers" has ${asks.length} question(s) or fear(s): list at least three, in order, with how often and their own words (| # | Question or fear | How often | Typical wording |).`);
+      }
     }
     if (step === 'reason') {
       // Every numbered element of the built page has a verdict (rubric/reason.md).
@@ -530,7 +549,8 @@ switch (cmd) {
       if (s.effort !== 'quick' && !/not independent|tidak independen/i.test(c)) {
         const jd = path.join(DIR, 'jury');
         const jurors = fs.existsSync(jd)
-          ? fs.readdirSync(jd, { recursive: true }).filter((f) => /\.json$/.test(f) && !/summary|owner|_/.test(path.basename(f))).filter((f) => {
+          // The same files jury.mjs scores: every .json but summary* and _* (its kind says who wrote it).
+          ? fs.readdirSync(jd, { recursive: true }).filter((f) => /\.json$/.test(f) && !/^(summary|_)/.test(path.basename(f))).filter((f) => {
               try { return JSON.parse(fs.readFileSync(path.join(jd, f), 'utf8')).kind === 'ai'; } catch { return false; }
             })
           : [];

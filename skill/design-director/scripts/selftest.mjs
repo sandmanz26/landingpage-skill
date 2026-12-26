@@ -15,7 +15,7 @@ let failed = 0;
 
 const run = (script, args, cwd = tmp) => spawnSync(process.execPath, [path.join(here, script), ...args], { cwd, encoding: 'utf8' });
 // A research report and a roast that pass the substantive checks (three sources; every point answered).
-const RESEARCH = '# Research\n## Sources\n| # | Source | What it gave | Date read |\n| --- | --- | --- | --- |\n| 1 | Brief from the owner | offer and price | 2026-11-04 |\n| 2 | Competitor site A | their pricing page | 2026-11-04 |\n| 3 | 40 Google reviews | the fear of pain | 2026-11-04 |\n';
+const RESEARCH = '# Research\nSources read: 5 · Competitors: 3 · Customer-voice sources: 1 · Web access: yes\n## What changes the design\n| # | Finding | Type | Evidence | What it changes |\n| --- | --- | --- | --- | --- |\n| 1 | Buyers ask the price first | Fact | 14 of 40 reviews | Price in the first screen |\n| 2 | Competitors hide the price | Fact | 3 of 3 sites | Show it: a difference |\n| 3 | Office buyers order for a team | Inference | reviews 4, 9; competitor B | A team order path |\n## Competitors\n| Competitor | Promise | Offer / price | Page structure | Proof used | Visual conventions |\n| --- | --- | --- | --- | --- | --- |\n| A | Healthy lunch | Rp 50.000 | hero, menu | logos | green |\n| B | Diet catering | on request | menu first | photos | white |\n| C | Office lunch | Rp 40.000 | price grid | reviews | orange |\n## Customers\n| # | Question or fear | How often | Typical wording (verbatim) |\n| --- | --- | --- | --- |\n| 1 | Price | 14 | "berapa sebulan?" |\n| 2 | Portion size | 9 | "kenyang nggak?" |\n| 3 | Delivery time | 7 | "jam berapa sampai?" |\n## Sources\n| # | Source | What it gave | Date read |\n| --- | --- | --- | --- |\n| 1 | Brief from the owner | offer and price | 2026-11-04 |\n| 2 | Competitor site A | their pricing page | 2026-11-04 |\n| 3 | 40 Google reviews | the fear of pain | 2026-11-04 |\n| 4 | Competitor site B | menu first | 2026-11-04 |\n| 5 | Competitor site C | price grid | 2026-11-04 |\n';
 const ROAST = '# Roast\n## Points\n| # | Voice | Point | Evidence | Severity |\n| 1 | Customer | Price too late | R1 | high |\n| 2 | Competitor | Same hero as A | R2 | medium |\n| 3 | Owner | No proof | R3 | low |\n## Response\n| # | Decision | What changed |\n| 1 | Accepted | Price moved to the first screen |\n| 2 | Accepted | Hero built from the clinic photo |\n| 3 | Rejected | Proof waits for real reviews; marked as a gap |\n';
 // A brand kit with the five headings of brand/method.md §8 and the five tests recorded.
 const BRANDKIT = '# Brand kit: Test\n## Sources\n| Source | Ask | Answer |\n| The product | form | bento box |\n## Elements\n| Family | Decision | Source |\n| Shape | radius 28 | box |\n## Hero element\nThe box that fills by day.\n## Rules of use\n| Element | Where | How often | Never | Effect |\n| Box | hero, price | 3 | decoration | shows progress |\n## Tests\n- Cover-the-logo: pass\n- Blur: pass\n- Swap: pass\n- Down-the-page: every section has two\n- Source: all traced\n';
@@ -77,6 +77,30 @@ const check = (name, ok, detail = '') => {
   run('speed.mjs', [path.join(fixtures, 'loader.html'), '--out', lo, '--quiet']);
   const lr = fs.existsSync(lo) ? JSON.parse(fs.readFileSync(lo, 'utf8')) : null;
   check('speed sees a loader that covers the title (speed-title-late)', !!lr && lr.findings.some((f) => f.rule === 'speed-title-late') && lr.titleMs > 3500, lr ? `title ${lr.titleMs} lcp ${lr.lcpMs}` : 'no report');
+}
+
+// accessibility (rules/objective.md → Accessibility, WCAG 2.2 AA) and the share preview: each broken once in the fixture, no FAIL on the clean page
+{
+  const out = path.join(tmp, 'a11y');
+  const r = run('inspect.mjs', [path.join(fixtures, 'a11y.html'), '--out', out, '--quiet', '--allow', 'speed']);
+  const rep = fs.existsSync(path.join(out, 'report.json')) ? JSON.parse(fs.readFileSync(path.join(out, 'report.json'), 'utf8')) : null;
+  const got = new Map(rep ? rep.findings.map((f) => [f.rule, f.severity]) : []);
+  const A = { 'page-lang': 'FAIL', 'page-title': 'FAIL', 'control-name': 'FAIL', 'field-label': 'FAIL', 'focus-obscured': 'FAIL', 'reflow-320': 'FAIL', 'heading-order': 'WARN', 'moving-content': 'WARN', 'share-preview': 'WARN' };
+  for (const [rule, sev] of Object.entries(A)) check(`inspect detects ${rule} (${sev}, accessibility)`, got.get(rule) === sev, [...got].join(', ') + r.stderr);
+  const cr = path.join(tmp, 'clean', 'report.json');
+  const clean = fs.existsSync(cr) ? JSON.parse(fs.readFileSync(cr, 'utf8')).findings : [{ rule: 'no report', severity: 'FAIL' }];
+  check('the clean page passes the accessibility checks', !clean.some((f) => A[f.rule] === 'FAIL' && f.severity === 'FAIL'), clean.map((f) => f.rule).join(', '));
+}
+
+// layout shift: measured, and the finding names the element that moved
+{
+  const page = path.join(tmp, 'shift.html');
+  fs.writeFileSync(page, '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shift</title><style>body{margin:0;font:18px/1.5 Georgia,serif}main{padding:24px}.late{height:600px;background:#ddd}</style></head><body><main><h1>Late banner</h1><p class="lead">This paragraph is pushed down when the banner arrives without a reserved size.</p><p>More text below it.</p></main><script>setTimeout(()=>{const d=document.createElement("div");d.className="late";document.querySelector("main").prepend(d)},600)</script></body></html>');
+  const out = path.join(tmp, 'shift');
+  run('inspect.mjs', [page, '--out', out, '--quiet', '--allow', 'speed']);
+  const rep = fs.existsSync(path.join(out, 'report.json')) ? JSON.parse(fs.readFileSync(path.join(out, 'report.json'), 'utf8')) : null;
+  const f = rep ? rep.findings.find((x) => x.rule === 'layout-shift') : null;
+  check('inspect measures a layout shift and names the element that moved', !!f && Array.isArray(f.sample) && f.sample.some((x) => /<(p|h1|main)/.test(x)), JSON.stringify(f || (rep ? rep.findings.map((x) => x.rule) : 'no report')));
 }
 
 // design fundamentals (rules/fundamentals.md F1-F9): each broken once in the fixture, none on the clean page
@@ -239,6 +263,9 @@ const check = (name, ok, detail = '') => {
   check('progress refuses a step out of order', p('done', 'research').status === 1);
   check('progress refuses a gate without approval', p('done', 'brief').status === 1);
   check('progress refuses self-approval outside autopilot', p('approve', 'brief', '--by', 'claude').status === 1);
+  const early = p('approve', 'final');
+  const noFile = p('approve', 'brief');
+  check('progress refuses to approve a gate before its steps are done or its file exists', early.status !== 0 && /Nothing to approve yet/.test(early.stderr) && noFile.status !== 0 && /brief\.md/.test(noFile.stderr), early.stderr + noFile.stderr);
   fs.writeFileSync(path.join(tmp, '.design/brief.md'), BRIEF);
   p('approve', 'brief', '--note', 'ok');
   check('progress accepts an approved, evidenced step', p('done', 'brief').status === 0);
@@ -246,6 +273,19 @@ const check = (name, ok, detail = '') => {
   check('progress refuses research without sources', p('done', 'research').status === 1);
   fs.appendFileSync(path.join(tmp, '.design/research.md'), '\n## Sources\n| 1 | brief | ... | today |');
   check('progress refuses research with one source', p('done', 'research').status === 1);
+  // research/method.md → Effort: findings that change the design, three competitors, three customer questions, five sources at lean
+  const thin = RESEARCH.replace(/\| 4 \| Competitor site B[^\n]*\n\| 5 \| Competitor site C[^\n]*\n/, '');
+  fs.writeFileSync(path.join(tmp, '.design/research.md'), thin);
+  const fewSources = p('done', 'research');
+  fs.writeFileSync(path.join(tmp, '.design/research.md'), RESEARCH.replace(/\| C \| Office lunch[^\n]*\n/, ''));
+  const twoRivals = p('done', 'research');
+  fs.writeFileSync(path.join(tmp, '.design/research.md'), RESEARCH.replace(/\| 3 \| Office buyers[^\n]*\n/, ''));
+  const twoFindings = p('done', 'research');
+  fs.writeFileSync(path.join(tmp, '.design/research.md'), thin.replace('Web access: yes', 'Web access: no').replace(/## Competitors[\s\S]*?## Customers/, '## Customers'));
+  const offline = p('done', 'research');
+  check('progress wants the research depth of the effort (five sources at lean, three competitors, three findings that change the design), and less when the report says there was no web access',
+    fewSources.status !== 0 && /at least 5/.test(fewSources.stderr) && twoRivals.status !== 0 && /Competitors/.test(twoRivals.stderr) && twoFindings.status !== 0 && /What changes the design/.test(twoFindings.stderr) && offline.status === 0,
+    [fewSources, twoRivals, twoFindings].map((r) => r.stderr).join(' | '));
   fs.writeFileSync(path.join(tmp, '.design/research.md'), RESEARCH);
   check('progress accepts research with sources', p('done', 'research').status === 0);
   fs.writeFileSync(path.join(tmp, '.design/strategy.md'), '# strategy');
@@ -527,7 +567,7 @@ const check = (name, ok, detail = '') => {
   const r = run('inspect.mjs', [path.join(skill, 'kit', 'index.html'), '--out', out, '--quiet', '--allow', 'kit-sample,system-font-only']);
   const rep = fs.existsSync(path.join(out, 'report.json')) ? JSON.parse(fs.readFileSync(path.join(out, 'report.json'), 'utf8')) : null;
   const all = rep ? [...Object.values(rep.viewports).flatMap((v) => v.findings), ...Object.values(rep.checks).flatMap((c) => c.findings || [])].filter((f) => f.severity !== 'INFO') : [{ rule: 'no report' }];
-  check('the kit demo passes the inspector with no findings at three widths, under reduced motion, by keyboard and on speed', r.status === 0 && all.length === 0 && rep.checks.focus && rep.checks.focus.checked >= 5 && rep.checks.speed && rep.checks.speed.lcpMs != null, all.map((f) => f.rule).join(', '));
+  check('the kit demo passes the inspector with no findings at three widths, under reduced motion, by keyboard and on speed', r.status === 0 && all.length === 0 && rep.checks.focus && rep.checks.focus.checked >= 5 && rep.checks.speed && rep.checks.speed.lcpMs != null, all.map((f) => `${f.rule}${f.sample ? ` ${JSON.stringify(f.sample)}` : ''}`).join(', '));
   const strict = run('inspect.mjs', [path.join(skill, 'kit', 'index.html'), '--out', path.join(tmp, 'kit-strict'), '--quiet']);
   check('the inspector fails a page that still carries kit sample content', strict.status === 1 && /kit-sample/.test(fs.readFileSync(path.join(tmp, 'kit-strict', 'report.json'), 'utf8')));
   const names = JSON.parse(fs.readFileSync(path.join(skill, 'kit', 'sections.json'), 'utf8')).sections.map((x) => x.name);
@@ -587,12 +627,12 @@ const check = (name, ok, detail = '') => {
   setEffort('lean');
   const leanNone = p('done', 'look');
   fs.mkdirSync(path.join(d, 'jury', 'r1'), { recursive: true });
-  fs.writeFileSync(path.join(d, 'jury', 'r1', 'all-round.json'), JSON.stringify({ juror: 'all-round', kind: 'ai', refs: {} }));
+  fs.writeFileSync(path.join(d, 'jury', 'r1', 'all_round.json'), JSON.stringify({ juror: 'all-round', kind: 'ai', refs: {} }));
   const leanOne = p('done', 'look');
   setEffort('standard');
   const standardOne = p('done', 'look');
-  fs.unlinkSync(path.join(d, 'jury', 'r1', 'all-round.json'));
-  check('progress takes one all-round juror at lean effort and still wants two at standard',
+  fs.unlinkSync(path.join(d, 'jury', 'r1', 'all_round.json'));
+  check('progress takes one all-round juror at lean effort (a file name with "_" counts, as in jury.mjs) and still wants two at standard',
     leanNone.status !== 0 && /one AI juror/.test(leanNone.stderr) && !/AI juror/.test(leanOne.stderr) && /engineering/.test(leanOne.stderr) && /two AI jurors/.test(standardOne.stderr),
     [leanNone, leanOne, standardOne].map((r) => r.stderr).join(' | '));
   fs.mkdirSync(path.join(d, 'jury', 'r1'), { recursive: true });
@@ -771,6 +811,7 @@ const check = (name, ok, detail = '') => {
   const d = path.join(proj, '.design');
   const p = (...a) => run('progress.mjs', a, proj);
   p('init', '--mode', 'create', '--effort', 'quick', '--gates', 'autopilot');
+  fs.writeFileSync(path.join(d, 'brief.md'), BRIEF); // a gate approves something written (progress.mjs approve)
   p('approve', 'brief');
   fs.writeFileSync(path.join(d, 'brief.md'), BRIEF.replace(/## Materials[\s\S]*?(?=## Product)/, ''));
   const noMat = p('done', 'brief');
@@ -872,6 +913,7 @@ const check = (name, ok, detail = '') => {
   const d = path.join(proj, '.design');
   const p = (...a) => run('progress.mjs', a, proj);
   p('init', '--mode', 'create', '--effort', 'quick', '--gates', 'autopilot');
+  fs.writeFileSync(path.join(d, 'brief.md'), BRIEF); // a gate approves something written (progress.mjs approve)
   p('approve', 'brief');
   const brief = (product) => fs.writeFileSync(path.join(d, 'brief.md'), BRIEF.replace(/## Product[\s\S]*/, product));
   brief('');
@@ -892,6 +934,7 @@ const check = (name, ok, detail = '') => {
   const d = path.join(proj, '.design');
   const p = (...a) => run('progress.mjs', a, proj);
   p('init', '--mode', 'create', '--effort', 'quick', '--gates', 'autopilot');
+  fs.writeFileSync(path.join(d, 'brief.md'), BRIEF); // a gate approves something written (progress.mjs approve)
   p('approve', 'brief');
   const brief = (what, lib) => fs.writeFileSync(path.join(d, 'brief.md'), BRIEF.replace('- What: test', `- What: ${what}${lib ? `\n- Component library: ${lib}` : ''}`));
   brief('landing page for an analytics dashboard product');
@@ -1120,6 +1163,7 @@ const check = (name, ok, detail = '') => {
   const d = path.join(proj, '.design');
   const p = (...a) => run('progress.mjs', a, proj);
   p('init', '--mode', 'create', '--effort', 'quick', '--gates', 'autopilot');
+  fs.writeFileSync(path.join(d, 'brief.md'), BRIEF); // a gate approves something written (progress.mjs approve)
   p('approve', 'brief');
   fs.writeFileSync(path.join(d, 'brief.md'), BRIEF.replace(/## Visitor facts[\s\S]*?(?=## Materials)/, ''));
   const noFacts = p('done', 'brief');

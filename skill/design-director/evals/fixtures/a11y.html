@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title></title>
+<style>
+  body { margin: 0; font: 18px/1.55 Georgia, serif; color: #1d1b18; background: #f2efe8; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+  h1 { font-size: 48px; line-height: 1.1; }
+  section { padding: 80px 0; }
+  .wide { width: 560px; background: #e5dfd3; padding: 16px; }
+  .icon { display: inline-block; width: 44px; height: 44px; background: #0f5c4d; border: 0; }
+  .ticker { white-space: nowrap; animation: slide 8s linear infinite; }
+  @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; height: 160px; background: #1d1b18; color: #fff; padding: 16px 24px; }
+  .bar p { margin: 0; color: #fff; }
+  input { font: inherit; padding: 12px; }
+  a { color: #0f5c4d; }
+  :focus-visible { outline: 3px solid #0f5c4d; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Kopi sangrai dari Temanggung</h1>
+  <p>Biji kopi kami disangrai setiap Senin dan dikirim hari yang sama ke seluruh Jawa.</p>
+  <a class="icon" href="#cart"></a>
+  <button class="icon" type="button"></button>
+  <h4>Langkah pemesanan</h4>
+  <p>Pilih kopi, isi alamat, bayar, dan kopi dikirim.</p>
+  <div class="wide">Tabel ongkos kirim ke seluruh Jawa yang lebarnya tetap lima ratus enam puluh piksel.</div>
+  <p class="ticker">Kopi Temanggung · Kopi Kintamani · Kopi Gayo · Kopi Toraja · Kopi Flores · Kopi Temanggung · Kopi Kintamani · Kopi Gayo</p>
+  <form>
+    <input type="email" placeholder="Email Anda">
+    <button type="submit">Daftar</button>
+  </form>
+  <section><p>Bagian ini panjang supaya halaman bisa digulir.</p></section>
+  <section><p>Pengiriman ke seluruh Jawa dalam dua hari kerja.</p></section>
+  <section><p>Pertanyaan yang sering diajukan ada di bawah.</p><a href="#faq">Baca pertanyaan</a></section>
+  <section><p>Kontak kami lewat WhatsApp atau email.</p><a href="#kontak">Kontak</a></section>
+</div>
+<div class="bar"><p>Pesan sekarang lewat WhatsApp: kami membalas dalam 10 menit.</p></div>
+</body>
+</html>

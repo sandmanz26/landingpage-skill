@@ -900,3 +900,114 @@ export async function tableSelectionProbe() {
   }
   return { status: 'none' };
 }
+
+// WCAG 2.2 AA checks a script can decide, and what a shared link needs (rules/objective.md →
+// Accessibility and the page head). Runs once, at desktop, in the page. Each finding names the
+// success criterion. Not measured here (checked by eye): text spacing 1.4.12, non-text contrast
+// 1.4.11, resize to 200% 1.4.4, dragging 2.5.7.
+export function pageAudit() {
+  const findings = [];
+  const add = (severity, rule, message, sample) => findings.push({ severity, rule, message, ...(sample && sample.length ? { sample } : {}) });
+  const shown = (el) => {
+    const r = el.getBoundingClientRect();
+    if (r.width < 1 || r.height < 1) return false;
+    const cs = getComputedStyle(el);
+    return cs.visibility !== 'hidden' && cs.display !== 'none' && !el.closest('[aria-hidden="true"], [hidden], [inert]');
+  };
+  const snip = (el) => `<${el.tagName.toLowerCase()}${el.id ? `#${el.id}` : ''}${el.className && typeof el.className === 'string' ? `.${el.className.trim().split(/\s+/)[0]}` : ''}>`;
+  const textOf = (el) => (el.textContent || '').replace(/\s+/g, ' ').trim();
+  const byIds = (ids) => (ids || '').split(/\s+/).map((id) => document.getElementById(id)).filter(Boolean).map(textOf).join(' ').trim();
+  const nameOf = (el) => {
+    if ((el.getAttribute('aria-label') || '').trim()) return el.getAttribute('aria-label').trim();
+    if (byIds(el.getAttribute('aria-labelledby'))) return byIds(el.getAttribute('aria-labelledby'));
+    if (el.tagName === 'INPUT' && /^(submit|button|reset)$/i.test(el.type)) return (el.value || el.type).trim();
+    if (el.tagName === 'INPUT' && /^image$/i.test(el.type)) return (el.alt || '').trim();
+    const t = textOf(el);
+    if (t) return t;
+    const img = [...el.querySelectorAll('img[alt], [role="img"][aria-label], svg[aria-label], svg title')].map((x) => (x.getAttribute('alt') || x.getAttribute('aria-label') || x.textContent || '').trim()).find(Boolean);
+    if (img) return img;
+    return (el.getAttribute('title') || '').trim();
+  };
+
+  // 3.1.1 Language of page (A): a screen reader picks its voice from it.
+  if (!(document.documentElement.getAttribute('lang') || '').trim())
+    add('FAIL', 'page-lang', 'The page has no language (<html lang="…">): a screen reader reads Indonesian with an English voice (WCAG 3.1.1)');
+  // 2.4.2 Page titled (A).
+  if (!(document.title || '').trim()) add('FAIL', 'page-title', 'The page has no <title>: the tab, the bookmark and a shared link show nothing (WCAG 2.4.2)');
+  // A phone renders the page at 980px and shrinks it without this.
+  const vp = document.querySelector('meta[name="viewport"]');
+  if (!vp || !/width\s*=\s*device-width/i.test(vp.content || ''))
+    add('FAIL', 'viewport-meta', 'No <meta name="viewport" content="width=device-width, initial-scale=1">: phones show the desktop page shrunk');
+  else if (/user-scalable\s*=\s*(no|0)|maximum-scale\s*=\s*1(\.0)?\b/i.test(vp.content))
+    add('FAIL', 'viewport-meta', 'The viewport forbids zooming (user-scalable=no or maximum-scale=1): people who need larger text cannot pinch (WCAG 1.4.4)');
+
+  // 4.1.2 Name, role, value and 2.4.4 Link purpose (A): every control has a name a screen reader can say.
+  const controls = [...document.querySelectorAll('a[href], button, [role="button"], [role="link"], input[type="submit"], input[type="button"], input[type="image"], summary')].filter(shown);
+  const unnamed = controls.filter((el) => !nameOf(el));
+  if (unnamed.length)
+    add('FAIL', 'control-name', `${unnamed.length} link(s) or button(s) have no name a screen reader can say (an icon alone, an empty link): add visible text or aria-label (WCAG 4.1.2, 2.4.4)`, unnamed.slice(0, 5).map(snip));
+
+  // 1.3.1 and 3.3.2 Labels (A): a field is named by a label, not by its placeholder.
+  const fields = [...document.querySelectorAll('input:not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="image"]):not([type="reset"]), select, textarea')].filter(shown);
+  const unlabelled = fields.filter((el) => {
+    if ((el.getAttribute('aria-label') || '').trim() || byIds(el.getAttribute('aria-labelledby')) || (el.getAttribute('title') || '').trim()) return false;
+    const lab = el.closest('label') || (el.id && document.querySelector(`label[for="${CSS.escape(el.id)}"]`));
+    return !(lab && textOf(lab));
+  });
+  if (unlabelled.length)
+    add('FAIL', 'field-label', `${unlabelled.length} form field(s) have no label (a placeholder is not one: it disappears on typing and is often low contrast): add a <label> (WCAG 1.3.1, 3.3.2)`, unlabelled.slice(0, 5).map((el) => `${snip(el)}${el.placeholder ? ` placeholder "${el.placeholder.slice(0, 30)}"` : ''}`));
+
+  // 1.3.1 (best practice): headings go down one level at a time, so their outline makes sense.
+  const heads = [...document.querySelectorAll('h1, h2, h3, h4, h5, h6')].filter(shown);
+  const jumps = [];
+  for (let i = 1; i < heads.length; i++) {
+    const a = Number(heads[i - 1].tagName[1]);
+    const b = Number(heads[i].tagName[1]);
+    if (b > a + 1) jumps.push(`h${a} → h${b} "${textOf(heads[i]).slice(0, 40)}"`);
+  }
+  if (jumps.length) add('WARN', 'heading-order', `${jumps.length} heading level(s) skipped: a screen reader user navigating by headings meets a gap; use the next level and style it as you like (WCAG 1.3.1)`, jumps.slice(0, 5));
+
+  // 2.2.2 Pause, stop, hide (A): anything that moves for more than 5 seconds next to other content
+  // can be paused. Looping autoplay video without controls, or an endless animation, with no pause control.
+  const pause = [...document.querySelectorAll('button, [role="button"], [aria-label]')].some((el) => /pause|stop|jeda|hentikan|berhenti/i.test(`${el.getAttribute('aria-label') || ''} ${textOf(el)}`));
+  const videos = [...document.querySelectorAll('video')].filter((v) => shown(v) && v.autoplay && v.loop && !v.controls);
+  const endless = (document.getAnimations ? document.getAnimations() : []).filter((a) => {
+    const t = a.effect && a.effect.getTiming ? a.effect.getTiming() : {};
+    const el = a.effect && a.effect.target;
+    return t.iterations === Infinity && a.playState === 'running' && el && el.nodeType === 1 && shown(el) && (textOf(el).length > 20 || el.querySelector('img, video, svg'));
+  }).map((a) => a.effect.target);
+  const moving = [...new Set([...videos, ...endless])];
+  if (moving.length && !pause && !matchMedia('(prefers-reduced-motion: reduce)').matches)
+    add('WARN', 'moving-content', `${moving.length} element(s) move without end (a looping video without controls, a marquee, an endless animation) and the page has no pause control: add one, or stop after 5 s (WCAG 2.2.2)`, moving.slice(0, 5).map(snip));
+
+  // A shared link (WhatsApp, Instagram, Facebook) shows a title, a description and a picture.
+  const meta = (sel) => (document.querySelector(sel) || {}).content || '';
+  const share = [];
+  if (!meta('meta[name="description"]').trim()) share.push('meta description');
+  if (!meta('meta[property="og:image"]').trim()) share.push('og:image');
+  if (!meta('meta[property="og:title"]').trim()) share.push('og:title');
+  if (share.length) add('WARN', 'share-preview', `A shared link (WhatsApp, Instagram, search results) shows no ${share.join(', ')}: add them in <head> with the page's promise and a 1200×630 picture`, share);
+  return findings;
+}
+
+// 2.4.11 Focus not obscured (AA): is the focused control fully covered by a fixed or sticky layer
+// (a floating WhatsApp button, a cookie bar, a sticky header)? Run in the page after each Tab.
+export function focusObscured() {
+  const el = document.activeElement;
+  if (!el || el === document.body) return null;
+  const r = el.getBoundingClientRect();
+  if (r.width < 2 || r.height < 2 || r.bottom <= 0 || r.top >= innerHeight) return null;
+  const pts = [[0.5, 0.5], [0.15, 0.2], [0.85, 0.2], [0.15, 0.8], [0.85, 0.8]].map(([fx, fy]) => [r.left + r.width * fx, r.top + r.height * fy]).filter(([x, y]) => x >= 0 && y >= 0 && x < innerWidth && y < innerHeight);
+  if (!pts.length) return null;
+  let by = null;
+  for (const [x, y] of pts) {
+    const top = document.elementFromPoint(x, y);
+    if (!top || top === el || el.contains(top) || top.contains(el)) return { obscured: false };
+    let n = top;
+    while (n && n !== document.body && !/^(fixed|sticky)$/.test(getComputedStyle(n).position)) n = n.parentElement;
+    if (!n || n === document.body) return { obscured: false };
+    by = n;
+  }
+  const label = ((el.getAttribute('aria-label') || el.innerText || el.getAttribute('href') || '') + '').trim().replace(/\s+/g, ' ').slice(0, 40);
+  return { obscured: true, label: `<${el.tagName.toLowerCase()}> "${label}"`, by: `<${by.tagName.toLowerCase()}${by.className && typeof by.className === 'string' ? `.${by.className.trim().split(/\s+/)[0]}` : ''}>` };
+}

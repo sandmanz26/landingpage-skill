@@ -15,7 +15,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { launch, resolveTarget, parseArgs, gotoStable, dismissOverlays } from './lib/browser.mjs';
-import { measure, hiddenText, markSeen, tableSelectionProbe } from './lib/measure.mjs';
+import { measure, hiddenText, markSeen, tableSelectionProbe, pageAudit, focusObscured } from './lib/measure.mjs';
 import { decodePng } from './lib/png.mjs';
 import { measureSpeed, speedFindings, speedLine, parseBudget, DEFAULT_BUDGET } from './lib/speed.mjs';
 
@@ -84,9 +84,20 @@ async function open(ctxOpts) {
   });
   await page.addInitScript(() => {
     window.__cls = 0;
+    window.__clsBy = {};
     try {
       new PerformanceObserver((list) => {
-        for (const e of list.getEntries()) if (!e.hadRecentInput) window.__cls += e.value;
+        for (const e of list.getEntries()) {
+          if (e.hadRecentInput) continue;
+          window.__cls += e.value;
+          // Which element moved, so the finding can name it (an image without size, a late font, a banner).
+          for (const src of e.sources || []) {
+            const n = src.node && src.node.nodeType === 1 ? src.node : src.node && src.node.parentElement;
+            if (!n) continue;
+            const key = `<${n.tagName.toLowerCase()}${n.id ? `#${n.id}` : ''}${typeof n.className === 'string' && n.className.trim() ? `.${n.className.trim().split(/\s+/)[0]}` : ''}>`;
+            window.__clsBy[key] = (window.__clsBy[key] || 0) + e.value;
+          }
+        }
       }).observe({ type: 'layout-shift', buffered: true });
     } catch {}
   });
@@ -202,10 +213,13 @@ for (const vp of VIEWPORTS) {
   else fs.rmSync(overlayShot, { force: true });
   const animated = await scrollThrough(page, vp.height);
   const m = await page.evaluate(measure, { rules, viewport: vp.name });
+  // WCAG 2.2 AA checks a script can decide, and the share preview (rules/objective.md → Accessibility).
+  if (vp.name === 'desktop') m.findings.push(...(await page.evaluate(pageAudit).catch(() => [])).filter((f) => rules[f.rule] !== 'off'));
   const contrastCheck = await verifyContrast(page, m.contrastCandidates || []);
   await page.evaluate(() => window.scrollTo(0, 0));
   const hidden = await page.evaluate(hiddenText);
   const cls = await page.evaluate(() => window.__cls || 0);
+  const clsBy = await page.evaluate(() => Object.entries(window.__clsBy || {}).sort((x, y) => y[1] - x[1]).slice(0, 4).map(([k, v]) => `${k} ${v.toFixed(3)}`)).catch(() => []);
 
   // Screens as a visitor sees them: scroll, then photograph the viewport, so
   // sticky and fixed elements appear where they really are.
@@ -240,8 +254,8 @@ for (const vp of VIEWPORTS) {
   if (hidden.count > 0)
     add(findings, 'FAIL', 'hidden-content', `${hidden.count} text elements were never visible during a full scroll (a reveal that never fires?)`, hidden.samples);
   if (hidden.carousel > 0) add(findings, 'INFO', 'carousel-slides', `${hidden.carousel} text elements sit in carousel slides the visitor turns to; check the controls work by keyboard and touch`);
-  if (cls > 0.25) add(findings, 'FAIL', 'layout-shift', `Layout shift ${cls.toFixed(3)} (over 0.25)`);
-  else if (cls > 0.1) add(findings, 'WARN', 'layout-shift', `Layout shift ${cls.toFixed(3)} (over 0.1)`);
+  if (cls > 0.25) add(findings, 'FAIL', 'layout-shift', `Layout shift ${cls.toFixed(3)} (over 0.25): give the moving element its size before it loads`, clsBy);
+  else if (cls > 0.1) add(findings, 'WARN', 'layout-shift', `Layout shift ${cls.toFixed(3)} (over 0.1): give the moving element its size before it loads`, clsBy);
   if (errors.length) add(findings, 'WARN', 'console-errors', `${errors.length} console or page errors`, errors.slice(0, 5));
   if (height > sliceH * 14) add(findings, 'WARN', 'screenshots-capped', `Page is ${height}px tall; only the first ${slices} screens were captured`);
 
@@ -301,6 +315,46 @@ if (rules['focus-visible'] !== 'off') {
   const findings = [];
   if (missing.length) add(findings, 'FAIL', 'focus-visible', `${missing.length} of ${checked} controls reached by Tab show no visible focus: a keyboard user cannot see where they are (WCAG 2.4.7); give :focus-visible an outline in the action colour, 2px, offset 2-3px`, missing.slice(0, 5));
   report.checks.focus = { findings, checked };
+  await context.close();
+}
+
+// 2.4.11 Focus not obscured (WCAG 2.2 AA): Tab through up to 40 stops, the page scrolling with the
+// focus; a control fully covered by a fixed or sticky layer (floating WhatsApp button, cookie bar,
+// sticky header) is a FAIL. Fix: scroll-padding on html, or keep the layer clear of the content.
+if (rules['focus-obscured'] !== 'off') {
+  const { context, page } = await open({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
+  await dismissOverlays(page);
+  const hidden = [];
+  const seen = new Set();
+  for (let i = 0; i < 40; i++) {
+    await page.keyboard.press('Tab');
+    await page.waitForTimeout(120);
+    const r = await page.evaluate(focusObscured).catch(() => null);
+    if (r && r.obscured && !seen.has(r.label)) { seen.add(r.label); hidden.push(`${r.label} under ${r.by}`); }
+  }
+  const findings = [];
+  if (hidden.length) add(findings, 'FAIL', 'focus-obscured', `${hidden.length} control(s) are fully hidden under a fixed or sticky layer when they get keyboard focus: add scroll-padding (top or bottom) to html, or move the layer (WCAG 2.4.11)`, hidden.slice(0, 5));
+  report.checks.focusObscured = { findings };
+  await context.close();
+}
+
+// 1.4.10 Reflow (WCAG AA): at 320 CSS px (a phone at 400% zoom, the smallest phones) nothing
+// scrolls sideways.
+if (rules['reflow-320'] !== 'off') {
+  const { context, page } = await open({ viewport: { width: 320, height: 640 } });
+  await dismissOverlays(page);
+  const wide = await page.evaluate(() => {
+    const over = document.documentElement.scrollWidth - innerWidth;
+    if (over <= 1) return null;
+    const culprits = [...document.querySelectorAll('body *')].filter((el) => {
+      const r = el.getBoundingClientRect();
+      return r.right > innerWidth + 1 && r.width > 0 && getComputedStyle(el).position !== 'fixed';
+    }).filter((el, _, all) => !all.some((o) => o !== el && o.contains(el))).slice(0, 5).map((el) => `<${el.tagName.toLowerCase()}${el.className && typeof el.className === 'string' ? `.${el.className.trim().split(/\s+/)[0]}` : ''}> ${Math.round(el.getBoundingClientRect().width)}px`);
+    return { over, culprits };
+  }).catch(() => null);
+  const findings = [];
+  if (wide) add(findings, 'FAIL', 'reflow-320', `At 320px wide the page scrolls sideways by ${wide.over}px: a phone zoomed in, or a small phone, has to pan (WCAG 1.4.10); let the widest element wrap or shrink`, wide.culprits);
+  report.checks.reflow = { findings };
   await context.close();
 }
 
