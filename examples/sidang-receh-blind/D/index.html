@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidang Receh: petty court for tiny disputes</title>
+<meta name="description" content="File a tiny dispute, let strangers vote as the jury, and come back for the verdict and a silly punishment.">
+<link rel="stylesheet" href="css/font.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/opening.css">
+<link rel="stylesheet" href="css/body.css">
+<link rel="stylesheet" href="css/transition.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/menu.js" defer></script>
+<script src="js/transition.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body>
+
+<header id="top">
+<section class="ts-afterimage" lang="en">
+  <nav class="menu" data-ts-menu aria-label="Main">
+    <a href="#top" rel="home">Sidang Receh</a>
+    <a href="#how">How it works</a>
+    <a href="#jury">Be the jury</a>
+    <a href="#cases">Open cases</a>
+    <a href="#file" data-ts-keep>File a case</a>
+  </nav>
+  <h1 class="title">Take your friend to petty court</h1>
+  <p class="context">File a tiny dispute. Strangers vote as the jury. Come back for the verdict and a silly punishment.</p>
+  <div class="work">
+    <div class="frame"><img src="img/plate-before.webp" width="1152" height="864" alt="Five fried snacks in a row on brown paper, each with a green chili beside it."></div>
+    <p class="cap">The claim: “I only had three.”</p>
+  </div>
+  <div class="action"><a class="ts-button" href="#file">File a case</a></div>
+  <div class="other">
+    <div class="frame"><img src="img/plate-after.webp" width="1152" height="864" alt="The same brown paper, now empty, with oil marks and five chili stems in a row."></div>
+    <p class="cap">The evidence: five chili stems.</p>
+  </div>
+</section>
+</header>
+
+<main class="ts-flow">
+
+  <section class="piece-2" id="how">
+    <h2 class="heading">How a case works</h2>
+    <p class="context">Write what happened, what the other side claims, and any evidence, like a photo of five chili stems. Other people on Sidang Receh read the case and vote guilty or not guilty. When voting closes, the case page shows the verdict and a silly punishment. So you come back to see how it ended.</p>
+  </section>
+
+  <section class="piece-3" id="jury" aria-labelledby="jury-title">
+    <div class="work">
+      <div data-taste-shift="reveal" aria-hidden="true">
+        <div class="ts-scene">
+          <div class="ts-base"><img src="img/plate-before.webp" width="1152" height="864" alt=""></div>
+          <div class="ts-top"><img src="img/plate-after.webp" width="1152" height="864" alt=""></div>
+        </div>
+      </div>
+      <p class="cap">Sample case. Before: five gorengan on the paper. After: five chili stems, one for each.</p>
+    </div>
+    <h2 class="heading" id="jury-title">Be the jury on this case</h2>
+    <div class="action">
+      <div class="case">
+        <p class="case-line"><strong>Nadia vs. Raka.</strong> Raka shared a plate of gorengan, then paid for three. Nadia counted five chili stems.</p>
+        <p class="case-line">Raka says: “Two of those chilies were for my rice.”</p>
+      </div>
+      <div class="vote" role="group" aria-label="Your vote">
+        <button type="button" class="ts-button vote-btn" data-vote="guilty" aria-pressed="false">Guilty</button>
+        <button type="button" class="ts-button vote-btn quiet" data-vote="innocent" aria-pressed="false">Not guilty</button>
+      </div>
+      <div class="result" id="result" aria-live="polite">
+        <p class="tally" id="tally">So far: 31 guilty, 12 not guilty. Vote to open the verdict.</p>
+        <div class="bar" aria-hidden="true"><span id="bar-fill" style="inline-size:72%"></span></div>
+        <div class="verdict-panel" id="verdict" hidden>
+          <p class="verdict-ruling" id="ruling"></p>
+          <p class="verdict-punish">Punishment: <span id="punish"></span></p>
+          <div class="verdict-tools">
+            <button type="button" class="text-btn" id="redraw">Draw another punishment</button>
+            <button type="button" class="text-btn" id="revote">Change my vote</button>
+          </div>
+        </div>
+      </div>
+      <p class="note">Sample case and numbers. Your vote stays in this browser.</p>
+    </div>
+  </section>
+
+  <section class="piece-4" id="cases" aria-labelledby="cases-title">
+    <h2 class="heading" id="cases-title">Cases on the docket</h2>
+    <div class="records">
+      <table class="docket">
+        <caption>Sample cases for this preview. Names and votes are made up.</caption>
+        <thead>
+          <tr><th scope="col">Case</th><th scope="col" class="num">Guilty</th><th scope="col" class="num">Not guilty</th><th scope="col">Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Ate five gorengan, paid for three</th><td class="num"><span class="split" style="--g:72%"></span>31</td><td class="num">12</td><td><a href="#jury">Voting</a></td></tr>
+          <tr class="close"><th scope="row">Took the last mendoan</th><td class="num"><span class="split" style="--g:50%"></span>25</td><td class="num">25</td><td><a href="#split">Tied</a></td></tr>
+          <tr><th scope="row">Said “on my way” from the shower</th><td class="num"><span class="split" style="--g:72%"></span>44</td><td class="num">17</td><td>Voting</td></tr>
+          <tr><th scope="row">Split the bill evenly, ordered the priciest drink</th><td class="num"><span class="split" style="--g:46%"></span>19</td><td class="num">22</td><td>Voting</td></tr>
+          <tr><th scope="row">Borrowed a charger “for five minutes” in March</th><td class="num"><span class="split" style="--g:94%"></span>58</td><td class="num">4</td><td>Guilty: return it charged, with a sorry note</td></tr>
+          <tr><th scope="row">Put the empty iced tea jug back in the fridge</th><td class="num"><span class="split" style="--g:97%"></span>63</td><td class="num">2</td><td>Guilty: refill it for a week</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="piece-5" id="split" aria-label="A tied case">
+    <div class="work">
+      <img src="img/last-piece.webp" width="1152" height="864" loading="lazy" alt="Two forks touching the same last piece of tempe mendoan on an enamel plate.">
+    </div>
+    <div class="other">
+      <p class="split-count"><span>25</span> guilty <span>25</span> not guilty</p>
+      <div class="bar even" aria-hidden="true"><span style="inline-size:50%"></span></div>
+      <button type="button" class="ts-button follow" id="follow" aria-pressed="false">Follow this case</button>
+      <p class="note" id="follow-note" aria-live="polite"></p>
+    </div>
+    <p class="context">Sample case: who took the last mendoan? Both forks touched it at the same time. The jury is split 25 to 25, so the next vote decides.</p>
+  </section>
+
+  <section class="piece-6" aria-labelledby="punish-title">
+    <h2 class="heading" id="punish-title">Punishments that sting a little</h2>
+    <figure class="work">
+      <img src="img/next-round.webp" width="1152" height="864" loading="lazy" alt="One hand passes a paper bag of fried snacks to another at a street cart.">
+      <figcaption>Buy the next round.</figcaption>
+    </figure>
+    <figure class="other">
+      <div class="profile" aria-hidden="true">
+        <img src="img/plate-after.webp" width="1152" height="864" loading="lazy" alt="">
+        <div>
+          <p class="profile-name">Raka</p>
+          <p class="profile-status">Ate five, paid for three. Profile picture until Sunday.</p>
+        </div>
+      </div>
+      <figcaption>Wear the evidence as your profile picture.</figcaption>
+    </figure>
+    <p class="context">The punishment should cost little and make everyone laugh, the guilty one included. Other examples: eat the next gorengan without chili, or say sorry in a voice note to the group. These are sample ideas for the jury to pick from.</p>
+  </section>
+
+  <section class="piece-7" aria-labelledby="card-title">
+    <article class="work verdict-card">
+      <img src="img/spatula.webp" width="1152" height="864" loading="lazy" alt="A wok spatula resting on a wooden block like a judge's gavel.">
+      <div class="card-body">
+        <h2 id="card-title">Verdict: Nadia vs. Raka</h2>
+        <dl>
+          <div><dt>Claim</dt><dd>“I only had three.”</dd></div>
+          <div><dt>Evidence</dt><dd>Five chili stems on the paper</dd></div>
+          <div><dt>Jury</dt><dd>31 guilty, 12 not guilty</dd></div>
+          <div><dt>Ruling</dt><dd>Guilty</dd></div>
+          <div><dt>Punishment</dt><dd>Buy the next five gorengan for the table</dd></div>
+        </dl>
+        <p class="card-foot">Every case ends on a page like this, ready to send to the group chat. Sample verdict.</p>
+        <button type="button" class="ts-button" id="copy">Copy the verdict</button>
+        <p class="note" id="copy-note" aria-live="polite"></p>
+      </div>
+    </article>
+  </section>
+
+  <section class="piece-8" id="file" aria-labelledby="file-title">
+    <h2 class="heading" id="file-title">File your own case</h2>
+    <div class="work">
+      <article class="preview" aria-live="polite">
+        <img src="img/plate-after.webp" width="1152" height="864" loading="lazy" alt="">
+        <div>
+          <p class="preview-title" id="pv-title">Ate five gorengan, paid for three</p>
+          <p class="preview-claim">They say: <span id="pv-claim">“I only had three.”</span></p>
+          <p class="note">Preview of your case page</p>
+        </div>
+      </article>
+    </div>
+    <p class="context">Two short lines are enough. Add the evidence when the court opens.</p>
+    <form class="action file-form" id="file-form" novalidate>
+      <label for="f-what">What happened?</label>
+      <input id="f-what" name="what" maxlength="80" placeholder="Ate five gorengan, paid for three" autocomplete="off">
+      <label for="f-claim">What do they claim?</label>
+      <input id="f-claim" name="claim" maxlength="80" placeholder="I only had three." autocomplete="off">
+      <button type="submit" class="ts-button">File this case</button>
+      <p class="note" id="file-note" aria-live="polite">Filing is not open yet. Nothing you type here is sent.</p>
+    </form>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p><a href="#top">Sidang Receh</a>: petty court for tiny disputes. A preview page.</p>
+  <p>Photos generated for this preview. Font: Figtree, SIL Open Font License (see OFL.txt).</p>
+</footer>
+
+</body>
+</html>

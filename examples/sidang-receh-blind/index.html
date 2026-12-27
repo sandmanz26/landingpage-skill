@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Uji buta Sidang Receh</title>
-<meta name="claude:search" content="A blind test page with three versions of the same landing page, labelled A, B and C, for a designer to open and score. Each card links to one version; a short scoring guide lists the scores and questions to answer. Plain, paper-coloured layout with three large letter cards.">
+<meta name="claude:search" content="A blind test page with three versions plus a fourth comparison of the same landing page, labelled A, B and C, for a designer to open and score. Each card links to one version; a short scoring guide lists the scores and questions to answer. Plain, paper-coloured layout with three large letter cards.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#15140f);--ink:light-dark(#17150f,#efece4);--muted:light-dark(#57524a,#b9b3a6);--card:light-dark(#fff,#23211b);--line:light-dark(#d9d3c7,#3a372f);--accent:light-dark(#b3261e,#ff7a6b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -29,13 +29,15 @@ li{margin:6px 0}
 <body>
 <main>
   <h1>Uji buta: Sidang Receh</h1>
-  <p>Tiga landing page untuk brief yang sama, dibuat dengan cara berbeda. Urutannya diacak dan tidak ada petunjuk siapa membuat yang mana. Buka tiap versi, scroll sampai bawah, dan coba tombol serta form-nya. Kalau bisa, buka juga di HP.</p>
+  <p>Tiga landing page (plus satu pembanding tambahan) untuk brief yang sama, dibuat dengan cara berbeda. Urutannya diacak dan tidak ada petunjuk siapa membuat yang mana. Buka tiap versi, scroll sampai bawah, dan coba tombol serta form-nya. Kalau bisa, buka juga di HP.</p>
 
   <nav class="cards" aria-label="Tiga versi">
     <a href="A/index.html"><b>A</b><span>Buka versi A</span></a>
     <a href="B/index.html"><b>B</b><span>Buka versi B</span></a>
     <a href="C/index.html"><b>C</b><span>Buka versi C</span></a>
+    <a href="D/index.html"><b>D</b><span>Versi taste-skill (pembanding tambahan, tidak buta)</span></a>
   </nav>
+  <p class="note">Kunci A, B dan C sudah dibuka: A dibuat dengan skill kita, B tanpa skill (prompt senior designer), C tanpa skill (prompt polos). D ditambahkan kemudian, dibuat dengan taste-skill dari brief yang sama.</p>
 
   <h2>Brief yang diberikan ke ketiganya</h2>
   <p>“saya mau kamu buatkan sebuah landing page berbahasa inggris untuk sebuah website tentang ini: Sidang Receh: pengguna mengajukan kasus sepele, misalnya "teman makan gorengan 5, ngaku 3". Orang lain jadi juri, lalu keluar vonis dan hukuman konyol. Bikin balik: penasaran hasil putusan.”</p>

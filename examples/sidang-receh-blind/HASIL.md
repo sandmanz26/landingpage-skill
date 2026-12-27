@@ -24,3 +24,12 @@ Dibaca sebagai: nomor 3 = C (paling disukai), versi 2 = B. A tidak disebut. Belu
 
 ## Masih ditanyakan ke pemilik
 Pendapat dan skor untuk A (nomor 1); skor angka untuk ketiganya; apakah ilustrasi tokoh yang menang, atau kerapian, atau keduanya.
+
+## Tambahan pemilik soal A (kata-kata asli)
+"sebetulnya yang A cukup bagus tapi memang ada banyak UI issue, style oke lah saya dapat tapi secara ketikaa scrollign saya merasa tidak bagus. lalu coba terakhir gunakan design taste sebagai pembanding"
+
+Dibaca sebagai: gaya A diterima; banyak masalah UI dan pengalaman scroll terasa buruk (detailnya belum disebut). Permintaan berikutnya: tambahkan versi taste-skill sebagai pembanding.
+
+## D: taste-skill (ditambahkan 2026-12-27, tidak buta)
+Dibuat oleh satu subagent yang mengikuti taste-skill (github.com/Leonxlnx/taste-skill, commit 033b4aa, MIT) dari brief yang sama: kerangka "afterimage" (sebelum/sesudah), subskill signal, font Figtree, 8 section, 5 foto Higgsfield (2,5 kredit), sekitar 166 ribu token. Riset pembanding dilewati oleh subagent. Folder kerja `.taste-skill/` tidak di-commit.
+Pembacaan Claude: gaya editorial yang tenang (putih, hijau cabai, foto besar), ide sebelum/sesudah pada kertas gorengan (lima gorengan → lima tangkai cabai), voting yang membuka vonis, tabel docket. Belum dinilai pemilik.
