@@ -1150,7 +1150,9 @@ red serif look that `rules/defaults.md` lists as an AI default, and show invente
 the skill forbids. The skill page has no invented numbers but more process cost (§5h). This is
 Claude's reading, not a jury result.
 
-**Waiting for:** the owner's scores (visual, ship, slop 1-10), the five old reasons per letter, the
+**Result (2026-12-27, recorded in `examples/sidang-receh-blind/HASIL.md`):** the owner picked **C, the no-skill page from a plain prompt** ("paling suka nomor 3 ... ada visualnya ... content lebih rapi"); B's typography "terlalu basic"; A (the skill) not mentioned yet, no numeric scores. Key: A skill, B senior, C plain. Claude's reading: C's consistent drawn illustrations with people carried the humour; C is shorter and neater than the skill's wild layout. Asked the owner about A.
+
+**Was waiting for:** the owner's scores (visual, ship, slop 1-10), the five old reasons per letter, the
 pick for a client, and their reasons. Then: open the key, record their words verbatim in
 `examples/sidang-receh-blind/HASIL.md`, and turn the findings into skill changes.
 
