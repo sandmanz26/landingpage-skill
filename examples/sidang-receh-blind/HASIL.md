@@ -33,3 +33,8 @@ Dibaca sebagai: gaya A diterima; banyak masalah UI dan pengalaman scroll terasa 
 ## D: taste-skill (ditambahkan 2026-12-27, tidak buta)
 Dibuat oleh satu subagent yang mengikuti taste-skill (github.com/Leonxlnx/taste-skill, commit 033b4aa, MIT) dari brief yang sama: kerangka "afterimage" (sebelum/sesudah), subskill signal, font Figtree, 8 section, 5 foto Higgsfield (2,5 kredit), sekitar 166 ribu token. Riset pembanding dilewati oleh subagent. Folder kerja `.taste-skill/` tidak di-commit.
 Pembacaan Claude: gaya editorial yang tenang (putih, hijau cabai, foto besar), ide sebelum/sesudah pada kertas gorengan (lima gorengan → lima tangkai cabai), voting yang membuka vonis, tabel docket. Belum dinilai pemilik.
+
+## Putusan pemilik setelah D (kata-kata asli, 2026-12-27)
+"oke itneraksi saya masih suka di A, lebih bagus tapi di C saya dapat visualnya menurut saya membantu. tidak untuk B dan D. ketika skill dijalankan kita harus memberikan user research atau langsung. itu penting untuk research pun hasilnya harus juga jelas jika belum ada arahan. misanya competitor research, feature research, price, plus dan minus dari tiap competitor, kemudian catatan atau temuan penting"
+
+Ringkas: interaksi terbaik A (skill); visual terbaik C (ilustrasi tokoh); B dan D tidak. Aturan baru: riset diserahkan ke pengguna dan jelas tanpa arahan (pesaing, fitur, harga, plus-minus, temuan penting): diterapkan di `research/method.md` dan `progress.mjs` pada 2026-12-27.

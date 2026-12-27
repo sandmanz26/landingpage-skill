@@ -15,7 +15,9 @@ let failed = 0;
 
 const run = (script, args, cwd = tmp) => spawnSync(process.execPath, [path.join(here, script), ...args], { cwd, encoding: 'utf8' });
 // A research report and a roast that pass the substantive checks (three sources; every point answered).
-const RESEARCH = '# Research\n## Sources\n| # | Source | What it gave | Date read |\n| --- | --- | --- | --- |\n| 1 | Brief from the owner | offer and price | 2026-11-04 |\n| 2 | Competitor site A | their pricing page | 2026-11-04 |\n| 3 | 40 Google reviews | the fear of pain | 2026-11-04 |\n';
+const RESEARCH_SOURCES = '## Sources\n| # | Source | What it gave | Date read |\n| --- | --- | --- | --- |\n| 1 | Brief from the owner | offer and price | 2026-11-04 |\n| 2 | Competitor site A | their pricing page | 2026-11-04 |\n| 3 | 40 Google reviews | the fear of pain | 2026-11-04 |\n';
+// A research report clear enough for a user who gave no direction (research/method.md → Report format).
+const RESEARCH = '# Research\n## Key findings\n- The top fear is pain → answer it before the price. (Fact, #3)\n- Competitors hide the price → show it next to the action. (Fact, #2)\n- Nobody shows the room → one real photo of the chair. (Inference)\n## Competitors\n| Competitor | What it is | Price | Main features | Plus | Minus | Page conventions |\n| --- | --- | --- | --- | --- | --- | --- |\n| Clinic A | chain clinic | Rp 350.000 | online booking | fast | cold | stock hero |\n| Clinic B | solo dentist | Rp 250.000 | WhatsApp | warm | slow reply | no price |\n| Doing nothing | wait it out | free | none | no cost | pain grows | - |\n## Features\n| Feature | Clinic A | Clinic B | Doing nothing | This client (plan) |\n| --- | --- | --- | --- | --- |\n| Price shown | no | no | - | yes |\n| Online booking | yes | no | - | yes |\n| Evening hours | no | yes | - | yes |\n| Sedation option | no | no | - | yes |\n' + RESEARCH_SOURCES;
 const ROAST = '# Roast\n## Points\n| # | Voice | Point | Evidence | Severity |\n| 1 | Customer | Price too late | R1 | high |\n| 2 | Competitor | Same hero as A | R2 | medium |\n| 3 | Owner | No proof | R3 | low |\n## Response\n| # | Decision | What changed |\n| 1 | Accepted | Price moved to the first screen |\n| 2 | Accepted | Hero built from the clinic photo |\n| 3 | Rejected | Proof waits for real reviews; marked as a gap |\n';
 // A brand kit with the five headings of brand/method.md §8 and the five tests recorded.
 const BRANDKIT = '# Brand kit: Test\n## Sources\n| Source | Ask | Answer |\n| The product | form | bento box |\n## Elements\n| Family | Decision | Source |\n| Shape | radius 28 | box |\n## Hero element\nThe box that fills by day.\n## Rules of use\n| Element | Where | How often | Never | Effect |\n| Box | hero, price | 3 | decoration | shows progress |\n## Tests\n- Cover-the-logo: pass\n- Blur: pass\n- Swap: pass\n- Down-the-page: every section has two\n- Source: all traced\n';
@@ -76,8 +78,14 @@ const check = (name, ok, detail = '') => {
   check('progress refuses research without sources', p('done', 'research').status === 1);
   fs.appendFileSync(path.join(tmp, '.design/research.md'), '\n## Sources\n| 1 | brief | ... | today |');
   check('progress refuses research with one source', p('done', 'research').status === 1);
+  fs.writeFileSync(path.join(tmp, '.design/research.md'), '# Research\n' + RESEARCH_SOURCES);
+  const thin = p('done', 'research');
+  check('progress refuses research a user without direction cannot use: no key findings, competitors with price, features, plus and minus, or a feature table', thin.status === 1 && /Key findings/.test(thin.stderr) && /Competitors/.test(thin.stderr) && /Features/.test(thin.stderr), thin.stderr);
   fs.writeFileSync(path.join(tmp, '.design/research.md'), RESEARCH);
-  check('progress accepts research with sources', p('done', 'research').status === 0);
+  const full = p('done', 'research');
+  const html = fs.existsSync(path.join(tmp, '.design/research.html')) ? fs.readFileSync(path.join(tmp, '.design/research.html'), 'utf8') : '';
+  check('progress accepts research with sources', full.status === 0, full.stderr);
+  check('done research hands the user a readable research page with the tables', /<table>/.test(html) && /Clinic B/.test(html) && /<h2>Key findings<\/h2>/.test(html) && /research\.html/.test(full.stdout), full.stdout);
   fs.writeFileSync(path.join(tmp, '.design/strategy.md'), '# strategy');
   p('done', 'strategy');
   fs.writeFileSync(path.join(tmp, '.design/roast.md'), '# roast\n## Points\n| 1 | ... |');
@@ -184,6 +192,16 @@ const check = (name, ok, detail = '') => {
   fs.writeFileSync(list, '# nothing here\nnot-a-url line\n');
   const r = run('capture.mjs', [list, '--out', path.join(tmp, 'captures')]);
   check('capture refuses a list without "<id> <url>" lines', r.status === 2 && /No "<id> <url>" lines/.test(r.stderr), r.stdout + r.stderr);
+}
+
+// research.mjs renders the report for the user and refuses a missing one
+{
+  const md = path.join(tmp, 'research-cli.md');
+  fs.writeFileSync(md, RESEARCH);
+  const r = run('research.mjs', [md, '--out', path.join(tmp, 'research-cli.html')]);
+  const none = run('research.mjs', [path.join(tmp, 'nothing.md')]);
+  const html = fs.existsSync(path.join(tmp, 'research-cli.html')) ? fs.readFileSync(path.join(tmp, 'research-cli.html'), 'utf8') : '';
+  check('research.mjs renders the research report as one page and refuses a missing file', r.status === 0 && /<th>Plus<\/th>/.test(html) && /<!DOCTYPE html>/.test(html) && none.status === 2, r.stdout + r.stderr + none.stderr);
 }
 
 // style card from an inspector report (the slop fixture inspected above)
@@ -642,6 +660,9 @@ const check = (name, ok, detail = '') => {
   p('approve', 'final');
   const noReport = p('done', 'deliver');
   fs.writeFileSync(path.join(d, 'deliver.md'), '# Deliver\n## Supaya lebih bagus\n1. Kirim foto dapur asli.\n');
+  const noRiset = p('done', 'deliver');
+  check('progress wants a "## Riset" section in deliver.md that links the research page', noRiset.status !== 0 && /Riset/.test(noRiset.stderr), noRiset.stderr);
+  fs.writeFileSync(path.join(d, 'deliver.md'), '# Deliver\n## Riset\nLaporan riset: .design/research.html (harga pesaing, fitur, plus dan minus).\n## Supaya lebih bagus\n1. Kirim foto dapur asli.\n');
   const noMotionOffer = p('done', 'deliver');
   fs.appendFileSync(path.join(d, 'deliver.md'), '2. Motion: kartu menu yang berubah jadi kotak makan siang (butuh foto kotak asli).\n');
   const noShots = p('done', 'deliver');
@@ -830,7 +851,7 @@ const check = (name, ok, detail = '') => {
   for (const k of Object.keys(st.steps)) if (k !== 'deliver' && k !== 'learn') st.steps[k] = { status: 'done' };
   fs.writeFileSync(path.join(d, 'progress.json'), JSON.stringify(st));
   p('approve', 'final');
-  fs.writeFileSync(path.join(d, 'deliver.md'), '# Deliver\n## Supaya lebih bagus\n1. Kirim foto studio asli.\n## Pictures\nShot list: studio at 06.30, the mats rolled.\n## Alasan desain\n- **Harga di layar pertama**: pembeli bertanya harga dulu · Trade-off: kurang cocok bila harga per proyek\n- **Satu aksi**: tidak membagi perhatian · Trade-off: pengunjung yang belum siap tidak punya langkah kecil\n- **Jam di judul**: menjawab "kapan" · Trade-off: jadwal berubah berarti judul berubah\n');
+  fs.writeFileSync(path.join(d, 'deliver.md'), '# Deliver\n## Riset\nLaporan riset: .design/research.html.\n## Supaya lebih bagus\n1. Kirim foto studio asli.\n## Pictures\nShot list: studio at 06.30, the mats rolled.\n## Alasan desain\n- **Harga di layar pertama**: pembeli bertanya harga dulu · Trade-off: kurang cocok bila harga per proyek\n- **Satu aksi**: tidak membagi perhatian · Trade-off: pengunjung yang belum siap tidak punya langkah kecil\n- **Jam di judul**: menjawab "kapan" · Trade-off: jadwal berubah berarti judul berubah\n');
   const noAi = p('done', 'deliver');
   fs.appendFileSync(path.join(d, 'deliver.md'), '## Gambar AI\nDua gambar adalah draf buatan AI (data-generated); ganti sebelum tayang.\n');
   const withAi = p('done', 'deliver');

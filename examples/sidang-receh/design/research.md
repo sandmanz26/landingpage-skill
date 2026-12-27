@@ -1,5 +1,42 @@
-# Research: Sidang Receh (2026-12-24)
-Sources read: 8 · Competitors: 6 · Customer-voice sources: 2 · Web access: yes (search; one page opened in full)
+# Riset: Sidang Receh (2026-12-24, diperbarui 2026-12-27)
+Sumber dibaca: 12 · Pesaing: 6 · Sumber suara pelanggan: 2 · Akses web: ya (hasil pencarian; halaman App Store tidak dibuka langsung)
+
+## Temuan penting
+- Kategori "orang asing memutuskan siapa yang benar" sudah ramai, dan kebanyakan pemain baru memakai **hakim AI**, bukan juri manusia → pembeda Sidang Receh: **orang sungguhan** yang memutus, dan hukuman yang benar-benar dijalani. (Fakta, S1, S2)
+- **Tidak ada pesaing yang memberi hukuman.** Semua berhenti di "siapa yang benar"; tidak ada yang punya kelanjutan lucu setelah vonis → hukuman konyol adalah fitur utama, tampilkan sejak layar pertama. (Inferensi dari tabel Fitur)
+- Orang **kembali untuk melihat hasil**: AITA mengunci vonis setelah 18-24 jam dan ada komunitas khusus yang mengumpulkan "update" kasus → jam vonis dan "kabari saya" adalah kail kunjungan ulang. (Fakta, S3-S5)
+- Model uang pesaing: gratis dengan iklan atau langganan premium sekitar US$4,99-9,99 per bulan (Wrongr) → di awal gratis untuk mengajukan dan memilih; premium nanti, belum perlu di halaman. (Fakta, S9)
+- Tampilan pesaing seragam: mockup HP, maskot hakim, judul "Who's right?" → hindari ketiganya; pakai benda dari dunia gorengan dan warung. (Inferensi, S1, S2)
+- Risiko: kasus tentang orang yang dikenali bisa jadi alat mempermalukan; tidak ada pesaing yang meminta persetujuan pihak yang dituduh → persetujuan lewat summons adalah pembeda sekaligus pengaman. (Inferensi; roast #4)
+
+## Pesaing
+| Pesaing | Apa itu | Harga | Fitur utama | Plus | Minus | Konvensi halaman |
+| --- | --- | --- | --- | --- | --- | --- |
+| Let's Settle This (web) | situs tempat orang asing memilih siapa yang benar | gratis | ajukan perselisihan, voting dua pilihan, hasil dalam 48 jam | juri manusia, gratis | lambat, tampilan polos, status sekarang tidak jelas (liputan 2019) | formulir web sederhana |
+| Wrongr (iOS) | vonis AI dulu, lalu voting komunitas | gratis; premium US$4,99/bulan, US$29,99/tahun, US$89,99 seumur hidup (daftar App Store, deskripsi menyebut US$9,99) | vonis AI dengan persen keyakinan, voting komunitas, premium tanpa iklan | jawaban instan | hakim utamanya AI, paywall | mockup HP |
+| SidedWith (iOS) | voting anonim, ringkasan AI saat ditutup | gratis (tidak terlihat pembelian dalam aplikasi) | anonim bawaan, voting 24 jam, ringkasan dan pendapat AI | anonim, ada batas waktu 24 jam | baru (v1.0, Juni 2026), sedikit pengguna, 18+ | daftar App Store |
+| SettleThis (iOS) | hakim AI untuk debat kecil | gratis dengan pembelian dalam aplikasi | dua pihak berargumen, AI memutus, ekstensi iMessage | langsung di chat | tidak ada juri manusia, tidak ada hukuman | maskot/kartun hakim |
+| Reddit r/AmItheAsshole | forum: komunitas menilai siapa yang salah | gratis | kosakata vonis (NTA, YTA, ESH, NAH), vonis dikunci 18-24 jam | komunitas sangat besar, kebiasaan kembali untuk update | bahasa Inggris, serius dan panjang, tidak untuk receh antar teman, tanpa hukuman | thread teks |
+| Polling di grup WhatsApp (tidak pakai apa-apa) | voting di grup sendiri | gratis | polling bawaan | sudah ada, tanpa aplikasi baru | jurinya teman sendiri (bias), tidak ada vonis resmi, tidak lucu | - |
+Klise kategori: mockup HP di hero, maskot hakim AI, judul "Who's right?", lencana App Store → dilanggar semua: kertas kasus sebagai hero, juri manusia, tuduhan sebagai judul, tanpa aplikasi.
+
+## Fitur
+| Fitur | Let's Settle This | Wrongr | SidedWith | SettleThis | AITA | Polling WA | Sidang Receh (rencana) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Juri manusia | ya | sebagian (setelah AI) | ya | tidak | ya | ya (teman) | ya (orang asing) |
+| Hakim AI | tidak | ya | sebagian (ringkasan) | ya | tidak | tidak | tidak |
+| Batas waktu vonis | 48 jam | tidak jelas | 24 jam | instan | 18-24 jam | tidak | 24 jam (+1 hari bila < 15 suara) |
+| Hukuman setelah vonis | tidak | tidak | tidak | tidak | tidak | tidak | ya, dari menu hukuman |
+| Persetujuan pihak yang dituduh | tidak | tidak | tidak | ya (dua pihak ikut) | tidak | tidak | ya (summons) |
+| Anonim / nickname | tidak jelas | tidak jelas | ya | tidak | ya | tidak | ya |
+| Tanpa instal aplikasi | ya | tidak | tidak | tidak | ya | ya | ya |
+| Bahasa / budaya lokal Indonesia | tidak | tidak | tidak | tidak | tidak | ya | ya |
+
+## Arah yang disarankan
+Brief belum memberi arah visual, jadi ini tiga arah yang ditunjukkan riset:
+- **Kertas kasus dan stempel** (dari temuan "tidak ada pesaing yang lucu setelah vonis" dan klise mockup HP): halaman sebagai berkas pengadilan receh, vonis jatuh sebagai stempel. **Direkomendasikan** dan dipakai.
+- **Ilustrasi tokoh** (dari temuan "kail kembali untuk vonis" dan humor): juri dan terdakwa digambar, hukuman diperlihatkan sedang dijalani.
+- **Sebelum/sesudah barang bukti** (dari temuan "bukti visual"): satu foto sebelum dan sesudah sebagai hero.
 
 ## What changes the design
 | # | Finding | Type | Evidence | What it changes |
@@ -16,16 +53,6 @@ Sources read: 8 · Competitors: 6 · Customer-voice sources: 2 · Web access: ye
 ## Business
 Offer: file a petty case, strangers vote, a verdict and a silly sentence come back within a day. Free to start (pricing not decided). The action that pays for growth: a filed case (each case brings the accused and their friends to vote, a built-in loop). Proof available: none yet. Constraints: must never look like legal advice or a real court; must refuse cases about real harm.
 
-## Competitors
-| Competitor | Promise | Offer / price | Page structure | Proof used | Visual conventions |
-| --- | --- | --- | --- | --- | --- |
-| Let's Settle This | strangers decide who wins | free, web | post, vote | press mention | plain web form |
-| SettlThat | real people vote on your question | app | app listing | founder story | phone screenshots |
-| Wrongr | AI verdict, then community vote | app | listing | none | phone mockups |
-| SidedWith | anonymous vote, AI summary | app | listing | none | phone mockups |
-| SettleThis / Who is Right | AI judge for little debates | app, iMessage | listing | none | cartoon judge, phone |
-| Reddit AITA | the internet decides | free | thread, comments, flair | community size | text only |
-Category clichés: phone mockup hero (break: the case file is the hero) · AI judge mascot (break: human jurors) · "Who's right?" headline (break: the charge itself as the headline) · app-store badges (n/a: browser) · verdict as plain text (break: a stamped verdict and a sentence card).
 
 ## Customers
 Situation: in a group chat, after a small argument that will not die (who ate more, who owes, who was late). Job: end it with a ruling everyone accepts and laugh about it. Awareness level: **comparing solutions / unaware of this product** (they know AITA and polls in the chat; they do not know a court made for trivia) (#1, #3). How they decide: is it funny, is it fast, is it fair, will my friend actually accept it, is it safe (no real names).
@@ -59,3 +86,4 @@ Available: none. Missing: real cases, juror counts, any quotes. Ask the client f
 | S7 | Viva trending: "polisi jail makan gorengan teman" | gorengan pranks between friends are shared as funny | 2026-12-24 (snippet only) |
 | S8 | Owner's concept message | the product | 2026-12-24 |
 Limits: App Store pages were read from search results, not opened; no user reviews were read, so customer wording in rows 1, 5, 6 is assumed.
+| S9 | Pencarian: Wrongr, SidedWith, SettleThis di App Store; Let's Settle This (Business Standard 2019, Fox2) | harga dan fitur pesaing | 2026-12-27 |

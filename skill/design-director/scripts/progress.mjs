@@ -21,6 +21,7 @@ import { fileURLToPath } from 'node:url';
 import { parseArgs } from './lib/browser.mjs';
 import { validateKit } from './lib/brandkit.mjs';
 import { visitorFacts, FLOORS } from './floor.mjs';
+import { renderReport } from './lib/report.mjs';
 
 const DIR = path.resolve('.design');
 const STATE = path.join(DIR, 'progress.json');
@@ -330,6 +331,21 @@ switch (cmd) {
       if (!/##\s*(Sources|Sumber)/i.test(r)) fail('research.md needs a "## Sources" section listing what was read, with dates.');
       const srcs = tableRows(r, 'Sources|Sumber').filter((c) => (c[1] || '').length >= 4);
       if (srcs.length < 3) fail(`research.md lists ${srcs.length} source(s): read at least three (the user's materials, competitors, customer voice) and list each in the Sources table.`);
+      // The research is handed to the user and must be clear without a direction (research/method.md → What the user gets).
+      if ([...PAGE_MODES, 'brand'].includes(s.mode)) {
+        const miss = [];
+        const kf = section(r, 'Key findings|Temuan penting|Temuan utama');
+        const kfLines = (kf || '').split('\n').filter((l) => /^\s*([-*]|\d+\.|\|)\s*\S/.test(l) && !/^\s*\|\s*-{3}/.test(l) && !/^\s*\|\s*#\s*\|/.test(l));
+        if (kfLines.length < 3) miss.push('"## Key findings" (Temuan penting) with 3 or more findings in plain words');
+        const ct = section(r, 'Competitors|Pesaing|Kompetitor');
+        const head = ((ct || '').split('\n').find((l) => /^\s*\|/.test(l)) || '').toLowerCase();
+        const cols = ['price|harga', 'feature|fitur', 'plus|kelebihan|strength', 'minus|kekurangan|weakness'].filter((c) => !new RegExp(c).test(head));
+        const crows = tableRows(r, 'Competitors|Pesaing|Kompetitor').filter((c) => c.length >= 4 && !/^competitor|^pesaing|^kompetitor/i.test(c[0]));
+        if (!ct || cols.length || crows.length < 3) miss.push(`"## Competitors" (Pesaing) as a table with price, main features, plus and minus for 3 competitors or more${cols.length ? ` (missing columns: ${cols.map((c) => c.split('|')[0]).join(', ')})` : ''}`);
+        const frows = tableRows(r, 'Features|Fitur').filter((c) => c.length >= 3 && !/^feature|^fitur/i.test(c[0]));
+        if (frows.length < 4) miss.push('"## Features" (Fitur) as a table of 4 features or more across the competitors and this client');
+        if (miss.length) fail(`research.md must be clear for a user who gave no direction yet: add ${miss.join('; ')} (research/method.md → Report format).`);
+      }
     }
     if (step === 'reason') {
       // Every numbered element of the built page has a verdict (rubric/reason.md).
@@ -448,6 +464,7 @@ switch (cmd) {
       // The package is written down, and it carries what the earlier steps promised the user.
       const dm = readDesign('deliver.md');
       if (!dm) fail('Write the deliver package to .design/deliver.md first (modes/create.md step 13).');
+      if (!/##\s*(Riset|Research)\b/i.test(dm) || !/research\.html/.test(dm)) fail('.design/deliver.md needs a "## Riset" section that links .design/research.html and names the key findings (research/method.md → What the user gets).');
       const better = section(dm, 'Supaya lebih bagus');
       if (!better) fail('.design/deliver.md needs a "## Supaya lebih bagus" section: at most five things the user can supply or decide, each with what it would change (modes/create.md step 13).');
       const msg = lineValue(section(readDesign('spec.md'), 'Motion spec|Spesifikasi gerak'), 'Message|Pesan');
@@ -596,6 +613,11 @@ switch (cmd) {
     s.steps[step] = { status: 'done', at: now(), note: args.note || '' };
     save(s);
     log(`done ${step}${args.note ? ` note=${args.note}` : ''}`);
+    if (step === 'research') {
+      // Handed to the user in every gate style: a readable page of the report.
+      fs.writeFileSync(path.join(DIR, 'research.html'), renderReport(fs.readFileSync(path.join(DIR, 'research.md'), 'utf8')));
+      console.log('Research report for the user: .design/research.html. Give it to the user now with the key findings in a few lines (research/method.md → What the user gets).');
+    }
     if (step === 'deliver')
       fs.writeFileSync(path.join(DIR, 'run-summary.json'), JSON.stringify({ mode: s.mode, effort: s.effort, gates: s.gates, created: s.created, delivered: now(), approvals: s.approvals, history: s.history }, null, 2));
     console.log(summary(s));

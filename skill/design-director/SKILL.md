@@ -24,7 +24,7 @@ Scripts need Node 18+ and Playwright with Chromium (`CHROME_PATH` if needed).
 
 ## Principles
 
-1. **Research first, always** (`research/method.md`); every decision traces to a finding, and the research goes back to the user.
+1. **Research first, always** (`research/method.md`); every decision traces to a finding. The research goes to the user in every gate style as `.design/research.html` (key findings, competitors with price, features, plus and minus, a feature table, and a direction when none was given).
 2. **Business and customer before looks**: the storyline answers the customer's questions in order and ends at the action that pays (`strategy/method.md`).
 3. **Roast before you build**: a separate agent attacks the plan; every point is accepted or rejected with a reason, and it may change the direction (`roast/method.md`).
 4. **Decide before you build**: decisions go to `.design/` first; code uses only what the spec says.
@@ -90,7 +90,7 @@ Scripts need Node 18+ and Playwright with Chromium (`CHROME_PATH` if needed).
 ## Gates
 
 - **Brief** (`approve brief`): a card of at most 10 lines (what, for whom, the one action, the product part, the materials and the plan for what is missing, brand limits, what to avoid, your reading of anything unclear) and at most 5 blocking questions.
-- **Strategy** (`approve strategy`, after the roast): the 3-5 findings that change the design, the clichés, the customer's questions in their words, sources read; the action that pays, awareness level, message house, storyline beats; what the roast changed and any high point rejected; open questions and missing proof.
+- **Strategy** (`approve strategy`, after the roast): `.design/research.html` first, then the 3-5 findings that change the design, the clichés, the customer's questions in their words, sources read; the action that pays, awareness level, message house, storyline beats; what the roast changed and any high point rejected; open questions and missing proof.
 - **Direction** (`approve direction`): *guided*, three cards from `draw.mjs` (idea sentence, composition and the named compositions of `rules/composition.md`, type and colour, why it fits), your recommendation, the mix if the user mixes, and the visual dials (`rules/visual-dials.md`) set with one reason each and written to `.design/targets.json`; *quick*, the recommended card only. After three "terserah" in a row, offer quick gates and save it in `designers/<name>.md`.
 - **Final** (`approve final`): the package of the mode file in `.design/deliver.md`, with "Alasan desain" and "Supaya lebih bagus" (`modes/create.md` step 13).
 
@@ -120,7 +120,7 @@ approves.
 | `modes/*.md` | The chosen mode, at the start |
 | `rules/precedence.md` | At the start |
 | `rules/brief-interview.md` | Every question to the user; the brief: materials, stand-in pictures, liked sites into dials |
-| `research/method.md` · `strategy/method.md` · `roast/method.md` | Research, strategy and storyline, roast (every run) |
+| `research/method.md` · `strategy/method.md` · `roast/method.md` | Research and the report the user gets, strategy and storyline, roast (every run) |
 | `rules/floor.md` | The brief (`## Visitor facts`), spec, build and gate: the eight measures and how a miss is answered |
 | `rules/composition.md` | Skeleton, spec, build: the layout dial, six moves, twelve named compositions |
 | `rules/visual-dials.md` | The direction gate: colour, type, imagery, motion, layout, brand, price; presets |
@@ -151,6 +151,7 @@ approves.
 | `motion.mjs list / find <words> / get <ids> [--out dir]` | Tested motion recipes with their code |
 | `photos.mjs search / get / generate / credits` | Licensed stock photographs (Openverse, Wikimedia; Unsplash, Pexels, Pixabay with a free key) and free AI drafts |
 | `placeholder.mjs --shot <kind> --label "<shot>" … / sheet` | Designed placeholders in the page's colours |
+| `research.mjs [.design/research.md]` | Renders the research report for the user as `.design/research.html` (`done research` does it too) |
 | `copycheck.mjs <copy.md or page> [--voice .design/voice.md]` | Reading experience and voice, measured; the skim test |
 | `lint.mjs <files or folders>` | Stock copy, placeholders, default styling, masks that break when opened from disk |
 | `inspect.mjs <url or file> [--out dir] [--allow rule]` | Real browser at 1440/768/390: accessibility, overflow, fonts, AI defaults, data tables; screenshots and inventory |

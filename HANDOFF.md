@@ -108,7 +108,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 (sidebar, modal, table, login), mobile choice patterns, 12 motion recipes linked to 17 reference
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014 and 015 have none.
 
-**Tests.** `npm test`: 151 checks, all passing on 2026-12-25. One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 155 checks, all passing on 2026-12-27. One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -1155,6 +1155,36 @@ Claude's reading, not a jury result.
 **Was waiting for:** the owner's scores (visual, ship, slop 1-10), the five old reasons per letter, the
 pick for a client, and their reasons. Then: open the key, record their words verbatim in
 `examples/sidang-receh-blind/HASIL.md`, and turn the findings into skill changes.
+
+## 5k. 2026-12-27 (later): the owner's verdict on A-D, research as a deliverable
+
+**Owner (verbatim):** "oke itneraksi saya masih suka di A, lebih bagus tapi di C saya dapat visualnya
+menurut saya membantu. tidak untuk B dan D. ketika skill dijalankan kita harus memberikan user
+research atau langsung. itu penting untuk research pun hasilnya harus juga jelas jika belum ada
+arahan. misanya competitor research, feature research, price, plus dan minus dari tiap competitor,
+kemudian catatan atau temuan penting"
+
+**Verdict:** interaction best in A (the skill); visuals best in C (drawn illustrations with people);
+not B (senior prompt) nor D (taste-skill). So the skill's strength is interaction and structure; its
+gap is the visual: C's consistent drawn characters carried the humour where A's object photos did not.
+
+**Built (owner's explicit rule, applied directly):** research is a deliverable in every gate style.
+- `research/method.md`: "What the user gets"; the report opens with Key findings (Temuan penting),
+  then Competitors (what it is, price, main features, plus, minus, page conventions), Features (a
+  matrix across competitors and this client), Direction from the research (when no direction was given).
+- `progress.mjs done research` (create, site, redesign, brand) refuses a report without 3+ key
+  findings, a competitor table with price, features, plus and minus for 3+ competitors, and a
+  feature table of 4+ rows; on success it writes `.design/research.html` and tells the model to hand
+  it over. `done deliver` wants `## Riset` linking `research.html`.
+- `scripts/research.mjs` + `scripts/lib/report.mjs`: the renderer (no dependencies).
+- Selftests: thin research refused, full research accepted and rendered, `research.mjs` CLI,
+  deliver without `## Riset` refused. Sidang Receh's research rewritten in the new format as the
+  example (`examples/sidang-receh/design/research.html`). `npm test`: 155 checks, all passed.
+
+**Proposed, waiting for the owner (inference, not applied):** for consumer and humour products
+without real photos of people, offer drawn characters in one consistent style as a picture path
+(`rules/illustration.md`), as in C; keep A's interaction patterns. Also open: the specific UI issues
+and the scroll feel of A; `smooth.mjs` does not create its `--dir`.
 
 ## 6. Next steps, in order (2026-11-16; see §5h for 2026-12-24 and §5i for 2026-12-25)
 

@@ -37,7 +37,10 @@ Write `.design/brief.md`:
 
 ## 2. research · 3. strategy · 4. roast (strategy gate)
 
-- Research: `research/method.md` → `.design/research.md`; every finding says what it changes.
+- Research: `research/method.md` → `.design/research.md`: key findings, competitors with price, main
+  features, plus and minus, a feature table, a direction when none was given; every finding says what
+  it changes. `done research` writes `.design/research.html`: give it to the user at once, in every
+  gate style.
 - Strategy: `strategy/method.md` → `.design/strategy.md`: canvas, customer, message house, the
   storyline from the awareness level (one beat per section), the subject inventory and idea
   sentence, citing research by number.
@@ -200,8 +203,8 @@ look in a separate step from screenshots only and write "not independent".
 
 `.design/deliver.md`, shown to the user:
 
-- the research findings that changed the design, competitors and clichés, the customer's questions,
-  sources;
+- **"## Riset"**: the link to `.design/research.html` and the findings that changed the design,
+  competitors and clichés, the customer's questions, sources;
 - **"## Alasan desain"**: three or more key decisions, each with its UX reason, trade-off ("kapan
   tidak") and source, and the head behind it where it helps (`rules/rationale.md`);
 - the engineering verdict, the measured budget and open findings;
