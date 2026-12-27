@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidang Receh — The Petty Court</title>
+<meta name="description" content="File the petty grudge you can't let go of. Strangers sit on the jury. The bench hands down a verdict, and a punishment nobody asked for.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Rough-ink filter used by the rubber stamps -->
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <filter id="ink">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.7 1.55" result="mask"/>
+    <feComposite in="SourceGraphic" in2="mask" operator="in"/>
+  </filter>
+</svg>
+
+<div class="ticker">
+  <p class="ticker__static"><span class="dot" aria-hidden="true"></span> Court is in session</p>
+  <div class="ticker__track" aria-hidden="true">
+    <span>SR-0422 &middot; The Two-Straw Incident &middot; GUILTY 11&ndash;1</span>
+    <span>SR-0431 &middot; The Charger Annexation &middot; jury still out</span>
+    <span>SR-0408 &middot; The Seen-Zone &middot; GUILTY 9&ndash;3</span>
+    <span>SR-0419 &middot; The Last Slice of Martabak &middot; ACQUITTED 7&ndash;5</span>
+    <span>SR-0417 &middot; The Gorengan Discrepancy &middot; verdict tonight</span>
+    <span>SR-0422 &middot; The Two-Straw Incident &middot; GUILTY 11&ndash;1</span>
+    <span>SR-0431 &middot; The Charger Annexation &middot; jury still out</span>
+    <span>SR-0408 &middot; The Seen-Zone &middot; GUILTY 9&ndash;3</span>
+    <span>SR-0419 &middot; The Last Slice of Martabak &middot; ACQUITTED 7&ndash;5</span>
+    <span>SR-0417 &middot; The Gorengan Discrepancy &middot; verdict tonight</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <a class="brand" href="#top" aria-label="Sidang Receh, home">
+    <svg class="brand__seal" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+      <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="32" cy="32" r="23" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/>
+      <rect x="18" y="22" width="22" height="9" rx="2" transform="rotate(-35 29 26)" fill="currentColor"/>
+      <rect x="30" y="30" width="4" height="20" rx="2" transform="rotate(-35 32 40)" fill="currentColor"/>
+      <rect x="16" y="46" width="22" height="4" rx="1" fill="currentColor"/>
+    </svg>
+    <span class="brand__name">Sidang Receh</span>
+    <span class="brand__sub">The Petty Court</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#procedure">Procedure</a>
+    <a href="#docket">Tonight&rsquo;s docket</a>
+    <a href="#sentences">Sentences</a>
+    <a class="nav__cta" href="#file">File a case</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO ======================================================= -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero__copy">
+    <p class="kicker">Est. over a plate of gorengan &middot; Jurisdiction: your group chat</p>
+    <h1 id="hero-title" class="hero__title">Small crimes.<br><em>Full trial.</em></h1>
+    <p class="hero__lede">
+      Your friend ate five gorengan and swears it was three. You can&rsquo;t let it go, and now you
+      don&rsquo;t have to. File the case, let twelve strangers judge it, and wait for the bench to read
+      a verdict&nbsp;&mdash; and a punishment nobody asked&nbsp;for.
+    </p>
+    <div class="hero__actions">
+      <a class="btn btn--ink" href="#file">File your case <span aria-hidden="true">&rarr;</span></a>
+      <a class="link-arrow" href="#docket">or sit on a jury tonight</a>
+    </div>
+    <dl class="hero__stats">
+      <div><dt>Cases on the docket</dt><dd>1,284</dd></div>
+      <div><dt>Verdicts read this week</dt><dd>3,107</dd></div>
+      <div><dt>Gorengan in dispute</dt><dd>912</dd></div>
+    </dl>
+  </div>
+
+  <!-- Live case file -->
+  <article class="casefile" aria-labelledby="case-0417-title">
+    <div class="casefile__tab">Case file &middot; SR-0417</div>
+    <header class="casefile__head">
+      <p class="casefile__meta">Food offences &middot; Filed 14:20 &middot; Warung Bu Tini</p>
+      <h2 id="case-0417-title" class="casefile__title">The Gorengan Discrepancy</h2>
+      <p class="casefile__parties"><span>Dimas</span> <i>v.</i> <span>Raka</span></p>
+    </header>
+
+    <figure class="exhibit">
+      <img src="img/ex-gorengan.jpg" width="960" height="720"
+           alt="Evidence photo: a woven plate on a warung table with only one bakwan and one fried tofu left among crumbs and oil stains, yellow evidence markers 1 and 2 beside it.">
+      <figcaption><b>Exhibit A.</b> The plate, 14:31. Five went on. Two remain.</figcaption>
+    </figure>
+
+    <div class="testimony">
+      <blockquote>
+        <p class="who">Plaintiff</p>
+        <p>&ldquo;Five went on the plate. I went to pay. I came back to two. He says he had three.&rdquo;</p>
+      </blockquote>
+      <blockquote>
+        <p class="who">Defendant</p>
+        <p>&ldquo;I had three. The other two were bakwan, and bakwan is basically a vegetable.&rdquo;</p>
+      </blockquote>
+    </div>
+
+    <fieldset class="vote" id="vote">
+      <legend>You are juror no.&nbsp;10. How do you find the defendant?</legend>
+      <div class="vote__options">
+        <button type="button" class="vote__btn" data-vote="guilty" aria-pressed="false">
+          <span class="vote__label">Guilty</span>
+          <span class="vote__hint">He ate five.</span>
+        </button>
+        <button type="button" class="vote__btn" data-vote="innocent" aria-pressed="false">
+          <span class="vote__label">Not guilty</span>
+          <span class="vote__hint">Bakwan doesn&rsquo;t count.</span>
+        </button>
+      </div>
+      <p class="vote__status" id="vote-status" aria-live="polite">9 of 12 jurors have voted. The tally stays sealed.</p>
+    </fieldset>
+
+    <footer class="casefile__foot">
+      <div class="seal-timer">
+        <span class="seal-timer__label">Verdict unsealed in</span>
+        <span class="seal-timer__clock" data-deadline="SR-0417" data-offset="13240" role="timer" aria-live="off">03:40:40</span>
+      </div>
+      <button type="button" class="watch" data-watch="SR-0417" aria-pressed="false">
+        <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 2.5a5 5 0 0 0-5 5v3.2L3.5 13.5h13L15 10.7V7.5a5 5 0 0 0-5-5Zm-1.8 13a1.9 1.9 0 0 0 3.6 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <span class="watch__text">Tell me the verdict</span>
+      </button>
+    </footer>
+  </article>
+</section>
+
+<!-- PROCEDURE ================================================= -->
+<section class="procedure" id="procedure" aria-labelledby="procedure-title">
+  <div class="procedure__aside">
+    <p class="kicker">Order of proceedings</p>
+    <h2 id="procedure-title" class="section-title">How a grudge becomes a ruling.</h2>
+    <p class="procedure__note">Every case follows the same four steps. Nobody skips the queue, and nobody sees the tally early. Not even you.</p>
+  </div>
+  <ol class="minutes">
+    <li>
+      <span class="minutes__no" aria-hidden="true">I</span>
+      <div>
+        <h3>The filing</h3>
+        <p>Name the defendant, the offence and the damage, in 200 characters. Attach evidence: a photo, a screenshot, a receipt with oil on it.</p>
+        <p class="minutes__aside">Typical filing time: 40 seconds. Typical time spent stewing beforehand: three weeks.</p>
+      </div>
+    </li>
+    <li>
+      <span class="minutes__no" aria-hidden="true">II</span>
+      <div>
+        <h3>The right of reply</h3>
+        <p>The defendant gets a link and one chance to tell their side. Silence is allowed. Silence is also noted.</p>
+      </div>
+    </li>
+    <li>
+      <span class="minutes__no" aria-hidden="true">III</span>
+      <div>
+        <h3>The jury</h3>
+        <p>Twelve random strangers read both sides and vote. They don&rsquo;t know you, they don&rsquo;t know Raka, and they have strong feelings about bakwan.</p>
+      </div>
+    </li>
+    <li>
+      <span class="minutes__no" aria-hidden="true">IV</span>
+      <div>
+        <h3>The verdict, sealed</h3>
+        <p>The ruling stays under seal until the clock runs out, then the bench reads it out with a sentence from the Book. You get a ping. So does the defendant. So does anyone who was watching.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- DOCKET ==================================================== -->
+<section class="docket" id="docket" aria-labelledby="docket-title">
+  <header class="docket__head">
+    <div>
+      <p class="kicker">Tonight&rsquo;s docket</p>
+      <h2 id="docket-title" class="section-title">Some verdicts are ready. <br class="br-wide">Some are still sealed.</h2>
+    </div>
+    <div class="filters" role="group" aria-label="Filter cases">
+      <button type="button" class="filter" data-filter="all" aria-pressed="true">All cases</button>
+      <button type="button" class="filter" data-filter="sealed" aria-pressed="false">Awaiting verdict</button>
+      <button type="button" class="filter" data-filter="read" aria-pressed="false">Ready to unseal</button>
+    </div>
+  </header>
+
+  <ul class="cases" id="cases">
+    <li class="case case--photo" data-state="read">
+      <img class="case__img" src="img/ex-esteh.jpg" width="960" height="720" loading="lazy"
+           alt="Evidence photo: a glass of iced tea drained to the ice, two straws in it, on a blue plastic stool with evidence marker 3.">
+      <div class="case__body">
+        <p class="case__no">SR-0422 &middot; Drinks</p>
+        <h3 class="case__title">The Two-Straw Incident</h3>
+        <p class="case__charge">Asked for &ldquo;one sip&rdquo; of my es teh. Produced a second straw from nowhere. Drained it.</p>
+        <div class="case__verdict" hidden>
+          <span class="stamp stamp--guilty">Guilty</span>
+          <p class="case__tally">Jury 11&ndash;1</p>
+          <p class="case__sentence"><b>Sentence:</b> buys the plaintiff&rsquo;s next three es teh, handed over with both hands and a small bow.</p>
+        </div>
+        <button type="button" class="unseal">Unseal the verdict</button>
+      </div>
+    </li>
+
+    <li class="case case--photo" data-state="sealed">
+      <img class="case__img" src="img/ex-charger.jpg" width="960" height="720" loading="lazy"
+           alt="Evidence photo: a phone at full battery charging on a messy dorm desk next to an empty noodle cup, evidence marker 4 by the cable.">
+      <div class="case__body">
+        <p class="case__no">SR-0431 &middot; Borrowing</p>
+        <h3 class="case__title">The Charger Annexation</h3>
+        <p class="case__charge">Borrowed my charger &ldquo;for five minutes&rdquo; in March. It now lives on his desk. He calls it &ldquo;ours&rdquo;.</p>
+        <div class="case__foot">
+          <p class="case__jury"><span class="bar" style="--p:.58" aria-hidden="true"></span>7 of 12 jurors in</p>
+          <p class="case__clock">Sealed for <span data-deadline="SR-0431" data-offset="27900" role="timer" aria-live="off">07:45:00</span></p>
+          <button type="button" class="watch watch--sm" data-watch="SR-0431" aria-pressed="false"><span class="watch__text">Tell me the verdict</span></button>
+        </div>
+      </div>
+    </li>
+
+    <li class="case" data-state="read">
+      <div class="case__body">
+        <p class="case__no">SR-0408 &middot; Chat crimes</p>
+        <h3 class="case__title">The Seen-Zone</h3>
+        <p class="case__charge">Read my message at 14:02. Replied at 21:47 with &ldquo;wkwk&rdquo;. The message was a question.</p>
+        <div class="case__verdict" hidden>
+          <span class="stamp stamp--guilty">Guilty</span>
+          <p class="case__tally">Jury 9&ndash;3</p>
+          <p class="case__sentence"><b>Sentence:</b> replies to every message within ten minutes for seven days, in full sentences, with punctuation.</p>
+        </div>
+        <button type="button" class="unseal">Unseal the verdict</button>
+      </div>
+    </li>
+
+    <li class="case" data-state="sealed">
+      <div class="case__body">
+        <p class="case__no">SR-0435 &middot; Group offences</p>
+        <h3 class="case__title">The Group Photo Veto</h3>
+        <p class="case__charge">Posted the one group photo where only she looks good. Ignored four requests to retake. Got 212 likes.</p>
+        <div class="case__foot">
+          <p class="case__jury"><span class="bar" style="--p:.33" aria-hidden="true"></span>4 of 12 jurors in</p>
+          <p class="case__clock">Sealed for <span data-deadline="SR-0435" data-offset="61320" role="timer" aria-live="off">17:02:00</span></p>
+          <button type="button" class="watch watch--sm" data-watch="SR-0435" aria-pressed="false"><span class="watch__text">Tell me the verdict</span></button>
+        </div>
+      </div>
+    </li>
+
+    <li class="case" data-state="read">
+      <div class="case__body">
+        <p class="case__no">SR-0419 &middot; Food offences</p>
+        <h3 class="case__title">The Last Slice of Martabak</h3>
+        <p class="case__charge">He asked &ldquo;anyone want this?&rdquo; while already chewing it.</p>
+        <div class="case__verdict" hidden>
+          <span class="stamp stamp--acquitted">Acquitted</span>
+          <p class="case__tally">Jury 7&ndash;5 for the defendant</p>
+          <p class="case__sentence"><b>Ruling:</b> asking counts, even mid-chew. The plaintiff must split the next martabak exactly in half. With a ruler.</p>
+        </div>
+        <button type="button" class="unseal">Unseal the verdict</button>
+      </div>
+    </li>
+
+    <li class="case case--empty" data-state="sealed">
+      <div class="case__body">
+        <p class="case__no">SR-04??</p>
+        <h3 class="case__title">Your case could go here.</h3>
+        <p class="case__charge">The person who still owes you Rp15.000 from the karaoke night is, at this moment, sleeping peacefully.</p>
+        <a class="link-arrow" href="#file">Change that</a>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<!-- SENTENCES ================================================ -->
+<section class="sentences" id="sentences" aria-labelledby="sentences-title">
+  <div class="sentences__inner">
+    <div class="sentences__head">
+      <p class="kicker kicker--light">The Book of Sentences</p>
+      <h2 id="sentences-title" class="section-title">Punishments that fit the crime. Barely.</h2>
+      <p>Every guilty verdict draws from the Book. Sentences are served on honour. The court has no police, only friends with long memories.</p>
+    </div>
+    <figure class="statute" aria-live="polite">
+      <p class="statute__no" id="statute-no">&sect; 41</p>
+      <blockquote class="statute__text" id="statute-text">Treat the plaintiff to five gorengan. Watch them eat all five. Count out loud.</blockquote>
+      <figcaption class="statute__src" id="statute-src">Commonly handed down for: food offences</figcaption>
+    </figure>
+    <button type="button" class="btn btn--paper" id="draw">Draw another sentence</button>
+  </div>
+</section>
+
+<!-- FILE A CASE ============================================== -->
+<section class="file" id="file" aria-labelledby="file-title">
+  <div class="file__intro">
+    <p class="kicker">Clerk&rsquo;s office</p>
+    <h2 id="file-title" class="section-title">You&rsquo;ve been carrying this for weeks. Put it down here.</h2>
+    <p>Free to file. The defendant is notified only if you share the link, so you can still pretend this never happened.</p>
+  </div>
+
+  <div class="file__grid">
+    <form class="form" id="file-form" novalidate>
+      <div class="field">
+        <label for="f-plaintiff">Your name <span class="opt">(the wronged party)</span></label>
+        <input id="f-plaintiff" name="plaintiff" autocomplete="given-name" required maxlength="24" placeholder="Dimas">
+        <p class="error" id="e-plaintiff" hidden>The court needs to know who&rsquo;s complaining.</p>
+      </div>
+      <div class="field">
+        <label for="f-defendant">The defendant</label>
+        <input id="f-defendant" name="defendant" required maxlength="24" placeholder="Raka">
+        <p class="error" id="e-defendant" hidden>You can&rsquo;t sue nobody. Well, you can, but it&rsquo;s sad.</p>
+      </div>
+      <div class="field">
+        <label for="f-category">Type of offence</label>
+        <select id="f-category" name="category">
+          <option>Food offences</option>
+          <option>Borrowing, never returning</option>
+          <option>Chat crimes</option>
+          <option>Money owed, under Rp50.000</option>
+          <option>Group trip offences</option>
+          <option>Something else entirely</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-charge">What happened</label>
+        <textarea id="f-charge" name="charge" rows="4" required maxlength="200" aria-describedby="f-count" placeholder="Ate five gorengan. Claims three."></textarea>
+        <p class="count" id="f-count"><span id="f-count-n">0</span>/200</p>
+        <p class="error" id="e-charge" hidden>Tell the jury what they did. A sentence will do.</p>
+      </div>
+      <button class="btn btn--red" type="submit">Submit to the court</button>
+      <p class="form__fine">By filing you swear your account is mostly true, and that you would have shared if they&rsquo;d asked.</p>
+    </form>
+
+    <div class="preview" aria-hidden="true">
+      <div class="preview__paper" id="preview">
+        <p class="preview__label">Draft complaint</p>
+        <p class="preview__no" id="p-no">Case no. SR-0436</p>
+        <p class="preview__parties"><span id="p-plaintiff">Plaintiff</span> <i>v.</i> <span id="p-defendant">Defendant</span></p>
+        <p class="preview__cat" id="p-cat">Food offences</p>
+        <p class="preview__charge" id="p-charge">State the offence. The jury is waiting.</p>
+        <div class="preview__sign">
+          <span>Clerk of the Petty Court</span>
+          <span id="p-date"></span>
+        </div>
+        <span class="stamp stamp--filed preview__stamp" id="p-stamp">Filed</span>
+      </div>
+    </div>
+  </div>
+  <p class="file__done" id="file-done" role="status" aria-live="polite"></p>
+</section>
+
+<!-- QUESTIONS =============================================== -->
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" class="section-title section-title--sm">Questions from the gallery</h2>
+  <dl class="faq__list">
+    <div><dt>Is any of this legally binding?</dt><dd>No. No one has ever been legally obliged to buy gorengan. Socially obliged, on the other hand&hellip;</dd></div>
+    <div><dt>Who are the jurors?</dt><dd>Other people on Sidang Receh, picked at random, never anyone who knows either party. Anyone can sit on a jury: open the docket and vote.</dd></div>
+    <div><dt>Why can&rsquo;t I see the votes early?</dt><dd>Because the reveal is the whole point. Sealed verdicts keep jurors honest and the group chat quiet until the bench speaks.</dd></div>
+    <div><dt>What if I lose?</dt><dd>Then the jury has spoken, and you serve the counter-sentence. It happens to about one plaintiff in three. Choose your battles.</dd></div>
+  </dl>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__word" aria-hidden="true">Court adjourned.</p>
+  <div class="footer__row">
+    <p>Sidang Receh is not a real court. It is a real website for real grudges of no consequence.</p>
+    <nav aria-label="Footer">
+      <a href="#procedure">Procedure</a>
+      <a href="#docket">Docket</a>
+      <a href="#sentences">Sentences</a>
+      <a href="#file">File a case</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

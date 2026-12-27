@@ -1131,9 +1131,32 @@ One detail that lived only in create.md moved to its module: Unsplash hotlinking
 
 **Not verified:** the token saving of the two-sheet brief and of skipping the verifier (needs a run); labels on the sheets are small at 720px tiles (the roaster may open a single picture).
 
+## 5j. 2026-12-27: blind test of Sidang Receh sent to the owner
+
+Owner: "oke mari coba berikan uji buta. berikan saya". Three pages for the same brief (the owner's
+original message, verbatim): the design-director page (§5h), a no-skill page from a plain prompt,
+and a no-skill page from a "senior designer, avoid generic AI design" prompt (the strongest baseline
+of the 2026-11 blind test). Each baseline was built by its own subagent that was told not to read the
+repo, with Higgsfield allowed (at most 5 credits each; they used 2 and 1.5). Letters A/B/C are
+random; the key is `examples/sidang-receh-blind/KUNCI-jangan-dibuka-sebelum-menilai.json` (do not
+read it to the owner before they score). Pack: `examples/sidang-receh-blind/` (`index.html`,
+`PENILAIAN.md`, `A/ B/ C/` with full-page desktop and phone screenshots); a private claude.ai artifact
+with the three live pages: https://claude.ai/artifact/U1PkDkE4LMhLrR5p53tL2d. The zip is gitignored.
+
+**Withheld until the owner scores (keeps it blind):** both baselines landed on a similar idea (case
+file, evidence photos, sealed verdict with a countdown, es teh and charger cases), use the cream +
+red serif look that `rules/defaults.md` lists as an AI default, and show invented activity numbers
+("1,284 cases on the docket", "1,284 jurors online" that changes by itself, "2,041 jurors"): proof
+the skill forbids. The skill page has no invented numbers but more process cost (§5h). This is
+Claude's reading, not a jury result.
+
+**Waiting for:** the owner's scores (visual, ship, slop 1-10), the five old reasons per letter, the
+pick for a client, and their reasons. Then: open the key, record their words verbatim in
+`examples/sidang-receh-blind/HASIL.md`, and turn the findings into skill changes.
+
 ## 6. Next steps, in order (2026-11-16; see §5h for 2026-12-24 and §5i for 2026-12-25)
 
-**0 (2026-12-24). Show the owner Sidang Receh** (`examples/sidang-receh/index.html`) and ask for their score (visual, ship) and reasons; ideally blind next to a no-skill version of the same brief. §5h lessons 1-5 were applied on 2026-12-25 (§5i); the next run measures what the two-sheet reason brief and the verifier skip save.
+**0 (2026-12-27). Blind test sent (§5j): wait for the owner's scores before changing the skill.** Earlier: **show the owner Sidang Receh** (`examples/sidang-receh/index.html`) and ask for their score (visual, ship) and reasons; ideally blind next to a no-skill version of the same brief. §5h lessons 1-5 were applied on 2026-12-25 (§5i); the next run measures what the two-sheet reason brief and the verifier skip save.
 
 **1. Prove the new rules on one page (the most important open job).** Partly done 2026-12-24 with a new brief (Sidang Receh, §5h), not the yoga rebuild; the owner has not judged it yet. Rebuild one blind-test brief
 (suggested: yoga "Napas Pagi", prompt in `examples/slop-test/prompts.md`) with the current skill at
