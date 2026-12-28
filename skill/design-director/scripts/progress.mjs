@@ -174,6 +174,7 @@ function materialsPlan(brief) {
     dummyPictures: /\b(dummy|dummies|drawn|digambar|ilustrasi|illustration|placeholder)/i.test(row(/photo|foto|picture|gambar/i)),
     sampleUi: /\b(mock|sample|contoh|tiruan|dummy)/i.test(row(/\bui\b|interface|antarmuka|screenshot|figma/i)),
     aiPictures: /\b(ai[- ]generated|generated|buatan ai|gambar ai|pollinations|photos\.mjs generate)/i.test(row(/photo|foto|picture|gambar/i)),
+    characters: /drawn characters|ilustrasi tokoh|tokoh (yang )?digambar|character illustration/i.test(row(/photo|foto|picture|gambar/i)),
   };
 }
 
@@ -459,6 +460,8 @@ switch (cmd) {
       if (probs.length) fail(`spec.md: ${probs.join('; ')} (motion/functions.md).`);
       const council = councilProblems(readDesign('spec.md'));
       if (council.length) fail(`spec.md: ${council.join('; ')} (rubric/council.md).`);
+      if (materialsPlan(readDesign('brief.md')).characters && !/^\s*[-*]?\s*Style reference\s*:\s*\S+/im.test(readDesign('spec.md')))
+        fail('The brief planned drawn characters: add a "Style reference: <file>" line to the spec\'s Imagery plan and make every character picture from it (rules/illustration.md → Drawn characters).');
     }
     if (step === 'deliver' && PAGE_MODES.includes(s.mode)) {
       // The package is written down, and it carries what the earlier steps promised the user.
@@ -475,6 +478,8 @@ switch (cmd) {
         fail('The brief planned drawn or dummy pictures: say so in .design/deliver.md with the shot list (rules/brief-interview.md → Materials).');
       if (plan.aiPictures && !/ai[- ]generated|buatan ai|gambar ai|dibuat (oleh )?ai|data-generated/i.test(dm))
         fail('The brief planned AI-generated draft pictures: say in .design/deliver.md which pictures are AI-generated drafts (data-generated) and that they are replaced before launch (rules/illustration.md).');
+      if (plan.characters && !/drawn characters|ilustrasi tokoh|tokoh (yang )?digambar/i.test(dm))
+        fail('The brief planned drawn characters: name them in .design/deliver.md as AI-generated drawings, with the style reference (rules/illustration.md → Drawn characters).');
       if (plan.sampleUi && !/sample ui|data-sample|ui contoh|tiruan|mock/i.test(dm))
         fail('The brief planned a mock of the product UI: list the sample UI (data-sample) in .design/deliver.md with what to send to replace it (rules/brief-interview.md → Materials).');
     }

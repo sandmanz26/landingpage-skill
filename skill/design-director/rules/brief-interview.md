@@ -80,6 +80,10 @@ theirs exist (`rules/illustration.md` has the paths, the quality bar and the too
 > di bawah; contoh: saya cari "nasi kotak di meja kantor" dan kirim lembar pilihan 8 foto);
 > **(c) Gambar buatan AI gratis**: saya buatkan gambar draf (contoh: "matras tergulung di lantai
 > kayu, cahaya pagi"); kualitasnya terbatas, ada tanda air kecil, dan harus diganti sebelum tayang;
+> **(c2) Ilustrasi tokoh**: orang-orangnya digambar dengan satu gaya yang sama, dibuat dengan alat
+> gambar AI yang terhubung (contoh: juri duduk di kursi plastik, terdakwa memakai mahkota kertas);
+> cocok untuk produk konsumen, sosial, komunitas dan yang lucu, bukan untuk bisnis yang dinilai dari
+> tempat atau timnya yang asli;
 > **(d) Placeholder yang didesain**: bingkai bergambar sederhana dengan warna halaman Anda, yang
 > menunjukkan foto apa yang nanti masuk (contoh: siluet pelatih dengan label "pelatih menggelar
 > matras, pagi"), plus ilustrasi untuk bagian yang perlu menjelaskan sesuatu;
@@ -119,7 +123,7 @@ theirs exist (`rules/illustration.md` has the paths, the quality bar and the too
   `placeholder.mjs` (`rules/illustration.md` → Designed placeholders), with the shot list.
 - **(e) No pictures.** The `imagery` dial is set to `type` (`rules/visual-dials.md`).
 
-**"Percayakan ke AI"** → search (b) with whatever keys are set and keep only pictures that pass
+**"Percayakan ke AI"** for a consumer, social or humour product with an image tool connected → (c2) drawn characters for the people, photographs or drawings for objects (`rules/illustration.md` → Drawn characters). Otherwise → search (b) with whatever keys are set and keep only pictures that pass
 the quality bar (`rules/illustration.md`); every shot left over gets (d). Never (e) without the
 user choosing it. Every stand-in is listed in the deliver report with the shot list; a found
 photograph is never presented as the client's own. If the user says no stand-ins are needed, the

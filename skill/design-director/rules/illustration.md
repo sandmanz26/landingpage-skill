@@ -12,6 +12,7 @@ boxes. The paths, best first:
 | 2. Stock photographs, keyed | Good photographs of the subject's world | A free key: Unsplash, Pexels or Pixabay (5 minutes), or pasted Unsplash links | `photos.mjs search` / `get` |
 | 3. Stock photographs, open | Real but uneven pictures (Flickr, museums, Wikimedia) | Nothing | `photos.mjs search` (Openverse, Commons) |
 | 4. AI-generated draft | A rough picture of the exact shot | Nothing (about one picture per 45 s) | `photos.mjs generate` |
+| 4b. Drawn characters | People and their story drawn in one style: the jury, the accused, the sentence being served | An image tool (Higgsfield or `photos.mjs generate`) and one style reference | below |
 | 5. Designed placeholders | A storyboard frame of each shot in the page's colours | Nothing | `placeholder.mjs` |
 | 6. Drawn illustration | The subject drawn flat, with meaning | Nothing | by hand, below |
 | 7. No pictures | Type, colour and shape carry the page | The `imagery` dial set to `type` | - |
@@ -63,6 +64,35 @@ as a plant in a cup; a figure had distorted limbs). So:
 
 A connected image tool with better models (an MCP the user has) replaces this path and follows the
 same marking and the same bar.
+
+## Drawn characters (path 4b)
+
+Owner, 2026-12-27, after the Sidang Receh blind test: the plain-prompt page won on its visuals
+("di C saya dapat visualnya menurut saya membantu") while the skill's page, with object photographs
+only, won on interaction. C drew its people: jurors on plastic stools, the accused in a paper crown.
+Drawn people tell the story and the joke, and they never pretend to be the client's customers, which
+generated photographs of people would.
+
+**When.** Consumer, social, community, game-like and humour products, and any page whose story is
+about people doing something (a jury deciding, a friend serving a sentence) when no real photographs
+of people exist. Recommend it at the brief for these; for a business judged on its real place,
+product or team (a clinic, a restaurant, a hotel) the client's photographs stay first.
+
+**How.**
+1. Make one **style reference** first: a single picture that fixes the line, the palette (from the
+   brand kit), the shading and the proportions. Look at it; redo it until it fits the brand.
+2. Make every other picture with that reference as an input (Higgsfield: `medias` with the role
+   `image_references`), the same palette and the same framing distance, one shot per section that
+   needs people.
+3. Write it in the spec's Imagery plan: a line `Style reference: <file>` and one row per character
+   picture. `done spec` refuses a brief that planned drawn characters without that line.
+4. Mark each `data-generated` (and `data-illustration="characters"`); the deliver report names them
+   as AI-generated drawings, replaced or kept with their licence checked.
+
+**Quality bar, on top of the four points above:** one style across all of them (put them side by
+side); hands, faces and fingers drawn whole; no text inside the picture; fictional people, varied,
+never a caricature of a real group or a real person; each picture shows what its section says (the
+sentence being served, not people smiling at nothing).
 
 ## Designed placeholders (path 5)
 

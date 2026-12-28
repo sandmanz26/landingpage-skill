@@ -108,7 +108,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 (sidebar, modal, table, login), mobile choice patterns, 12 motion recipes linked to 17 reference
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014 and 015 have none.
 
-**Tests.** `npm test`: 155 checks, all passing on 2026-12-27. One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 156 checks on 2026-12-28; all pass except the known kit-demo flake (clean when run alone). One known flake (kit demo, `layout-shift`); see §5.
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -1186,9 +1186,46 @@ without real photos of people, offer drawn characters in one consistent style as
 (`rules/illustration.md`), as in C; keep A's interaction patterns. Also open: the specific UI issues
 and the scroll feel of A; `smooth.mjs` does not create its `--dir`.
 
+## 5l. 2026-12-28: drawn characters applied; evaluation against the competitors
+
+**Applied (owner: "oke terapkan"):** `rules/illustration.md` path 4b "Drawn characters" (when, how:
+one style reference first, every picture made from it, quality bar: one style, whole hands and faces,
+no text, fictional and varied people, shows the section's point); brief option (c2) in
+`rules/brief-interview.md` ("percayakan ke AI" for consumer/social/humour with an image tool → drawn
+characters); `progress.mjs`: a brief that plans drawn characters needs `Style reference: <file>` in
+the spec and the characters named in deliver.md; `team/taste.md` Always; SKILL.md, create.md,
+visual-dials.md rows; selftest. `npm test` 2026-12-28: 156 checks, 155 passed; the one failure was the known kit-demo `layout-shift` flake, and the kit page inspected alone twice right after was clean (0 FAIL, 0 WARN).
+
+**Evaluation (owner: "evaluasi lagi apa yang kita bisa improve ... saya mau beat competitor di skill
+design").** Evidence: blind test 2026-11 (5 pages rejected, 2 by the skill); Sidang Receh 2026-12
+(interaction: skill A wins; visuals: plain prompt C wins; senior prompt B and taste-skill D lose; the
+skill cost about 5× the plain prompt; our two AI jurors scored A 7.2 and never saw C).
+taste-skill 2.6 (commit 033b4aa) for comparison: a 5.8 KB SKILL.md, 63 scripts, 112 MB of assets
+(fonts, exemplars, components, effects, backgrounds), 64 palettes, 15 subskills (character, mascot,
+illustrate, image-direction, photographic, signal …), `style.mjs` that deals tested compositions with
+their code, `look.mjs` with task tests, a Stop-hook gate. Its weakness in our test: no research or
+customer thinking, a calm generic editorial result the owner rejected.
+
+Proposed order (each to be built in its owning module with a check and a selftest):
+1. **Visual direction from pictures** at the direction gate: 2-3 style boards (illustration style or
+   photo treatment, the palette, one hero shot) generated cheaply (about 0.5 credit each) so the
+   user chooses the look from images, not words. Fixes the visual gap where C won.
+2. **Beat-the-baseline gate** at standard effort: a cheap plain-prompt page of the same brief (about
+   120k) judged blind against ours by the jurors, pairwise per criterion; a criterion the baseline
+   wins is fixed before delivery. Replaces the verifier round. Our jurors otherwise score in a vacuum.
+3. **UI finish and scroll rhythm**: ask the owner for A's UI issues; add measured checks (page length
+   budget for a landing page, repeated tilts and overlaps in a row, sticky elements, label sizes,
+   overlapping captions) and a finish checklist.
+4. **Craft as tested code**: the composition demo page (`composition.mjs list/get`, like motion and
+   the kit), seeded from what the owner approved (A's vote, stamp, summons; C's illustrated steps).
+5. **Cheaper standard runs**: target ≤ 350k subagent tokens (roast and reason briefs leaner,
+   verifier replaced by item 2), measured on the next run.
+6. **A standing benchmark**: 5 briefs × (skill, plain prompt, taste-skill), a voting page for the
+   owner and designers, release bar ≥ 65% wins (§4).
+
 ## 6. Next steps, in order (2026-11-16; see §5h for 2026-12-24 and §5i for 2026-12-25)
 
-**0 (2026-12-27). Blind test sent (§5j): wait for the owner's scores before changing the skill.** Earlier: **show the owner Sidang Receh** (`examples/sidang-receh/index.html`) and ask for their score (visual, ship) and reasons; ideally blind next to a no-skill version of the same brief. §5h lessons 1-5 were applied on 2026-12-25 (§5i); the next run measures what the two-sheet reason brief and the verifier skip save.
+**0 (2026-12-28). Next: the build order of §5l** (owner wants to beat the competitors); ask for A's UI issues. Blind test results in §5j-5k. Earlier: **show the owner Sidang Receh** (`examples/sidang-receh/index.html`) and ask for their score (visual, ship) and reasons; ideally blind next to a no-skill version of the same brief. §5h lessons 1-5 were applied on 2026-12-25 (§5i); the next run measures what the two-sheet reason brief and the verifier skip save.
 
 **1. Prove the new rules on one page (the most important open job).** Partly done 2026-12-24 with a new brief (Sidang Receh, §5h), not the yoga rebuild; the owner has not judged it yet. Rebuild one blind-test brief
 (suggested: yoga "Napas Pagi", prompt in `examples/slop-test/prompts.md`) with the current skill at

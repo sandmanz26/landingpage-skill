@@ -123,7 +123,7 @@ Idea: … · Direction: <id> (+ mix)
 - An AI default from `rules/defaults.md` stays only with its reason written here.
 - Imagery follows the path chosen at the brief (`rules/illustration.md`); every found or generated
   picture passes the quality bar or its shot gets a designed placeholder; never present one as the
-  client's own.
+  client's own. Drawn characters (path 4b) need a `Style reference: <file>` line in the Imagery plan.
 
 ## 8. copy
 

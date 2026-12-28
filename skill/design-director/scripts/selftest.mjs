@@ -906,6 +906,16 @@ const check = (name, ok, detail = '') => {
   check('progress wants the motion spec\'s "Recipes:" line: known recipe ids, or "custom:" with a reason',
     none.status !== 0 && /Recipes:/.test(none.stderr) && unknown.status !== 0 && /unknown recipe\(s\) wobble/.test(unknown.stderr) && custom.status === 0,
     [none, unknown, custom].map((x) => x.stderr).join(' | '));
+  // Drawn characters (rules/illustration.md → path 4b): one style reference named in the spec.
+  fs.writeFileSync(path.join(d, 'brief.md'), BRIEF.replace(/\| Photos \|[^\n]*\n/, '| Photos | none | drawn characters (ilustrasi tokoh) in one style, generated with the connected image tool |\n'));
+  const ok = MOTION.replace(/Recipes:.*\n/, 'Recipes: staged-entrance, state-change\n');
+  spec(ok);
+  const noStyle = p('done', 'spec');
+  fs.writeFileSync(path.join(d, 'spec.md'), `# Spec\n## Interactions\nnone\n${ok}${COUNCIL}## Imagery plan\nStyle reference: img/style-sheet.webp\n`);
+  const withStyle = p('done', 'spec');
+  check('progress wants a style reference in the spec when the brief plans drawn characters',
+    noStyle.status !== 0 && /Style reference/.test(noStyle.stderr) && withStyle.status === 0, noStyle.stderr + ' | ' + withStyle.stderr);
+  fs.writeFileSync(path.join(d, 'brief.md'), BRIEF);
 
   const rd = path.join(tmp, 'read');
   const t0 = Date.now();

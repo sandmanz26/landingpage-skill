@@ -125,7 +125,7 @@ approves.
 | `rules/composition.md` | Skeleton, spec, build: the layout dial, six moves, twelve named compositions |
 | `rules/visual-dials.md` | The direction gate: colour, type, imagery, motion, layout, brand, price; presets |
 | `rules/defaults.md` · `rules/objective.md` | The spec (AI defaults to avoid) · building and fixing (what the inspector measures) |
-| `rules/illustration.md` | Pictures: the seven paths, the quality bar, placeholders, the shot list |
+| `rules/illustration.md` | Pictures: the paths (drawn characters in one style for consumer, social and humour products), the quality bar, placeholders, the shot list |
 | `rules/copyright.md` · `rules/copy-id.md` · `rules/stack.md` · `rules/rationale.md` | References · Indonesian copy · stack and component library · decisions and "Alasan desain" |
 | `brand/method.md` | The direction step (short kit) and the brand mode; placeholder wordmark |
 | `copy/method.md`, `copy/words.json` | The copy step: reader, voice, glossary, three reader tests |

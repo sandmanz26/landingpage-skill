@@ -21,6 +21,8 @@ Format: `- <rule> — <why> (source: <project>, <date>, <who>)`
 - Fashion, beauty, women's and other identity-led businesses get a much stronger brand essence, after asking the user whether they want strong branding or basic first (`rules/visual-dials.md` → Brand) (source: owner 2026-11-16)
 - Content is thought through from the visitor's side: the visitor walk in the copy step lists what they come to do and where the page answers it (`copy/method.md` §6) — the test pages' content "nampak tidak dipikirkan dengan baik dari segi pengguna" (source: owner 2026-11-16)
 
+- Consumer, social and humour products without real photographs of people get drawn characters in one consistent style that show the story (the jury, the sentence being served); interaction stays as rich as the skill's own — the plain-prompt page won the Sidang Receh blind test on its drawn people, the skill's page on its interaction (`rules/illustration.md` path 4b) (source: Sidang Receh blind test, owner 2026-12-27: "interaksi saya masih suka di A ... di C saya dapat visualnya"; applied on the owner's "oke terapkan" 2026-12-28)
+
 ## Never
 <!-- e.g. - Centred hero with two buttons — reads as a template to our clients (source: review session, 2026-11-05, team) -->
 - An element that cannot name its job: UI placed because pages like this usually have it (three icon cards, a stat row, a badge, a blob, an eyebrow label, a marquee), or chosen for looks alone without carrying the page's idea — the customer cannot use what the designer cannot explain; every element passes the reason roast (`rubric/reason.md`) (source: owner 2026-11-04, "banyak AI cuman sekedar menaruh UI tapi tidak paham apa yang dia taruh")
