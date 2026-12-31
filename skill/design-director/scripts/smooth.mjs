@@ -34,6 +34,7 @@ console.log(`renderer: ${page.renderer}`);
 console.log(`baseline: ${baseline.fps} fps, median ${baseline.medianMs} ms, p95 ${baseline.p95Ms} ms, ${baseline.longFrames} long frames, ${baseline.droppedShare}% dropped (plain page, same machine)`);
 if (page.loadFailed) console.log('  FLAG the page did not load: ignore this result');
 if (args.dir) {
+  fs.mkdirSync(args.dir, { recursive: true });
   fs.writeFileSync(path.join(args.dir, 'smoothness.json'), JSON.stringify(result, null, 2));
   const ev = path.join(args.dir, 'evidence.json');
   if (fs.existsSync(ev)) {

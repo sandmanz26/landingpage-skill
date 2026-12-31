@@ -181,9 +181,10 @@ const check = (name, ok, detail = '') => {
 
 // smoothness: a page that blocks while scrolling stutters, a plain one does not
 {
-  const r = run('smooth.mjs', [path.join(fixtures, 'jank.html')]);
+  const r = run('smooth.mjs', [path.join(fixtures, 'jank.html'), '--dir', path.join(tmp, 'smooth', 'new-folder')]);
   const m = r.stdout.match(/page: .*?(\d+) long frames[\s\S]*baseline: .*?(\d+) long frames/);
   check('smoothness catches a page that stutters while scrolling', !!m && Number(m[1]) >= 10 && Number(m[2]) <= 2, r.stdout + r.stderr);
+  check('smoothness creates its --dir and writes smoothness.json there', fs.existsSync(path.join(tmp, 'smooth', 'new-folder', 'smoothness.json')), r.stderr);
 }
 
 // capture
@@ -473,6 +474,39 @@ const check = (name, ok, detail = '') => {
   check('progress wants two AI jurors and a fresh inspection before the look is done', noJury.status !== 0 && /two AI jurors/.test(noJury.stderr) && stale.status !== 0 && /inspect again/.test(stale.stderr) && looked.status === 0, noJury.stderr + stale.stderr + looked.stderr);
 }
 
+// beat the baseline (rubric/jury.md): a plain-prompt page judged blind next to ours
+{
+  const proj = path.join(tmp, 'baseline');
+  fs.mkdirSync(proj);
+  const p = (...a) => run('progress.mjs', a, proj);
+  p('init', '--mode', 'create', '--effort', 'standard', '--gates', 'autopilot');
+  const d = path.join(proj, '.design');
+  const st = JSON.parse(fs.readFileSync(path.join(d, 'progress.json'), 'utf8'));
+  for (const k of ['brief', 'research', 'strategy', 'roast', 'direction', 'skeleton', 'spec', 'copy', 'build', 'reason', 'gate']) st.steps[k] = { status: 'done' };
+  fs.writeFileSync(path.join(d, 'progress.json'), JSON.stringify(st));
+  fs.writeFileSync(path.join(d, 'critique.md'), '# Critique');
+  fs.mkdirSync(path.join(d, 'review'));
+  fs.writeFileSync(path.join(d, 'review', 'engineering.json'), JSON.stringify({ reviewer: 'head-of-engineering', kind: 'ai', verdict: 'pass', findings: [] }));
+  const r1 = path.join(d, 'jury', 'r1');
+  fs.mkdirSync(r1, { recursive: true });
+  const juror = (name, x, y) => fs.writeFileSync(path.join(r1, `${name}.json`), JSON.stringify({ juror: name, kind: 'ai', refs: { X: { scores: x }, Y: { scores: y } } }));
+  juror('visual-motion', { clarity: 8, distinctiveness: 7, craft: 6 }, { clarity: 7, distinctiveness: 7, craft: 8 });
+  juror('business-customer-story', { business: 7, customer: 7, story: 8 }, { business: 6, customer: 6, story: 6 });
+  const noBase = p('done', 'look');
+  fs.mkdirSync(path.join(d, 'baseline'));
+  fs.copyFileSync(path.join(fixtures, 'clean.html'), path.join(d, 'baseline', 'index.html'));
+  fs.writeFileSync(path.join(d, 'baseline', 'key.json'), JSON.stringify({ ours: 'X', baseline: 'Y' }));
+  const noVersus = p('done', 'look');
+  const vs = run('jury.mjs', ['versus', r1, '--key', path.join(d, 'baseline', 'key.json')], proj);
+  const lost = p('done', 'look');
+  fs.writeFileSync(path.join(d, 'critique.md'), '# Critique\n## Baseline\n- craft: the baseline drew its people; ours waits for the client photos, offered in Supaya lebih bagus');
+  const answered = p('done', 'look');
+  check('jury.mjs versus finds the criteria the baseline wins', vs.status === 0 && /craft .*baseline wins/.test(vs.stdout) && !/business .*baseline wins/.test(vs.stdout), vs.stdout + vs.stderr);
+  check('progress wants the baseline built, judged with jury.mjs versus, and every criterion it wins fixed or answered',
+    noBase.status !== 0 && /baseline/.test(noBase.stderr) && noVersus.status !== 0 && /versus/.test(noVersus.stderr) && lost.status !== 0 && /craft/.test(lost.stderr) && answered.status === 0,
+    [noBase, noVersus, lost, answered].map((r) => r.stderr).join(' | '));
+}
+
 // guided gates: the user chooses the direction from sketches
 {
   const proj = path.join(tmp, 'sketches');
@@ -495,7 +529,27 @@ const check = (name, ok, detail = '') => {
   const without = p('done', 'direction');
   for (const x of ['a', 'b']) fs.copyFileSync(path.join(fixtures, 'clean.html'), path.join(d, 'directions', `sketch-${x}.html`));
   const withSketches = p('done', 'direction');
-  check('progress wants first-screen sketches before a guided direction', without.status !== 0 && /sketch/.test(without.stderr) && withSketches.status === 0, without.stderr + withSketches.stderr);
+  check('progress wants first-screen sketches before a guided direction', without.status !== 0 && /sketch/.test(without.stderr) && !/sketch/.test(withSketches.stderr), without.stderr + withSketches.stderr);
+  // Style boards (rules/visual-dials.md): the look is chosen from pictures, at standard effort and up.
+  fs.mkdirSync(path.join(d, 'directions', 'board-a'));
+  fs.copyFileSync(path.join(fixtures, 'img', 'photo.jpg'), path.join(d, 'directions', 'board-a', 'hero.jpg'));
+  const boards = { boards: [
+    { id: 'A', direction: 'page-is-the-object', idea: 'The wrapper paper becomes the case file', path: 'photo', palette: ['#EEEBE3', '#C8261A'], fonts: { display: 'Anton', text: 'Archivo' }, images: ['board-a/hero.jpg'] },
+    { id: 'B', direction: 'one-motif', idea: 'The stamp runs the page', path: 'drawn characters', palette: ['#17150F', '#F6D323'], fonts: { display: 'Fraunces', text: 'Inter' }, images: [], placeholder: 'no image tool connected: the style is described and sketched' } ] };
+  fs.writeFileSync(path.join(d, 'directions', 'boards.json'), JSON.stringify(boards));
+  const noLayout = p('done', 'direction');
+  const sb = run('styleboard.mjs', [path.join(d, 'directions', 'boards.json')], proj);
+  const noChoice = p('done', 'direction');
+  fs.writeFileSync(path.join(d, 'directions', 'boards.json'), JSON.stringify({ ...boards, chosen: 'A' }));
+  run('styleboard.mjs', [path.join(d, 'directions', 'boards.json')], proj);
+  const chose = p('done', 'direction');
+  const html = fs.existsSync(path.join(d, 'directions', 'boards.html')) ? fs.readFileSync(path.join(d, 'directions', 'boards.html'), 'utf8') : '';
+  check('progress wants style boards with pictures (or a placeholder reason), laid out, and one chosen, before a standard direction',
+    /style boards/.test(withSketches.stderr) && noLayout.status !== 0 && /styleboard/.test(noLayout.stderr) && sb.status === 0 && noChoice.status !== 0 && /chosen/.test(noChoice.stderr) && chose.status === 0 && /data-board="A"/.test(html) && /dipilih/.test(html),
+    [withSketches, noLayout, sb, noChoice, chose].map((r) => r.stdout + r.stderr).join(' | '));
+  fs.writeFileSync(path.join(tmp, 'boards-bad.json'), JSON.stringify({ boards: [{ id: 'A', palette: ['#000'], images: ['nope.jpg'] }] }));
+  const badBoards = run('styleboard.mjs', [path.join(tmp, 'boards-bad.json')]);
+  check('styleboard refuses one board, or a picture that does not exist', badBoards.status === 1 && /nope\.jpg/.test(badBoards.stderr) && /1 board/.test(badBoards.stderr), badBoards.stderr);
 }
 
 // admin style variations: the options page, the logged choice or a logged decline (admin/method.md §4)

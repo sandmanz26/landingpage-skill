@@ -15,6 +15,7 @@ Write `.design/brief.md`:
 
 ```markdown
 # Brief: <name>
+- Request (verbatim): "<the user's words, as sent: the baseline is built from them>"
 - What · For (who, their situation) · One action · Real content · Brand · Avoid · Stack
 - Component library: <admin, dashboard, back office only (rules/stack.md)>
 - My reading: <one line on anything unclear>
@@ -71,7 +72,10 @@ over `doNotCopy`, vetoed or `patternOnly` items.
 `.design/brand-kit.md` (`brand/method.md` §8: one hero element, two supporting), or in autopilot log
 `progress.mjs log "brand-kit default: …"`. `done direction` refuses without one.
 
-Admin screens: the style-variation question and `adminoptions.mjs` (`admin/method.md` §4). Guided
+**Style boards** (standard and thorough): 2-3 boards, one per direction, with their pictures,
+palette, type and idea in `.design/directions/boards.json`, laid out with `styleboard.mjs`; the user
+chooses the look from them, and the chosen board's first picture is the style reference for later
+pictures (`rules/visual-dials.md` → Style boards). Admin screens: the style-variation question and `adminoptions.mjs` (`admin/method.md` §4). Guided
 gates: a first-screen sketch per direction (`.design/directions/sketch-a.html` …) shown with
 `compare.mjs`. Show the direction gate with the dials (`rules/visual-dials.md`, starting from
 `team/visual-defaults.json` or `.design/targets.suggested.json`); recommend the direction whose
@@ -190,13 +194,16 @@ effort write it yourself with `"independent": false` (optional).
 
 `evidence.mjs <page> --dir .design/inspect`, `fit.mjs .design/inspect --targets .design/targets.json`,
 then the jury sized by effort (`rubric/jury.md`): at standard two combined jurors, each a separate
-subagent with only the evidence pack, the brief card, the customer profile and five questions, the
+subagent judging our page and the plain-prompt baseline blind (`rubric/jury.md` → Beat the
+baseline; combine with `jury.mjs versus`) with only the evidence packs, the brief card, the customer profile and five questions, the
 team anchors and the fit result. Combine with `jury.mjs score .design/jury/<round>` into
 `.design/critique.md` (scores, disagreements, vetoes, top three problems). Every missed dial is fixed
 or explained in `## Fit`. Fix the top three (vetoes first), inspect again; a verifier round follows
 when the latest round has a veto or a score under 6 (otherwise it may be skipped and the critique
-says the fixes were checked by the builder). At most three rounds. `done look` refuses without the
-jurors, the engineering review, a fresh inspection, or a verifier round owed. Without subagents,
+says the fixes were checked by the builder). Every criterion the baseline wins is fixed or answered
+in `## Baseline`. At most three rounds. `done look` refuses without the
+jurors, the baseline and its versus result, the engineering review, a fresh inspection, or a
+verifier round owed. Without subagents,
 look in a separate step from screenshots only and write "not independent".
 
 ## 13. deliver (gate)

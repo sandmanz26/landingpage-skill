@@ -57,12 +57,12 @@ Scripts need Node 18+ and Playwright with Chromium (`CHROME_PATH` if needed).
    | Effort | For | Subagents | Budget |
    | --- | --- | --- | --- |
    | quick | a section, a small fix | one critic; the heads played by the main session (not independent) | about 70k |
-   | standard (default) | a page | roaster, reason roaster, 2 combined jurors, engineering reviewer, 1 verifier per later round | about 500-650k |
+   | standard (default) | a page | roaster, reason roaster, a plain-prompt baseline builder, 2 combined jurors judging ours against it, engineering reviewer, 1 verifier when owed | about 550-700k |
    | thorough | a pitch, a flagship page, a site | 4 head roasters, reason roaster, hero jury (2), full panel (5-6), engineering reviewer, 2 per later round | about 1.1-1.4M (estimate) |
 
    Measured (Sidang Receh, standard, 2026-12-24): roast 89k, reason 125k (before the two-sheet
    brief), engineering 113k, jurors 94k and 97k, verifier 92k: 626k. The main session comes on top.
-   Skip the verifier round when round 1 has no veto and no criterion under 6.
+   Skip the verifier round when round 1 has no veto, no criterion under 6, and the baseline wins nothing.
 
 3. **Gates.** `guided` (default): three direction cards. `quick`: one recommendation and
    "continue?", for "terserah" or "up to you". `autopilot`: no human in the loop (evals, batch runs,
@@ -91,7 +91,7 @@ Scripts need Node 18+ and Playwright with Chromium (`CHROME_PATH` if needed).
 
 - **Brief** (`approve brief`): a card of at most 10 lines (what, for whom, the one action, the product part, the materials and the plan for what is missing, brand limits, what to avoid, your reading of anything unclear) and at most 5 blocking questions.
 - **Strategy** (`approve strategy`, after the roast): `.design/research.html` first, then the 3-5 findings that change the design, the clichés, the customer's questions in their words, sources read; the action that pays, awareness level, message house, storyline beats; what the roast changed and any high point rejected; open questions and missing proof.
-- **Direction** (`approve direction`): *guided*, three cards from `draw.mjs` (idea sentence, composition and the named compositions of `rules/composition.md`, type and colour, why it fits), your recommendation, the mix if the user mixes, and the visual dials (`rules/visual-dials.md`) set with one reason each and written to `.design/targets.json`; *quick*, the recommended card only. After three "terserah" in a row, offer quick gates and save it in `designers/<name>.md`.
+- **Direction** (`approve direction`): *guided*, three cards from `draw.mjs` (idea sentence, composition and the named compositions of `rules/composition.md`, type and colour, why it fits), your recommendation, the mix if the user mixes, the style boards (`styleboard.mjs`: the look chosen from pictures, standard and up), and the visual dials (`rules/visual-dials.md`) set with one reason each and written to `.design/targets.json`; *quick*, the recommended card only. After three "terserah" in a row, offer quick gates and save it in `designers/<name>.md`.
 - **Final** (`approve final`): the package of the mode file in `.design/deliver.md`, with "Alasan desain" and "Supaya lebih bagus" (`modes/create.md` step 13).
 
 ## When the user changes their mind
@@ -160,6 +160,7 @@ approves.
 | `fit.mjs <inspect dir> [--targets .design/targets.json]` | The page against the dials and the team's taste |
 | `evidence.mjs <page> --dir <dir>` · `digest.mjs <dir>` | The jury's evidence pack and the one file a juror reads first |
 | `compare.mjs <v1.html> <v2.html> … [--blind]` | Variants side by side for the user to choose |
-| `jury.mjs score / rank <dir>` | AI and human votes combined: scores, disagreements, vetoes, best-of-N |
+| `jury.mjs score / rank <dir>` · `versus <dir> --key …` | AI and human votes combined: scores, disagreements, vetoes, best-of-N; our page against the baseline |
+| `styleboard.mjs [.design/directions/boards.json]` | The style boards: 2-3 looks with their pictures, palette, type and idea, to choose from |
 | `read.mjs <url> [--out dir]` · `capture.mjs <list.txt>` · `style.mjs <dir>` | Reading references: fast (20 s), full batch, style card |
 | `smooth.mjs <url>` | Scroll stutter against a plain page |

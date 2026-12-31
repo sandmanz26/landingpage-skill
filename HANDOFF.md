@@ -17,9 +17,7 @@ not there yet: on 2026-11-12 the owner rejected all five test pages, two of them
 1. Answer the owner in Bahasa Indonesia. Use "they" for the owner. Be neutral; say when they are wrong.
 2. Say plainly what you did not verify.
 3. After changing any script: `cd skill/design-director && npm test` (10-15 minutes; run it in the
-   background). One check is a known flake: "the kit demo passes the inspector" sometimes fails with
-   `layout-shift`; run `node scripts/inspect.mjs kit/index.html --allow kit-sample,system-font-only`
-   alone, and if that is clean, say so and go on. Any other failure is real.
+   background). The kit-demo `layout-shift` "flake" was a real bug and was fixed on 2026-12-31 (§5m): any failure is now real.
 4. Commit and push to the branch the session names (2026-12-24 session: `claude/magical-newton-822xnw`; earlier work: `claude/affectionate-cray-t2nlj1`). Never open a pull request unless asked.
 5. Update this file at every milestone (add a dated block under §5, update §6).
 6. Every change to the skill goes in the module that owns the topic, is listed in SKILL.md's tables,
@@ -108,7 +106,7 @@ dials) → deliver report (Alasan desain, Supaya lebih bagus, stand-in pictures,
 (sidebar, modal, table, login), mobile choice patterns, 12 motion recipes linked to 17 reference
 sightings. Owner scores exist for batches 002-013 (some pending, §6); batch-014 and 015 have none.
 
-**Tests.** `npm test`: 156 checks on 2026-12-28; all pass except the known kit-demo flake (clean when run alone). One known flake (kit demo, `layout-shift`); see §5.
+**Tests.** `npm test`: 161 checks, all passing on 2026-12-31 (the kit-demo flake was a real bug, fixed: §5m).
 
 **What is not verified, in one list:** that clearing the floor satisfies the owner · that the motion
 recipes and compositions lift a real page · Pexels and Pixabay with a real key · the licence of the
@@ -1223,9 +1221,41 @@ Proposed order (each to be built in its owning module with a check and a selftes
 6. **A standing benchmark**: 5 briefs × (skill, plain prompt, taste-skill), a voting page for the
    owner and designers, release bar ≥ 65% wins (§4).
 
+## 5m. 2026-12-31: style boards and the beat-the-baseline gate built (plan items 1 and 2)
+
+Owner: "Setuju, mulai" (to the order of §5l).
+
+**1. Style boards** (`rules/visual-dials.md` → Style boards, `scripts/styleboard.mjs`): at standard and
+thorough effort in create, site and redesign runs, the direction gate shows 2-3 boards (one per dealt
+direction: hero picture plus one or two supporting pictures in the board's picture path, palette,
+faces, idea, feel), from `.design/directions/boards.json`, laid out as `boards.html`; the user's pick
+goes to `"chosen"`, and the chosen board's first picture becomes the style reference.
+`done direction` refuses without 2+ boards each with an existing picture or a placeholder reason,
+`boards.html` newer than the JSON, and a chosen board (admin runs use `adminoptions.mjs`; quick may skip).
+
+**2. Beat the baseline** (`rubric/jury.md` → Beat the baseline, `jury.mjs versus`): round 1 judges our
+page next to a plain-prompt page of the same brief built by a skill-less subagent from the brief's
+new `Request (verbatim)` line (`.design/baseline/index.html`, random letters in
+`.design/baseline/key.json`). Jurors score both in one file (`refs` X and Y); `jury.mjs versus` writes
+`versus.json` with the criteria the baseline wins; `done look` refuses until each is fixed and judged
+again or answered in `critique.md` → `## Baseline`. The verifier round is skipped only when the
+baseline wins nothing, there is no veto and no score under 6 (the low-score check now reads our
+page's scores through the key). Standard budget in SKILL.md now about 550-700k (estimate).
+
+**Also:** `smooth.mjs` creates its `--dir` (bug found 2026-12-27), with a selftest.
+
+**The kit-demo "flake" was a real bug, fixed:** on phones `.k-arch` (the hero picture frame) had `margin-inline: auto` and no width, so it shrank to 0 until the photo loaded and then pushed the page down (CLS 0.202, reproduced in 2 of 5 parallel inspections and with CPU throttling; the shifting node was the next `.k-section`). `kit/kit.css` now sets `width: 100%`; 5 parallel inspections and a throttled load show no shift. Pages built from the kit before 2026-12-31 carry the bug: add `width: 100%` to their `.k-arch` phone rule. The old "known flake" notes in §0 and §5 are superseded.
+
+**Tests:** `npm test` 161 checks, all passed on 2026-12-31 (new: style boards, styleboard refusal, versus, the baseline gate, smooth --dir).
+
+**Not verified:** neither step has run on a real project yet; the baseline cost (about 120k) is taken
+from the Sidang Receh plain build; whether boards and the baseline lift the owner's verdict needs the
+next run and a blind look. Next (§5l): 3 UI finish and scroll rhythm (needs the owner's list of A's UI
+issues), 4 the composition demo as tested code, 5 cheaper runs, 6 the standing benchmark.
+
 ## 6. Next steps, in order (2026-11-16; see §5h for 2026-12-24 and §5i for 2026-12-25)
 
-**0 (2026-12-28). Next: the build order of §5l** (owner wants to beat the competitors); ask for A's UI issues. Blind test results in §5j-5k. Earlier: **show the owner Sidang Receh** (`examples/sidang-receh/index.html`) and ask for their score (visual, ship) and reasons; ideally blind next to a no-skill version of the same brief. §5h lessons 1-5 were applied on 2026-12-25 (§5i); the next run measures what the two-sheet reason brief and the verifier skip save.
+**0 (2026-12-31). Items 1-2 of §5l built (§5m); next item 3, then 4-6 of §5l** (owner wants to beat the competitors); ask for A's UI issues. Blind test results in §5j-5k. Earlier: **show the owner Sidang Receh** (`examples/sidang-receh/index.html`) and ask for their score (visual, ship) and reasons; ideally blind next to a no-skill version of the same brief. §5h lessons 1-5 were applied on 2026-12-25 (§5i); the next run measures what the two-sheet reason brief and the verifier skip save.
 
 **1. Prove the new rules on one page (the most important open job).** Partly done 2026-12-24 with a new brief (Sidang Receh, §5h), not the yoga rebuild; the owner has not judged it yet. Rebuild one blind-test brief
 (suggested: yoga "Napas Pagi", prompt in `examples/slop-test/prompts.md`) with the current skill at

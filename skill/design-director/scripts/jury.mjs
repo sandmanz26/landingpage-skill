@@ -15,9 +15,38 @@ import { parseArgs } from './lib/browser.mjs';
 
 const args = parseArgs(process.argv.slice(2));
 const [cmd, dir] = args._;
-if (!['score', 'rank'].includes(cmd) || !dir) {
-  console.error('Usage: node jury.mjs score|rank <dir> [--human-weight 0.5] [--json]');
+if (!['score', 'rank', 'versus'].includes(cmd) || !dir) {
+  console.error('Usage: node jury.mjs score|rank <dir> [--human-weight 0.5] [--json] · jury.mjs versus <dir> --key .design/baseline/key.json');
   process.exit(2);
+}
+// Beat the baseline (rubric/jury.md): every juror scored both pages, blind, as refs X and Y.
+if (cmd === 'versus') {
+  const keyPath = args.key || '.design/baseline/key.json';
+  if (!fs.existsSync(keyPath)) { console.error(`No key at ${keyPath}: {"ours": "X", "baseline": "Y"}`); process.exit(2); }
+  const key = JSON.parse(fs.readFileSync(keyPath, 'utf8'));
+  const crits = ['business', 'customer', 'story', 'clarity', 'distinctiveness', 'craft'];
+  const sum = {};
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && !/^(summary|versus|_)/.test(x))) {
+    const j = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    const o = j.refs && j.refs[key.ours], b = j.refs && j.refs[key.baseline];
+    if (!o || !b) continue;
+    for (const c of crits) if (typeof (o.scores || {})[c] === 'number' && typeof (b.scores || {})[c] === 'number') {
+      sum[c] = sum[c] || { ours: [], baseline: [] };
+      sum[c].ours.push(o.scores[c]); sum[c].baseline.push(b.scores[c]);
+    }
+  }
+  const avg = (xs) => Math.round((xs.reduce((a, x) => a + x, 0) / xs.length) * 10) / 10;
+  const criteria = Object.fromEntries(Object.entries(sum).map(([c, v]) => [c, { ours: avg(v.ours), baseline: avg(v.baseline) }]));
+  if (!Object.keys(criteria).length) { console.error(`No juror in ${dir} scored both ${key.ours} and ${key.baseline}.`); process.exit(1); }
+  const baselineWins = Object.entries(criteria).filter(([, v]) => v.baseline > v.ours).map(([c]) => c);
+  const result = { key, criteria, baselineWins };
+  fs.writeFileSync(path.join(dir, 'versus.json'), JSON.stringify(result, null, 2));
+  if (args.json) console.log(JSON.stringify(result, null, 2));
+  else {
+    for (const [c, v] of Object.entries(criteria)) console.log(`${c.padEnd(16)} ours ${v.ours}  baseline ${v.baseline}${v.baseline > v.ours ? '  ← baseline wins' : ''}`);
+    console.log(baselineWins.length ? `\nThe baseline wins on ${baselineWins.join(', ')}: fix, or answer each in critique.md "## Baseline".` : '\nOur page beats or ties the baseline on every criterion.');
+  }
+  process.exit(0);
 }
 const hw = args['human-weight'] !== undefined ? Number(args['human-weight']) : 0.5;
 const WEIGHTS = { business: 20, customer: 20, story: 15, clarity: 15, distinctiveness: 15, craft: 15 };

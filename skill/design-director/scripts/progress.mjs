@@ -535,6 +535,19 @@ switch (cmd) {
       // In an admin run the options page is the picture the user chose from.
       if (sketches.length < 2 && !(adminRun && fs.existsSync(adminOptions))) fail('With guided gates the user chooses from pictures: build a first-screen sketch per direction (.design/directions/sketch-a.html, sketch-b.html …) and show them with compare.mjs (rules/brief-interview.md).');
     }
+    if (step === 'direction' && PAGE_MODES.includes(s.mode) && s.effort !== 'quick' && !adminRun) {
+      // The look is chosen from pictures: 2-3 style boards, one chosen (rules/visual-dials.md → Style boards).
+      const bj = path.join(DIR, 'directions', 'boards.json');
+      const bh = path.join(DIR, 'directions', 'boards.html');
+      if (!fs.existsSync(bj)) fail('Make the style boards: 2-3 boards with their pictures, palette, type and idea in .design/directions/boards.json, laid out with styleboard.mjs (rules/visual-dials.md → Style boards).');
+      let boards = {};
+      try { boards = JSON.parse(fs.readFileSync(bj, 'utf8')); } catch { fail('.design/directions/boards.json is not valid JSON.'); }
+      const list = boards.boards || [];
+      const bad = list.filter((b) => !((b.images || []).some((f) => fs.existsSync(path.join(DIR, 'directions', f))) || (b.placeholder || '').length >= 20)).map((b) => b.id);
+      if (list.length < 2 || bad.length) fail(`The style boards need 2 or more boards, each with a picture that exists or a "placeholder" reason${bad.length ? ` (board ${bad.join(', ')})` : ''} (rules/visual-dials.md → Style boards).`);
+      if (!fs.existsSync(bh) || fs.statSync(bh).mtimeMs < fs.statSync(bj).mtimeMs) fail('Lay out the boards with styleboard.mjs (.design/directions/boards.html, newer than boards.json) and show them.');
+      if (!list.some((b) => b.id === boards.chosen)) fail('Write the chosen board in boards.json ("chosen": "<id>", the user\'s pick, or yours with the reason logged in autopilot), then run styleboard.mjs again.');
+    }
     if (step === 'direction' && !fs.existsSync(path.join(DIR, 'targets.json')))
       fail('"direction" needs .design/targets.json: the visual dials the user chose (rules/visual-dials.md), or team/visual-defaults.json copied with the reason.');
     if (step === 'look') {
@@ -549,6 +562,20 @@ switch (cmd) {
           : [];
         const need = s.effort === 'thorough' ? 5 : 2;
         if (jurors.length < need) fail(`At ${s.effort} effort the look is done by at least ${need === 2 ? 'two' : need} AI jurors (rubric/jury.md → Panel size): put their files in .design/jury/<round>/. Without subagents, say "not independent" in critique.md.`);
+        // Beat the baseline (rubric/jury.md): a plain-prompt page of the same brief, judged blind next to ours.
+        const keyFile = path.join(DIR, 'baseline', 'key.json');
+        let key = null;
+        if (PAGE_MODES.includes(s.mode)) {
+          if (!fs.existsSync(path.join(DIR, 'baseline', 'index.html')) || !fs.existsSync(keyFile))
+            fail('Build the baseline: the user\'s request, verbatim, given to a subagent with no skill (.design/baseline/index.html), and .design/baseline/key.json {"ours": "X", "baseline": "Y"} with random letters (rubric/jury.md → Beat the baseline).');
+          key = JSON.parse(fs.readFileSync(keyFile, 'utf8'));
+          const vsRounds = fs.existsSync(jd) ? fs.readdirSync(jd).filter((r) => fs.existsSync(path.join(jd, r, 'versus.json'))).sort() : [];
+          if (!vsRounds.length) fail('The jurors judge both pages blind (refs X and Y in their files); combine them with jury.mjs versus .design/jury/<round> --key .design/baseline/key.json (rubric/jury.md → Beat the baseline).');
+          const vs = JSON.parse(fs.readFileSync(path.join(jd, vsRounds[vsRounds.length - 1], 'versus.json'), 'utf8'));
+          const answers = section(c, 'Baseline|Pembanding');
+          const open = (vs.baselineWins || []).filter((k) => !new RegExp(`^\\s*[-*]\\s*${k}\\s*:\\s*\\S.{20,}`, 'im').test(answers));
+          if (open.length) fail(`The baseline beat our page on ${open.join(', ')} (jury round "${vsRounds[vsRounds.length - 1]}"): fix it and judge again, or answer each in critique.md "## Baseline" as "- <criterion>: <why it stays>" (rubric/jury.md → Beat the baseline).`);
+        }
         // A later round may be skipped only when the latest round has no veto and no score under 6.
         const rounds = fs.existsSync(jd) ? fs.readdirSync(jd).filter((r) => fs.statSync(path.join(jd, r)).isDirectory()).sort() : [];
         const last = rounds[rounds.length - 1];
@@ -557,8 +584,9 @@ switch (cmd) {
           for (const f of fs.readdirSync(path.join(jd, last)).filter((x) => x.endsWith('.json'))) {
             let j; try { j = JSON.parse(fs.readFileSync(path.join(jd, last, f), 'utf8')); } catch { continue; }
             if (j.kind !== 'ai') continue;
-            if (j.veto) low.push(`${j.juror || f}: veto`);
-            for (const [k, v] of Object.entries(j.scores || {})) if (typeof v === 'number' && v < 6) low.push(`${j.juror || f}: ${k} ${v}`);
+            const mine = key && j.refs && j.refs[key.ours] ? j.refs[key.ours] : j;
+            if (mine.veto) low.push(`${j.juror || f}: veto`);
+            for (const [k, v] of Object.entries(mine.scores || {})) if (typeof v === 'number' && v < 6) low.push(`${j.juror || f}: ${k} ${v}`);
           }
           if (low.length) fail(`Jury round "${last}" has ${low.join(', ')}: fix it and run the verifier in a new round (rubric/jury.md → Skip the later round), up to three rounds.`);
         }

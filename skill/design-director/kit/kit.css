@@ -79,7 +79,7 @@ a { color: inherit; }
 .k-arch__mark--a { left: -14%; bottom: 12%; }
 @media (max-width: 820px) {
   .k-hero__grid { grid-template-columns: 1fr; gap: var(--space-4); }
-  .k-arch { max-width: 26rem; margin-inline: auto; }
+  .k-arch { width: 100%; max-width: 26rem; margin-inline: auto; }
 }
 /* /kit */
 

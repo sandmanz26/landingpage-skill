@@ -37,7 +37,7 @@ five-juror panels (hero best-of-3 and look). So the panel grows with the effort,
 | Effort | Look, round 1 | Later rounds (2-3) | Hero best-of-3 |
 | --- | --- | --- | --- |
 | quick | one critic with all six criteria (`rubric/critic.md`) | the same critic, top three only | no |
-| standard | **two combined jurors**: *visual-motion* = Design + Creative heads (art director + motion + accessibility: clarity, distinctiveness, craft) and *business-customer-story* = Product + Business heads (conversion + customer + story: business, customer, story); plus the engineering review on the code | **one verifier**: the previous top three and the new pack, scoring only the criteria the fixes touched | no (sketches at the direction gate choose the composition) |
+| standard | **two combined jurors**: *visual-motion* = Design + Creative heads (art director + motion + accessibility: clarity, distinctiveness, craft) and *business-customer-story* = Product + Business heads (conversion + customer + story: business, customer, story), each scoring our page and the baseline blind (Beat the baseline); plus the engineering review on the code | **one verifier**: the previous top three and the new pack, scoring only the criteria the fixes touched | no (sketches at the direction gate choose the composition) |
 | thorough | the full panel above (five or six jurors, grouped by head), plus the engineering review | two combined jurors | yes, ranked by two combined jurors |
 
 The engineering reviewer measured 113k on Sidang Receh (2026-12-24; jurors 94k and 97k, verifier 92k).
@@ -98,6 +98,30 @@ answer to `.design/jury/<round>/<juror>.json`:
 ```
 
 `ranking` is used only for best-of-N.
+
+## Beat the baseline (owner, 2026-12-28)
+
+Jurors who see only our page score it in a vacuum: on Sidang Receh they gave the skill's page 7.2,
+and the owner preferred a plain-prompt page they never saw. So at standard and thorough effort in
+create, site and redesign runs, round 1 judges our page **next to a baseline**:
+
+1. **Build the baseline** while the gate runs: a separate subagent gets the user's request verbatim
+   (the brief's `Request (verbatim)` line) and the same image allowance, no skill, and is told not
+   to read the project; it writes `.design/baseline/index.html`. Inspect it and build its evidence
+   pack into `.design/baseline/inspect/`. Write `.design/baseline/key.json`
+   `{ "ours": "X", "baseline": "Y" }` with the letters drawn at random.
+2. **Judge blind.** Each juror gets both packs labelled X and Y (never which is ours) and scores both
+   on its criteria in one file: `{ "juror": "…", "kind": "ai", "refs": { "X": { "scores": {…},
+   "problems": […] }, "Y": { … } } }`.
+3. **Combine:** `jury.mjs versus .design/jury/<round> --key .design/baseline/key.json` writes
+   `versus.json` with every criterion the baseline wins.
+4. **Fix or answer.** Each criterion the baseline wins is fixed and judged again, or answered in
+   `.design/critique.md` → `## Baseline` as `- <criterion>: <why it stays>`. `done look` refuses
+   otherwise. Take what the baseline does better as the first of the top three problems.
+
+Cost: the baseline builder about 120k (the Sidang Receh plain-prompt builder: 119k), and each juror
+reads two packs (about a third more). It replaces the verifier round when the baseline wins nothing,
+round 1 has no veto and no score under 6.
 
 ## Human jurors
 

@@ -37,6 +37,23 @@ anything sold on identity, ask the Brand dial as its own question at the brief
 (`rules/brief-interview.md`), recommend **Kuat** with **Bebas** layout, and say what it needs.
 "Percayakan ke AI" in these sectors means `strong`.
 
+## Style boards: choose the look from pictures (owner, 2026-12-28)
+
+In the Sidang Receh blind test the plain-prompt page won on its visuals while the skill's page won on
+interaction; the skill had chosen its picture style in words. So at standard and thorough effort the
+direction gate shows **2-3 style boards**, one per dealt direction, and the look is chosen from them.
+
+Each board holds: one hero picture and one or two supporting pictures in the board's picture path
+(drawn characters, a photo treatment, objects, or type only), the palette from the short brand kit,
+the display and text faces, the idea sentence, and one line on how it will feel. Make the pictures
+cheaply (an image tool at 1k, about 0.5 credit each; stock; or `placeholder.mjs` with a
+`"placeholder"` reason when there is no tool). Write `.design/directions/boards.json`, lay it out
+with `styleboard.mjs`, show `boards.html` beside the dials, and write the user's pick as `"chosen"`
+(in autopilot your pick, with the reason logged). The chosen board's first picture becomes the style
+reference for every later picture (`rules/illustration.md` → Drawn characters). `done direction`
+refuses a standard or thorough create, site or redesign run without them; admin runs choose from
+`adminoptions.mjs` instead; quick effort may skip.
+
 ## Presets from the team library
 
 Name references the user knows; their numbers come from the style cards (`library.mjs find`).
